@@ -33,7 +33,7 @@ def choices(*pairs):
 
 
 def grouped(**groups):
-    """Declare grouped choices: `optgroup` on WTForms >= 3.3, where dict `choices` are deprecated."""
+    """Declare grouped choices with `optgroup` (dict choices are deprecated in WTForms 3.3)."""
     if SELECT_CHOICE is None:
         return {name: choices(*pairs) for name, pairs in groups.items()}
     return [

@@ -14,7 +14,6 @@ import warnings
 from pathlib import Path
 from types import SimpleNamespace
 
-import wtforms
 from wtforms import Field, SelectField, SelectMultipleField, StringField
 from wtforms.fields import choices as wtforms_choices
 
@@ -31,6 +30,17 @@ def choices(*pairs):
     if SELECT_CHOICE is None:
         return [tuple(pair) for pair in pairs]
     return [SELECT_CHOICE(value, label) for value, label in pairs]
+
+
+def grouped(**groups):
+    """Declare grouped choices: `optgroup` on WTForms >= 3.3, where dict `choices` are deprecated."""
+    if SELECT_CHOICE is None:
+        return {name: choices(*pairs) for name, pairs in groups.items()}
+    return [
+        SELECT_CHOICE(value, label, optgroup=name)
+        for name, pairs in groups.items()
+        for value, label in pairs
+    ]
 
 
 def build_form_class(method="GET", form_data=None):
@@ -66,9 +76,6 @@ class DashboardFormTests(unittest.TestCase):
     def tearDown(self):
         # `get_form_class` patches `Field.__init__`; the cog restores it after every request.
         Field.__init__ = form_module.INITIAL_INIT_FIELD
-
-    def test_the_installed_wtforms_is_reported(self):
-        print(f"\nWTForms {wtforms.__version__}", end=" ")
 
     def test_a_select_field_renders_its_choices(self):
         base = build_form_class()
@@ -119,10 +126,10 @@ class DashboardFormTests(unittest.TestCase):
 
         class Settings(base):
             channel = SelectField(
-                choices={
-                    "Text": choices(("t1", "general"), ("t2", "chat")),
-                    "Voice": choices(("v1", "lounge")),
-                },
+                choices=grouped(
+                    Text=(("t1", "general"), ("t2", "chat")),
+                    Voice=(("v1", "lounge"),),
+                ),
                 default="v1",
             )
 

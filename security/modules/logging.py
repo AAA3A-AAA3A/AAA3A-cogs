@@ -1334,14 +1334,19 @@ class LoggingModule(Module):
                 invites = await guild.invites()
             except discord.HTTPException:
                 continue
-            self.invites_cache[guild] = {
-                invite.code: {
-                    "uses": invite.uses,
-                    "max_uses": invite.max_uses or None,
-                    "inviter": invite.inviter,
-                }
-                for invite in invites
+            self.invites_cache[guild] = self.invites_to_cache(invites)
+
+    @staticmethod
+    def invites_to_cache(invites: list[discord.Invite]) -> dict[str, dict[str, typing.Any]]:
+        """Build the cache entry of a guild from its invites."""
+        return {
+            invite.code: {
+                "uses": invite.uses,
+                "max_uses": invite.max_uses or None,
+                "inviter": invite.inviter,
             }
+            for invite in invites
+        }
 
     async def get_join_method(self, member: discord.Member) -> str | None:
         view_audit_logs, manage_guild = (
@@ -1378,26 +1383,17 @@ class LoggingModule(Module):
                         ).format(invite=invite, inviter=invite.inviter)
                         break
             if possible_invite is None:
+                # A single-use invite missing from the guild invites was consumed by this join.
+                guild_codes = {invite.code for invite in guild_invites}
                 for code, data in invites.items():
-                    try:
-                        invite = await self.cog.bot.fetch_invite(code)
-                    except discord.NotFound:
-                        if data["max_uses"] is not None and (data["max_uses"] - data["uses"]) == 1:
-                            possible_invite = _(
-                                "- https://discord.gg/{code}\n- Invited by {inviter.mention} (`{inviter}`) - `{inviter.id}`",
-                            ).format(code=code, inviter=data["inviter"])
-                            break
-            await self.cache_invites()  # Refresh cache.
-        if possible_invite is None and view_audit_logs:
-            async for entry in member.guild.audit_logs(
-                limit=1,
-                action=discord.AuditLogAction.invite_create,
-            ):
-                if entry.target.id == member.id:
-                    possible_invite = _(
-                        "- https://discord.gg/{entry.target.code}\n- Invited by {entry.user.mention} (`{entry.user}`) - `{entry.user.id}`",
-                    ).format(entry=entry)
-                    break
+                    if code in guild_codes:
+                        continue
+                    if data["max_uses"] is not None and (data["max_uses"] - data["uses"]) == 1:
+                        possible_invite = _(
+                            "- https://discord.gg/{code}\n- Invited by {inviter.mention} (`{inviter}`) - `{inviter.id}`",
+                        ).format(code=code, inviter=data["inviter"])
+                        break
+            self.invites_cache[member.guild] = self.invites_to_cache(guild_invites)
         return possible_invite
 
     async def on_member_join(self, member: discord.Member) -> None:

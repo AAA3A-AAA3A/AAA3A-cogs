@@ -197,6 +197,8 @@ class AntiImpersonationModule(Module):
             or before.nick != after.nick
             or before.global_name != after.global_name
         ):
+            if not await self.config_value(after.guild).enabled():
+                return
             if after.guild.me.guild_permissions.view_audit_log:
                 async for entry in after.guild.audit_logs(
                     limit=3,

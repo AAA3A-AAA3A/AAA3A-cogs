@@ -299,6 +299,7 @@ class JoinGateModule(Module):
             return
 
         triggered = []
+        responsible = ...  # Not fetched yet.
         for option in JOIN_GATE_OPTIONS:
             option_config = config["options"][option["value"]]
             if not option_config["enabled"]:
@@ -313,14 +314,16 @@ class JoinGateModule(Module):
                 option["value"] in ("bot_additions", "unverified_bot_additions")
                 and member.guild.me.guild_permissions.view_audit_log
             ):
-                async for entry in member.guild.audit_logs(
-                    limit=3,
-                    action=discord.AuditLogAction.bot_add,
-                ):
-                    if entry.target.id == member.id:
-                        responsible = entry.user
-                        break
-                else:
+                if responsible is ...:
+                    responsible = None
+                    async for entry in member.guild.audit_logs(
+                        limit=3,
+                        action=discord.AuditLogAction.bot_add,
+                    ):
+                        if entry.target.id == member.id:
+                            responsible = entry.user
+                            break
+                if responsible is None:
                     continue
                 if await self.cog.is_trusted_admin_or_higher(responsible):
                     continue

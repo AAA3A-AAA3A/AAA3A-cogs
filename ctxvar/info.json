@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "CtxVar",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "A cog to list and display the contents of all sub-functions of `ctx`!",
     "description": "A cog to list and display the contents of all sub-functions of `ctx`! This cog allows you to see which variables you want to use when creating the cog.",
     "tags": [
@@ -13,5 +13,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "discord-markdown-ast-parser"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used by `[p]ctxvar parsemarkdown` to read the content of another user's message."
+    }
 }

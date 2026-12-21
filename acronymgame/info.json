@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "AcronymGame",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "Play a random match of Acrononym game, with Modals!",
-    "description": "Play a random match of Acrononym game, with Modals!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "Play a random match of Acronym game, with Modals!",
+    "description": "Play a random match of Acronym game, with Modals! Find the best meaning for a random acronym, then vote for your favorite answer.",
     "tags": [
         "acronym",
         "game"
@@ -11,5 +11,6 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "prettytable"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {}
 }

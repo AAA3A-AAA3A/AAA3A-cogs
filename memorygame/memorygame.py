@@ -1,6 +1,5 @@
 import io
 import typing
-from copy import deepcopy
 
 import discord
 from prettytable import PrettyTable
@@ -24,7 +23,7 @@ _: Translator = Translator("MemoryGame", __file__)
 
 @cog_i18n(_)
 class MemoryGame(DashboardIntegration, Cog):
-    """Play to Memory game, with buttons, leaderboard and Red bank!"""
+    """Play the Memory game, with buttons, leaderboard and Red bank!"""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)
@@ -85,48 +84,25 @@ class MemoryGame(DashboardIntegration, Cog):
         await super().cog_load()
         await self.settings.add_commands()
 
-    async def red_delete_data_for_user(
-        self,
-        *,
-        requester: typing.Literal["discord_deleted_user", "owner", "user", "user_strict"],
-        user_id: int,
-    ) -> None:
-        """Delete all user's levels/xp in each guild."""
-        if requester not in ("discord_deleted_user", "owner", "user", "user_strict"):
-            return
-        guild_group = self.config._get_base_group(self.config.GUILD)
-        async with guild_group.all() as guilds_data:
-            _guilds_data = deepcopy(guilds_data)
-            for guild in _guilds_data:
-                if str(user_id) in _guilds_data[guild]:
-                    del _guilds_data[guild][str(user_id)]
-                if _guilds_data[guild] == {}:
-                    del _guilds_data[guild]
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's stats in each guild."""
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
 
     async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
-        """Get all data about the user."""
+        """Get the user's stats in each guild."""
         data = {
-            Config.GLOBAL: {},
-            Config.USER: {},
-            Config.MEMBER: {},
-            Config.ROLE: {},
-            Config.CHANNEL: {},
-            Config.GUILD: {},
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
         }
-
-        guild_group = self.config._get_base_group(self.config.GUILD)
-        async with guild_group.all() as guilds_data:
-            for guild in guilds_data:
-                if str(user_id) in guilds_data[guild]:
-                    data[Config.GUILD][guild] = {str(user_id): guilds_data[guild][str(user_id)]}
-
-        _data = deepcopy(data)
-        for key, value in _data.items():
-            if not value:
-                del data[key]
         if not data:
             return {}
-        file = io.BytesIO(str(data).encode(encoding="utf-8"))
+        file = io.BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
         return {f"{self.qualified_name}.json": file}
 
     @property
@@ -140,7 +116,7 @@ class MemoryGame(DashboardIntegration, Cog):
         ctx: commands.Context,
         difficulty: typing.Literal["3x3", "4x4", "5x5"] = "5x5",
     ) -> None:
-        """Play to Memory game. Choose between `3x3`, `4x4` and `5x5` versions."""
+        """Play the Memory game. Choose between `3x3`, `4x4` and `5x5` versions."""
         if ctx.guild is not None:
             max_wrong_matches = await self.config.guild(ctx.guild).max_wrong_matches()
         else:

@@ -1,9 +1,9 @@
 {
     "author": ["PhenoM4n4n", "AAA3A"],
     "name": "Webhook",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "Various webhook commands to create and send messages along webhooks!",
-    "description": "Various webhook commands to create and send messages along webhooks!",
+    "description": "Various webhook commands to create and send messages along webhooks! Speak as another member or with a custom name and avatar, start a webhook session in a channel, and list who can manage the webhooks.",
     "tags": [
         "webhook",
         "speak"
@@ -11,5 +11,10 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used to send your messages through the webhook during a webhook session.",
+        "members": "Used to list the members who can manage the webhooks."
+    }
 }

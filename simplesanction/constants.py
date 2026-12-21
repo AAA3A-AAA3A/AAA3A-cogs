@@ -12,7 +12,7 @@ ACTIONS_DICT: dict[str, dict[str, str]] = {
         "duration_ask_message": None,
         "reason_ask_message": None,
         "confirmation_ask_message": None,
-        "finish_message": _("Here is my informations about {member.display_name} ({member.id})."),
+        "finish_message": _("Here is my information about {member.display_name} ({member.id})."),
     },
     "warn": {
         "label": "Warn",

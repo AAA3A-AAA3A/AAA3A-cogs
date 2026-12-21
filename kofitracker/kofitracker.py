@@ -45,7 +45,7 @@ def cache_results(duration=60):
 
 @cog_i18n(_)
 class KoFiTracker(Cog):
-    """Track donations, subscriptions and shop orders on KoFi!"""
+    """Track donations, subscriptions and shop orders on Ko-fi!"""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)
@@ -81,6 +81,7 @@ class KoFiTracker(Cog):
             headers=HEADERS,
             timeout=10,
         )
+        r.raise_for_status()
         data = r.text
         soup = BeautifulSoup(data, "lxml")
         return {
@@ -133,7 +134,7 @@ class KoFiTracker(Cog):
 
                 kofi_page_details = await self.get_kofi_page_details(kofi_page_url)
                 embed: discord.Embed = discord.Embed(
-                    title=_("New {type} on {display_name}'s KoFi").format(
+                    title=_("New {type} on {display_name}'s Ko-fi").format(
                         type=payload["type"],
                         display_name=kofi_page_details["display_name"],
                     ),
@@ -200,14 +201,14 @@ class KoFiTracker(Cog):
                 )
 
                 embed.set_footer(
-                    text=_("Received from KoFi."),
+                    text=_("Received from Ko-fi."),
                     icon_url="https://storage.ko-fi.com/cdn/nav-logo-stroke.png",
                 )
                 view: discord.ui.View = discord.ui.View()
                 view.add_item(
                     discord.ui.Button(
                         emoji="❤️",
-                        label=_("Support {display_name} on KoFi!").format(
+                        label=_("Support {display_name} on Ko-fi!").format(
                             display_name=kofi_page_details["display_name"],
                         ),
                         url=kofi_page_details["url"],
@@ -218,21 +219,21 @@ class KoFiTracker(Cog):
                     await channel.send(embed=embed, view=view)
                 except discord.HTTPException as e:
                     self.logger.error(
-                        f"Error when sending KoFi notification in `{channel.name}` ({channel.id}).",
+                        f"Error when sending Ko-fi notification in `{channel.name}` ({channel.id}).",
                         exc_info=e,
                     )
 
     @commands.hybrid_command()
     async def kofiprofile(self, ctx: commands.Context, kofi_page_url: str) -> None:
-        """Get the details of a KoFi profile."""
+        """Get the details of a Ko-fi profile."""
         kofi_page_url = kofi_page_url.removeprefix("https://ko-fi.com/").lower()
         try:
             kofi_page_details = await self.get_kofi_page_details(kofi_page_url)
-        except aiohttp.ClientResponseError:
-            raise commands.UserFeedbackCheckFailure(_("This KoFi page does not exist."))
+        except requests.HTTPError:
+            raise commands.UserFeedbackCheckFailure(_("This Ko-fi pagedoes not exist."))
 
         embed: discord.Embed = discord.Embed(
-            title=_("{display_name}'s KoFi").format(display_name=kofi_page_details["display_name"]),
+            title=_("{display_name}'s Ko-fi").format(display_name=kofi_page_details["display_name"]),
             url=kofi_page_details["url"],
             color=discord.Color.red(),
         )
@@ -266,7 +267,7 @@ class KoFiTracker(Cog):
                 inline=False,
             )
         embed.set_footer(
-            text=_("Fetched from KoFi."),
+            text=_("Fetched from Ko-fi."),
             icon_url="https://storage.ko-fi.com/cdn/nav-logo-stroke.png",
         )
 
@@ -274,7 +275,7 @@ class KoFiTracker(Cog):
         view.add_item(
             discord.ui.Button(
                 emoji="❤️",
-                label=_("Support {display_name} on KoFi!").format(
+                label=_("Support {display_name} on Ko-fi!").format(
                     display_name=kofi_page_details["display_name"],
                 ),
                 url=kofi_page_details["url"],
@@ -300,7 +301,7 @@ class KoFiTracker(Cog):
         show_private: bool = False,
         show_personal_details: bool = False,
     ) -> None:
-        """Add a KoFi page to track.
+        """Add a Ko-fi page to track.
 
         ⚠ **Note:** If you choose to show personal details, the user's email and shipping details will be shown to everyone in the channel.
         """
@@ -311,7 +312,7 @@ class KoFiTracker(Cog):
         kofi_pages = await self.config.channel(channel).kofi_pages()
         kofi_page_url = kofi_page_url.removeprefix("https://ko-fi.com/").lower()
         if kofi_page_url in kofi_pages:
-            raise commands.UserFeedbackCheckFailure(_("This KoFi page is already being tracked."))
+            raise commands.UserFeedbackCheckFailure(_("This Ko-fi pageis already being tracked."))
         kofi_pages[kofi_page_url] = {
             "verification_token": verification_token,
             "types": types,
@@ -327,13 +328,13 @@ class KoFiTracker(Cog):
         channel: discord.TextChannel | discord.VoiceChannel | discord.Thread | None,
         kofi_page_url: str,
     ) -> None:
-        """Remove a KoFi page from tracking."""
+        """Remove a Ko-fi page from tracking."""
         if channel is None:
             channel = ctx.channel
         kofi_pages = await self.config.channel(channel).kofi_pages()
         kofi_page_url = kofi_page_url.removeprefix("https://ko-fi.com/").lower()
         if kofi_page_url not in kofi_pages:
-            raise commands.UserFeedbackCheckFailure(_("This KoFi page is not being tracked."))
+            raise commands.UserFeedbackCheckFailure(_("This Ko-fi pageis not being tracked."))
         del kofi_pages[kofi_page_url]
         await self.config.channel(channel).kofi_pages.set(kofi_pages)
 
@@ -343,14 +344,14 @@ class KoFiTracker(Cog):
         ctx: commands.Context,
         channel: discord.TextChannel | discord.VoiceChannel | discord.Thread | None,
     ) -> None:
-        """List the KoFi pages being tracked."""
+        """List the Ko-fi pages being tracked."""
         if channel is None:
             channel = ctx.channel
         kofi_pages = await self.config.channel(channel).kofi_pages()
         if not kofi_pages:
-            raise commands.UserFeedbackCheckFailure(_("No KoFi pages are being tracked."))
+            raise commands.UserFeedbackCheckFailure(_("No Ko-fi pages are being tracked."))
         embed: discord.Embed = discord.Embed(
-            title=_("KoFi Pages being tracked in {channel}").format(channel=channel),
+            title=_("Ko-fi Pages being tracked in {channel}").format(channel=channel),
             color=await ctx.embed_color(),
         )
         embeds = []
@@ -381,7 +382,7 @@ class KoFiTracker(Cog):
             title=_("KoFiTracker Instructions"),
             color=await ctx.embed_color(),
             description=_(
-                "**1.** Go to [KoFi](https://ko-fi.com) and log in.\n"
+                "**1.** Go to [Ko-fi](https://ko-fi.com) and log in.\n"
                 "**2.** Go to your page and click on the `Settings` button.\n"
                 "**3.** Go to the `Webhooks` section in `More`.\n"
                 "**4.** Set the webhook URL to {webhook_url} and click on `Update`.\n"

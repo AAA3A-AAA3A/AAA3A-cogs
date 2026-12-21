@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "AntiNuke",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\nPersonally, I would advise you to set your permissions, rather than trusting this cog. Trust those who have them.",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\nPersonally, I would advise you to set your permissions, rather than trusting this cog. Trust those who have them.",
     "short": "A cog to remove all permissions from a person who deletes a channel!",
     "description": "Have you ever dreamed of preventing a nuke by automatically removing all the permissions of someone who removes a channel from your server? Then this cog is for you! Personally, I would advise you to set your permissions, rather than trusting this cog. Trust those who have them.",
     "tags": [
@@ -14,6 +14,7 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "TagScript"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records the number of times the user has performed an action that may be considered dangerous (e.g. deleting a channel).",
+    "end_user_data_statement": "This cog records the number of times the user has performed an action that may be considered dangerous (e.g. deleting a channel), and their roles before they were removed.",
+    "required_privileged_intents": {},
     "hidden": true
 }

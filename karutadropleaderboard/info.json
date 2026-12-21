@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "KarutaDropLeaderboard",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "Get a leaderboard of Karuta drops in your server!",
     "description": "Get a leaderboard of Karuta drops in your server!",
     "tags": [
@@ -13,5 +13,11 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog saves levels and XP of users."
+    "end_user_data_statement": "This cog records the number of Karuta drops of each member and the dates of their last drops, for the leaderboard.",
+    "required_privileged_intents": {
+        "message_content": "Reads the messages of the Karuta bot to detect the drops."
+    },
+    "optional_privileged_intents": {
+        "members": "Used to display the members in the leaderboard, from the member cache."
+    }
 }

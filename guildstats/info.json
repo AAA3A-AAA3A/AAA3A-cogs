@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "GuildStats",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
-    "description": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
+    "description": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities! Members, channels, categories and activities can be ignored, and each member can stop being tracked with `[p]guildstats ignoreme`.",
     "tags": [
         "stats",
         "messages",
@@ -16,5 +16,11 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "pillow", "plotly", "pandas", "kaleido==0.1.0", "fonttools"],
     "min_bot_version": "3.5.3",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog records, for each member, the number of messages sent and the time spent in each channel, and the time spent on each activity. Each member can stop being tracked and delete this data with `[p]guildstats ignoreme`.",
+    "required_privileged_intents": {
+        "members": "Used to generate the stats of members, roles and servers from the member cache."
+    },
+    "optional_privileged_intents": {
+        "presences": "Used to track the activities of members (games, music...) for the activities stats."
+    }
 }

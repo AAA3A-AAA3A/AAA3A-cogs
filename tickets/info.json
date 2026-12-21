@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "Tickets",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\n⚠️ When setting up the cog, check `[p]settickets setup` and `[p]tickets settings`.",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\n⚠️ When setting up the cog, check `[p]settickets setup` and `[p]tickets settings`.",
     "short": "Configure and manage a tickets system for your server!",
-    "description": "Configure and manage a tickets system for your server!",
+    "description": "Configure and manage a tickets system for your server! Set up several profiles, open tickets from buttons or dropdowns with forms, in channels or forum threads, claim, lock, close and reopen them, and get their transcripts.",
     "tags": [
         "tickets",
         "support",
@@ -15,5 +15,11 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "emoji", "chat-exporter"],
     "min_bot_version": "3.5.22",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records the hoster and winners of the events."
+    "end_user_data_statement": "This cog records all the data needed to operate the tickets: the owner, reason and form answers of each ticket, the members added to it and those who claimed, closed, locked or deleted it, with the dates, and the number of tickets opened by each member. Only these numbers are deleted with the data of a member, the tickets are kept.",
+    "required_privileged_intents": {
+        "members": "Used to get the owner and the members of the tickets from the member cache."
+    },
+    "optional_privileged_intents": {
+        "message_content": "Used to make the transcripts of the tickets, and to close a ticket automatically after a Dank Memer payout."
+    }
 }

@@ -778,6 +778,20 @@ class Ticket:
                 except discord.HTTPException:
                     pass
 
+        # Before taking an ID and adding the ticket role, so that nothing is left if it fails.
+        if forum_channel is None:
+            category_open = await self.cog.get_category(
+                self.guild,
+                config["category_open"],
+                config["auto_create_categories"],
+            )
+            if not category_open.permissions_for(self.guild.me).manage_channels:
+                raise RuntimeError(
+                    _(
+                        "I don't have the required permissions to create text channels in the category configured.",
+                    ),
+                )
+
         if not self.id:
             self.id = await self.cog.get_ticket_id(self.guild)
         audit_reason = _(
@@ -833,12 +847,6 @@ class Ticket:
                     pass
                 view._message = await self.channel.send(**kwargs)
         else:
-            if not category_open.permissions_for(self.guild.me).manage_channels:
-                raise RuntimeError(
-                    _(
-                        "I don't have the required permissions to create text channels in the category configured.",
-                    ),
-                )
             self.channel = await self.guild.create_text_channel(
                 name=await self.channel_name(forum_channel=False),
                 category=category_open,
@@ -971,6 +979,15 @@ class Ticket:
             )()
             if not await self.cog.is_support.__func__(ignore_owner=True).predicate(fake_context):
                 raise RuntimeError(_("You aren't allowed to close this ticket!"))
+        old_category = None
+        if not isinstance(self.channel, discord.Thread):
+            old_category = self.channel.category
+            category_closed = await self.cog.get_category(
+                self.guild,
+                config["category_closed"],
+                config["auto_create_categories"],
+                current_category=old_category,
+            )
         old_state = self.to_dict()
         self.is_closed = True
         # self.reopened_by = None
@@ -991,18 +1008,12 @@ class Ticket:
             await self.edit_channel(
                 old_state,
                 name=await self.channel_name(),
-                category=(
-                    category_closed
-                    if (
-                        (category_closed_id := config["category_closed"]) is not None
-                        and (category_closed := self.guild.get_channel(category_closed_id))
-                        is not None
-                    )
-                    else self.channel.category
-                ),
+                category=category_closed or old_category,
                 overwrites=await self.get_channel_overwrites(),
                 reason=audit_reason,
             )
+            if category_closed is not None and category_closed != old_category:
+                await self.cog.delete_empty_category(old_category, self.channel.id)
         await self.save()
 
         await self.log_action(
@@ -1079,6 +1090,15 @@ class Ticket:
             )()
             if not await self.cog.is_support.__func__(ignore_owner=True).predicate(fake_context):
                 raise RuntimeError(_("You aren't allowed to reopen this ticket!"))
+        old_category = None
+        if not isinstance(self.channel, discord.Thread):
+            old_category = self.channel.category
+            category_open = await self.cog.get_category(
+                self.guild,
+                config["category_open"],
+                config["auto_create_categories"],
+                current_category=old_category,
+            )
         old_state = self.to_dict()
         self.is_closed = False
         # self.closed_by = None
@@ -1104,17 +1124,12 @@ class Ticket:
             await self.edit_channel(
                 old_state,
                 name=await self.channel_name(),
-                category=(
-                    category_open
-                    if (
-                        (category_open_id := config["category_open"]) is not None
-                        and (category_open := self.guild.get_channel(category_open_id)) is not None
-                    )
-                    else self.channel.category
-                ),
+                category=category_open or old_category,
                 overwrites=await self.get_channel_overwrites(),
                 reason=audit_reason,
             )
+            if category_open is not None and category_open != old_category:
+                await self.cog.delete_empty_category(old_category, self.channel.id)
         await self.save()
 
         view = self.get_view()
@@ -1740,6 +1755,8 @@ class Ticket:
                     error=box(str(e), lang="py"),
                 ),
             )
+        if not isinstance(channel, discord.Thread):
+            await self.cog.delete_empty_category(channel.category, channel.id)
         await self.delete()
 
         self.bot.dispatch("ticket_delete", self)

@@ -17,7 +17,7 @@ _: Translator = Translator("AcronymGame", __file__)
 
 @cog_i18n(_)
 class AcronymGame(Cog):
-    """Play a random match of Acrononym game, with Modals!"""
+    """Play a random match of Acronym game, with Modals!"""
 
     @property
     def games(self) -> dict[discord.Message, AcronymGameView]:

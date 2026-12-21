@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "PasswordsGenerator",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "Generate random and possibly easier to remind passwords with specific requirements!",
-    "description": "Generate random and possibly easier to remind passwords with specific requirements!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "Generate random and possibly easier to remember passwords with specific requirements!",
+    "description": "Generate random and possibly easier to remember passwords with specific requirements! The strength of each password is also checked.",
     "tags": [
         "passwords",
         "generator",
@@ -13,5 +13,6 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "passwordgenerator", "password-strength"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users. The generated passwords are not stored.",
+    "required_privileged_intents": {}
 }

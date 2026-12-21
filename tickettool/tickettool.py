@@ -879,7 +879,7 @@ class TicketTool(settings, DashboardIntegration, Cog):
                 button.callback = send_modal
                 view.add_item(button)
                 message = await ctx.send(
-                    _("Please provide the required informations by clicking on the button below."),
+                    _("Please provide the required information by clicking on the button below."),
                     view=view,
                 )
                 timeout = await view.wait()

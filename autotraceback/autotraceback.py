@@ -128,7 +128,7 @@ class AutoTraceback(DashboardIntegration, Cog):
             return self.get_last_command_error_traceback_for_assistant
         schema = {
             "name": "get_last_command_error_traceback_for_assistant",
-            "description": "Get the traceback of the last command error occured on the bot.",
+            "description": "Get the traceback of the last command error that occurred on the bot.",
             "parameters": {"type": "object", "properties": {}, "required": []},
         }
         await assistant_cog.register_function(cog_name=self.qualified_name, schema=schema)

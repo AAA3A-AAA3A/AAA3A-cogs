@@ -19,24 +19,14 @@ for module in modules:
     except ModuleNotFoundError:
         pass
 del AAA3A_utils
-# import AAA3A_utils
-# import json
-# import os
-# __version__ = AAA3A_utils.__version__
-# with open(os.path.join(os.path.dirname(__file__), "utils_version.json"), mode="r") as f:
-#     data = json.load(f)
-# needed_utils_version = data["needed_utils_version"]
-# if __version__ > needed_utils_version:
-#     raise errors.CogLoadError(
-#         "The needed utils to run the cog has a higher version than the one supported by this version of the cog. Please update the cogs of the `AAA3A-cogs` repo."
-#     )
-# elif __version__ < needed_utils_version:
-#     raise errors.CogLoadError(
-#         "The needed utils to run the cog has a lower version than the one supported by this version of the cog. Please execute the command `[p]pipinstall --upgrade git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git`. A restart of the bot isn't necessary."
-#     )
 
 from redbot.core.bot import Red
 from redbot.core.utils import get_end_user_data_statement
+
+try:  # Red 3.5.25+ only.
+    from redbot.core.utils import check_required_privileged_intents
+except ImportError:
+    check_required_privileged_intents = None
 
 from .tickets import Tickets
 
@@ -44,5 +34,7 @@ __red_end_user_data_statement__ = get_end_user_data_statement(file=__file__)
 
 
 async def setup(bot: Red) -> None:
+    if check_required_privileged_intents is not None:
+        check_required_privileged_intents(bot, __file__)
     cog = Tickets(bot)
     await bot.add_cog(cog)

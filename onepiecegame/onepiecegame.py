@@ -40,7 +40,7 @@ CLASSIC_MODE_KEYS: list[str] = [
 
 @cog_i18n(_)
 class OnePieceGame(Cog):
-    """Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster!"""
+    """Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster!"""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)
@@ -75,6 +75,27 @@ class OnePieceGame(Cog):
             self.wanted_poster_template = f.read()
         with open(data_path / "brook_wanted_poster.png", mode="rb") as f:
             self.brook_wanted_poster = f.read()
+
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's stats in each guild."""
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the user's stats in each guild."""
+        data = {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }
+        if not data:
+            return {}
+        file = io.BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
 
     @property
     def games(self) -> dict[discord.Message, OnePieceGameView]:
@@ -505,7 +526,7 @@ class OnePieceGame(Cog):
     @commands.bot_has_permissions(embed_links=True, attach_files=True)
     @commands.hybrid_group(aliases=["onepiecegame", "opg"])
     async def onepiece(self, ctx: commands.Context) -> None:
-        """Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster."""
+        """Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster."""
 
     @onepiece.command()
     async def classic(self, ctx: commands.Context) -> None:

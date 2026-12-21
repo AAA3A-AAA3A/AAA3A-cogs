@@ -17,7 +17,7 @@ from redbot.core.utils.chat_formatting import box, pagify
 
 # Credits:
 # General repo credits.
-# Thanks to Fixator for the code to get informations about Minecraft servers (https://github.com/fixator10/Fixator10-Cogs/blob/V3/minecraftdata/minecraftdata.py)!
+# Thanks to Fixator for the code to get information about Minecraft servers (https://github.com/fixator10/Fixator10-Cogs/blob/V3/minecraftdata/minecraftdata.py)!
 
 _: Translator = Translator("Minecraft", __file__)
 
@@ -62,7 +62,7 @@ class MCPlayer:
 
 @cog_i18n(_)
 class Minecraft(Cog):
-    """A cog to display informations about Minecraft Java users and servers, and notify for each change of a server!"""
+    """A cog to display information about Minecraft Java users and servers, and notify for each change of a server!"""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)
@@ -238,7 +238,7 @@ class Minecraft(Cog):
 
     @commands.hybrid_group()
     async def minecraft(self, ctx: commands.Context):
-        """Get informations about Minecraft Java."""
+        """Get information about Minecraft Java."""
 
     @commands.bot_has_permissions(attach_files=True, embed_links=True)
     @minecraft.command()
@@ -290,7 +290,7 @@ class Minecraft(Cog):
     @commands.bot_has_permissions(attach_files=True, embed_links=True)
     @minecraft.command()
     async def getserver(self, ctx: commands.Context, server_url: str) -> None:
-        """Get informations about a Minecraft Java server."""
+        """Get information about a Minecraft Java server."""
         try:
             server: JavaServer = await JavaServer.async_lookup(address=server_url.lower())
             status = await server.async_status()
@@ -424,7 +424,7 @@ class Minecraft(Cog):
             return self.get_minecraft_java_server_for_assistant
         schema = {
             "name": "get_minecraft_java_server_for_assistant",
-            "description": "Get informations about a Minecraft Java server.",
+            "description": "Get information about a Minecraft Java server.",
             "parameters": {
                 "type": "object",
                 "properties": {

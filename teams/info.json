@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "Teams",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!",
     "description": "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!",
     "tags": [
@@ -14,5 +14,8 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records the hoster and winners of the events."
+    "end_user_data_statement": "This cog records the teams of each server: their captain, vice captains and members, and the points given, with the member who earned them. When Discord or the bot owner asks to delete the data of a user, they are removed from the teams (but not as captain) and their points become anonymous.",
+    "required_privileged_intents": {
+        "members": "Used to get the members of the teams and of the roles from the member cache."
+    }
 }

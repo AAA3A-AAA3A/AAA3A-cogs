@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "Security",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
     "description": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
     "tags": [
@@ -15,5 +15,12 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "onetimepass", "qrcode", "pillow", "numpy", "fuzzywuzzy", "Levenshtein", "emoji", "dictdiffer", "imagehash"],
     "min_bot_version": "3.5.22",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog records, for each member, their whitelist settings, whether they are quarantined (with their roles before the quarantine), and the Dank Memer payouts they made. It also keeps a modlog of the actions taken by its modules on members. The member data is only deleted when Discord or the bot owner asks, as it is needed against abuse, and the logs are kept.",
+    "required_privileged_intents": {
+        "members": "Used by many modules (Anti Raid, Join Gate, Verification, Lockdown, Logging, Anti Impersonation, Protected Roles...) to act on member joins, leaves and updates."
+    },
+    "optional_privileged_intents": {
+        "message_content": "Used by the Auto Mod, Message Analysis, Image Checking, Dank Pool Protection and Logging modules to check and log the messages.",
+        "presences": "Used by the Sentinel Relay module to know if the main bot is online."
+    }
 }

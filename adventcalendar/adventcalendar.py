@@ -30,7 +30,7 @@ _: Translator = Translator("AdventCalendar", __file__)
 
 @cog_i18n(_)
 class AdventCalendar(Cog):
-    """Set up an Advent Calendar for your members, with custom rewards or messages each day! Work in december only..."""
+    """Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only..."""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)
@@ -140,6 +140,29 @@ class AdventCalendar(Cog):
     async def cog_unload(self) -> None:
         self.christmas_tree.close()
         await super().cog_unload()
+
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's opened days in each guild."""
+        if requester not in ("discord_deleted_user", "owner"):
+            return  # The opened days prevent getting the rewards twice.
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the user's opened days in each guild."""
+        data = {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }
+        if not data:
+            return {}
+        file = io.BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
 
     def align_text_center(
         self,

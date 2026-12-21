@@ -1,4 +1,5 @@
 import asyncio
+import io
 import random
 import typing
 from collections import Counter
@@ -39,6 +40,54 @@ class Teams(Cog):
     async def cog_load(self) -> None:
         await super().cog_load()
         asyncio.create_task(self.load_teams())
+
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Remove the user from the teams and their points if Discord or the owner asks."""
+        if requester not in ("discord_deleted_user", "owner"):
+            return  # The teams are managed by the servers.
+        for teams in self.teams.values():
+            for team in teams.values():
+                changed = False
+                if user_id != team.captain_id:  # The captain is kept, so that the team still works.
+                    for ids in (team.member_ids, team.vice_captain_ids):
+                        if user_id in ids:
+                            ids.remove(user_id)
+                            changed = True
+                for point in team.points:  # The points are kept for the leaderboard.
+                    if point.member_id == user_id:
+                        point.member_id = None
+                        changed = True
+                    if point.managed_by_id == user_id:
+                        point.managed_by_id = None
+                        changed = True
+                if changed:
+                    await self.config.guild_from_id(team.guild_id).teams.set_raw(
+                        team.id,
+                        value=team.to_dict(),
+                    )
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the teams of the user and their points."""
+        data = {}
+        for guild_id, teams in self.teams.items():
+            for team in teams.values():
+                points = [
+                    point.to_dict()
+                    for point in team.points
+                    if user_id in (point.member_id, point.managed_by_id)
+                ]
+                if user_id in team.member_ids or points:
+                    data.setdefault(guild_id, {})[team.id] = {
+                        "name": team.name,
+                        "captain": user_id == team.captain_id,
+                        "vice_captain": user_id in team.vice_captain_ids,
+                        "member": user_id in team.member_ids,
+                        "points": points,
+                    }
+        if not data:
+            return {}
+        file = io.BytesIO(str({Config.GUILD: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
 
     async def load_teams(self) -> None:
         await self.bot.wait_until_red_ready()

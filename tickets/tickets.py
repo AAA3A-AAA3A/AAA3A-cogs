@@ -1,5 +1,6 @@
 import asyncio
 import datetime as dt
+import io
 import re
 import typing
 
@@ -102,6 +103,7 @@ class Tickets(DashboardIntegration, Cog):
             "forum_tags": [],
             "category_open": None,
             "category_closed": None,
+            "auto_create_categories": False,
             "logs_channel": None,
             # Checks.
             "owner_close_confirmation": True,
@@ -137,6 +139,7 @@ class Tickets(DashboardIntegration, Cog):
             "profiles": {},
             "default_profile_settings": self.default_profile_settings,
             "buttons_dropdowns": {},
+            "overflow_categories": {},  # Main category ID -> IDs of the categories created.
         }
         guild_settings["profiles"]["main"] = self.default_profile_settings
         self.config.register_guild(**guild_settings)
@@ -147,6 +150,7 @@ class Tickets(DashboardIntegration, Cog):
 
         self.tickets: dict[int, dict[int, Ticket]] = {}
         self.ids_locks: dict[int, asyncio.Lock] = {}
+        self.categories_locks: dict[int, asyncio.Lock] = {}
         self.missing_profile_warnings: set[tuple[int, int]] = set()
         self.load_tickets_task: asyncio.Task | None = None
 
@@ -251,6 +255,11 @@ class Tickets(DashboardIntegration, Cog):
             "category_closed": {
                 "converter": discord.CategoryChannel,
                 "description": "Category where the closed tickets will be created.",
+            },
+            "auto_create_categories": {
+                "converter": bool,
+                "description": "Whether a copy of the open/closed category will be created when it is full (50 channels).",
+                "no_slash": True,
             },
             "logs_channel": {
                 "converter": typing.Union[
@@ -449,6 +458,27 @@ class Tickets(DashboardIntegration, Cog):
             self.load_tickets_task.cancel()
         await super().cog_unload()
 
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's tickets counters in each guild. The tickets are kept."""
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the user's tickets counters in each guild."""
+        data = {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }
+        if not data:
+            return {}
+        file = io.BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
+
     def get_ticket_from_channel(self, guild_id: int, channel_id: int) -> Ticket | None:
         # Archived threads aren't cached, so `ticket.channel` can't be used here.
         return discord.utils.get(self.tickets.get(guild_id, {}).values(), channel_id=channel_id)
@@ -468,6 +498,102 @@ class Tickets(DashboardIntegration, Cog):
             if new_id > last_id:
                 await self.config.guild(guild).last_id.set(new_id)
         return new_id
+
+    async def get_category(self, guild: discord.Guild, main_category_id: int | None, auto_create: bool, current_category: discord.CategoryChannel | None = None) -> discord.CategoryChannel | None:
+        """Get the main category or one of its copies with room, and create a copy if needed.
+
+        Args:
+            guild: The guild of the ticket.
+            main_category_id: The ID of the category set in the profile.
+            auto_create: Whether a copy can be created when all the categories are full.
+            current_category: The category of the ticket channel, kept if it belongs to the set.
+
+        Returns:
+            The category to use, or None if the main category isn't set or doesn't exist.
+
+        Raises:
+            RuntimeError: If all the categories are full and no copy can be created.
+        """
+        if main_category_id is None or not isinstance(
+            main_category := guild.get_channel(main_category_id),
+            discord.CategoryChannel,
+        ):
+            return None
+        overflow_categories = self.config.guild(guild).overflow_categories
+        async with self.categories_locks.setdefault(guild.id, asyncio.Lock()):
+            categories = [main_category] + [
+                category
+                for category_id in await overflow_categories.get_raw(
+                    str(main_category.id),
+                    default=[],
+                )
+                if (category := guild.get_channel(category_id)) is not None
+            ]
+            if current_category in categories:
+                return current_category
+            for category in categories:
+                if len(category.channels) < 50:
+                    return category
+            if not auto_create:
+                raise RuntimeError(
+                    _("The category {category.mention} is full (50 channels).").format(
+                        category=main_category,
+                    ),
+                )
+            if len(guild.channels) >= 500:
+                raise RuntimeError(_("This server has reached the limit of 500 channels."))
+            if not guild.me.guild_permissions.manage_channels:
+                raise RuntimeError(
+                    _(
+                        "The category {category.mention} is full (50 channels), and I don't have the permission to create a new one.",
+                    ).format(category=main_category),
+                )
+            try:
+                new_category = await main_category.clone(
+                    name=f"{main_category.name[:95]} {len(categories) + 1}",
+                    reason=_("The tickets category {category.name} is full.").format(
+                        category=main_category,
+                    ),
+                )
+                await new_category.move(after=categories[-1])
+            except discord.HTTPException as e:
+                raise RuntimeError(
+                    _("I couldn't create a new category.\n{error}").format(
+                        error=box(str(e), lang="py"),
+                    ),
+                )
+            await overflow_categories.set_raw(
+                str(main_category.id),
+                value=[category.id for category in categories[1:]] + [new_category.id],
+            )
+            return new_category
+
+    async def delete_empty_category(self, category: discord.CategoryChannel | None, removed_channel_id: int) -> None:
+        """Delete a category created by `get_category` if it no longer has any channel.
+
+        Args:
+            category: The previous category of the ticket channel.
+            removed_channel_id: The ID of the ticket channel deleted or moved out of it.
+        """
+        if category is None:
+            return
+        overflow_categories = self.config.guild(category.guild).overflow_categories
+        async with self.categories_locks.setdefault(category.guild.id, asyncio.Lock()):
+            # The cache may still contain the channel just deleted or moved.
+            if any(channel.id != removed_channel_id for channel in category.channels):
+                return
+            all_overflow_categories = await overflow_categories()
+            for main_category_id, categories_ids in all_overflow_categories.items():
+                if category.id in categories_ids:
+                    break
+            else:
+                return
+            try:
+                await category.delete(reason=_("Empty tickets category."))
+            except discord.HTTPException:
+                return
+            categories_ids.remove(category.id)
+            await overflow_categories.set_raw(main_category_id, value=categories_ids)
 
     async def load_tickets(self) -> None:
         await self.bot.wait_until_red_ready()
@@ -931,6 +1057,7 @@ class Tickets(DashboardIntegration, Cog):
                     "- Forum Tags: {forum_tags}\n"
                     "- Category Open: {category_open}\n"
                     "- Category Closed: {category_closed}\n"
+                    "- Auto Create Categories: {auto_create_categories}\n"
                     "- Logs Channel: {logs_channel}\n\n"
                     "- Owner Close Confirmation: {owner_close_confirmation}\n"
                     "- Owner Can Close: {owner_can_close}\n"
@@ -1033,6 +1160,7 @@ class Tickets(DashboardIntegration, Cog):
                         is not None
                         else "..."
                     ),
+                    auto_create_categories=config.get("auto_create_categories", False),
                     logs_channel=(
                         channel.mention
                         if (channel := ctx.guild.get_channel_or_thread(config["logs_channel"]))

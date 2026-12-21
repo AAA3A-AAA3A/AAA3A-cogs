@@ -1,4 +1,5 @@
 import base64
+import io
 import json
 import typing
 from urllib.parse import quote
@@ -80,6 +81,33 @@ class EmbedUtils(DashboardIntegration, Cog):
         if self._session is not None:
             await self._session.close()
         await super().cog_unload()
+
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Remove the user as author of the stored embeds. The embeds are kept."""
+        guild_ids = await self.config.all_guilds()
+        for group in [self.config, *map(self.config.guild_from_id, guild_ids)]:
+            async with group.stored_embeds() as stored_embeds:
+                for stored_embed in stored_embeds.values():
+                    if stored_embed["author"] == user_id:
+                        stored_embed["author"] = None
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the stored embeds created by the user."""
+        all_stored_embeds = {Config.GLOBAL: await self.config.stored_embeds()}
+        for guild_id, guild_data in (await self.config.all_guilds()).items():
+            all_stored_embeds[guild_id] = guild_data["stored_embeds"]
+        data = {}
+        for level, stored_embeds in all_stored_embeds.items():
+            if embeds := {
+                name: stored_embed
+                for name, stored_embed in stored_embeds.items()
+                if stored_embed["author"] == user_id
+            }:
+                data[level] = embeds
+        if not data:
+            return {}
+        file = io.BytesIO(str(data).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
 
     @commands.guild_only()
     @commands.mod_or_permissions(manage_messages=True)
@@ -718,8 +746,9 @@ class EmbedUtils(DashboardIntegration, Cog):
         if name not in stored_embeds:
             raise commands.UserFeedbackCheckFailure(_("This is not a stored embed at this level."))
         stored_embed = stored_embeds[name]
+        author = stored_embed["author"]  # `None` if deleted for privacy.
         description = [
-            f"• **Author:** <@{stored_embed['author']}> ({stored_embed['author']})",
+            f"• **Author:** <@{author}> ({author})" if author is not None else "• **Author:** —",
             f"• **Uses:** {stored_embed['uses']}",
             f"• **Length:** {len(stored_embed['embed'])}",
             f"• **Locked:** {stored_embed['locked']}",

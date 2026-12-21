@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "Minecraft",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "A cog to display informations about Minecraft Java users and servers, and notify for each change of a server!",
-    "description": "A cog to display informations about Minecraft Java users and servers, and notify for each change of a server!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server!",
+    "description": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server! Follow the status and, optionally, the players of a server in a channel.",
     "tags": [
         "minecraft",
         "game",
@@ -13,5 +13,6 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "mcstatus>=9.3.1"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {}
 }

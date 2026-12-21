@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "OnePieceGame",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster!",
-    "description": "Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster!",
+    "description": "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster! Three game modes are available: Classic, Devil Fruit and Wanted Poster.",
     "tags": [
         "one",
         "piece",
@@ -15,5 +15,8 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "fuzzywuzzy", "async-cache", "pillow"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog records the number of wins and games of each member.",
+    "required_privileged_intents": {
+        "message_content": "Reads the guesses sent by the players in the chat."
+    }
 }

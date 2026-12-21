@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "Seen",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "A cog to check when a member/role/channel/category/user/guild was last active!",
-    "description": "Have you ever wanted to check when a member/role/channel/category/user/guild was last active? Then this cog is for you!",
+    "description": "Have you ever wanted to check when a member/role/channel/category/user/guild was last active? Then this cog is for you! Messages, edits and reactions are tracked, with a Seen Board for members, roles, channels, categories and more, and each user can stop being tracked with `[p]seen ignoreme`.",
     "tags": [
         "seen",
         "activity",
@@ -12,5 +12,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records the time the user last participated and the message they acted on (sending a message, modifying a message in the cache, adding a reaction for a message in the cache and deleting a reaction for a message in the cache). The user can at any time issue the command `[p]seen ignoreme` to cause this cog to ignore all its next actions and delete the previously stored data."
+    "end_user_data_statement": "This cog records the time the user last participated and the message they acted on (sending a message, modifying a message in the cache, adding a reaction for a message in the cache and deleting a reaction for a message in the cache). The user can at any time issue the command `[p]seen ignoreme` to cause this cog to ignore all its next actions and delete the previously stored data.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "members": "Used to display the members in the leaderboard, from the member cache."
+    }
 }

@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A", "amyrinbot"],
     "name": "GetDocs",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\n⚠️ Depending on the number of documentation sources, this log can slow down your bot during its caching task. It uses a lot of performance for a few minutes when the cog is loaded.",
-    "short": "A cog to get and display some documentations in Discord! Only `discord.py`, `redbot`, `python`, `aiohttp`, `requests`, `gitpython`, `slashtags`, `pylav`, `discordapi`, `git`, `psutil`, `pillow`, `numpy`, `matplotlib`, `asyncpg`, `sqlite`, `websockets`, `mango`, `redis`, `aiomysql`, `flask`, `motor`, `sphinx`, and `starlite`.",
-    "description": "A cog to get and display some documentations in Discord! Only `discord.py`, `redbot`, `python`, `aiohttp`, `requests`, `gitpython`, `phentags`, `pylav`, `discordapi`, `git`, `psutil`, `pillow`, `numpy`, `matplotlib`, `asyncpg`, `sqlite`, `websockets`, `mango`, `redis`, `aiomysql`, `flask`, `motor`, `sphinx`, and `starlite`.",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\n⚠️ Depending on the number of documentation sources, this cog can slow down your bot during its caching task. It uses a lot of performance for a few minutes when the cog is loaded.",
+    "short": "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources.",
+    "description": "A cog to get and display some documentations in Discord! Search in `discord.py`, `redbot`, `python`, `aiohttp`, `pillow`, `numpy`, the Discord API and many more, with buttons to browse the attributes, parameters and examples. Use `[p]listsources` to get a list of all the available sources.",
     "tags": [
         "dev",
         "coding",
@@ -20,5 +20,6 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "sphobjinv", "humanfriendly", "beautifulsoup4", "lxml", "fuzzywuzzy", "prettytable"],
     "min_bot_version": "3.5.0.dev100",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {}
 }

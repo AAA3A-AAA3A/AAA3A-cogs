@@ -1,4 +1,5 @@
 import datetime as dt
+import io
 import typing
 from copy import deepcopy
 
@@ -371,6 +372,34 @@ class MafiaGame(Cog):
             self.bot.remove_dev_env_value("mafia_game")
         await super().cog_unload()
 
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's stats, and their temporary bans if Discord or the owner asks."""
+        await self.config.user_from_id(user_id).clear()
+        if requester not in ("discord_deleted_user", "owner"):
+            return  # The temporary bans are kept against abuse.
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the user's stats and temporary bans."""
+        data = {}
+        if user_id in (all_users := await self.config.all_users()):
+            data[Config.USER] = all_users[user_id]
+        if members_data := {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }:
+            data[Config.MEMBER] = members_data
+        if not data:
+            return {}
+        file = io.BytesIO(str(data).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
+
     async def check_temp_bans(self) -> None:
         member_group = self.config._get_base_group(self.config.MEMBER)
         async with member_group.all() as members_data:
@@ -528,7 +557,7 @@ class MafiaGame(Cog):
 
     @mafia.command()
     async def role(self, ctx: commands.Context, *, role: RoleConverter) -> None:
-        """Show the informations about a specific role."""
+        """Show the information about a specific role."""
         theme = await self.config.guild(ctx.guild).theme()
         await Menu(pages=[role.get_kwargs(theme=theme)]).start(ctx)
 
@@ -546,7 +575,7 @@ class MafiaGame(Cog):
 
     @mafia.command()
     async def mode(self, ctx: commands.Context, *, mode: ModeConverter) -> None:
-        """Show the informations about a specific mode."""
+        """Show the information about a specific mode."""
         await Menu(pages=[mode.get_kwargs()]).start(ctx)
 
     @mafia.command()

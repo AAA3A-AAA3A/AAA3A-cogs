@@ -31,7 +31,7 @@ def clean_name(name: str) -> str:
 
 @cog_i18n(_)
 class RumbleRoyaleUtils(Cog):
-    """Allow Rumble Royale players to check easely if they are alive or not and ping the host when a Rumble Royale ends!"""
+    """Allow Rumble Royale players to check easily if they are alive or not and ping the host when a Rumble Royale ends!"""
 
     def __init__(self, bot: Red) -> None:
         super().__init__(bot=bot)

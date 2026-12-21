@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "DisurlVotesTracker",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\nYou have to install [Red-Web-Dashboard](https://red-web-dashboard.readthedocs.io/en/latest/) to use this cog!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\nYou have to install [Red-Web-Dashboard](https://red-web-dashboard.readthedocs.io/en/latest/) to use this cog!",
     "short": "Track votes on Disurl, assign roles to voters and remind them to vote!",
-    "description": "Track votes on Disurl, assign roles to voters and remind them to vote!",
+    "description": "Track votes on Disurl, assign roles to voters and remind them to vote! The votes are received through Red-Web-Dashboard, with total and monthly leaderboards.",
     "tags": [
         "disurl",
         "votes",
@@ -12,7 +12,11 @@
         "Dashboard Integrated"
     ],
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
+    "required_cogs": {"dashboard": "https://github.com/AAA3A-AAA3A/AAA3A-cogs"},
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records the timestamps of each member vote for a server for which the cog is configured."
+    "end_user_data_statement": "This cog records the timestamps of each member's votes, for the servers where the cog is configured.",
+    "required_privileged_intents": {
+        "members": "Used to find the voters in the server, to give them the voter role and remind them to vote."
+    }
 }

@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "CodeSnippets",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin!",
-    "description": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL, in configured channels.",
+    "description": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL! Use the command, or let the bot detect these URLs automatically in the configured channels.",
     "tags": [
         "code",
         "snippet",
@@ -15,5 +15,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used to detect the code URLs automatically in the messages sent in the configured channels."
+    }
 }

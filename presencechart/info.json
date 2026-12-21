@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "PresenceChart",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
     "description": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
     "tags": [
@@ -13,5 +13,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "pillow", "plotly", "kaleido"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog store the differents statuses (presence) of the users, with the starting date-time (last 100 days maximum)."
+    "end_user_data_statement": "This cog stores the different statuses (presence) of the users, with their start date and time (last 100 days maximum). Each user can stop being tracked and delete this data with `[p]presencechart ignoreme`.",
+    "required_privileged_intents": {
+        "presences": "Tracks the status changes of the members to make the charts.",
+        "members": "Used to get the statuses of all the members of a role or a server."
+    }
 }

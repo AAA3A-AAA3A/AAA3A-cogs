@@ -235,7 +235,7 @@ class SimpleSanction(DashboardIntegration, Cog):
         reason: str | None = None,
     ) -> None:
         """
-         - ℹ️ Show informations about a member.
+         - ℹ️ Show information about a member.
 
         Examples:
         - `[p]sanction 1 @member`: UserInfo for no reason.

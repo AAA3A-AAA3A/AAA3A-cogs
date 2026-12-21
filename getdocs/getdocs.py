@@ -893,7 +893,7 @@ class Source:
                     )
                 except Exception as e:
                     self.cog.logger.debug(
-                        f"`{self.name}`: Error occured while trying to cache `{name}` documentation.",
+                        f"`{self.name}`: Error occurred while trying to cache `{name}` documentation.",
                         exc_info=e,
                     )
                     self._docs_caching_progress[name] = e
@@ -931,7 +931,7 @@ class Source:
             result = await loop.run_in_executor(None, partial)
             if result.returncode != 0:
                 self.cog.logger.error(
-                    f"`{self.name}`: Error occured while trying to clone Discord API Docs's GitHub repo.",
+                    f"`{self.name}`: Error occurred while trying to clone Discord API Docs's GitHub repo.",
                 )
                 return self._rtfm_cache, [], []
             # Iter files.
@@ -1152,7 +1152,7 @@ class Source:
                         )
                     except Exception as e:
                         self.cog.logger.debug(
-                            f"`{self.name}`: Error occured while trying to cache `{name}` documentation.",
+                            f"`{self.name}`: Error occurred while trying to cache `{name}` documentation.",
                             exc_info=e,
                         )
                         self._docs_caching_progress[name] = e
@@ -1181,7 +1181,7 @@ class Source:
                 soup = BeautifulSoup(manual_content, "lxml")
                 # Find documentation.
                 _documentation = soup.find("div", id="main")
-                # Get informations.
+                # Get information.
                 div = _documentation.find_all("div", class_="sectionbody")
                 _name = self._get_text(div[0], parsed_url=manual[1]).strip()
                 signature = self._get_text(div[1], parsed_url=manual[1]).strip()
@@ -1227,7 +1227,7 @@ class Source:
                 )
             except Exception as e:
                 self.cog.logger.debug(
-                    f"`{self.name}`: Error occured while trying to cache `{manual[0]}` documentation.",
+                    f"`{self.name}`: Error occurred while trying to cache `{manual[0]}` documentation.",
                     exc_info=e,
                 )
                 self._docs_caching_progress[manual[0]] = e
@@ -1263,7 +1263,7 @@ class Source:
                 # Get "Main Section".
                 # soup = BeautifulSoup(manual_content[:manual_content.index('<a href="/wiki/Wowpedia:Interface_customization" title="Wowpedia:Interface customization">Main Menu</a>')], "lxml")
                 # soup = BeautifulSoup(manual_content[:manual_content.index(str(soup.find("a", title="Wowpedia:Interface customization")))], "lxml")
-                # Get informations.
+                # Get information.
                 try:
                     description = soup.find("p").text.strip()
                     signature = soup.find("pre").text.strip()
@@ -1347,7 +1347,7 @@ class Source:
                 )
             except Exception as e:
                 self.cog.logger.debug(
-                    f"`{self.name}`: Error occured while trying to cache `{manual[0]}` documentation.",
+                    f"`{self.name}`: Error occurred while trying to cache `{manual[0]}` documentation.",
                     exc_info=e,
                 )
                 self._docs_caching_progress[manual[0]] = e

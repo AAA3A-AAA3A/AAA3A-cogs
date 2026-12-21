@@ -1,9 +1,9 @@
 {
     "author": ["PhenoM4n4n", "AAA3A"],
     "name": "EmbedUtils",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\nIf you previously used Phen's cog, please run `[p]embed migratefromphen`.",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\nIf you previously used Phen's cog, please run `[p]embed migratefromphen`.",
     "short": "Create, send, and store rich embeds, from Red-Web-Dashboard too!",
-    "description": "Create, send, and store rich embeds, from Red-Web-Dashboard too!",
+    "description": "Create, send, and store rich embeds, from Red-Web-Dashboard too! Build messages from JSON or YAML, from a file or from an existing message, edit them, and download them to reuse them later.",
     "tags": [
         "embed",
         "creator",
@@ -17,5 +17,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog stores the embeds saved globally and in each server, with the ID of the user who saved them. This ID is removed when the data of the user is deleted, but the embeds are kept.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used to read the content and the embeds of a message that you want to copy, edit or download."
+    }
 }

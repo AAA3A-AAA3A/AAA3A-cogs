@@ -1337,7 +1337,7 @@ class PrivateInvestigator(Role):
         "Each night, the Private Investigator can check two people to see if they share the same side.",
     )
     visit_type: str = "Active"
-    objective: str = _("Gather informations for the village.")
+    objective: str = _("Gather information for the village.")
     achievements = {
         "Detective": {
             "check": "wins",
@@ -1414,7 +1414,7 @@ class Spy(Role):
         "Each night, the Spy can choose a target to spy on each night. They can see who the target visits on the night.",
     )
     visit_type: str = "Active"
-    objective: str = _("Gather informations for the village.")
+    objective: str = _("Gather information for the village.")
     achievements = {
         "Low Jack": {
             "check": "wins",

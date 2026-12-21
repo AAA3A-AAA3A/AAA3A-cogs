@@ -1,9 +1,9 @@
 {
     "author": ["Cog-Creators", "Zephyrkul (Zephyrkul#1089)", "AAA3A"],
     "name": "Dev",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\n⚠ Note that this cog requires the `--dev` flag, or it will refuse to load. If you don't know what this means, uninstall the cog.",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\n⚠ Note that this cog requires the `--dev` flag, or it will refuse to load. If you don't know what this means, uninstall the cog.",
     "short": "Various development focused utilities!",
-    "description": "Various development focused utilities.",
+    "description": "Various development focused utilities! Evaluate code with `[p]eval` and `[p]debug`, start a REPL session, run shell commands and get a richer environment than the core Dev cog.",
     "tags": [
         "dev",
         "python",
@@ -16,5 +16,9 @@
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
     "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used to read the code of the message you reply to, when no code is given to `[p]eval`, `[p]debug` or `[p]eshell`."
+    },
     "hidden": false
 }

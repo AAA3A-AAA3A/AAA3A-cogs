@@ -591,7 +591,7 @@ class DrawView(discord.ui.View):
                                     "\n",
                                     "\n> ",
                                 )
-                            )  # Put each notification into seperate quotes
+                            )  # Put each notification into separate quotes
                             if len(n.content) != 0
                             else ""
                         )  # Show only non-empty notifications

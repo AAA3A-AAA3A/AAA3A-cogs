@@ -1,7 +1,7 @@
 {
     "author": ["AAA3A"],
     "name": "PersonalReact",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\nYou have to install [Red-Web-Dashboard](https://red-web-dashboard.readthedocs.io/en/latest/) to use this cog!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
     "short": "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!",
     "description": "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!",
     "tags": [
@@ -19,5 +19,11 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "emoji"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog records your user ID and the settings you set."
+    "end_user_data_statement": "This cog records, for each member, the reactions and settings they set (custom trigger, ignored bots...).",
+    "required_privileged_intents": {
+        "message_content": "Reads the content of the messages to react to your user ID or to your custom trigger."
+    },
+    "optional_privileged_intents": {
+        "members": "Used to find the members whose user ID is in a message, from the member cache."
+    }
 }

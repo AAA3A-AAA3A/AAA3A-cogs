@@ -27,7 +27,7 @@ class DashboardIntegration:
 
     @dashboard_page(
         name=None,
-        description="Display the traceback of the last occured exceptions.",
+        description="Display the traceback of the last exceptions that occurred.",
         is_owner=True,
     )
     async def rpc_callback(self, **kwargs) -> dict[str, typing.Any]:

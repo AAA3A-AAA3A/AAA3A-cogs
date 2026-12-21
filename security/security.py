@@ -249,6 +249,29 @@ class Security(Cog):
             task.cancel()
         self.tasks.clear()
 
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's member data if Discord or the owner asks. The logs are kept."""
+        if requester not in ("discord_deleted_user", "owner"):
+            return  # The whitelist, quarantine and payouts are kept against abuse.
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, BytesIO]:
+        """Get the user's member data in each guild."""
+        data = {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }
+        if not data:
+            return {}
+        file = BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
+
     async def get_member_level(self, member: discord.Member) -> Levels:
         if member == member.guild.me:
             return Levels.ME

@@ -346,16 +346,11 @@ class RolloutGameView(discord.ui.View):
             )
             for eleminated in eleminated_players_wrong_number:
                 embed.description += _(
-                    _("\n- **{eleminated.display_name}** - Selected the number {number}.").format(
-                        eleminated=eleminated,
-                        number=number,
-                    ),
-                ).format(eleminated=eleminated)
+                    "\n- **{eleminated.display_name}** - Selected the number {number}.",
+                ).format(eleminated=eleminated, number=number)
             for eleminated in eliminated_players_timeout:
                 embed.description += _(
-                    _(
-                        "\n- **{eleminated.display_name}** - Did not select a number in time.",
-                    ).format(eleminated=eleminated),
+                    "\n- **{eleminated.display_name}** - Did not select a number in time.",
                 ).format(eleminated=eleminated)
         await self.ctx.send(
             content=("💀 " if eleminated_players else "")
@@ -364,15 +359,3 @@ class RolloutGameView(discord.ui.View):
             reference=self._message.to_reference(fail_if_not_exists=False),
         )
         return number, self.players, eleminated_players
-
-    async def on_timeout(self) -> None:
-        for child in self.children:
-            child: discord.ui.Item
-            if hasattr(child, "disabled") and not (
-                isinstance(child, discord.ui.Button) and child.style == discord.ButtonStyle.url
-            ):
-                child.disabled = True
-        try:
-            await self._message.edit(view=self)
-        except discord.HTTPException:
-            pass

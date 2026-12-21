@@ -1,4 +1,5 @@
 import datetime as dt
+import io
 import typing
 
 import discord
@@ -80,6 +81,27 @@ class KarutaDropLeaderboard(DashboardIntegration, Cog):
                 hours=1,
             ),
         )
+
+    async def red_delete_data_for_user(self, *, requester: str, user_id: int) -> None:
+        """Delete the user's drops in each guild."""
+        member_group = self.config._get_base_group(self.config.MEMBER)
+        async with member_group.all() as members_data:
+            for guild_id in list(members_data):
+                members_data[guild_id].pop(str(user_id), None)
+                if not members_data[guild_id]:
+                    del members_data[guild_id]
+
+    async def red_get_data_for_user(self, *, user_id: int) -> dict[str, io.BytesIO]:
+        """Get the user's drops in each guild."""
+        data = {
+            guild_id: members[user_id]
+            for guild_id, members in (await self.config.all_members()).items()
+            if user_id in members
+        }
+        if not data:
+            return {}
+        file = io.BytesIO(str({Config.MEMBER: data}).encode(encoding="utf-8"))
+        return {f"{self.qualified_name}.json": file}
 
     @commands.Cog.listener()
     async def on_message_without_command(self, message: discord.Message) -> None:

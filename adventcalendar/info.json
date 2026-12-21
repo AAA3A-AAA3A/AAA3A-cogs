@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "AdventCalendar",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Work in december only...",
-    "description": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Work in december only...",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only...",
+    "description": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Members open one box per day until Christmas, and you can see the stats and remind the members who haven't opened today's box yet. Works in December only...",
     "tags": [
         "advent",
         "calendar",
@@ -14,5 +14,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "pillow", "plotly"],
     "min_bot_version": "3.5.3",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog records the days on which each member opened the Advent Calendar of the server. They are only deleted when Discord or the bot owner asks, so that the rewards cannot be claimed twice.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "members": "Used to find the members to remind about the Advent Calendar, from the member cache."
+    }
 }

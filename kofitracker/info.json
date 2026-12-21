@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "KoFiTracker",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!\nYou have to install [Red-Web-Dashboard](https://red-web-dashboard.readthedocs.io/en/latest/) to use this cog!",
-    "short": "Track donations, subscriptions and shop orders on KoFi!",
-    "description": "Track donations, subscriptions and shop orders on KoFi!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!\nYou have to install [Red-Web-Dashboard](https://red-web-dashboard.readthedocs.io/en/latest/) to use this cog!",
+    "short": "Track donations, subscriptions and shop orders on Ko-fi!",
+    "description": "Track donations, subscriptions and shop orders on Ko-fi!",
     "tags": [
         "kofi",
         "tracker",
@@ -13,7 +13,9 @@
         "Dashboard Integrated"
     ],
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"],
+    "required_cogs": {"dashboard": "https://github.com/AAA3A-AAA3A/AAA3A-cogs"},
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog does not persistently store data or metadata about users."
+    "end_user_data_statement": "This cog does not persistently store data or metadata about users. The Ko-fi notifications are only sent in the configured channels.",
+    "required_privileged_intents": {}
 }

@@ -1,9 +1,9 @@
 {
     "author": ["AAA3A"],
     "name": "MemoryGame",
-    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-Fi](<https://ko-fi.com/aaa3a>)!",
-    "short": "Play to Memory game, with buttons, leaderboard and Red bank!",
-    "description": "Play to Memory game, with buttons, leaderboard and Red bank!",
+    "install_msg": "Thank you for installing this cog!\nDo `[p]help CogName` to get the list of commands and their description. If you enjoy my work, please consider donating on [Buy Me a Coffee](<https://www.buymeacoffee.com/aaa3a>) or [Ko-fi](<https://ko-fi.com/aaa3a>)!",
+    "short": "Play the Memory game, with buttons, leaderboard and Red bank!",
+    "description": "Play the Memory game, with buttons, leaderboard and Red bank! Find all the pairs of emojis in as few attempts as possible.",
     "tags": [
         "memory",
         "game",
@@ -12,5 +12,9 @@
     "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "prettytable"],
     "min_bot_version": "3.5.0",
     "min_python_version": [3, 10, 0],
-    "end_user_data_statement": "This cog saves levels and XP of users."
+    "end_user_data_statement": "This cog records the score of each member in each server, for the leaderboard.",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "members": "Used to display the members in the leaderboard, from the member cache."
+    }
 }

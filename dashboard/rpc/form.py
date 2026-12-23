@@ -26,6 +26,17 @@ from wtforms.widgets import HiddenInput
 from AAA3A_utils import CogsUtils
 from redbot.core import commands
 
+try:
+    # WTForms >= 3.3: `iter_choices` and `iter_groups` must yield `Choice`s, not plain tuples.
+    from wtforms.fields.choices import Choice
+except ImportError:  # WTForms < 3.3.
+    Choice = None
+
+
+def _make_choice(*args):
+    return args if Choice is None else Choice(*args)
+
+
 INITIAL_INIT_FIELD = Field.__init__
 
 
@@ -225,23 +236,35 @@ async def get_form_class(
             )
         )
         if isinstance(field, SelectFieldBase):
-            old_choices_generator = field._choices_generator
+            # `_choices_generator` was removed in WTForms 3.3, `iter_choices`/`iter_groups` exist in
+            # every version and are what the widgets call to render the options.
+            def select_default(choice):
+                value, label, selected, render_kw = choice
+                return _make_choice(
+                    value,
+                    label,
+                    selected
+                    or (
+                        field.coerce(value) in field._value()
+                        if isinstance(field._value(), list)
+                        else field.coerce(value) == field._value()
+                    ),
+                    render_kw,
+                )
 
-            def _choices_generator(choices):
-                for value, label, selected, render_kw in old_choices_generator(choices):
-                    yield (
-                        value,
-                        label,
-                        selected
-                        or (
-                            field.coerce(value) in field._value()
-                            if isinstance(field._value(), list)
-                            else field.coerce(value) == field._value()
-                        ),
-                        render_kw,
-                    )
+            old_iter_choices = field.iter_choices
+            old_iter_groups = field.iter_groups
 
-            field._choices_generator = _choices_generator
+            def iter_choices():
+                for choice in old_iter_choices():
+                    yield select_default(choice)
+
+            def iter_groups():
+                for group, choices in old_iter_groups():
+                    yield group, [select_default(choice) for choice in choices]
+
+            field.iter_choices = iter_choices
+            field.iter_groups = iter_groups
 
     Field.__init__ = init_field
 

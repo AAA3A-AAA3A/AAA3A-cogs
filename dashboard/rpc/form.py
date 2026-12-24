@@ -225,10 +225,10 @@ async def get_form_class(
             )
         )
         if isinstance(field, SelectFieldBase):
-            old_choices_generator = field._choices_generator
+            old_iter_choices, old_iter_groups = field.iter_choices, field.iter_groups
 
-            def _choices_generator(choices):
-                for value, label, selected, render_kw in old_choices_generator(choices):
+            def with_default(choices):
+                for value, label, selected, render_kw in choices:
                     yield (
                         value,
                         label,
@@ -241,7 +241,10 @@ async def get_form_class(
                         render_kw,
                     )
 
-            field._choices_generator = _choices_generator
+            field.iter_choices = lambda: with_default(old_iter_choices())
+            field.iter_groups = lambda: (
+                (label, with_default(choices)) for label, choices in old_iter_groups()
+            )
 
     Field.__init__ = init_field
 

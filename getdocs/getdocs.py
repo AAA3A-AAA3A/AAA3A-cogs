@@ -102,6 +102,32 @@ def sizeof_fmt(num, suffix: str = "B") -> str:
     return f"{num:.1f} Yi{suffix}"
 
 
+def format_fields_table(value: str) -> str:
+    """Turn the rows of a `Field | Type` table into `**name** (type, optional): description`."""
+    header, *rows = value.split("\n")
+    header = header.strip("*").split(" | ")
+    if header[0] not in ("Field", "Name") or header[1:2] != ["Type"]:
+        return value
+    lines = []
+    for row in rows:
+        name, _type, *cells = row.removeprefix("• ").split(" | ")
+        details = [_type.strip("?")]
+        if name.endswith(("?", "?\\*")):
+            name = name.replace("?", "")
+            details.append("optional")
+        if _type.startswith("?") or _type.endswith("?"):
+            details.append("nullable")
+        line = f"• **{name}** ({', '.join(details)})"
+        if cells and cells[0]:
+            line += f": {cells[0]}"
+        # Other columns, like `Default` or `Channel Type`.
+        if extra := [f"{title}: {cell}" for title, cell in zip(header[3:], cells[1:]) if cell]:
+            line += f" [{', '.join(extra)}]"
+        lines.append(line)
+    # Discord rejects an empty embed field.
+    return "\n".join(lines) or value
+
+
 BASE_URLS: dict[str, dict[str, typing.Any]] = {
     "discord.py": {
         "url": "https://discordpy.readthedocs.io/en/stable/",
@@ -129,7 +155,7 @@ BASE_URLS: dict[str, dict[str, typing.Any]] = {
         "icon_url": "https://requests.readthedocs.io/en/latest/_static/requests-sidebar.png",
     },
     "discordapi": {  # Special source.
-        "url": "https://discord.com/developers/docs/",
+        "url": "https://docs.discord.com/developers/",
         "icon_url": "https://c.clc2l.com/t/d/i/discord-4OXyS2.png",
         "aliases": ["apidiscord"],
         "display_name": "Discord API",
@@ -855,7 +881,6 @@ class Source:
                 )
             except TypeError:
                 _, manuals, documentations = await getattr(self, f"_build_{self.name}_docs_cache")()
-            self._docs_cache.extend(documentations)
             self.cog._docs_stats[self.name]["manuals"] += len(manuals)
             self.cog._docs_stats["GLOBAL"]["manuals"] += len(manuals)
             self.cog._docs_stats[self.name]["documentations"] += len(documentations)
@@ -934,18 +959,14 @@ class Source:
                     f"`{self.name}`: Error occurred while trying to clone Discord API Docs's GitHub repo.",
                 )
                 return self._rtfm_cache, [], []
-            # Iter files.
-            for subdir, _, files in os.walk(f"{directory}\\docs"):
-                if subdir.endswith(
-                    (
-                        "docs",
-                        "dispatch",
-                        "game_and_server_management",
-                        "game_sdk",
-                        "policies_and_agreements",
-                        "rich_presence",
-                        "tutorials",
-                    ),
+            # Iter files (Mintlify MDX pages, in the `developers` folder).
+            for subdir, _, files in os.walk(pathlib.Path(directory) / "developers"):
+                if pathlib.Path(subdir).name not in (
+                    "components",
+                    "events",
+                    "interactions",
+                    "resources",
+                    "topics",
                 ):
                     continue
                 for file in files:
@@ -953,16 +974,26 @@ class Source:
                         continue
                     try:
                         filepath = pathlib.Path(os.path.join(subdir, file))
-                        _subdir = f"{filepath.parents[0].name}".replace(" ", "_")
-                        _file = filepath.name[:-3].lower().replace("_", "-").replace(" ", "-")
+                        _subdir = filepath.parent.name
+                        _file = filepath.stem
                         name = f"{_subdir}/{file}"
-                        with open(filepath) as f:
-                            content: str = f.read()[2:]
+                        content: str = filepath.read_text(encoding="utf-8")
+                        # Remove the frontmatter, the imports and the lines only made of JSX tags.
+                        if content.startswith("---"):
+                            content = content.split("---", 2)[2]
+                        content = re.sub(
+                            r"^(import .*|[ \t]*</?[A-Z][^<>]*>[ \t]*)$\n?",
+                            "",
+                            content,
+                            flags=re.MULTILINE,
+                        )
+                        content = content.replace("](/developers/", f"]({self.url}")
                         manuals.append((file, f"{self.url}{_subdir}/{_file}"))
                         # Find documentations.
                         _documentations: list[str] = []
                         _current = None
-                        for line in content.split("\n"):
+                        # The final empty title flushes the last section.
+                        for line in [*content.split("\n"), "## "]:
                             if (
                                 line.startswith(("### ", "## "))
                             ) and not line.startswith(
@@ -980,8 +1011,6 @@ class Source:
                         # Iter documentations.
                         for _documentation in _documentations:
                             assert isinstance(_documentation, str)
-                            if "Application Emojis".lower() in _documentation.lower():
-                                self.cog.logger.critical(_documentation)
                             if not _documentation:
                                 continue
                             # Get name and signature.
@@ -989,24 +1018,20 @@ class Source:
                             _documentation = "\n".join(_documentation.split("\n")[1:])
                             if _documentation.startswith((f"## {_name}", f"### {_name}")):
                                 _documentation = "\n".join(_documentation.split("\n")[1:])
-                            if (line := _documentation.split("\n")[0]).startswith("<Route "):
-                                signature = f"{line.split('method=')[1:].split('>')[:-1]} {line.split('>')[1].split('<')[0]}"
+                            # `<Route method="POST">/channels/[\{channel.id\}](...)/...</Route>`
+                            if _route := re.match(
+                                r'<Route method="(\w+)">(.*)</Route>',
+                                _documentation.split("\n")[0],
+                            ):
+                                _path = re.sub(r"\[(.*?)\]\(.*?\)", r"\1", _route.group(2))
+                                _path = _path.replace("\\", "")
+                                signature = f"{_route.group(1)} {_path}"
+                                _documentation = "\n".join(_documentation.split("\n")[1:])
                             else:
                                 signature = ""
                             description = _documentation.split("###### ")[0]
                             if not description:
                                 continue
-                            for _match in re.compile(r"]\(#DOCS_(.*?)\)").findall(description):
-                                if len(_match.split("/")) == 2:
-                                    description = description.replace(
-                                        f"#DOCS_{_match}",
-                                        f"{self.url}{_match.split('/')[0].split('_')[0].lower()}/{'_'.join(_match.split('/')[0].split('_')[1:]).lower().replace('_', '-')}#{_match.split('/')[1]}",
-                                    )
-                                else:
-                                    description = description.replace(
-                                        f"#DOCS_{_match}",
-                                        f"{self.url}{_match.split('_')[0].lower()}/{'_'.join(_match.split('_')[1:]).lower().replace('_', '-')}",
-                                    )
                             # Get fields.
                             fields = {
                                 field.split("\n")[0]: "\n".join(field.split("\n")[1:])
@@ -1027,11 +1052,13 @@ class Source:
                                             or "-----" in row
                                         ):  # not row.startswith("|")
                                             continue
-                                        row = row.split("|")
+                                        # Keep empty cells, so that the columns stay aligned.
+                                        row = row.strip().removeprefix("|").removesuffix("|")
+                                        row = [_row.strip() for _row in row.split("|")]
                                         if value != "":
-                                            value += f"\n{'• ' if value else ''}{' | '.join([_row for _row in row if _row != ''])}"
+                                            value += f"\n{'• ' if value else ''}{' | '.join(row)}"
                                         else:
-                                            value += f"**{' | '.join([_row for _row in row if _row != ''])}**"
+                                            value += f"**{' | '.join(row)}**"
                                     fields[field] = value
                             if signature:  # Create a custom example for each endpoint.
                                 _method = signature.split(" ")[0]
@@ -1073,9 +1100,12 @@ class Source:
                                     "JSON Params": "json",
                                     "JSON/Form Params": "json",
                                 }.items():
-                                    if key in fields:
+                                    # Titles can have a suffix, like `JSON Params (Thread)`.
+                                    for field in (_f for _f in fields if _f.startswith(key)):
                                         example += f"\n_{value}" + "= {"
-                                        for _param in fields[key].split("\n"):
+                                        if suffix := field.removeprefix(key).strip():
+                                            example += f"  # {suffix}"
+                                        for _param in fields[field].split("\n"):
                                             if not _param.startswith("• "):
                                                 continue
                                             _param = _param.split(" | ")
@@ -1092,9 +1122,9 @@ class Source:
                                             else:
                                                 _param_raw += f'"{_param[0][2:].replace(to_replace, "").strip()}": '
                                             if (
-                                                len(fields[key].split("\n")[0].split(" | ")) > 3
+                                                len(fields[field].split("\n")[0].split(" | ")) > 3
                                                 and "default"
-                                                in fields[key]
+                                                in fields[field]
                                                 .split("\n")[0]
                                                 .split(" | ")[3]
                                                 .lower()
@@ -1103,22 +1133,30 @@ class Source:
                                                 _param_raw += (
                                                     f"{_param[3].split('(')[0].strip()}"
                                                     if _param[1].strip() == "integer"
+                                                    else _param[3].split()[0].strip("`").title()
+                                                    if value == "json" and "boolean" in _param[1]
                                                     else f'"{_param[3].split("(")[0].strip()}"'
                                                 )
                                             else:
                                                 _param_raw += (
-                                                    '"true"'
+                                                    # Query strings stay strings, unlike JSON.
+                                                    ("True" if value == "json" else '"true"')
                                                     if _param[1].strip() == "boolean"
                                                     else "MISSING"
                                                 )
                                             _param_raw += f",  # {_param[1].strip()[1:] if _param[1].strip().endswith('?') else _param[1].strip()}"
                                             example += _param_raw
                                         example += "\n}"
-                                        _kwargs += f", {value}=_{value}"
+                                        if f", {value}=" not in _kwargs:
+                                            _kwargs += f", {value}=_{value}"
                                 example += (
                                     f"\nreturn await ctx.bot.http.request(route=route{_kwargs})"
                                 )
                                 examples.insert(0, example)
+                            # Only now, because the example above reads the raw rows.
+                            fields = {
+                                key: format_fields_table(value) for key, value in fields.items()
+                            }
                             # Add to RTFM cache.
                             _object = DataObjStr(
                                 name=_name,

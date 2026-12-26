@@ -1,0 +1,140 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: redgettext 4.0.0\n"
+
+#: lastmentions/lastmentions.py:48
+msgid "Please provide a valid member or channel."
+msgstr ""
+
+#: lastmentions/lastmentions.py:53
+#, docstring
+msgid ""
+"Check the last mentions you received easily and get your or server "
+"statistics!"
+msgstr ""
+
+#: lastmentions/lastmentions.py:250
+#, docstring
+msgid ""
+"Check the last mentions you received easily and get your or server "
+"statistics."
+msgstr ""
+
+#: lastmentions/lastmentions.py:257
+#, docstring
+msgid "Show the last mentions you received."
+msgstr ""
+
+#: lastmentions/lastmentions.py:259
+msgid "You have no last mentions recorded."
+msgstr ""
+
+#: lastmentions/lastmentions.py:261
+msgid "🔔 Last Mentions"
+msgstr ""
+
+#: lastmentions/lastmentions.py:268
+msgid ""
+"- {emoji} {timestamp} {author} ➡️ {message_jump_url}:\n"
+"> {content}"
+msgstr ""
+
+#: lastmentions/lastmentions.py:288
+msgid "+ {attachments} attachments"
+msgstr ""
+
+#: lastmentions/lastmentions.py:319
+#, docstring
+msgid "Ignore a member or channel for Last Mentions."
+msgstr ""
+
+#: lastmentions/lastmentions.py:323
+msgid "You are already ignoring this member."
+msgstr ""
+
+#: lastmentions/lastmentions.py:329
+msgid "You are already ignoring this channel."
+msgstr ""
+
+#: lastmentions/lastmentions.py:354
+#, docstring
+msgid "Unignore a member or channel for Last Mentions."
+msgstr ""
+
+#: lastmentions/lastmentions.py:358
+msgid "You are not ignoring this member."
+msgstr ""
+
+#: lastmentions/lastmentions.py:364
+msgid "You are not ignoring this channel."
+msgstr ""
+
+#: lastmentions/lastmentions.py:370
+#, docstring
+msgid "Mark yourself as ignored for Last Mentions and clear your data."
+msgstr ""
+
+#: lastmentions/lastmentions.py:380
+#, docstring
+msgid "Show your statistics for Last Mentions."
+msgstr ""
+
+#: lastmentions/lastmentions.py:383 lastmentions/lastmentions.py:414
+msgid "Last Mentions is not enabled in this server."
+msgstr ""
+
+#: lastmentions/lastmentions.py:388
+msgid "You have no mentions recorded."
+msgstr ""
+
+#: lastmentions/lastmentions.py:390
+msgid "📊 Last Mentions Statistics"
+msgstr ""
+
+#: lastmentions/lastmentions.py:398
+msgid ""
+"You have received a total of **{total_mentions} mentions** since the feature"
+" was enabled."
+msgstr ""
+
+#: lastmentions/lastmentions.py:411
+#, docstring
+msgid "Show the server statistics for Last Mentions."
+msgstr ""
+
+#: lastmentions/lastmentions.py:427
+msgid "📊 Server Last Mentions Statistics"
+msgstr ""
+
+#: lastmentions/lastmentions.py:432
+msgid ""
+"- **Mentions recorded:** {total_mentions}\n"
+"- **Members with mentions:** {members_with_mentions}\n"
+"- **Average mentions per member:** {average_mentions_per_member:.2f}\n"
+msgstr ""
+
+#: lastmentions/lastmentions.py:444
+msgid "Top 5 Mentioned Members:"
+msgstr ""
+
+#: lastmentions/lastmentions.py:446
+msgid "{i}. {mention}: {count} mention{s}"
+msgstr ""
+
+#: lastmentions/lastmentions.py:514
+msgid "Mentions"
+msgstr ""
+
+#: lastmentions/lastmentions.py:542
+#, docstring
+msgid "Configure the Last Mentions settings."
+msgstr ""

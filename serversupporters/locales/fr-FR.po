@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: serversupporters/converter.py:32
+msgid "This role isn't assignable."
+msgstr "Ce rôle ne peut pas être attribué."
+
+#: serversupporters/converter.py:35
+msgid "This role is higher than your highest role in the discord hierarchy."
+msgstr "Ce rôle est plus haut que votre rôle le plus haut dans la hiérarchie Discord."
+
+#: serversupporters/converter.py:41
+msgid "This role has dangerous permissions and should not be used in this context. Please choose a different role."
+msgstr "Ce rôle a des permissions dangereuses et ne devrait pas servir ici. Choisissez un autre rôle."
+
+#: serversupporters/serversupporters.py:42
+#, docstring
+msgid "Track and give roles to supporters, members using the server tag or having a server invite link in their status!"
+msgstr "Suivez et attribuez des rôles aux soutiens, aux membres qui portent le tag du serveur ou ont un lien d'invitation du serveur dans leur statut !"
+
+#: serversupporters/serversupporters.py:158
+msgid "New Server {_type} Supporter!"
+msgstr "Nouveau soutien du serveur ({_type}) !"
+
+#: serversupporters/serversupporters.py:160
+msgid "Server {_type} Supporter Removed..."
+msgstr "Soutien du serveur ({_type}) retiré..."
+
+#: serversupporters/serversupporters.py:161
+#: serversupporters/serversupporters.py:468
+msgid "Tag"
+msgstr "Tag"
+
+#: serversupporters/serversupporters.py:161
+#: serversupporters/serversupporters.py:468
+msgid "Status"
+msgstr "Statut"
+
+#: serversupporters/serversupporters.py:172
+msgid "{member.mention} has been given the **{role.mention}** role for being a server supporter."
+msgstr "{member.mention} a reçu le rôle **{role.mention}** pour son soutien au serveur."
+
+#: serversupporters/serversupporters.py:176
+msgid "{member.mention} has been removed from the **{role.mention}** role for no longer being a server supporter."
+msgstr "{member.mention} a perdu le rôle **{role.mention}**, faute de soutenir encore le serveur."
+
+#: serversupporters/serversupporters.py:213
+msgid "Hello {member.mention}! By taking the **{member.guild.name}** tag off, you will lose access to the {tag_supporter_role.mention} role and its perks..."
+msgstr "Bonjour {member.mention} ! En retirant le tag **{member.guild.name}**, vous perdrez l'accès au rôle {tag_supporter_role.mention} et à ses avantages..."
+
+#: serversupporters/serversupporters.py:428
+#, docstring
+msgid "Settings for the Server Supporters system."
+msgstr "Paramètres du système Server Supporters."
+
+#: serversupporters/serversupporters.py:436
+#, docstring
+msgid "List all members with the status supporter role."
+msgstr "Lister tous les membres ayant le rôle de soutien par statut."
+
+#: serversupporters/serversupporters.py:466
+msgid "{count} Server {_type} Supporter{s}"
+msgstr "{count} soutien{s} du serveur ({_type})"
+
+#: serversupporters/serversupporters.py:485
+#, docstring
+msgid "Force update the roles of all members in the guild."
+msgstr "Forcer la mise à jour des rôles de tous les membres du serveur."
+
+#: serversupporters/serversupporters.py:488
+msgid "The Server Supporters system is not enabled."
+msgstr "Le système Server Supporters n'est pas activé."
+
+#: serversupporters/serversupporters.py:492
+msgid "Force update complete. {count} role changes made."
+msgstr "Mise à jour forcée terminée. {count} changements de rôles effectués."

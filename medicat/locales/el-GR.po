@@ -17,11 +17,11 @@ msgstr ""
 "X-Crowdin-File-ID: 90\n"
 "Language: el_GR\n"
 
-#: medicat\medicat.py:48
+#: medicat/medicat.py:47
 msgid "Can I add my own bootable tools (iso, wim, vhd) or PortableApps softwares to Medicat USB?"
 msgstr "Μπορώ να προσθέσω τα δικά μου εκκινήσιμα εργαλεία (iso, wim, vhd) ή λογισμικά PortableApps στο Medicat USB;"
 
-#: medicat\medicat.py:51
+#: medicat/medicat.py:50
 msgid "Please feel free to modify MediCat to YOUR individual needs! 😄\n"
 "To add your own bootable tools to Medicat USB, simply put the files in any sub-folder (except those with a `.ventoyignore` file at their root) of your USB stick. As if by magic, the new tools will appear in the Ventoy menu.\n"
 "Then you can add a custom name, icon, description, by editing the `USB\\ventoy\\ventoy.json` file following the template.\n"
@@ -31,19 +31,19 @@ msgstr "Μη διστάσετε να τροποποιήσετε το MediCat σ�
 "Στη συνέχεια, μπορείτε να προσθέσετε ένα προσαρμοσμένο όνομα, εικονίδιο, περιγραφή, επεξεργαζόμενοι το αρχείο `USB\\ventoy\\ventoy.json` ακολουθώντας το πρότυπο.\n"
 "Απολύτως, το ενθαρρύνω!"
 
-#: medicat\medicat.py:56
+#: medicat/medicat.py:55
 msgid "Is Medicat free?"
 msgstr "Είναι το Medicat δωρεάν;"
 
-#: medicat\medicat.py:57
+#: medicat/medicat.py:56
 msgid "Absolutely. I will never charge money for MediCat. We accept donations but it is in no way required. However, feel free to share your ideas, questions, and concerns in this discord. That's how you can give back. 🙂"
 msgstr "Απολύτως. Δεν θα χρεώσω ποτέ χρήματα για το MediCat. Δεχόμαστε δωρεές, αλλά σε καμία περίπτωση δεν είναι υποχρεωτικές. Ωστόσο, μη διστάσετε να μοιραστείτε τις ιδέες, τις ερωτήσεις και τις ανησυχίες σας σε αυτό το discord. Έτσι μπορείτε να ανταποδώσετε. 🙂"
 
-#: medicat\medicat.py:62
+#: medicat/medicat.py:61
 msgid "How do I install Medicat USB?"
 msgstr "Πώς μπορώ να εγκαταστήσω το Medicat USB;"
 
-#: medicat\medicat.py:63
+#: medicat/medicat.py:62
 msgid "1) Install the latest version of Ventoy on your USB stick (<https://github.com/ventoy/Ventoy/releases> & <https://ventoy.net/en/doc_start.html>).\n"
 "2) Download the last version of Medicat USB with Torrent, Mega or Google Drive (<https://medicatusb.com/>).\n"
 "3) Extract the downloaded zips to the root of the USB stick.\n"
@@ -57,11 +57,11 @@ msgstr "1) Εγκαταστήστε την τελευταία έκδοση το�
 "Μπορείτε επίσης να χρησιμοποιήσετε τον αυτόματο εγκαταστάτη του MON5TERMATT (<https://medicatusb.com/installer/>).\n"
 "Προειδοποίηση: μην ξεχάσετε να απενεργοποιήσετε το λογισμικό προστασίας από ιούς (δείτε την εντολή `virus` για περισσότερες πληροφορίες)."
 
-#: medicat\medicat.py:68
+#: medicat/medicat.py:67
 msgid "How can I make a donation?"
 msgstr "Πώς μπορώ να κάνω μια δωρεά;"
 
-#: medicat\medicat.py:69
+#: medicat/medicat.py:68
 msgid "@Jayro (Creator of Medicat): <https://ko-fi.com/jayrojones>\n"
 "@MON5TERMATT (Medicat Developer): <https://ko-fi.com/mon5termatt>\n"
 "@AAA3A (Medicat Developer): <https://www.buymeacoffee.com/aaa3a>"
@@ -69,11 +69,11 @@ msgstr "@Jayro (Δημιουργός του Medicat): <https://ko-fi.com/jayrojo
 "@MON5TERMATT (προγραμματιστής του Medicat): <https://ko-fi.com/mon5termatt>\n"
 "@AAA3A (Developer Medicat): <https://www.buymeacoffee.com/aaa3a>"
 
-#: medicat\medicat.py:74
+#: medicat/medicat.py:73
 msgid "What is the latest version of Medicat USB?"
 msgstr "Ποια είναι η τελευταία έκδοση του Medicat USB;"
 
-#: medicat\medicat.py:75
+#: medicat/medicat.py:74
 msgid "The latest version of Medicat USB is 21.12!\n"
 "||<https://gbatemp.net/threads/medicat-usb-a-multiboot-linux-usb-for-pc-repair.361577/>||\n"
 "There is not currently an ETA for an updated release due to time restrictions"
@@ -81,11 +81,11 @@ msgstr "Η τελευταία έκδοση του Medicat USB είναι η 21.1
 "||<https://gbatemp.net/threads/medicat-usb-a-multiboot-linux-usb-for-pc-repair.361577/>|||\n"
 "Δεν υπάρχει προς το παρόν ETA για μια ενημερωμένη έκδοση λόγω χρονικών περιορισμών"
 
-#: medicat\medicat.py:80
+#: medicat/medicat.py:79
 msgid "How to download one of the menus?"
 msgstr "Πώς να κατεβάσετε ένα από τα μενού;"
 
-#: medicat\medicat.py:81
+#: medicat/medicat.py:80
 msgid "Here are the latest links to download the latest versions of the menus:\n"
 "- Jayro's Lockîck: \n"
 "<https://mega.nz/file/ZtpwEDhR#4bCjUDri2hhUlCgv8Y1EmZVyUnGyhqZjCo0fazXLzqY>\n"
@@ -105,55 +105,55 @@ msgstr "Εδώ είναι οι πιο πρόσφατοι σύνδεσμοι γι
 "Εδώ υπάρχει επίσης ένας σύνδεσμος που δεν πρέπει να αλλάξει ποτέ για πρόσβαση στον ίδιο φάκελο που περιέχει όλα τα μενού: \n"
 "<https://mega.nz/folder/FtRCgLQL#KTq897WQiXCJT8OQ3cT9Tg>"
 
-#: medicat\medicat.py:86
+#: medicat/medicat.py:85
 msgid "Can I install Mini Windows 10 as my main OS?"
 msgstr "Μπορώ να εγκαταστήσω τα Mini Windows 10 ως το κύριο λειτουργικό μου σύστημα;"
 
-#: medicat\medicat.py:87
+#: medicat/medicat.py:86
 msgid "No, it doesn't work like that. It's a WinPE image (Windows Pre-install Environment) that runs in memory. It's primary use is to troubleshoot a troublesome PC."
 msgstr "Όχι, δεν λειτουργεί έτσι. Είναι μια εικόνα WinPE (Windows Pre-install Environment) που εκτελείται στη μνήμη. Η κύρια χρήση του είναι η αντιμετώπιση προβλημάτων σε έναν προβληματικό υπολογιστή."
 
-#: medicat\medicat.py:92
+#: medicat/medicat.py:91
 msgid "See what files are missing using the quick SFV program."
 msgstr "Δείτε ποια αρχεία λείπουν χρησιμοποιώντας το γρήγορο πρόγραμμα SFV."
 
-#: medicat\medicat.py:93
+#: medicat/medicat.py:92
 msgid "In order to see what files are missing using the quick SFV program, Please wait for it to scan the entire USB and then look for the files with the ❌"
 msgstr "Για να δείτε ποια αρχεία λείπουν χρησιμοποιώντας το γρήγορο πρόγραμμα SFV, περιμένετε να σαρώσει ολόκληρο το USB και στη συνέχεια αναζητήστε τα αρχεία με το ❌"
 
-#: medicat\medicat.py:99
+#: medicat/medicat.py:98
 msgid "How do I download the Medicat USB iso/img file?"
 msgstr "Πώς μπορώ να κατεβάσω το αρχείο iso/img του Medicat USB;"
 
-#: medicat\medicat.py:100
+#: medicat/medicat.py:99
 msgid "Medicat USB is not available as an iso file.\n"
 "Previously, Medicat USB was available as an iso file. Now it uses Ventoy to run. It is currently impossible to put Ventoy and therefore Medicat USB in an iso file."
 msgstr "Το Medicat USB δεν είναι διαθέσιμο ως αρχείο iso.\n"
 "Προηγουμένως, το Medicat USB ήταν διαθέσιμο ως αρχείο iso. Τώρα χρησιμοποιεί το Ventoy για να τρέξει. Προς το παρόν είναι αδύνατο να τοποθετήσετε το Ventoy και συνεπώς το Medicat USB σε ένα αρχείο iso."
 
-#: medicat\medicat.py:105
+#: medicat/medicat.py:104
 msgid "Can I run the PortableApps on my current PC without booting up MediCat?"
 msgstr "Μπορώ να τρέξω τα PortableApps στον τρέχοντα υπολογιστή μου χωρίς να εκκινήσω το MediCat;"
 
-#: medicat\medicat.py:106
+#: medicat/medicat.py:105
 msgid "Yes, just mount the MediCat USB, and open Start.exe to launch the platform. These are the same exact apps that get loaded within Mini Windows 10. So if you update them, they will show up updated in Mini Windows 10 as well."
 msgstr "Ναι, απλώς προσαρτήστε το USB MediCat και ανοίξτε το Start.exe για να εκκινήσετε την πλατφόρμα. Πρόκειται για τις ίδιες ακριβώς εφαρμογές που φορτώνονται στα Mini Windows 10. Έτσι, αν τις ενημερώσετε, θα εμφανιστούν ενημερωμένες και στα Mini Windows 10."
 
-#: medicat\medicat.py:111
+#: medicat/medicat.py:110
 msgid "How can I update Medicat USB without having to install all the files again?"
 msgstr "Πώς μπορώ να ενημερώσω το Medicat USB χωρίς να χρειαστεί να εγκαταστήσω ξανά όλα τα αρχεία;"
 
-#: medicat\medicat.py:112
+#: medicat/medicat.py:111
 msgid "For the time being, you are in any case obliged to download all Medicat USB files again to update it. However, if you only want to keep your previous personal changes, you can save them somewhere and reproduce them on the new instance of the bootable USB stick.\n"
 "For Medicat USB 22.06, @AAA3A is currently coding an update only script for Medicat USB, in batch. It will be downloaded with only the necessary files and will however only work from one version to another, after being prepared in advance."
 msgstr "Προς το παρόν, είστε σε κάθε περίπτωση υποχρεωμένοι να κατεβάσετε ξανά όλα τα αρχεία του Medicat USB για να το ενημερώσετε. Ωστόσο, αν θέλετε να διατηρήσετε μόνο τις προηγούμενες προσωπικές σας αλλαγές, μπορείτε να τις αποθηκεύσετε κάπου και να τις αναπαράγετε στη νέα περίπτωση του εκκινήσιμου στικ USB.\n"
 "Για το Medicat USB 22.06, ο @AAA3A κωδικοποιεί επί του παρόντος ένα σενάριο ενημέρωσης μόνο για το Medicat USB, σε παρτίδα. Θα κατεβάζει μόνο τα απαραίτητα αρχεία και θα λειτουργεί ωστόσο μόνο από τη μία έκδοση στην άλλη, αφού προετοιμαστεί εκ των προτέρων."
 
-#: medicat\medicat.py:117
+#: medicat/medicat.py:116
 msgid "What is the difference between Medicat USB and Medicat VHD?"
 msgstr "Ποια είναι η διαφορά μεταξύ του Medicat USB και του Medicat VHD;"
 
-#: medicat\medicat.py:118
+#: medicat/medicat.py:117
 msgid "**Medicat USB** is a bootable menu that runs on Ventoy and contains all the necessary tools for computer troubleshooting. It contains for example Malwarebytes bootable for virus scans, Mini Windows 10 for a winPE utility and Jayro's Lockpick for all things password related.\n"
 "<https://gbatemp.net/threads/medicat-usb-a-multiboot-linux-usb-for-pc-repair.361577/>\n"
 "**Medicat VHD** is a full-featured windows, using the real performance of the computer. It is therefore much more powerful than Mini Windows 10. Moreover, all data is saved and you can find it again at each reboot. (Not intended to be used as an operating system).\n"
@@ -175,11 +175,11 @@ msgstr "Το **Medicat USB** είναι ένα εκκινήσιμο μενού �
 "Το **Medicat Second Opinion** είναι ένα σετ από 11 εκκινήσιμους αντιιούς για τον καθαρισμό ιών σε έναν υπολογιστή. Όμως οι περισσότεροι από αυτούς λειτουργούν μόνο σε legacy BIOS και όχι UEFI.\n"
 "<https://gbatemp.net/threads/medicat-second-opinion-a-collection-of-bootable-antivirus-boot-disks-on-a-single-usb-device.577842/>"
 
-#: medicat\medicat.py:123
+#: medicat/medicat.py:122
 msgid "What to do about security violation when trying to boot into Medicat?"
 msgstr "Τι να κάνετε για την παραβίαση της ασφάλειας όταν προσπαθείτε να εκκινήσετε στο Medicat;"
 
-#: medicat\medicat.py:124
+#: medicat/medicat.py:123
 msgid "When you encounter this screen, it means that secure boot is enabled on your computer. You could get past this screen using one of these two methods:\n"
 "1. Disable secure boot option into your BIOS.\n"
 "2. Enroll the security key from the 3 options menu showed at that screen, selecting `Enroll key` from disk and choosing the `ENROLL_THIS_KEY_IN_MOKMANAGER.cer` file onto the `VTOYEFI` partition."
@@ -187,11 +187,11 @@ msgstr "Όταν εμφανίζεται αυτή η οθόνη, σημαίνει
 "1. Απενεργοποιήστε την επιλογή ασφαλούς εκκίνησης στο BIOS σας.\n"
 "2. Εγγράψτε το κλειδί ασφαλείας από το μενού 3 επιλογών που εμφανίζεται σε αυτή την οθόνη, επιλέγοντας `Enroll key` από το δίσκο και επιλέγοντας το αρχείο `ENROLL_THIS_KEY_IN_MOKMANAGER.cer` στο διαμέρισμα `VTOYEFI`."
 
-#: medicat\medicat.py:130
+#: medicat/medicat.py:129
 msgid "Why does my antivirus software detect Medicat as a virus?"
 msgstr "Γιατί το λογισμικό προστασίας από ιούς εντοπίζει το Medicat ως ιό;"
 
-#: medicat\medicat.py:131
+#: medicat/medicat.py:130
 msgid "Medicat USB does not contain any viruses! If an antivirus software detects one of its files as such, it is a false positive.\n"
 "As you know, Medicat USB contains tools that can reset a partition, find a password, and modify the system. Portable applications can be falsely flagged because of how they are cracked and packaged.\n"
 "For these reasons all antivirus software's 'real-time scanning' should be disabled when installing, and sometimes even when using, Medicat USB.\n"
@@ -201,19 +201,19 @@ msgstr "Το Medicat USB δεν περιέχει ιούς! Εάν ένα λογ�
 "Για τους λόγους αυτούς, η \"σάρωση σε πραγματικό χρόνο\" όλων των λογισμικών προστασίας από ιούς θα πρέπει να απενεργοποιείται κατά την εγκατάσταση, και μερικές φορές ακόμη και κατά τη χρήση, του Medicat USB.\n"
 "Όλα τα σενάρια που σχετίζονται με το έργο (που δημοσιεύεται από έναν από τους 3 προγραμματιστές) και το Ventoy δεν έχουν ούτε αυτό."
 
-#: medicat\medicat.py:136
+#: medicat/medicat.py:135
 msgid "What is Medicat USB?"
 msgstr "Τι είναι το Medicat USB;"
 
-#: medicat\medicat.py:137
+#: medicat/medicat.py:136
 msgid "Medicat USB contains tools to backup/restore data, to manage disks/partitions, to reset/bypass/find a Windows password, to use software with admin rights from a winPE, to do virus scans. In addition, it uses Ventoy, which allows you to add your own bootable tools with a simple copy and paste."
 msgstr "Το Medicat USB περιέχει εργαλεία για τη δημιουργία αντιγράφων ασφαλείας/επαναφορά δεδομένων, για τη διαχείριση δίσκων/κατατμήσεων, για την επαναφορά/παράκαμψη/εύρεση ενός κωδικού πρόσβασης των Windows, για τη χρήση λογισμικού με δικαιώματα διαχειριστή από ένα winPE, για την πραγματοποίηση σαρώσεων από ιούς. Επιπλέον, χρησιμοποιεί το Ventoy, το οποίο σας επιτρέπει να προσθέσετε τα δικά σας εργαλεία εκκίνησης με μια απλή αντιγραφή και επικόλληση."
 
-#: medicat\medicat.py:142
+#: medicat/medicat.py:141
 msgid "How often will Medicat be updated?"
 msgstr "Πόσο συχνά θα ενημερώνεται το Medicat;"
 
-#: medicat\medicat.py:143
+#: medicat/medicat.py:142
 msgid "Medicat is currently on hiatus.\n"
 "Due to personal reasons, neither Jayro, Matt or AAA3A have the time to develop Medicat full time.\n"
 "We do encourage you to update the tools as you see fit on your end."
@@ -221,31 +221,44 @@ msgstr "Το Medicat βρίσκεται αυτή τη στιγμή σε παύσ
 "Για προσωπικούς λόγους, ούτε ο Jayro, ο Matt ή ο AAA3A έχουν το χρόνο να αναπτύξουν το Medicat με πλήρη απασχόληση.\n"
 "Σας ενθαρρύνουμε να ενημερώνετε τα εργαλεία όπως εσείς κρίνετε σκόπιμο από την πλευρά σας."
 
-#: medicat\medicat.py:148
+#: medicat/medicat.py:147
 msgid "Why doesn't Ventoy display Wim and VHD files?"
 msgstr "Γιατί το Ventoy δεν εμφανίζει τα αρχεία Wim και VHD;"
 
-#: medicat\medicat.py:149
-msgid "You must download an additional plugin/file and place it in the `USB\\ventoy\\` folder (create it if necessary).\n\n"
+#: medicat/medicat.py:148
+msgid "You must download an additional plugin/file and place it in the `USB\\ventoy\\` folder (create it if necessary).\n"
+"\n"
 "**WimBoot Plugin (https://ventoy.net/en/plugin_wimboot.html):**\n"
 "- Download `ventoy_wimboot.img` file from <https://github.com/ventoy/wimiso/releases>.\n"
-"- Put the file under `ventoy` directory in the `ventoy partition` of the USB stick, that is `/ventoy/ventoy_wimboot.img` and that's all.\n\n"
+"- Put the file under `ventoy` directory in the `ventoy partition` of the USB stick, that is `/ventoy/ventoy_wimboot.img` and that's all.\n"
+"\n"
 "**VhdBoot Plugin (<https://ventoy.net/en/plugin_vhdboot.html>):**\n"
 "- Download `ventoy_vhdboot.img` file from <https://github.com/ventoy/vhdiso/releases>.\n"
 "- Put the file under `ventoy` directory in the `ventoy` partition of the USB stick, that is `/ventoy/ventoy_vhdboot.img` and that's all."
-msgstr "Πρέπει να κατεβάσετε ένα πρόσθετο πρόσθετο/αρχείο και να το τοποθετήσετε στο φάκελο `USB\\ventoy\\` (δημιουργήστε τον αν χρειαστεί).\n\n"
+msgstr "Πρέπει να κατεβάσετε ένα πρόσθετο πρόσθετο/αρχείο και να το τοποθετήσετε στο φάκελο `USB\\ventoy\\` (δημιουργήστε τον αν χρειαστεί).\n"
+"\n"
 "**WimBoot Plugin (https://ventoy.net/en/plugin_wimboot.html):**\n"
 "- Κατεβάστε το αρχείο `ventoy_wimboot.img` από το <https://github.com/ventoy/wimiso/releases>.\n"
-"- Τοποθετήστε το αρχείο στον κατάλογο `ventoy` στο διαμέρισμα `ventoy` του στικ USB, δηλαδή `/ventoy/ventoy_wimboot.img` και αυτό είναι όλο.\n\n"
+"- Τοποθετήστε το αρχείο στον κατάλογο `ventoy` στο διαμέρισμα `ventoy` του στικ USB, δηλαδή `/ventoy/ventoy_wimboot.img` και αυτό είναι όλο.\n"
+"\n"
 "**VhdBoot Plugin (<https://ventoy.net/en/plugin_vhdboot.html>):**\n"
 "- Κατεβάστε το αρχείο `ventoy_vhdboot.img` από το <https://github.com/ventoy/vhdiso/releases>.\n"
 "- Τοποθετήστε το αρχείο στον κατάλογο `ventoy` στο διαμέρισμα `ventoy` του στικ USB, δηλαδή `/ventoy/ventoy_vhdboot.img` και αυτό είναι όλο."
 
-#: medicat\medicat.py:154
+#: medicat/medicat.py:153
+msgid "Can Medicat USB help bypass or recover BitLocker encryption?"
+msgstr ""
+
+#: medicat/medicat.py:154
+msgid "No. If you could bypass BitLocker with a bootable tool, it would defeat the purpose of BitLocker entirely. BitLocker is designed to protect your data with strong encryption to prevent theft and tampering. You need the recovery key to access the drive. If it was encrypted with TPM, you can't even crack it with specialized tools, which would require significant GPU power anyway.\n"
+"To get your recovery key, visit https://aka.ms/myrecoverykey and sign in with your Microsoft account. If you cannot access your Microsoft account, unfortunately, the data is not recoverable. There is no legitimate tool that can break BitLocker encryption."
+msgstr ""
+
+#: medicat/medicat.py:159
 msgid "X & Y"
 msgstr "X & Y"
 
-#: medicat\medicat.py:155
+#: medicat/medicat.py:160
 msgid "What is the context?\n"
 "If you have any problems or would like to ask for help, please give information about what you are not able to do. Don't just say you don't understand how to make x software work, say where you are, what is wrong with it and what is the potential error. \n"
 "Thank you for your understanding."
@@ -253,83 +266,87 @@ msgstr "Ποιο είναι το πλαίσιο;\n"
 "Αν έχετε προβλήματα ή θέλετε να ζητήσετε βοήθεια, παρακαλούμε δώστε πληροφορίες σχετικά με το τι δεν μπορείτε να κάνετε. Μην λέτε απλώς ότι δεν καταλαβαίνετε πώς να κάνετε το λογισμικό x να λειτουργήσει, πείτε πού βρίσκεστε, τι δεν πάει καλά με αυτό και ποιο είναι το πιθανό σφάλμα. \n"
 "Σας ευχαριστώ για την κατανόησή σας."
 
-#: medicat\medicat.py:159
+#: medicat/medicat.py:164
 msgid "Test!"
 msgstr "Δοκιμή!"
 
-#: medicat\medicat.py:159
+#: medicat/medicat.py:164
 msgid "did that work for you?"
 msgstr "αυτό λειτούργησε για εσάς;"
 
-#: medicat\medicat.py:280
+#: medicat/medicat.py:285
 #, docstring
 msgid "This cog will only work on x server and therefore cannot be used by the general public!"
 msgstr "Αυτό το γρανάζι θα λειτουργεί μόνο στον διακομιστή x και επομένως δεν μπορεί να χρησιμοποιηθεί από το ευρύ κοινό!"
 
-#: medicat\medicat.py:476
+#: medicat/medicat.py:476
 msgid "This Ventoy version doesn't exists."
 msgstr "Αυτή η έκδοση Ventoy δεν υπάρχει."
 
-#: medicat\medicat.py:512
+#: medicat/medicat.py:510
 msgid "Ventoy v{ventoy_version_str} has been released!"
 msgstr "Το Ventoy v{ventoy_version_str} έχει κυκλοφορήσει!"
 
-#: medicat\medicat.py:515
+#: medicat/medicat.py:513
 msgid "New features:"
 msgstr "Νέα χαρακτηριστικά:"
 
-#: medicat\medicat.py:520
+#: medicat/medicat.py:520
 msgid "Download this version:"
 msgstr "Κατεβάστε αυτή την έκδοση:"
 
-#: medicat\medicat.py:528
+#: medicat/medicat.py:528
 msgid "View on Ventoy Official Website"
 msgstr "Προβολή στην επίσημη ιστοσελίδα της Ventoy"
 
-#: medicat\medicat.py:612
+#: medicat/medicat.py:610
 msgid "{tool} now has a new version!"
 msgstr "{tool} έχει τώρα μια νέα έκδοση!"
 
-#: medicat\medicat.py:626
+#: medicat/medicat.py:624
 msgid "View on FCportables Official Website"
 msgstr "Προβολή στην επίσημη ιστοσελίδα της FCportables"
 
-#: medicat\medicat.py:770
+#: medicat/medicat.py:675
+#, docstring
+msgid "Commands of Medicat cog."
+msgstr ""
+
+#: medicat/medicat.py:768
 #, docstring
 msgid "Get the latest version of Ventoy."
 msgstr "Αποκτήστε την τελευταία έκδοση του Ventoy."
 
-#: medicat\medicat.py:777
+#: medicat/medicat.py:775
 #, docstring
 msgid "Get a version of Ventoy."
 msgstr "Αποκτήστε μια έκδοση του Ventoy."
 
-#: medicat\medicat.py:784
+#: medicat/medicat.py:782
 #, docstring
 msgid "Get the latest versions of each Medicat USB bootable tool."
 msgstr "Αποκτήστε τις τελευταίες εκδόσεις κάθε εργαλείου εκκίνησης USB Medicat."
 
-#: medicat\medicat.py:820 medicat\medicat.py:957
+#: medicat/medicat.py:816 medicat/medicat.py:954
 msgid "View FCportables Official Website"
 msgstr "Δείτε την επίσημη ιστοσελίδα της FCportables"
 
-#: medicat\medicat.py:839
+#: medicat/medicat.py:835
 #, docstring
 msgid "Get the debug for a FCportables's tool."
 msgstr "Λάβετε το debug για ένα εργαλείο FCportables."
 
-#: medicat\medicat.py:916
+#: medicat/medicat.py:912
 #, docstring
 msgid "Get the download link of each Medicat USB bootable tool."
 msgstr "Αποκτήστε το σύνδεσμο λήψης κάθε εργαλείου εκκίνησης USB Medicat."
 
-#: medicat\medicat.py:977
+#: medicat/medicat.py:974
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Πάρτε μια ενσωμάτωση για να ελέγξετε την κατάσταση των βρόχων."
 
-#: medicat\medicat.py:984
+#: medicat/medicat.py:981
 #, docstring
 msgid "Update Medicat cog directly."
 msgstr "Ενημερώστε απευθείας το γρανάζι Medicat."
-

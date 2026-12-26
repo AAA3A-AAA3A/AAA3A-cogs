@@ -1,0 +1,472 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: teams/converters.py:34
+msgid "Team not found."
+msgstr "Équipe introuvable."
+
+#: teams/converters.py:80
+msgid "Invalid URL."
+msgstr "URL non valide."
+
+#: teams/converters.py:95
+msgid "Invalid team or member."
+msgstr "Équipe ou membre non valide."
+
+#: teams/teams.py:26
+#, docstring
+msgid "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!"
+msgstr "Gérez des équipes avec capitaines, vice-capitaines et membres, des points, un classement et un classement des contributeurs !"
+
+#: teams/teams.py:146
+#, docstring
+msgid "Make incredible teams, with a unique user experience to claim prizes!"
+msgstr "Créez de superbes équipes, avec une expérience unique pour réclamer des lots !"
+
+#: teams/teams.py:163
+#, docstring
+msgid "Create a new team."
+msgstr "Créer une équipe."
+
+#: teams/teams.py:166
+msgid "A team with this member already exists. Please remove them from the existing team first."
+msgstr "Une équipe avec ce membre existe déjà. Retirez-le d'abord de son équipe actuelle."
+
+#: teams/teams.py:174
+msgid "I need the `Manage Roles` permission to create roles."
+msgstr "J'ai besoin de la permission `Manage Roles` pour créer des rôles."
+
+#: teams/teams.py:177
+msgid "{name} Captain"
+msgstr "Capitaine {name}"
+
+#: teams/teams.py:178
+msgid "{name} Vice-Captain"
+msgstr "Vice-capitaine {name}"
+
+#: teams/teams.py:179
+msgid "{name} Member"
+msgstr "Membre {name}"
+
+#: teams/teams.py:227
+msgid "✅ Team **{team.display_name}** created successfully!"
+msgstr "✅ Équipe **{team.display_name}** créée !"
+
+#: teams/teams.py:234
+#, docstring
+msgid "Show information about a specific team."
+msgstr "Afficher les informations d'une équipe."
+
+#: teams/teams.py:241
+#, docstring
+msgid "Show the members of a specific team."
+msgstr "Afficher les membres d'une équipe."
+
+#: teams/teams.py:243
+msgid " — {member_count} Member{s}"
+msgstr " — {member_count} membre{s}"
+
+#: teams/teams.py:250
+msgid " (Captain)"
+msgstr " (Capitaine)"
+
+#: teams/teams.py:252
+msgid " (Vice Captain)"
+msgstr " (Vice-capitaine)"
+
+#: teams/teams.py:275 teams/teams.py:294
+#, docstring
+msgid "Add a member to a specific team."
+msgstr "Ajouter un membre à une équipe."
+
+#: teams/teams.py:281 teams/teams.py:433
+msgid "✅ Member {member.mention} added successfully to **{team.display_name}** team!"
+msgstr "✅ {member.mention} a été ajouté à l'équipe **{team.display_name}** !"
+
+#: teams/teams.py:303 teams/teams.py:888 teams/teams.py:928
+msgid "⚠️ Could not add {member.mention} to **{team.display_name}** team: {error}"
+msgstr "⚠️ Impossible d'ajouter {member.mention} à l'équipe **{team.display_name}** : {error}"
+
+#: teams/teams.py:311
+msgid "✅ {done} member{s} added successfully to **{team.display_name}** team!"
+msgstr "✅ Ajout à l'équipe **{team.display_name}** : {done} membre{s} !"
+
+#: teams/teams.py:352
+#, docstring
+msgid "Remove a member from a specific team."
+msgstr "Retirer un membre d'une équipe."
+
+#: teams/teams.py:358
+msgid "✅ Member {member.mention} removed successfully from **{team.display_name}** team!"
+msgstr "✅ {member.mention} a été retiré de l'équipe **{team.display_name}** !"
+
+#: teams/teams.py:371
+#, docstring
+msgid "Remove multiple members from a specific team."
+msgstr "Retirer plusieurs membres d'une équipe."
+
+#: teams/teams.py:380
+msgid "⚠️ Could not remove {member.mention} from **{team.display_name}** team: {error}"
+msgstr "⚠️ Impossible de retirer {member.mention} de l'équipe **{team.display_name}** : {error}"
+
+#: teams/teams.py:388
+msgid "✅ {done} member{s} removed successfully from **{team.display_name}** team!"
+msgstr "✅ Retrait de l'équipe **{team.display_name}** : {done} membre{s} !"
+
+#: teams/teams.py:406
+#, docstring
+msgid "Invite a member to a specific team."
+msgstr "Inviter un membre dans une équipe."
+
+#: teams/teams.py:408
+msgid " — Invite"
+msgstr " — Invitation"
+
+#: teams/teams.py:409
+msgid "Do you want to join this team?"
+msgstr "Voulez-vous rejoindre cette équipe ?"
+
+#: teams/teams.py:466
+#, docstring
+msgid "Promote a member to Vice-Captain in a specific team."
+msgstr "Promouvoir un membre vice-capitaine d'une équipe."
+
+#: teams/teams.py:472
+msgid "Could not add {member.mention} to the team: {error}"
+msgstr "Impossible d'ajouter {member.mention} à l'équipe : {error}"
+
+#: teams/teams.py:482
+msgid "✅ Member {member.mention} promoted successfully to Vice-Captain in **{team.display_name}** team!"
+msgstr "✅ {member.mention} a été promu vice-capitaine de l'équipe **{team.display_name}** !"
+
+#: teams/teams.py:496
+#, docstring
+msgid "Demote a member from Vice-Captain in a specific team."
+msgstr "Rétrograder un vice-capitaine d'une équipe."
+
+#: teams/teams.py:502
+msgid "✅ Member {member.mention} demoted successfully in **{team.display_name}** team!"
+msgstr "✅ {member.mention} a été rétrogradé dans l'équipe **{team.display_name}** !"
+
+#: teams/teams.py:516
+#, docstring
+msgid "Transfer captaincy to a new member in a specific team."
+msgstr "Transférer le capitanat d'une équipe à un nouveau membre."
+
+#: teams/teams.py:519
+msgid "Are you sure you want to transfer captaincy to {new_captain.mention}?"
+msgstr "Voulez-vous vraiment transférer le capitanat à {new_captain.mention} ?"
+
+#: teams/teams.py:529
+msgid "✅ Team **{team.display_name}** captaincy transferred to {new_captain.mention} successfully!"
+msgstr "✅ Le capitanat de l'équipe **{team.display_name}** a été transféré à {new_captain.mention} !"
+
+#: teams/teams.py:552
+#, docstring
+msgid "Edit a specific team."
+msgstr "Modifier une équipe."
+
+#: teams/teams.py:554
+msgid "You must provide a new name for the team."
+msgstr "Vous devez indiquer un nouveau nom pour l'équipe."
+
+#: teams/teams.py:573
+msgid "✅ Team **{team.display_name}** {key} updated successfully!"
+msgstr "✅ Équipe **{team.display_name}** : {key} mis à jour !"
+
+#: teams/teams.py:582
+#, docstring
+msgid "Delete a specific team."
+msgstr "Supprimer une équipe."
+
+#: teams/teams.py:585
+msgid "Are you sure you want to delete the team `{team.name}`?"
+msgstr "Voulez-vous vraiment supprimer l'équipe `{team.name}` ?"
+
+#: teams/teams.py:589
+msgid "✅ Team **{team.display_name}** deleted successfully!"
+msgstr "✅ Équipe **{team.display_name}** supprimée !"
+
+#: teams/teams.py:594
+#, docstring
+msgid "List all teams in this server."
+msgstr "Lister toutes les équipes du serveur."
+
+#: teams/teams.py:596 teams/teams.py:790 teams/teams.py:910 teams/teams.py:945
+msgid "No teams found in this server."
+msgstr "Aucune équipe trouvée sur ce serveur."
+
+#: teams/teams.py:598
+msgid "Teams:"
+msgstr "Équipes :"
+
+#: teams/teams.py:600
+msgid "- **{display_name}** (Captain: {captain}) — **{count}** Member{s}"
+msgstr "- **{display_name}** (capitaine : {captain}) — **{count}** membre{s}"
+
+#: teams/teams.py:623
+#, docstring
+msgid "Show the team of a member."
+msgstr "Afficher l'équipe d'un membre."
+
+#: teams/teams.py:630 teams/teams.py:653
+msgid "You are not in any team."
+msgstr "Vous n'êtes dans aucune équipe."
+
+#: teams/teams.py:631 teams/teams.py:683 teams/teams.py:721
+msgid "This member is not in any team."
+msgstr "Ce membre n'est dans aucune équipe."
+
+#: teams/teams.py:633
+msgid " — Member Info"
+msgstr " — Informations du membre"
+
+#: teams/teams.py:642
+#, docstring
+msgid "Show your team."
+msgstr "Afficher votre équipe."
+
+#: teams/teams.py:647
+#, docstring
+msgid "Leave your current team."
+msgstr "Quitter votre équipe actuelle."
+
+#: teams/teams.py:658
+msgid "✅ You have left the team **{team.display_name}**!"
+msgstr "✅ Vous avez quitté l'équipe **{team.display_name}** !"
+
+#: teams/teams.py:668
+#, docstring
+msgid "Add points to a specific team or team member."
+msgstr "Ajouter des points à une équipe ou à un membre d'équipe."
+
+#: teams/teams.py:689
+msgid "✅ **{amount} point{s}** added successfully to **{team.display_name}** team!"
+msgstr "✅ Ajout à l'équipe **{team.display_name}** : **{amount} point{s}** !"
+
+#: teams/teams.py:706
+#, docstring
+msgid "Remove points from a specific team or team member."
+msgstr "Retirer des points à une équipe ou à un membre d'équipe."
+
+#: teams/teams.py:727
+msgid "✅ **{amount} point{s}** removed successfully from **{team.display_name}** team!"
+msgstr "✅ Retrait à l'équipe **{team.display_name}** : **{amount} point{s}** !"
+
+#: teams/teams.py:739
+#, docstring
+msgid "Reset the points for a specific team."
+msgstr "Réinitialiser les points d'une équipe."
+
+#: teams/teams.py:743
+msgid "Are you sure you want to reset points for all teams? This action cannot be undone."
+msgstr "Voulez-vous vraiment réinitialiser les points de toutes les équipes ? Cette action est irréversible."
+
+#: teams/teams.py:753
+msgid "✅ Points have been reset successfully!"
+msgstr "✅ Les points ont été réinitialisés !"
+
+#: teams/teams.py:759
+#, docstring
+msgid "Show the point history for a specific team."
+msgstr "Afficher l'historique des points d'une équipe."
+
+#: teams/teams.py:761
+msgid "No points found for this team."
+msgstr "Aucun point trouvé pour cette équipe."
+
+#: teams/teams.py:763
+msgid " — Point History"
+msgstr " — Historique des points"
+
+#: teams/teams.py:765
+msgid "- **{point.amount}** point{s}{member}{managed_by} - {timestamp}"
+msgstr "- **{point.amount}** point{s}{member}{managed_by} - {timestamp}"
+
+#: teams/teams.py:768
+msgid " for {member.mention}"
+msgstr " pour {member.mention}"
+
+#: teams/teams.py:771
+msgid " (managed by {managed_by.mention})"
+msgstr " (géré par {managed_by.mention})"
+
+#: teams/teams.py:788
+#, docstring
+msgid "Show the team leaderboard for this server."
+msgstr "Afficher le classement des équipes du serveur."
+
+#: teams/teams.py:796
+msgid "No points found for any team."
+msgstr "Aucune équipe n'a de points."
+
+#: teams/teams.py:799
+msgid "Team Leaderboard"
+msgstr "Classement des équipes"
+
+#: teams/teams.py:805
+msgid "**{i}. {team.display_name}**"
+msgstr "**{i}. {team.display_name}**"
+
+#: teams/teams.py:806
+msgid "=> **{points}** point{s}"
+msgstr "=> **{points}** point{s}"
+
+#: teams/teams.py:826
+#, docstring
+msgid "List all point contributors globally or in a specific team."
+msgstr "Lister tous les contributeurs de points, au total ou pour une équipe."
+
+#: teams/teams.py:829
+msgid " — Contributors"
+msgstr " — Contributeurs"
+
+#: teams/teams.py:833
+msgid "Contributors for **All Teams**"
+msgstr "Contributeurs de **toutes les équipes**"
+
+#: teams/teams.py:846
+msgid "No contributors found."
+msgstr "Aucun contributeur trouvé."
+
+#: teams/teams.py:852
+msgid "**{i}.** {member}: **{points}** point{s}"
+msgstr "**{i}.** {member} : **{points}** point{s}"
+
+#: teams/teams.py:878
+#, docstring
+msgid "Add all members from a role to a team."
+msgstr "Ajouter à une équipe tous les membres d'un rôle."
+
+#: teams/teams.py:880 teams/teams.py:908
+msgid "No members found in this role."
+msgstr "Aucun membre trouvé avec ce rôle."
+
+#: teams/teams.py:895
+msgid "✅ **{count} members** added to **{team.display_name}** team!"
+msgstr "✅ Ajout à l'équipe **{team.display_name}** : **{count} membres** !"
+
+#: teams/teams.py:904
+#, docstring
+msgid "Split members from a role into separate teams."
+msgstr "Répartir les membres d'un rôle dans des équipes séparées."
+
+#: teams/teams.py:916
+msgid "No members found in this role that are not already in a team."
+msgstr "Aucun membre sans équipe n'a été trouvé avec ce rôle."
+
+#: teams/teams.py:934
+msgid "✅ **{count} members** split into **{team_count} teams**!"
+msgstr "✅ **{count} membres** répartis en **{team_count} équipes** !"
+
+#: teams/teams.py:943
+#, docstring
+msgid "Delete all teams in this server."
+msgstr "Supprimer toutes les équipes du serveur."
+
+#: teams/teams.py:948
+msgid "Are you sure you want to delete all teams in this server? This action can't be undone."
+msgstr "Voulez-vous vraiment supprimer toutes les équipes de ce serveur ? Cette action est irréversible."
+
+#: teams/teams.py:955
+msgid "✅ All teams deleted in this server!"
+msgstr "✅ Toutes les équipes du serveur ont été supprimées !"
+
+#: teams/types.py:299
+msgid "👥 Membership:"
+msgstr "👥 Composition :"
+
+#: teams/types.py:300
+msgid "- **Total Members:** {member_count}\n"
+"- **Captain:** {captain.mention}"
+msgstr "- **Nombre de membres :** {member_count}\n"
+"- **Capitaine :** {captain.mention}"
+
+#: teams/types.py:307
+msgid "\n"
+"- **Vice-Captain{s}:** {vice_captains}"
+msgstr "\n"
+"- **Vice-capitaine{s} :** {vice_captains}"
+
+#: teams/types.py:318
+msgid "🏆 Points:"
+msgstr "🏆 Points :"
+
+#: teams/types.py:319
+msgid "- **Total Points:** {total_points}\n"
+"- **Contributions:** {contributions}\n"
+"- **Contributors:** {contributors}"
+msgstr "- **Total des points :** {total_points}\n"
+"- **Contributions :** {contributions}\n"
+"- **Contributeurs :** {contributors}"
+
+#: teams/types.py:337
+msgid "🎭 Discord Roles:"
+msgstr "🎭 Rôles Discord :"
+
+#: teams/types.py:338
+msgid "- **Captain Role:** {captain_role}\n"
+"- **Vice-Captain Role:** {vice_captain_role}\n"
+"- **Member Role:** {member_role}"
+msgstr "- **Rôle du capitaine :** {captain_role}\n"
+"- **Rôle du vice-capitaine :** {vice_captain_role}\n"
+"- **Rôle des membres :** {member_role}"
+
+#: teams/types.py:345 teams/types.py:348 teams/types.py:351
+msgid "None"
+msgstr "Aucune"
+
+#: teams/types.py:357
+msgid "📣 Slogan:"
+msgstr "📣 Slogan :"
+
+#: teams/types.py:362
+msgid "📅 Created On:"
+msgstr "📅 Créée le :"
+
+#: teams/types.py:376
+msgid "Member is already in the team."
+msgstr "Ce membre est déjà dans l'équipe."
+
+#: teams/types.py:380
+msgid "Member is already in another team."
+msgstr "Ce membre est déjà dans une autre équipe."
+
+#: teams/types.py:395 teams/types.py:424 teams/types.py:446
+msgid "Member is not in the team."
+msgstr "Ce membre n'est pas dans l'équipe."
+
+#: teams/types.py:397
+msgid "Member is the captain, transfer captaincy first."
+msgstr "Ce membre est le capitaine, transférez d'abord le capitanat."
+
+#: teams/types.py:426
+msgid "Member is already the captain."
+msgstr "Ce membre est déjà le capitaine."
+
+#: teams/types.py:428
+msgid "Member is already a vice captain."
+msgstr "Ce membre est déjà vice-capitaine."
+
+#: teams/types.py:448
+msgid "Member is the captain and cannot be demoted."
+msgstr "Ce membre est le capitaine et ne peut pas être rétrogradé."
+
+#: teams/types.py:450
+msgid "Member is not a vice captain."
+msgstr "Ce membre n'est pas vice-capitaine."
+
+#: teams/types.py:465
+msgid "New captain is not a member of the team."
+msgstr "Le nouveau capitaine n'est pas membre de l'équipe."
+
+#: teams/types.py:467
+msgid "New captain is already the captain."
+msgstr "Le nouveau capitaine est déjà capitaine."

@@ -17,123 +17,134 @@ msgstr ""
 "X-Crowdin-File-ID: 84\n"
 "Language: pt_BR\n"
 
-#: discordmodals\discordmodals.py:34
+#: discordmodals/discordmodals.py:34
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Eu preciso ser o autor da mensagem. Você pode usar o EmbedUtils by AAA3A para enviar uma."
 
-#: discordmodals\discordmodals.py:111
+#: discordmodals/discordmodals.py:116
 msgid "Error parsing YAML. Please make sure the format is valid (a YAML validator may help)"
 msgstr "Análise de erros de YAML. Por favor, certifique-se de que o formato é válido (um validador YAML pode ajudar)"
 
-#: discordmodals\discordmodals.py:130
+#: discordmodals/discordmodals.py:135
 msgid "The argument `/{arg}` is required in the root in the YAML."
 msgstr "O argumento `/{arg}` é necessário na raiz no YAML."
 
-#: discordmodals\discordmodals.py:135
+#: discordmodals/discordmodals.py:140
 msgid "The argument `/{arg}` is invalid in in the YAML. Check the spelling."
 msgstr "O argumento `/{arg}` é inválido no YAML. Verifique a ortografia."
 
-#: discordmodals\discordmodals.py:145
+#: discordmodals/discordmodals.py:150
 msgid "The argument `/button/{arg}` is required in the YAML."
 msgstr "O argumento `/button/{arg}` é necessário no YAML."
 
-#: discordmodals\discordmodals.py:150
+#: discordmodals/discordmodals.py:155
 msgid "The argument `/button/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "O argumento `/button/{arg}` é inválido no YAML. Verifique a ortografia."
 
-#: discordmodals\discordmodals.py:164 discordmodals\discordmodals.py:168
+#: discordmodals/discordmodals.py:170 discordmodals/discordmodals.py:174
 msgid "The argument `/button/style` must be a number between 1 and 4."
 msgstr "O argumento `/button/style` deve ser um número entre 1 e 4."
 
-#: discordmodals\discordmodals.py:176
+#: discordmodals/discordmodals.py:182
 msgid "The argument `/button/modal` must be a list of text inputs."
 msgstr "O argumento `/button/modal` deve ser uma lista de entradas de texto."
 
-#: discordmodals\discordmodals.py:188
+#: discordmodals/discordmodals.py:194
 msgid "You can only have 5 text inputs by modal."
 msgstr "Só é possível ter 5 entradas de texto por modal."
 
-#: discordmodals\discordmodals.py:194
+#: discordmodals/discordmodals.py:200
 msgid "The argument `/modal/{count}/{arg}` is required in the YAML."
 msgstr "O argumento `/modal/{count}/{arg}` é necessário no YAML."
 
-#: discordmodals\discordmodals.py:201
+#: discordmodals/discordmodals.py:208
 msgid "The argument `/modal/{count}/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "O argumento `/modal/{count}/{arg}` é inválido no YAML. Verifique a ortografia."
 
-#: discordmodals\discordmodals.py:207
+#: discordmodals/discordmodals.py:214
 msgid "The argument `/modal/{count}/label` must be less than 45 characters long."
 msgstr "O argumento `/modal/{count}/label` deve ter menos de 45 caracteres."
 
-#: discordmodals\discordmodals.py:217 discordmodals\discordmodals.py:223
+#: discordmodals/discordmodals.py:224 discordmodals/discordmodals.py:230
 msgid "The argument `/modal/{count}/style` must be a number between 1 and 2."
 msgstr "O argumento `/modal/{count}/style` deve ser um número entre 1 e 2."
 
-#: discordmodals\discordmodals.py:235
+#: discordmodals/discordmodals.py:242
 msgid "The argument `/modal/{count}/required` must be a boolean (True or False)."
 msgstr "O argumento `/modal/{count}/required` deve ser um booleano (Verdadeiro ou Falso)."
 
-#: discordmodals\discordmodals.py:245
+#: discordmodals/discordmodals.py:252
 msgid "The argument `/modal/{count}/default` must be less than 4000 characters long."
 msgstr "O argumento `/modal/{count}/default` deve ter menos de 4.000 caracteres."
 
-#: discordmodals\discordmodals.py:253
+#: discordmodals/discordmodals.py:260
 msgid "The argument `/modal/{count}/placeholder` must be less than 100 characters long."
 msgstr "O argumento `/modal/{count}/placeholder` deve ter menos de 100 caracteres."
 
-#: discordmodals\discordmodals.py:261
+#: discordmodals/discordmodals.py:268
 msgid "The argument `/modal/{count}/min_length` must be between 0 and 4000."
 msgstr "O argumento `/modal/{count}/min_length` deve estar entre 0 e 4000."
 
-#: discordmodals\discordmodals.py:269
+#: discordmodals/discordmodals.py:276
 msgid "The argument `/modal/{count}/max_length` must be between 0 and 4000."
 msgstr "O argumento `/modal/{count}/max_length` deve estar entre 0 e 4000."
 
-#: discordmodals\discordmodals.py:295
+#: discordmodals/discordmodals.py:302
 msgid "The argument `/anonymous` must be a boolean (True or False)."
 msgstr "O argumento `/anonymous` deve ser um booleano (True ou False)."
 
-#: discordmodals\discordmodals.py:305
+#: discordmodals/discordmodals.py:312
 msgid "The argument `/unique_answer` must be a boolean (True or False)."
 msgstr "O argumento `/unique_answer` deve ser um booleano (True ou False)."
 
-#: discordmodals\discordmodals.py:351
+#: discordmodals/discordmodals.py:358
 #, docstring
 msgid "A cog to use Discord Modals, forms with graphic interface!"
 msgstr "Uma engrenagem para usar os Discord Modals, formulários com interface gráfica!"
 
-#: discordmodals\discordmodals.py:463
+#: discordmodals/discordmodals.py:464 discordmodals/discordmodals.py:487
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: discordmodals/discordmodals.py:471
 msgid "This message is not in Config."
 msgstr "Esta mensagem não se encontra em Config."
 
-#: discordmodals\discordmodals.py:511 discordmodals\discordmodals.py:603
+#: discordmodals/discordmodals.py:522 discordmodals/discordmodals.py:617
 msgid "Sorry. An error has occurred."
 msgstr "Desculpe. Ocorreu um erro."
 
-#: discordmodals\discordmodals.py:527
+#: discordmodals/discordmodals.py:541
 msgid "The channel in which I was to send the results of this Modal no longer exists. Please notify an administrator of this server."
 msgstr "O canal em que eu deveria enviar os resultados deste Modal já não existe. Por favor, notifique um administrador deste servidor."
 
-#: discordmodals\discordmodals.py:542
+#: discordmodals/discordmodals.py:556
 msgid "I don't have sufficient permissions in the destination channel (view channel, send messages, send embeds). Please notify an administrator of this server."
 msgstr "Não tenho permissões suficientes no canal de destino (ver canal, enviar mensagens, enviar embaixadas). Por favor notifique um administrador deste servidor."
 
-#: discordmodals\discordmodals.py:582
+#: discordmodals/discordmodals.py:596
 msgid "The role that was to be assigned no longer exists. Please notify an administrator."
 msgstr "A função que deveria ser atribuída não existe mais. Notifique um administrador."
 
-#: discordmodals\discordmodals.py:592
+#: discordmodals/discordmodals.py:606
 msgid "The role that was to be assigned could not be assigned. Please notify an administrator."
 msgstr "A função que deveria ser atribuída não pôde ser atribuída. Notifique um administrador."
 
-#: discordmodals\discordmodals.py:612
+#: discordmodals/discordmodals.py:628
 msgid "Thank you for sending this Modal!"
 msgstr "Obrigado por enviar este Modal!"
 
-#: discordmodals\discordmodals.py:637
+#: discordmodals/discordmodals.py:646
 #, docstring
-msgid "Add a Modal for a message.\n\n"
-"        Use YAML syntax to set up everything.\n\n"
+msgid "Group of commands to use DiscordModals."
+msgstr "Conjunto de comandos para usar o DiscordModals."
+
+#: discordmodals/discordmodals.py:656
+#, docstring
+msgid "Add a Modal for a message.\n"
+"\n"
+"        Use YAML syntax to set up everything.\n"
+"\n"
 "        **Example:**\n"
 "        ```\n"
 "        [p]discordmodals add <message>\n"
@@ -163,8 +174,10 @@ msgid "Add a Modal for a message.\n\n"
 "        ```\n"
 "        The `emoji`, `style`, `required`, `default`, `placeholder`, `min_length`, `max_length`, `channel`, `anonymous`, `unique_answer`, `messages`, `pings`, `whitelist_roles`, `blacklist_roles` and `assign_roles` are not required.\n"
 "        "
-msgstr "Adicionar um Modal para uma mensagem.\n\n"
-"        Use a sintaxe YAML para configurar tudo.\n\n"
+msgstr "Adicionar um Modal para uma mensagem.\n"
+"\n"
+"        Use a sintaxe YAML para configurar tudo.\n"
+"\n"
 "        **Exemplo:**\n"
 "        ```\n"
 "        [p]discordmodals add <message>\n"
@@ -195,62 +208,61 @@ msgstr "Adicionar um Modal para uma mensagem.\n\n"
 "        O `emoji`, `style`, `required`, `default`, `placeholder`, `min_length`, `max_length`, `channel`, `anonymous`, `unique_answer`, `messages`, `pings`, `whitelist_roles`, `blacklist_roles` e `assign_roles` não são obrigatórios.\n"
 "        "
 
-#: discordmodals\discordmodals.py:672
+#: discordmodals/discordmodals.py:691
 msgid "This message already has a Modal."
 msgstr "Esta mensagem já tem um Modal."
 
-#: discordmodals\discordmodals.py:674
+#: discordmodals/discordmodals.py:693
 msgid "This message already has components."
 msgstr "Esta mensagem já tem componentes."
 
-#: discordmodals\discordmodals.py:687
+#: discordmodals/discordmodals.py:706
 msgid "Sorry. An error occurred when I tried to put the button on the message."
 msgstr "Desculpe. Ocorreu um erro quando tentei colocar o botão na mensagem."
 
-#: discordmodals\discordmodals.py:730
+#: discordmodals/discordmodals.py:749
 msgid "Modal created."
 msgstr "Modal criado."
 
-#: discordmodals\discordmodals.py:735
+#: discordmodals/discordmodals.py:754
 #, docstring
 msgid "List all Modals of this server or display the settings for a specific one."
 msgstr "Listar todos os modais desse servidor ou exibir as configurações de um modal específico."
 
-#: discordmodals\discordmodals.py:742
+#: discordmodals/discordmodals.py:761
 msgid "No modal is configured for this message."
 msgstr "Nenhum modal está configurado para essa mensagem."
 
-#: discordmodals\discordmodals.py:747
+#: discordmodals/discordmodals.py:766
 msgid "No modals in this server."
 msgstr "Não há modais neste servidor."
 
-#: discordmodals\discordmodals.py:749
+#: discordmodals/discordmodals.py:768
 msgid "Modals"
 msgstr "Modais"
 
-#: discordmodals\discordmodals.py:754
+#: discordmodals/discordmodals.py:773
 msgid "There is {len_modals} modals in this server."
 msgstr "Há {len_modals} modais neste servidor."
 
-#: discordmodals\discordmodals.py:759
+#: discordmodals/discordmodals.py:778
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Ligação de salto de mensagem: {message_jump_link}\n"
 
-#: discordmodals\discordmodals.py:769
+#: discordmodals/discordmodals.py:788
 #, docstring
 msgid "Remove a Modal for a message."
 msgstr "Remover um Modal para uma mensagem."
 
-#: discordmodals\discordmodals.py:772
+#: discordmodals/discordmodals.py:791
 msgid "No Modal is configured for this message."
 msgstr "Nenhum Modal está configurado para esta mensagem."
 
-#: discordmodals\discordmodals.py:782
+#: discordmodals/discordmodals.py:801
 #, docstring
 msgid "Clear all Modals for a guild."
 msgstr "Limpa todos os modais de uma guilda."
 
-#: discordmodals\discordmodals.py:784
+#: discordmodals/discordmodals.py:803
 msgid "All Modals purged."
 msgstr "Todos os modais eliminados."
-

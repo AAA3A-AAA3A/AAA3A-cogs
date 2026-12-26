@@ -17,48 +17,63 @@ msgstr ""
 "X-Crowdin-File-ID: 322\n"
 "Language: ro_RO\n"
 
-#: viewpermissions\viewpermissions.py:25
+#: viewpermissions/view.py:74
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: viewpermissions/viewpermissions.py:24
 msgid "`{argument}` isn't a valid permission name"
 msgstr "`{argument}` nu este un nume de permisiune valid"
 
-#: viewpermissions\viewpermissions.py:32
+#: viewpermissions/viewpermissions.py:31
 #, docstring
 msgid "A cog to display permissions for roles and members, at guild level or in a specified channel!"
 msgstr "O rotiță pentru a afișa permisiunile pentru roluri și membri, la nivel de breaslă sau pe un canal specificat!"
 
-#: viewpermissions\viewpermissions.py:197
+#: viewpermissions/viewpermissions.py:198
 msgid "Advanced "
 msgstr "Avansat "
 
-#: viewpermissions\viewpermissions.py:197
-#: viewpermissions\viewpermissions.py:251
+#: viewpermissions/viewpermissions.py:198
+#: viewpermissions/viewpermissions.py:250
 msgid "View Permissions"
 msgstr "Vizualizare permisiuni"
 
-#: viewpermissions\viewpermissions.py:204
-#: viewpermissions\viewpermissions.py:256
+#: viewpermissions/viewpermissions.py:205
+#: viewpermissions/viewpermissions.py:255
 msgid "\n"
 "**Role(s):** {roles}"
 msgstr "\n"
 "**Rolul (rolurile):** {roles}"
 
-#: viewpermissions\viewpermissions.py:208
-#: viewpermissions\viewpermissions.py:260
+#: viewpermissions/viewpermissions.py:209
+#: viewpermissions/viewpermissions.py:261
 msgid "\n"
 "**Member(s):** {members}"
 msgstr "\n"
 "**Membru(i):** {members}"
 
-#: viewpermissions\viewpermissions.py:214
+#: viewpermissions/viewpermissions.py:215
 msgid "\n"
 "**Channel:** {channel}"
 msgstr "\n"
 "**Canal:** {channel}"
 
-#: viewpermissions\viewpermissions.py:218
-#: viewpermissions\viewpermissions.py:266
+#: viewpermissions/viewpermissions.py:219
+#: viewpermissions/viewpermissions.py:267
 msgid "\n"
 "**Permission(s) checked:** {permissions}"
 msgstr "\n"
 "**Permisiune(e) verificată(e):** {permissions}"
 
+#: viewpermissions/viewpermissions.py:335
+#, docstring
+msgid "Display permissions for roles and members, at guild level or in a specified channel.\n"
+"\n"
+"        - You can specify several roles and members, and their permissions will be added together.\n"
+"        - If you don't provide a channel, only permissions at the guild level will be displayed.\n"
+"        - If you provide permission(s) and a channel, only these permissions will be displayed for this channel.\n"
+"        - If you provide permission(s) and no channel, all guild channels will be displayed, with a tick if all the specified permissions are true in the channel.\n"
+"        - If you provide permission(s) and no mentionables, the everyone role is used.\n"
+"        "
+msgstr ""

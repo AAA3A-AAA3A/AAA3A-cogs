@@ -17,128 +17,136 @@ msgstr ""
 "X-Crowdin-File-ID: 152\n"
 "Language: de_DE\n"
 
-#: urlbuttons\converters.py:25
+#: urlbuttons/converters.py:24
 msgid "It's not a valid public URL."
 msgstr "Es handelt sich nicht um eine gültige öffentliche URL."
 
-#: urlbuttons\converters.py:77
+#: urlbuttons/converters.py:80
 msgid "Emoji Url must be an emoji followed by a url separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Url muss ein Emoji gefolgt von einer Url sein, die entweder durch `;`, `,`, `|` oder `-` getrennt ist."
 
-#: urlbuttons\urlbuttons.py:24
+#: urlbuttons/urlbuttons.py:23
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Ich muss der Verfasser der Nachricht sein. Sie können EmbedUtils von AAA3A verwenden, um eine zu senden."
 
-#: urlbuttons\urlbuttons.py:33
+#: urlbuttons/urlbuttons.py:32
 #, docstring
 msgid "A cog to have url-buttons!"
 msgstr "Ein Rädchen, das Url-Schaltflächen hat!"
 
-#: urlbuttons\urlbuttons.py:108
+#: urlbuttons/urlbuttons.py:95
+#, docstring
+msgid "Group of commands to use UrlButtons."
+msgstr ""
+
+#: urlbuttons/urlbuttons.py:107
 #, docstring
 msgid "Add a url-button for a message."
 msgstr "Fügen Sie eine Url-Schaltfläche für eine Nachricht hinzu."
 
-#: urlbuttons\urlbuttons.py:116
+#: urlbuttons/urlbuttons.py:115
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Ich habe keine ausreichenden Berechtigungen für den Kanal, in dem sich die von Ihnen angegebene Nachricht befindet.\n"
 "Ich brauche die Berechtigung, um die Nachrichten in diesem Kanal zu sehen."
 
-#: urlbuttons\urlbuttons.py:121
+#: urlbuttons/urlbuttons.py:120
 msgid "Url must start with `https` or `http`."
 msgstr "Die Url muss mit `https` oder `http` beginnen."
 
-#: urlbuttons\urlbuttons.py:124
+#: urlbuttons/urlbuttons.py:123
 msgid "You have to specify at least an emoji or a label."
 msgstr "Sie müssen mindestens ein Emoji oder eine Bezeichnung angeben."
 
-#: urlbuttons\urlbuttons.py:131
+#: urlbuttons/urlbuttons.py:130
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Das von Ihnen ausgewählte Emoji scheint ungültig zu sein. Prüfen Sie, ob es sich um ein Emoji handelt. Wenn Sie Nitro haben, haben Sie möglicherweise ein benutzerdefiniertes Emoji von einem anderen Server verwendet."
 
-#: urlbuttons\urlbuttons.py:138 urlbuttons\urlbuttons.py:187
+#: urlbuttons/urlbuttons.py:137 urlbuttons/urlbuttons.py:187
 msgid "This message already has components."
 msgstr "Diese Nachricht hat bereits Komponenten."
 
-#: urlbuttons\urlbuttons.py:142 urlbuttons\urlbuttons.py:191
+#: urlbuttons/urlbuttons.py:141 urlbuttons/urlbuttons.py:191
 msgid "I can't do more than 25 url-buttons for one message."
 msgstr "Ich kann nicht mehr als 25 Url-Schaltflächen für eine Nachricht erstellen."
 
-#: urlbuttons\urlbuttons.py:164
+#: urlbuttons/urlbuttons.py:164
 #, docstring
-msgid "Add a url-button for a message.\n\n"
+msgid "Add a url-button for a message.\n"
+"\n"
 "        ```[p]urlbuttons bulk <message> :red_circle:|<https://github.com/Cog-Creators/Red-DiscordBot> :smiley:|<https://github.com/Cog-Creators/Red-SmileyBot> :green_circle:|<https://github.com/Cog-Creators/Green-DiscordBot>```\n"
 "        "
-msgstr "Fügen Sie eine Url-Schaltfläche für eine Nachricht hinzu.\n\n"
+msgstr "Fügen Sie eine Url-Schaltfläche für eine Nachricht hinzu.\n"
+"\n"
 "        ```[p]urlbuttons bulk <message> :red_circle:|<https://github.com/Cog-Creators/Red-DiscordBot> :smiley:|<https://github.com/Cog-Creators/Red-SmileyBot> :green_circle:|<https://github.com/Cog-Creators/Green-DiscordBot>```\n"
 "        "
 
-#: urlbuttons\urlbuttons.py:170
+#: urlbuttons/urlbuttons.py:170
 msgid "You have not specified any valid url-button."
 msgstr "Sie haben keine gültige url-Schaltfläche angegeben."
 
-#: urlbuttons\urlbuttons.py:180
+#: urlbuttons/urlbuttons.py:180
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Ein von Ihnen ausgewähltes Emoji scheint ungültig zu sein. Prüfen Sie, ob es sich um ein Emoji handelt. Wenn Sie Nitro haben, haben Sie möglicherweise ein benutzerdefiniertes Emoji von einem anderen Server verwendet."
 
-#: urlbuttons\urlbuttons.py:211
+#: urlbuttons/urlbuttons.py:215
 #, docstring
-msgid "Remove a url-button for a message.\n\n"
+msgid "Remove a url-button for a message.\n"
+"\n"
 "        Use `[p]urlbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Entfernen eines url-buttons für eine Nachricht.\n\n"
+msgstr "Entfernen eines url-buttons für eine Nachricht.\n"
+"\n"
 "        Verwenden Sie \"[p]urlbuttons list <message>\", um den Konfigurationsbezeichner zu finden.\n"
 "        "
 
-#: urlbuttons\urlbuttons.py:218 urlbuttons\urlbuttons.py:264
+#: urlbuttons/urlbuttons.py:222 urlbuttons/urlbuttons.py:268
 msgid "No url-button is configured for this message."
 msgstr "Für diese Nachricht ist keine Url-Schaltfläche konfiguriert."
 
-#: urlbuttons\urlbuttons.py:222
+#: urlbuttons/urlbuttons.py:226
 msgid "I wasn't watching for this button on this message."
 msgstr "Ich habe nicht auf diese Schaltfläche in dieser Nachricht geachtet."
 
-#: urlbuttons\urlbuttons.py:235 urlbuttons\urlbuttons.py:251
+#: urlbuttons/urlbuttons.py:239 urlbuttons/urlbuttons.py:255
 msgid "Url-buttons cleared for this message."
 msgstr "Die Url-Schaltflächen sind für diese Nachricht gelöscht."
 
-#: urlbuttons\urlbuttons.py:239
+#: urlbuttons/urlbuttons.py:243
 #, docstring
 msgid "Clear all url-buttons for a message."
 msgstr "Alle Url-Schaltflächen für eine Nachricht löschen."
 
-#: urlbuttons\urlbuttons.py:243
+#: urlbuttons/urlbuttons.py:247
 msgid "No role-button is configured for this message."
 msgstr "Für diese Nachricht ist kein Rollen-Button konfiguriert."
 
-#: urlbuttons\urlbuttons.py:256
+#: urlbuttons/urlbuttons.py:260
 #, docstring
 msgid "List all url-buttons of this server or display the settings for a specific one."
 msgstr "Alle Url-Buttons dieses Servers auflisten oder die Einstellungen für einen bestimmten Button anzeigen."
 
-#: urlbuttons\urlbuttons.py:270
+#: urlbuttons/urlbuttons.py:274
 msgid "No url-buttons in this server."
 msgstr "Keine Url-Schaltflächen auf diesem Server."
 
-#: urlbuttons\urlbuttons.py:272
+#: urlbuttons/urlbuttons.py:276
 msgid "URL Buttons"
 msgstr "URL-Schaltflächen"
 
-#: urlbuttons\urlbuttons.py:273
+#: urlbuttons/urlbuttons.py:277
 msgid "There is {len_url_buttons} url buttons in this server."
 msgstr "Auf diesem Server gibt es {len_url_buttons} url buttons."
 
-#: urlbuttons\urlbuttons.py:283
+#: urlbuttons/urlbuttons.py:287
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Nachricht Sprunglink: {message_jump_link}\n"
 
-#: urlbuttons\urlbuttons.py:304
+#: urlbuttons/urlbuttons.py:308
 #, docstring
 msgid "Clear all url-buttons for a guild."
 msgstr "Alle Url-Buttons für eine Gilde löschen."
 
-#: urlbuttons\urlbuttons.py:306
+#: urlbuttons/urlbuttons.py:310
 msgid "All url-buttons purged."
 msgstr "Alle Url-Schaltflächen wurden gelöscht."
-

@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: ctrlz/converters.py:16
+msgid "Invalid action."
+msgstr "Action non valide."
+
+#: ctrlz/converters.py:28
+msgid "Invalid datetime format. Expected format is ISO (`YYYY-MM-DDTHH:MM:SS`)."
+msgstr "Format de date non valide. Le format attendu est ISO (`YYYY-MM-DDTHH:MM:SS`)."
+
+#: ctrlz/converters.py:35
+msgid "The date must be within the last 7 days."
+msgstr "La date doit se situer dans les 7 derniers jours."
+
+#: ctrlz/ctrlz.py:27 ctrlz/ctrlz.py:33 ctrlz/ctrlz.py:48 ctrlz/ctrlz.py:54
+#: ctrlz/ctrlz.py:60 ctrlz/ctrlz.py:73
+msgid "The target of the audit log was not found."
+msgstr "La cible du journal d'audit est introuvable."
+
+#: ctrlz/ctrlz.py:205
+#, docstring
+msgid "Revert some actions in servers, from the audit logs!"
+msgstr "Annulez certaines actions dans les serveurs, à partir des journaux d'audit !"
+
+#: ctrlz/ctrlz.py:259
+msgid "Channel Create"
+msgstr "Création de salon"
+
+#: ctrlz/ctrlz.py:260
+msgid "Overwrite Create"
+msgstr "Création de permissions"
+
+#: ctrlz/ctrlz.py:261
+msgid "Ban"
+msgstr "Bannissement"
+
+#: ctrlz/ctrlz.py:262
+msgid "Bot Add"
+msgstr "Ajout de bot"
+
+#: ctrlz/ctrlz.py:263
+msgid "Role Create"
+msgstr "Création de rôle"
+
+#: ctrlz/ctrlz.py:264
+msgid "Invite Create"
+msgstr "Création d'invitation"
+
+#: ctrlz/ctrlz.py:265
+msgid "Webhook Create"
+msgstr "Création de webhook"
+
+#: ctrlz/ctrlz.py:266
+msgid "Emoji Create"
+msgstr "Création d'emoji"
+
+#: ctrlz/ctrlz.py:267
+msgid "Message Pin"
+msgstr "Épinglage de message"
+
+#: ctrlz/ctrlz.py:268
+msgid "Integration Create"
+msgstr "Création d'intégration"
+
+#: ctrlz/ctrlz.py:269
+msgid "Stage Instance Create"
+msgstr "Création d'instance de conférence"
+
+#: ctrlz/ctrlz.py:270
+msgid "Sticker Create"
+msgstr "Création d'autocollant"
+
+#: ctrlz/ctrlz.py:271
+msgid "Scheduled Event Create"
+msgstr "Création d'évènement programmé"
+
+#: ctrlz/ctrlz.py:272
+msgid "Thread Create"
+msgstr "Création de fil"
+
+#: ctrlz/ctrlz.py:273
+msgid "Automod Rule Create"
+msgstr "Création de règle AutoMod"
+
+#: ctrlz/ctrlz.py:276
+msgid "Guild Update"
+msgstr "Mise à jour du serveur"
+
+#: ctrlz/ctrlz.py:277
+msgid "Channel Update"
+msgstr "Mise à jour de salon"
+
+#: ctrlz/ctrlz.py:278
+msgid "Overwrite Update"
+msgstr "Mise à jour de permissions"
+
+#: ctrlz/ctrlz.py:279
+msgid "Member Update"
+msgstr "Mise à jour de membre"
+
+#: ctrlz/ctrlz.py:280
+msgid "Member Role Update"
+msgstr "Mise à jour des rôles d'un membre"
+
+#: ctrlz/ctrlz.py:281
+msgid "Role Update"
+msgstr "Mise à jour de rôle"
+
+#: ctrlz/ctrlz.py:282
+msgid "Webhook Update"
+msgstr "Mise à jour de webhook"
+
+#: ctrlz/ctrlz.py:283
+msgid "Emoji Update"
+msgstr "Mise à jour d'emoji"
+
+#: ctrlz/ctrlz.py:284
+msgid "Stage Instance Update"
+msgstr "Mise à jour d'instance de conférence"
+
+#: ctrlz/ctrlz.py:285
+msgid "Sticker Update"
+msgstr "Mise à jour d'autocollant"
+
+#: ctrlz/ctrlz.py:286
+msgid "Scheduled Event Update"
+msgstr "Mise à jour d'évènement programmé"
+
+#: ctrlz/ctrlz.py:287
+msgid "Thread Update"
+msgstr "Mise à jour de fil"
+
+#: ctrlz/ctrlz.py:288
+msgid "Automod Rule Update"
+msgstr "Mise à jour de règle AutoMod"
+
+#: ctrlz/ctrlz.py:291
+msgid "Channel Delete"
+msgstr "Suppression de salon"
+
+#: ctrlz/ctrlz.py:292
+msgid "Overwrite Delete"
+msgstr "Suppression de permissions"
+
+#: ctrlz/ctrlz.py:293
+msgid "Unban"
+msgstr "Débannissement"
+
+#: ctrlz/ctrlz.py:294
+msgid "Role Delete"
+msgstr "Suppression de rôle"
+
+#: ctrlz/ctrlz.py:295
+msgid "Invite Delete"
+msgstr "Suppression d'invitation"
+
+#: ctrlz/ctrlz.py:296
+msgid "Webhook Delete"
+msgstr "Suppression de webhook"
+
+#: ctrlz/ctrlz.py:297
+msgid "Message Unpin"
+msgstr "Désépinglage de message"
+
+#: ctrlz/ctrlz.py:298
+msgid "Scheduled Event Delete"
+msgstr "Suppression d'évènement programmé"
+
+#: ctrlz/ctrlz.py:299
+msgid "Automod Rule Delete"
+msgstr "Suppression de règle AutoMod"
+
+#: ctrlz/ctrlz.py:321 ctrlz/ctrlz.py:405
+msgid "Unknown audit log action."
+msgstr "Action inconnue du journal d'audit."
+
+#: ctrlz/ctrlz.py:323
+msgid "Audit Log — {label}"
+msgstr "Journal d'audit — {label}"
+
+#: ctrlz/ctrlz.py:333
+msgid "Target:"
+msgstr "Cible :"
+
+#: ctrlz/ctrlz.py:347
+msgid "Reason:"
+msgstr "Raison :"
+
+#: ctrlz/ctrlz.py:368
+msgid "Before:"
+msgstr "Avant :"
+
+#: ctrlz/ctrlz.py:384
+msgid "After:"
+msgstr "Après :"
+
+#: ctrlz/ctrlz.py:407
+msgid "The audit log has already been reverted."
+msgstr "Cette entrée du journal d'audit a déjà été annulée."
+
+#: ctrlz/ctrlz.py:414
+msgid "I don't have the necessary permissions or the target of the audit log is higher than me."
+msgstr "Je n'ai pas les permissions nécessaires, ou la cible du journal d'audit est plus haute que moi."
+
+#: ctrlz/ctrlz.py:420
+msgid "An error occurred while reverting the audit log:\n"
+msgstr "Une erreur est survenue lors de l'annulation de l'entrée :\n"
+
+#: ctrlz/ctrlz.py:446
+#, docstring
+msgid "Revert some actions in servers, from the audit logs."
+msgstr "Annulez certaines actions dans les serveurs, à partir des journaux d'audit."
+
+#: ctrlz/ctrlz.py:458
+#, docstring
+msgid "View the audit logs that can be reverted."
+msgstr "Voir les entrées du journal d'audit pouvant être annulées."
+
+#: ctrlz/ctrlz.py:467 ctrlz/ctrlz.py:495
+msgid "No audit logs found."
+msgstr "Aucune entrée de journal d'audit trouvée."
+
+#: ctrlz/ctrlz.py:483
+#, docstring
+msgid "Revert all the audit logs that can be reverted.\n"
+"\n"
+"        You can choose the audit logs to ignore.\n"
+"        "
+msgstr "Annuler toutes les entrées du journal d'audit pouvant l'être.\n"
+"\n"
+"Vous pouvez choisir les entrées à ignorer."
+
+#: ctrlz/views.py:21
+msgid "Create Actions"
+msgstr "Actions de création"
+
+#: ctrlz/views.py:22
+msgid "Update Actions"
+msgstr "Actions de mise à jour"
+
+#: ctrlz/views.py:23
+msgid "Delete Actions"
+msgstr "Actions de suppression"
+
+#: ctrlz/views.py:24 ctrlz/views.py:271
+msgid "Revert"
+msgstr "Annuler"
+
+#: ctrlz/views.py:29
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: ctrlz/views.py:258
+msgid "✅ This Audit Log has been reverted successfully."
+msgstr "✅ Cette entrée du journal d'audit a été annulée."
+
+#: ctrlz/views.py:293
+msgid "Already Reverted"
+msgstr "Déjà annulée"
+
+#: ctrlz/views.py:307
+msgid "Ignore"
+msgstr "Ignorer"
+
+#: ctrlz/views.py:310
+msgid "Unignore"
+msgstr "Ne plus ignorer"
+
+#: ctrlz/views.py:342
+msgid "Are you sure you want to revert all these audit logs?"
+msgstr "Voulez-vous vraiment annuler toutes ces entrées ?"
+
+#: ctrlz/views.py:358
+msgid "❌ There are no audit logs to revert."
+msgstr "❌ Aucune entrée à annuler."
+
+#: ctrlz/views.py:363
+msgid "Reverting Audit Logs..."
+msgstr "Annulation des entrées en cours..."
+
+#: ctrlz/views.py:364
+msgid "This may take a while."
+msgstr "Cela peut prendre un certain temps."
+
+#: ctrlz/views.py:368 ctrlz/views.py:408
+msgid "Progression:"
+msgstr "Progression :"
+
+#: ctrlz/views.py:372 ctrlz/views.py:414
+msgid "Errors:"
+msgstr "Erreurs :"
+
+#: ctrlz/views.py:373
+msgid "No errors yet."
+msgstr "Aucune erreur pour le moment."
+
+#: ctrlz/views.py:423
+msgid "❌ Errors..."
+msgstr "❌ Erreurs..."
+
+#: ctrlz/views.py:431
+msgid "✅ All Audit Logs have been reverted successfully."
+msgstr "✅ Toutes les entrées du journal d'audit ont été annulées."

@@ -17,16 +17,23 @@ msgstr ""
 "X-Crowdin-File-ID: 86\n"
 "Language: ro_RO\n"
 
-#: editfile\editfile.py:29
+#: editfile/editfile.py:26
 #, docstring
-msgid "A cog to get a file and replace it from its path from Discord!\n\n"
+msgid "A cog to get a file and replace it from its path from Discord!\n"
+"\n"
 "    ⚠️ This cog can be very dangerous, since it allows direct read/write/delete of files on the bot’s machine, considering the fact that reading the wrong file can expose sensitive information like tokens and deleting the wrong file can corrupt the bot or the system entirely.\n"
 "    "
-msgstr "O rotiță pentru a obține un fișier și a-l înlocui din calea sa din Discord!\n\n"
+msgstr "O rotiță pentru a obține un fișier și a-l înlocui din calea sa din Discord!\n"
+"\n"
 "    ⚠️ Acest cog poate fi foarte periculos, deoarece permite citirea/scrierea/ștergerea/eliminarea directă a fișierelor de pe mașina botului, având în vedere faptul că citirea unui fișier greșit poate expune informații sensibile, cum ar fi token-urile, iar ștergerea unui fișier greșit poate corupe botul sau sistemul în întregime.\n"
 "    "
 
-#: editfile\editfile.py:49
+#: editfile/editfile.py:34
+#, docstring
+msgid "Commands group to get a file and replace it from its path."
+msgstr ""
+
+#: editfile/editfile.py:45
 #, docstring
 msgid "Get a file on the bot's host machine from its path.\n"
 "        `#L10` or `#L10-L30` is supported.\n"
@@ -35,37 +42,37 @@ msgstr "Obține un fișier de pe mașina gazdă a robotului din calea acestuia.\
 "        Se acceptă `#L10` sau `#L10-L30`.\n"
 "        "
 
-#: editfile\editfile.py:54 editfile\editfile.py:130
+#: editfile/editfile.py:50 editfile/editfile.py:128
 msgid "Couldn't parse this input."
 msgstr "Nu s-a putut analiza această intrare."
 
-#: editfile\editfile.py:66
+#: editfile/editfile.py:62
 msgid "Cowardly refusing to read a file with no size stat. (it may be empty, endless or inaccessible)."
 msgstr "Refuzând cu lașitate să citească un fișier care nu are o statistică de mărime. (acesta poate fi gol, nesfârșit sau inaccesibil)."
 
-#: editfile\editfile.py:72
+#: editfile/editfile.py:68
 msgid "Cowardly refusing to read a file >128MB."
 msgstr "Refuzând cu lașitate să citească un fișier >128MB."
 
-#: editfile\editfile.py:90 editfile\editfile.py:282 editfile\editfile.py:292
-#: editfile\editfile.py:305 editfile\editfile.py:316
+#: editfile/editfile.py:86 editfile/editfile.py:278 editfile/editfile.py:288
+#: editfile/editfile.py:301 editfile/editfile.py:312
 msgid "This file cannot be found on the host machine."
 msgstr "Acest fișier nu poate fi găsit pe computerul gazdă."
 
-#: editfile\editfile.py:94 editfile\editfile.py:157 editfile\editfile.py:286
-#: editfile\editfile.py:296 editfile\editfile.py:309 editfile\editfile.py:320
+#: editfile/editfile.py:90 editfile/editfile.py:155 editfile/editfile.py:282
+#: editfile/editfile.py:292 editfile/editfile.py:305 editfile/editfile.py:316
 msgid "The path you specified refers to a directory, not a file."
 msgstr "Calea pe care ați specificat-o se referă la un director, nu la un fișier."
 
-#: editfile\editfile.py:114 editfile\editfile.py:148
+#: editfile/editfile.py:111 editfile/editfile.py:146
 msgid "There are only {len_lines} lines in this file."
 msgstr "În acest fișier există doar {len_lines} linii."
 
-#: editfile\editfile.py:119
+#: editfile/editfile.py:116
 msgid "Here are the contents of the file `{path}`."
 msgstr "Iată conținutul fișierului `{path}`."
 
-#: editfile\editfile.py:124
+#: editfile/editfile.py:122
 #, docstring
 msgid "Replace a file on the bot's host machine from its path.\n"
 "        `#L10` or `#L10-L30` is supported.\n"
@@ -74,64 +81,63 @@ msgstr "Înlocuiți un fișier de pe calculatorul gazdă al robotului din calea 
 "        Se acceptă `#L10` sau `#L10-L30`.\n"
 "        "
 
-#: editfile\editfile.py:153
+#: editfile/editfile.py:151
 msgid "This original file cannot be found on the host machine."
 msgstr "Acest fișier original nu poate fi găsit pe calculatorul gazdă."
 
-#: editfile\editfile.py:161
+#: editfile/editfile.py:159
 msgid "You must send the command with an attachment that will be used to replace the original file."
 msgstr "Trebuie să trimiteți comanda împreună cu un atașament care va fi utilizat pentru a înlocui fișierul original."
 
-#: editfile\editfile.py:186
+#: editfile/editfile.py:184
 msgid "This is the original/old file available at path `{path}`. Normally, this file has been replaced correctly."
 msgstr "Acesta este fișierul original/vechi disponibil la adresa `{path}`. În mod normal, acest fișier a fost înlocuit corect."
 
-#: editfile\editfile.py:194
+#: editfile/editfile.py:192
 #, docstring
 msgid "Get a cog directory on the bot's host machine from its name."
 msgstr "Obține un director cog de pe mașina gazdă a robotului din numele acestuia."
 
-#: editfile\editfile.py:197
+#: editfile/editfile.py:195
 msgid "Could not find a cog with this name."
 msgstr "Nu a putut fi găsit un angrenaj cu acest nume."
 
-#: editfile\editfile.py:203
+#: editfile/editfile.py:201
 msgid "This cog has not yet stored any persistent data in its data folder."
 msgstr "Această rotiță nu a stocat încă date persistente în dosarul său de date."
 
-#: editfile\editfile.py:223
+#: editfile/editfile.py:219
 #, docstring
 msgid "List all files/directories of a directory from its path."
 msgstr "Listează toate fișierele/directoarele unui director din calea acestuia."
 
-#: editfile\editfile.py:227 editfile\editfile.py:251
+#: editfile/editfile.py:223 editfile/editfile.py:247
 msgid "This directory cannot be found on the host machine."
 msgstr "Acest director nu poate fi găsit pe calculatorul gazdă."
 
-#: editfile\editfile.py:231 editfile\editfile.py:255
+#: editfile/editfile.py:227 editfile/editfile.py:251
 msgid "The path you specified refers to a file, not a directory."
 msgstr "Calea pe care ați specificat-o se referă la un fișier, nu la un director."
 
-#: editfile\editfile.py:247
+#: editfile/editfile.py:243
 #, docstring
 msgid "Make a tree with all files/directories of a directory from its path."
 msgstr "Realizează un arbore cu toate fișierele/directoarele unui director din calea acestuia."
 
-#: editfile\editfile.py:278
+#: editfile/editfile.py:274
 #, docstring
 msgid "Rename a file."
 msgstr "Redenumiți un fișier."
 
-#: editfile\editfile.py:298
+#: editfile/editfile.py:294
 msgid "The `{path}` file has been renamed."
 msgstr "Fișierul `{path}` a fost redenumit."
 
-#: editfile\editfile.py:302
+#: editfile/editfile.py:298
 #, docstring
 msgid "Delete a file."
 msgstr "Ștergeți un fișier."
 
-#: editfile\editfile.py:322
+#: editfile/editfile.py:318
 msgid "The `{path}` file has been deleted."
 msgstr "Fișierul `{path}` a fost șters."
-

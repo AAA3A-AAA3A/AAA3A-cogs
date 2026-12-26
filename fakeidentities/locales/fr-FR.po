@@ -1,0 +1,137 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: fakeidentities/fakeidentities.py:52
+msgid "Unknown gender: {argument}."
+msgstr "Genre inconnu : {argument}."
+
+#: fakeidentities/fakeidentities.py:60
+msgid "Unknown locale: {argument}."
+msgstr "Langue inconnue : {argument}."
+
+#: fakeidentities/fakeidentities.py:65
+#, docstring
+msgid "Generate random and fake identities, including names, addresses, emails, and phone numbers!"
+msgstr "Générez des identités fictives au hasard, avec noms, adresses, e-mails et numéros de téléphone !"
+
+#: fakeidentities/fakeidentities.py:327
+#, docstring
+msgid "Generate a fake identity."
+msgstr "Générer une fausse identité."
+
+#: fakeidentities/types.py:37
+msgid "Main"
+msgstr "Principal"
+
+#: fakeidentities/types.py:46
+msgid "Medical"
+msgstr "Médical"
+
+#: fakeidentities/types.py:53
+msgid "Studies & Profession"
+msgstr "Études et profession"
+
+#: fakeidentities/types.py:61
+msgid "Address & Transport"
+msgstr "Adresse et transport"
+
+#: fakeidentities/types.py:69
+msgid "Payment"
+msgstr "Paiement"
+
+#: fakeidentities/types.py:76
+msgid "Login & Devices"
+msgstr "Identifiants et appareils"
+
+#: fakeidentities/types.py:84
+msgid "Favorite"
+msgstr "Favoris"
+
+#: fakeidentities/types.py:91
+msgid "Woman & Children"
+msgstr "Femme et enfants"
+
+#: fakeidentities/types.py:163
+msgid "Seed: {seed}"
+msgstr "Graine : {seed}"
+
+#: fakeidentities/types.py:336
+msgid "\n"
+"- OS: {os}\n"
+"- Manufacturer: {manufacturer}\n"
+"- CPU: {cpu} ({cpu_codename}) {cpu_frequency} ({generation})\n"
+"- Graphics: {graphics}\n"
+"- RAM: {ram_size} {ram_type}\n"
+"- Resolution: {resolution}\n"
+"- Screen Size: {screen_size}\n"
+"- Storage: {ssd_or_hdd}\n"
+"- MAC Address: `{mac_address}`\n"
+"- IP v4: `{ip_v4}`\n"
+"- IP v6: `{ip_v6}`"
+msgstr "\n"
+"- Système : {os}\n"
+"- Fabricant : {manufacturer}\n"
+"- Processeur : {cpu} ({cpu_codename}) {cpu_frequency} ({generation})\n"
+"- Carte graphique : {graphics}\n"
+"- Mémoire vive : {ram_size} {ram_type}\n"
+"- Résolution : {resolution}\n"
+"- Taille d'écran : {screen_size}\n"
+"- Stockage : {ssd_or_hdd}\n"
+"- Adresse MAC : `{mac_address}`\n"
+"- IP v4 : `{ip_v4}`\n"
+"- IP v6 : `{ip_v6}`"
+
+#: fakeidentities/types.py:367
+msgid "\n"
+"- Model: {model}\n"
+"- RAM: {ram_size}\n"
+"- MAC Address: `{mac_address}`\n"
+"- IP v4: `{ip_v4}`\n"
+"- IP v6: `{ip_v6}`"
+msgstr "\n"
+"- Modèle : {model}\n"
+"- Mémoire vive : {ram_size}\n"
+"- Adresse MAC : `{mac_address}`\n"
+"- IP v4 : `{ip_v4}`\n"
+"- IP v6 : `{ip_v6}`"
+
+#: fakeidentities/types.py:397
+msgid "\n"
+"- Dish: {dish}\n"
+"- Vegetable: {vegetable}\n"
+"- Fruit: {fruit}\n"
+"- Drink: {drink}\n"
+"- Spices: {spices}"
+msgstr "\n"
+"- Plat : {dish}\n"
+"- Légume : {vegetable}\n"
+"- Fruit : {fruit}\n"
+"- Boisson : {drink}\n"
+"- Épices : {spices}"
+
+#: fakeidentities/view.py:37
+msgid "Select a gender."
+msgstr "Sélectionnez un genre."
+
+#: fakeidentities/view.py:38
+msgid "Select a nationality."
+msgstr "Sélectionnez une nationalité."
+
+#: fakeidentities/view.py:39
+msgid "Select a location."
+msgstr "Sélectionnez un lieu."
+
+#: fakeidentities/view.py:40
+msgid "Select the page."
+msgstr "Sélectionnez la page."
+
+#: fakeidentities/view.py:108
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."

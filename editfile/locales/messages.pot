@@ -2,16 +2,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: editfile\editfile.py:29
+#: editfile/editfile.py:26
 #, docstring
 msgid ""
 "A cog to get a file and replace it from its path from Discord!\n"
@@ -20,7 +20,12 @@ msgid ""
 "    "
 msgstr ""
 
-#: editfile\editfile.py:49
+#: editfile/editfile.py:34
+#, docstring
+msgid "Commands group to get a file and replace it from its path."
+msgstr ""
+
+#: editfile/editfile.py:45
 #, docstring
 msgid ""
 "Get a file on the bot's host machine from its path.\n"
@@ -28,39 +33,39 @@ msgid ""
 "        "
 msgstr ""
 
-#: editfile\editfile.py:54 editfile\editfile.py:130
+#: editfile/editfile.py:50 editfile/editfile.py:128
 msgid "Couldn't parse this input."
 msgstr ""
 
-#: editfile\editfile.py:66
+#: editfile/editfile.py:62
 msgid ""
 "Cowardly refusing to read a file with no size stat. (it may be empty, "
 "endless or inaccessible)."
 msgstr ""
 
-#: editfile\editfile.py:72
+#: editfile/editfile.py:68
 msgid "Cowardly refusing to read a file >128MB."
 msgstr ""
 
-#: editfile\editfile.py:90 editfile\editfile.py:282 editfile\editfile.py:292
-#: editfile\editfile.py:305 editfile\editfile.py:316
+#: editfile/editfile.py:86 editfile/editfile.py:278 editfile/editfile.py:288
+#: editfile/editfile.py:301 editfile/editfile.py:312
 msgid "This file cannot be found on the host machine."
 msgstr ""
 
-#: editfile\editfile.py:94 editfile\editfile.py:157 editfile\editfile.py:286
-#: editfile\editfile.py:296 editfile\editfile.py:309 editfile\editfile.py:320
+#: editfile/editfile.py:90 editfile/editfile.py:155 editfile/editfile.py:282
+#: editfile/editfile.py:292 editfile/editfile.py:305 editfile/editfile.py:316
 msgid "The path you specified refers to a directory, not a file."
 msgstr ""
 
-#: editfile\editfile.py:114 editfile\editfile.py:148
+#: editfile/editfile.py:111 editfile/editfile.py:146
 msgid "There are only {len_lines} lines in this file."
 msgstr ""
 
-#: editfile\editfile.py:119
+#: editfile/editfile.py:116
 msgid "Here are the contents of the file `{path}`."
 msgstr ""
 
-#: editfile\editfile.py:124
+#: editfile/editfile.py:122
 #, docstring
 msgid ""
 "Replace a file on the bot's host machine from its path.\n"
@@ -68,67 +73,67 @@ msgid ""
 "        "
 msgstr ""
 
-#: editfile\editfile.py:153
+#: editfile/editfile.py:151
 msgid "This original file cannot be found on the host machine."
 msgstr ""
 
-#: editfile\editfile.py:161
+#: editfile/editfile.py:159
 msgid ""
 "You must send the command with an attachment that will be used to replace "
 "the original file."
 msgstr ""
 
-#: editfile\editfile.py:186
+#: editfile/editfile.py:184
 msgid ""
 "This is the original/old file available at path `{path}`. Normally, this "
 "file has been replaced correctly."
 msgstr ""
 
-#: editfile\editfile.py:194
+#: editfile/editfile.py:192
 #, docstring
 msgid "Get a cog directory on the bot's host machine from its name."
 msgstr ""
 
-#: editfile\editfile.py:197
+#: editfile/editfile.py:195
 msgid "Could not find a cog with this name."
 msgstr ""
 
-#: editfile\editfile.py:203
+#: editfile/editfile.py:201
 msgid "This cog has not yet stored any persistent data in its data folder."
 msgstr ""
 
-#: editfile\editfile.py:223
+#: editfile/editfile.py:219
 #, docstring
 msgid "List all files/directories of a directory from its path."
 msgstr ""
 
-#: editfile\editfile.py:227 editfile\editfile.py:251
+#: editfile/editfile.py:223 editfile/editfile.py:247
 msgid "This directory cannot be found on the host machine."
 msgstr ""
 
-#: editfile\editfile.py:231 editfile\editfile.py:255
+#: editfile/editfile.py:227 editfile/editfile.py:251
 msgid "The path you specified refers to a file, not a directory."
 msgstr ""
 
-#: editfile\editfile.py:247
+#: editfile/editfile.py:243
 #, docstring
 msgid "Make a tree with all files/directories of a directory from its path."
 msgstr ""
 
-#: editfile\editfile.py:278
+#: editfile/editfile.py:274
 #, docstring
 msgid "Rename a file."
 msgstr ""
 
-#: editfile\editfile.py:298
+#: editfile/editfile.py:294
 msgid "The `{path}` file has been renamed."
 msgstr ""
 
-#: editfile\editfile.py:302
+#: editfile/editfile.py:298
 #, docstring
 msgid "Delete a file."
 msgstr ""
 
-#: editfile\editfile.py:322
+#: editfile/editfile.py:318
 msgid "The `{path}` file has been deleted."
 msgstr ""

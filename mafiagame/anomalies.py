@@ -37,7 +37,6 @@ class Anomaly:
     def get_kwargs(
         cls,
     ) -> dict[typing.Literal["embed", "file"], discord.Embed | discord.File]:
-        _: Translator = Translator("MafiaGame", __file__)
         embed: discord.Embed = discord.Embed(
             title=_("Anomaly — **{emoji} {name}**!").format(name=cls.name, emoji=cls.emoji),
             description=f"*{_(cls.description)}*",
@@ -308,3 +307,6 @@ ANOMALIES: list[type[Anomaly]] = [
     ScorchingSun,
     CatsTongue,
 ]
+
+
+_: Translator = Translator("MafiaGame", __file__)

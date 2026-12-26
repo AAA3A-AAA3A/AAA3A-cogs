@@ -17,87 +17,97 @@ msgstr ""
 "X-Crowdin-File-ID: 312\n"
 "Language: ro_RO\n"
 
-#: devutils\devutils.py:51
+#: devutils/devutils.py:49
 msgid "No valid log level provided."
 msgstr "Nu a fost furnizat niciun nivel de jurnal valid."
 
-#: devutils\devutils.py:80
+#: devutils/devutils.py:79
 msgid "No valid discord object provided."
 msgstr "Nu a fost furnizat niciun obiect discordant valid."
 
-#: devutils\devutils.py:85
+#: devutils/devutils.py:84
 #, docstring
 msgid "Various development utilities!"
 msgstr "Diverse utilități de dezvoltare!"
 
-#: devutils\devutils.py:134
+#: devutils/devutils.py:128
+#, docstring
+msgid "Various development utilities."
+msgstr ""
+
+#: devutils/devutils.py:139
 #, docstring
 msgid "\n"
-"        Repeats a command a specified number of times.\n\n"
+"        Repeats a command a specified number of times.\n"
+"\n"
 "        `--sleep <int>` is an optional flag specifying how much time to wait between command invocations.\n"
 "        "
 msgstr "\n"
-"        Repetă o comandă de un număr specificat de ori.\n\n"
+"        Repetă o comandă de un număr specificat de ori.\n"
+"\n"
 "        `--sleep <int>` este un indicator opțional care specifică cât timp trebuie să se aștepte între apelurile comenzilor.\n"
 "        "
 
-#: devutils\devutils.py:155 devutils\devutils.py:235 devutils\devutils.py:251
+#: devutils/devutils.py:160 devutils/devutils.py:240 devutils/devutils.py:256
 msgid "You have not specified a correct command."
 msgstr "Nu ați specificat o comandă corectă."
 
-#: devutils\devutils.py:157 devutils\devutils.py:253
+#: devutils/devutils.py:162 devutils/devutils.py:258
 msgid "You can't execute yourself this command."
 msgstr "Nu puteți executa singur această comandă."
 
-#: devutils\devutils.py:174
+#: devutils/devutils.py:179
 #, docstring
 msgid "Execute multiple commands at once. Split them using |."
 msgstr "Executați mai multe comenzi simultan. Împărțiți-le folosind |."
 
-#: devutils\devutils.py:189 devutils\devutils.py:211
+#: devutils/devutils.py:194 devutils/devutils.py:216
 msgid "`{command}` isn't a valid command."
 msgstr "`{command}` nu este o comandă validă."
 
-#: devutils\devutils.py:195 devutils\devutils.py:217
+#: devutils/devutils.py:200 devutils/devutils.py:222
 msgid "You can't execute yourself `{command}`."
 msgstr "Nu te poți executa singur `{command}`."
 
-#: devutils\devutils.py:224
+#: devutils/devutils.py:229
 #, docstring
 msgid "Bypass a command's checks and cooldowns."
 msgstr "Ocolește verificările și reducerile unei comenzi."
 
-#: devutils\devutils.py:240
+#: devutils/devutils.py:245
 #, docstring
 msgid "Run a command timing execution and catching exceptions."
 msgstr "Rularea unei comenzi cronometrează execuția și prinde excepțiile."
 
-#: devutils\devutils.py:259
+#: devutils/devutils.py:264
 msgid "Command `{command}` finished in `{timing}`s."
 msgstr "Comanda `{command}` s-a terminat în `{timing}`s."
 
-#: devutils\devutils.py:266
+#: devutils/devutils.py:272
 #, docstring
-msgid "Reinvoke a command message.\n\n"
+msgid "Reinvoke a command message.\n"
+"\n"
 "        You may reply to a message to reinvoke it or pass a message ID/link.\n"
 "        The command will be invoked with the author and the channel of the specified message.\n"
 "        "
-msgstr "Reapelarea unui mesaj de comandă.\n\n"
+msgstr "Reapelarea unui mesaj de comandă.\n"
+"\n"
 "        Puteți răspunde la un mesaj pentru a-l reanula sau puteți transmite un ID/link de mesaj.\n"
 "        Comanda va fi invocată cu autorul și canalul mesajului specificat.\n"
 "        "
 
-#: devutils\devutils.py:289
+#: devutils/devutils.py:295
 msgid "The command isn't valid."
 msgstr "Comanda nu există."
 
-#: devutils\devutils.py:291
+#: devutils/devutils.py:297
 msgid "This command can't be executed."
 msgstr "Această comandă nu poate fi executată."
 
-#: devutils\devutils.py:297
+#: devutils/devutils.py:306
 #, docstring
-msgid "Change the logging level for a logger. If no name is provided, the root logger (`red`) is used.\n\n"
+msgid "Change the logging level for a logger. If no name is provided, the root logger (`red`) is used.\n"
+"\n"
 "        Levels are the following:\n"
 "        - `0`: `CRITICAL`\n"
 "        - `1`: `ERROR`\n"
@@ -107,7 +117,8 @@ msgid "Change the logging level for a logger. If no name is provided, the root l
 "        - `5`: `VERBOSE`\n"
 "        - `6`: `TRACE`\n"
 "        "
-msgstr "Schimbă nivelul de logare pentru un logger. Dacă nu este furnizat niciun nume, este utilizat loggerul rădăcină (`red`).\n\n"
+msgstr "Schimbă nivelul de logare pentru un logger. Dacă nu este furnizat niciun nume, este utilizat loggerul rădăcină (`red`).\n"
+"\n"
 "        Nivelurile sunt următoarele:\n"
 "        - `0`: `CRITICAL`\n"
 "        - `1`: `ERROR`\n"
@@ -118,33 +129,39 @@ msgstr "Schimbă nivelul de logare pentru un logger. Dacă nu este furnizat nici
 "        - `6`: `TRACE`\n"
 "        "
 
-#: devutils\devutils.py:311
+#: devutils/devutils.py:320
 msgid "Logger `{logger_name}` level set to `{level}`."
 msgstr "Nivelul loggerului `{logger_name}` setat la `{level}`."
 
-#: devutils\devutils.py:320
+#: devutils/devutils.py:328
 #, docstring
-msgid "Force reload a module (to use code changes without restarting your bot).\n\n"
+msgid "Stop all bot typing tasks."
+msgstr ""
+
+#: devutils/devutils.py:346
+#, docstring
+msgid "Force reload a module (to use code changes without restarting your bot).\n"
+"\n"
 "        ⚠️ Please only use this if you know what you're doing.\n"
 "        "
-msgstr "Reîncărcarea forțată a unui modul (pentru a utiliza modificările de cod fără a reporni robotul).\n\n"
+msgstr "Reîncărcarea forțată a unui modul (pentru a utiliza modificările de cod fără a reporni robotul).\n"
+"\n"
 "        ⚠️ Vă rugăm să folosiți acest lucru numai dacă știți ce faceți.\n"
 "        "
 
-#: devutils\devutils.py:336
+#: devutils/devutils.py:361
 msgid "I couldn't find any module with this name."
 msgstr "Nu am putut găsi niciun modul cu acest nume."
 
-#: devutils\devutils.py:340
+#: devutils/devutils.py:364
 msgid "Module(s) {modules} reloaded."
 msgstr "Modulul (modulele) {modules} reîncărcat."
 
-#: devutils\devutils.py:346
+#: devutils/devutils.py:370
 msgid "Modules [...] reloaded."
 msgstr "Module [...] reîncărcate."
 
-#: devutils\devutils.py:350
+#: devutils/devutils.py:374
 #, docstring
 msgid "Display the JSON of a Discord object with a raw request."
 msgstr "Afișează JSON-ul unui obiect Discord cu o cerere brută."
-

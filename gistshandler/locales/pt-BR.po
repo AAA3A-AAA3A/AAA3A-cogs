@@ -17,44 +17,57 @@ msgstr ""
 "X-Crowdin-File-ID: 233\n"
 "Language: pt_BR\n"
 
-#: gistshandler\gistshandler.py:29
+#: gistshandler/gistshandler.py:32
 msgid "Gist not found."
 msgstr "Gist não encontrado."
 
-#: gistshandler\gistshandler.py:35
+#: gistshandler/gistshandler.py:38
 #, docstring
 msgid "A cog to create new Gists and edit/delete existing ones!"
 msgstr "Uma engrenagem para criar novos Gists e editar/eliminar os existentes!"
 
-#: gistshandler\gistshandler.py:77
+#: gistshandler/gistshandler.py:79
+#, docstring
+msgid "Create a new Gist and edit an existing one.\n"
+"\n"
+"        You need to set up a GitHub token with `[p]set api github token,[TOKEN]` first.\n"
+"        "
+msgstr "Crie um novo Gist e edite um já existente.\n"
+"\n"
+"Primeiro, você precisa configurar um token do GitHub com `[p]set api github token,[TOKEN]`."
+
+#: gistshandler/gistshandler.py:85
 msgid "You need to set up a GitHub token with `{ctx.prefix}set api github token,[TOKEN]` first!"
 msgstr "É necessário configurar um token do GitHub com `{ctx.prefix}set api github token,[TOKEN]` primeiro!"
 
-#: gistshandler\view.py:92
+#: gistshandler/view.py:91
 msgid "{public.value} is not a recognised boolean option."
 msgstr "{public.value} não é uma opção booleana reconhecida."
 
-#: gistshandler\view.py:101 gistshandler\view.py:199 gistshandler\view.py:381
+#: gistshandler/view.py:102 gistshandler/view.py:203 gistshandler/view.py:390
 msgid "GitHub token is invalid or expired."
 msgstr "O token do GitHub é inválido ou expirou."
 
-#: gistshandler\view.py:109
+#: gistshandler/view.py:110
 msgid "Gist `{gist.id}` created."
 msgstr "Gist `{gist.id}` criado."
 
-#: gistshandler\view.py:203
+#: gistshandler/view.py:207
 msgid "You're not allowed to edit this gist."
 msgstr "Não é permitido editar este texto."
 
-#: gistshandler\view.py:209
+#: gistshandler/view.py:214
 msgid "Gist `{gist.id}` updated."
 msgstr "Gist `{gist.id}` actualizado."
 
-#: gistshandler\view.py:385
+#: gistshandler/view.py:253
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: gistshandler/view.py:394
 msgid "You're not allowed to delete this gist."
 msgstr "Não é permitido apagar este texto."
 
-#: gistshandler\view.py:391
+#: gistshandler/view.py:401
 msgid "Gist `{gist.id}` deleted."
 msgstr "Gist `{gist.id}` eliminado."
-

@@ -2,52 +2,71 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: memorygame\memorygame.py:27
+#: memorygame/memorygame.py:26
 #, docstring
-msgid "Play to Memory game, with buttons, leaderboard and Red bank!"
+msgid "Play the Memory game, with buttons, leaderboard and Red bank!"
 msgstr ""
 
-#: memorygame\memorygame.py:167
+#: memorygame/memorygame.py:119
+#, docstring
+msgid "Play the Memory game. Choose between `3x3`, `4x4` and `5x5` versions."
+msgstr ""
+
+#: memorygame/memorygame.py:137
+#, docstring
+msgid "Show MemoryGame leaderboard."
+msgstr ""
+
+#: memorygame/memorygame.py:145
 msgid "No one has played this game yet."
 msgstr ""
 
-#: memorygame\memorygame.py:210
+#: memorygame/memorygame.py:172
+msgid "MemoryGame Leaderboard"
+msgstr ""
+
+#: memorygame/memorygame.py:183
+#, docstring
+msgid "Group of commands to set MemoryGame."
+msgstr ""
+
+#: memorygame/memorygame.py:187
 #, docstring
 msgid "Reset leaderboard in the guild."
 msgstr ""
 
-#: memorygame\view.py:63
+#: memorygame/view.py:62 memorygame/view.py:232 memorygame/view.py:255
 msgid "Memory Game"
 msgstr ""
 
-#: memorygame\view.py:64
+#: memorygame/view.py:63
 msgid "Find all the pairs of emojis!"
 msgstr ""
 
-#: memorygame\view.py:78
+#: memorygame/view.py:75
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: memorygame\view.py:232
+#: memorygame/view.py:236
 msgid ""
 "You won in {game_time} seconds, with {tries} tries and {wrong_matches} wrong"
 " matches!"
 msgstr ""
 
-#: memorygame\view.py:236
+#: memorygame/view.py:240
 msgid " You win {final_prize} credits on the bank economy system!"
 msgstr ""
 
-#: memorygame\view.py:256
+#: memorygame/view.py:259
 msgid ""
 "You lose, because you tried too many times ({tries} tries and "
 "{wrong_matches} wrong matches)."

@@ -17,30 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 227\n"
 "Language: fr_FR\n"
 
-#: codesnippets\codesnippets.py:67
+#: codesnippets/codesnippets.py:85
 #, docstring
 msgid "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL!"
-msgstr "Un rouage pour envoyer du contenu de code à partir d'une URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin !"
+msgstr "Un cog pour envoyer du code à partir d'une URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin !"
 
-#: codesnippets\codesnippets.py:486
+#: codesnippets/codesnippets.py:518
+#, docstring
+msgid "Send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL."
+msgstr "Envoyer le contenu d'un code à partir d'une URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin."
+
+#: codesnippets/codesnippets.py:522
 msgid "No GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL found."
 msgstr "Aucune URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin n'a été trouvée."
 
-#: codesnippets\codesnippets.py:524
+#: codesnippets/codesnippets.py:555
+#, docstring
+msgid "Configure CodeSnippets."
+msgstr "Configurer CodeSnippets."
+
+#: codesnippets/codesnippets.py:563
 #, docstring
 msgid "Add a channel where the cog have to send automatically code snippets from URLs."
-msgstr "Ajouter un canal où le cog doit envoyer automatiquement des extraits de code à partir d'URL."
+msgstr "Ajouter un salon où le cog doit envoyer automatiquement des extraits de code à partir d'URL."
 
-#: codesnippets\codesnippets.py:528
+#: codesnippets/codesnippets.py:566
 msgid "The cog is already enabled in this channel"
-msgstr "Le cog est déjà activé dans ce canal"
+msgstr "Le cog est déjà activé dans ce salon"
 
-#: codesnippets\codesnippets.py:539
+#: codesnippets/codesnippets.py:576
 #, docstring
 msgid "Remove a channel where the cog have to send automatically code snippets from URLs."
-msgstr "Suppression d'un canal où le cog doit envoyer automatiquement des extraits de code à partir d'URL."
+msgstr "Retirer un salon où le cog doit envoyer automatiquement des extraits de code à partir d'URL."
 
-#: codesnippets\codesnippets.py:543
+#: codesnippets/codesnippets.py:580
 msgid "The cog is already disabled in this channel"
-msgstr "Le cog est déjà désactivé dans ce canal"
-
+msgstr "Le cog est déjà désactivé dans ce salon"

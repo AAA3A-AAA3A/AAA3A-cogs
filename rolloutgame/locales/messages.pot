@@ -2,181 +2,208 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: rolloutgame\rolloutgame.py:25
+#: rolloutgame/rolloutgame.py:24
 #, docstring
 msgid "Play a match of Rollout game, with buttons!"
 msgstr ""
 
-#: rolloutgame\rolloutgame.py:133
+#: rolloutgame/rolloutgame.py:98
+#, docstring
+msgid "Play a match of Rollout game."
+msgstr ""
+
+#: rolloutgame/rolloutgame.py:151
 msgid "Congratulations **{winner.display_name}**! You won the game!"
 msgstr ""
 
-#: rolloutgame\rolloutgame.py:144
+#: rolloutgame/rolloutgame.py:162
 msgid "It's a tie! No one won the game."
 msgstr ""
 
-#: rolloutgame\rolloutgame.py:161
+#: rolloutgame/rolloutgame.py:171
+#, docstring
+msgid "Show RollOutGame leaderboard."
+msgstr ""
+
+#: rolloutgame/rolloutgame.py:179
 msgid "No one has played this game yet."
 msgstr ""
 
-#: rolloutgame\rolloutgame.py:204
+#: rolloutgame/rolloutgame.py:217
+#, docstring
+msgid "Group of commands to set RollOutGame."
+msgstr ""
+
+#: rolloutgame/rolloutgame.py:221
 #, docstring
 msgid "Reset leaderboard in the guild."
 msgstr ""
 
-#: rolloutgame\views.py:26
+#: rolloutgame/views.py:25
 msgid "Join Game"
 msgstr ""
 
-#: rolloutgame\views.py:27
+#: rolloutgame/views.py:26
 msgid "Leave"
 msgstr ""
 
-#: rolloutgame\views.py:28
+#: rolloutgame/views.py:27
 msgid "View Players (1)"
 msgstr ""
 
-#: rolloutgame\views.py:29
+#: rolloutgame/views.py:28
 msgid "Start Game!"
 msgstr ""
 
-#: rolloutgame\views.py:36
+#: rolloutgame/views.py:35
 msgid "Rollout Game"
 msgstr ""
 
-#: rolloutgame\views.py:37
+#: rolloutgame/views.py:36
 msgid ""
-"Click the button below to join the party! Please note that the maximum "
-"amount of players is 50."
+"Click the button below to **join the party**! Please note that the maximum "
+"amount of players is **50**."
 msgstr ""
 
-#: rolloutgame\views.py:44
+#: rolloutgame/views.py:43
 msgid "Rules:"
 msgstr ""
 
-#: rolloutgame\views.py:45
+#: rolloutgame/views.py:44
 msgid ""
 "- At each round, select a number between 1 and 25 within 30 seconds.\n"
 "- If the bot rolls the number you selected, you lose.\n"
 "- The last player standing wins the game!"
 msgstr ""
 
-#: rolloutgame\views.py:52 rolloutgame\views.py:125
+#: rolloutgame/views.py:51 rolloutgame/views.py:130
 msgid "Hosted by {host.display_name}"
 msgstr ""
 
-#: rolloutgame\views.py:76
+#: rolloutgame/views.py:75
 msgid "You have already joined the game!"
 msgstr ""
 
-#: rolloutgame\views.py:81
+#: rolloutgame/views.py:81
 msgid "The game is full, you can't join!"
 msgstr ""
 
-#: rolloutgame\views.py:85 rolloutgame\views.py:102
+#: rolloutgame/views.py:86 rolloutgame/views.py:104
 msgid "View Players ({len_players})"
 msgstr ""
 
-#: rolloutgame\views.py:92
+#: rolloutgame/views.py:93
 msgid "You have joined the game!"
 msgstr ""
 
-#: rolloutgame\views.py:98
+#: rolloutgame/views.py:99
 msgid "You have not joined the game!"
 msgstr ""
 
-#: rolloutgame\views.py:109
+#: rolloutgame/views.py:111
 msgid "You have left the game!"
 msgstr ""
 
-#: rolloutgame\views.py:117
+#: rolloutgame/views.py:121
 msgid "No one has joined the game yet!"
 msgstr ""
 
-#: rolloutgame\views.py:121
+#: rolloutgame/views.py:126
 msgid "Rollout Game — Players"
 msgstr ""
 
-#: rolloutgame\views.py:144
+#: rolloutgame/views.py:151
 msgid "You can't start the game!"
 msgstr ""
 
-#: rolloutgame\views.py:148
+#: rolloutgame/views.py:155
 msgid "You need at least 2 players to start the game!"
 msgstr ""
 
-#: rolloutgame\views.py:165
+#: rolloutgame/views.py:172
 msgid "You can't cancel the game!"
 msgstr ""
 
-#: rolloutgame\views.py:201
+#: rolloutgame/views.py:210
 msgid "Rollout Game — Round {round}"
 msgstr ""
 
-#: rolloutgame\views.py:202
+#: rolloutgame/views.py:211
 msgid "Select a number between 1 and 25. Choose is limited to 30 seconds."
 msgstr ""
 
-#: rolloutgame\views.py:245
+#: rolloutgame/views.py:257
 msgid "You are not in this game!"
 msgstr ""
 
-#: rolloutgame\views.py:249
+#: rolloutgame/views.py:261
 msgid "You have already selected a number!"
 msgstr ""
 
-#: rolloutgame\views.py:281
+#: rolloutgame/views.py:290
 msgid "You have selected the number {number}!"
 msgstr ""
 
-#: rolloutgame\views.py:293
+#: rolloutgame/views.py:303
 msgid "Round {round} — Results"
 msgstr ""
 
-#: rolloutgame\views.py:310
+#: rolloutgame/views.py:320
 msgid "No one has answered in time. The game ends..."
 msgstr ""
 
-#: rolloutgame\views.py:316
+#: rolloutgame/views.py:326
 msgid ""
 "The bot has rolled the number {number}! However, since all remaining players"
 " have been eliminated, the round will be restarted."
 msgstr ""
 
-#: rolloutgame\views.py:323
+#: rolloutgame/views.py:333
 msgid "No player left in the game."
 msgstr ""
 
-#: rolloutgame\views.py:326
+#: rolloutgame/views.py:336
 msgid "The bot has rolled the number {number}!"
 msgstr ""
 
-#: rolloutgame\views.py:328
+#: rolloutgame/views.py:338
 msgid ""
 "\n"
 "\n"
 "**No one has been eliminated this round.**"
 msgstr ""
 
-#: rolloutgame\views.py:331
+#: rolloutgame/views.py:341
 msgid ""
 "\n"
 "\n"
 "**{number} players have been eliminated this round:**"
 msgstr ""
 
-#: rolloutgame\views.py:335
+#: rolloutgame/views.py:345
 msgid ""
 "\n"
 "\n"
 "**1 player has been eliminated this round:**"
+msgstr ""
+
+#: rolloutgame/views.py:348
+msgid ""
+"\n"
+"- **{eleminated.display_name}** - Selected the number {number}."
+msgstr ""
+
+#: rolloutgame/views.py:352
+msgid ""
+"\n"
+"- **{eleminated.display_name}** - Did not select a number in time."
 msgstr ""

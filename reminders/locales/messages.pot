@@ -2,96 +2,137 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-20 15:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: reminders\converters.py:112
+#: reminders/converters.py:120
 msgid "Invalid timezone provided."
 msgstr ""
 
-#: reminders\converters.py:541 reminders\reminders.py:923
-#: reminders\reminders.py:1123
+#: reminders/converters.py:574 reminders/reminders.py:928
+#: reminders/reminders.py:1145
 msgid "You haven't any reminders."
 msgstr ""
 
-#: reminders\converters.py:550
+#: reminders/converters.py:582
 msgid "Reminder ID must be an integer."
 msgstr ""
 
-#: reminders\converters.py:554
+#: reminders/converters.py:585
 msgid "You haven't any reminder with this id."
 msgstr ""
 
-#: reminders\reminders.py:62
+#: reminders/reminders.py:63
 msgid ""
 "You're not allowed to execute the `[p]remindme` command in this channel."
 msgstr ""
 
-#: reminders\reminders.py:70
+#: reminders/reminders.py:71
 #, docstring
 msgid ""
 "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands "
 "scheduler, say scheduler... With 'Me Too', snooze and buttons."
 msgstr ""
 
-#: reminders\reminders.py:309 reminders\reminders.py:453
-#: reminders\reminders.py:654 reminders\reminders.py:772
+#: reminders/reminders.py:290
+#, docstring
+msgid ""
+"Create a reminder with optional reminder text or message.\n"
+"\n"
+"        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
+"        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
+"        **Examples:**\n"
+"        - `[p]remindme in 8min45sec to do that thing`\n"
+"        - `[p]remindme to water my plants in 2 hours`\n"
+"        - `[p]remindme in 3 days`\n"
+"        - `[p]remindme 8h`\n"
+"        - `[p]remindme every 1 week to take out the trash`\n"
+"        - `[p]remindme in 1 hour <message_link>`\n"
+"        - `[p]remindme at 10h to add some feature to my codes`\n"
+"        "
+msgstr ""
+
+#: reminders/reminders.py:312 reminders/reminders.py:455
+#: reminders/reminders.py:657 reminders/reminders.py:775
 msgid ""
 "You have reached the limit of {minimum_user_reminders} reminders per user."
 msgstr ""
 
-#: reminders\reminders.py:331 reminders\reminders.py:475
+#: reminders/reminders.py:336 reminders/reminders.py:479
 msgid "You can't access this message."
 msgstr ""
 
-#: reminders\reminders.py:340 reminders\reminders.py:484
-#: reminders\reminders.py:671 reminders\reminders.py:785
-#: reminders\reminders.py:1091
+#: reminders/reminders.py:344 reminders/reminders.py:487
+#: reminders/reminders.py:676 reminders/reminders.py:790
+#: reminders/reminders.py:1113
 msgid "You are not allowed to create repeating reminders."
 msgstr ""
 
-#: reminders\reminders.py:354 reminders\reminders.py:498
-#: reminders\reminders.py:685 reminders\reminders.py:799
-#: reminders\reminders.py:1106
+#: reminders/reminders.py:358 reminders/reminders.py:501
+#: reminders/reminders.py:690 reminders/reminders.py:804
+#: reminders/reminders.py:1128
 msgid "The repeat timedelta must be greater than {minimum_repeat} minutes."
 msgstr ""
 
-#: reminders\reminders.py:389 reminders\reminders.py:580
-#: reminders\reminders.py:1018
+#: reminders/reminders.py:393 reminders/reminders.py:583
+#: reminders/reminders.py:1032
 msgid "Your reminder text is too long."
 msgstr ""
 
-#: reminders\reminders.py:523
+#: reminders/reminders.py:439
+#, docstring
+msgid ""
+"Create a reminder with optional reminder text or message, in a channel with an user/role ping.\n"
+"\n"
+"        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
+"        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
+"        Examples:\n"
+"        - `[p]remind #destination @user1 @user2 @user2 in 2 hours to buy a gift`\n"
+"        "
+msgstr ""
+
+#: reminders/reminders.py:526
 msgid "You can't create a reminder in {destination}."
 msgstr ""
 
-#: reminders\reminders.py:529 reminders\reminders.py:807
+#: reminders/reminders.py:532 reminders/reminders.py:812
 msgid "I can't send messages in this channel."
 msgstr ""
 
-#: reminders\reminders.py:531
+#: reminders/reminders.py:534
 msgid "I can't send embeds in this channel."
 msgstr ""
 
-#: reminders\reminders.py:540
+#: reminders/reminders.py:543
 msgid ""
 "Since you don't have the `mention_everyone` permission, you can't create a "
 "reminder that will mention more than 3 people or mention role(s)."
 msgstr ""
 
-#: reminders\reminders.py:546
+#: reminders/reminders.py:549
 msgid ""
 "Due to the message character limit, you can only mention a maximum of 10 "
 "users or roles."
 msgstr ""
 
-#: reminders\reminders.py:638
+#: reminders/reminders.py:628
+#, docstring
+msgid ""
+"List, edit and delete existing reminders, or create FIFO/commands or Say "
+"reminders."
+msgstr ""
+
+#: reminders/reminders.py:641
 #, docstring
 msgid ""
 "Create a FIFO/command reminder. The chosen command will be executed with you as invoker. Don't provide the prefix.\n"
@@ -105,25 +146,25 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:660
+#: reminders/reminders.py:663
 msgid "You're not allowed to create FIFO/commands reminders."
 msgstr ""
 
-#: reminders\reminders.py:702
+#: reminders/reminders.py:707
 msgid "This command doesn't exist."
 msgstr ""
 
-#: reminders\reminders.py:709
+#: reminders/reminders.py:714
 msgid "You can't execute this command, in this context."
 msgstr ""
 
-#: reminders\reminders.py:713
+#: reminders/reminders.py:718
 msgid ""
 "The command `{command.qualified_name}` can't be scheduled, because it's a "
 "suspicious command."
 msgstr ""
 
-#: reminders\reminders.py:756
+#: reminders/reminders.py:759
 #, docstring
 msgid ""
 "Create a reminder who will say/send text.\n"
@@ -137,16 +178,16 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:815
+#: reminders/reminders.py:820
 msgid "You can't or I can't send messages in this channel."
 msgstr ""
 
-#: reminders\reminders.py:852
+#: reminders/reminders.py:857
 #, docstring
 msgid "Show time parsing tips."
 msgstr ""
 
-#: reminders\reminders.py:853
+#: reminders/reminders.py:858
 msgid ""
 "\n"
 "            Allowed **absolutes** are:\n"
@@ -183,11 +224,11 @@ msgid ""
 "            "
 msgstr ""
 
-#: reminders\reminders.py:889
+#: reminders/reminders.py:894
 msgid "Time Parsing Tips"
 msgstr ""
 
-#: reminders\reminders.py:897
+#: reminders/reminders.py:902
 #, docstring
 msgid ""
 "Set your timezone for the time converter.\n"
@@ -198,11 +239,11 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:904
+#: reminders/reminders.py:909
 msgid "Your timezone has been set to `{timezone}`."
 msgstr ""
 
-#: reminders\reminders.py:915
+#: reminders/reminders.py:920
 #, docstring
 msgid ""
 "List your existing reminders.\n"
@@ -214,25 +255,25 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:939
+#: reminders/reminders.py:944
 msgid "Your Reminders"
 msgstr ""
 
-#: reminders\reminders.py:941
+#: reminders/reminders.py:946
 msgid " (Content type `{content_type}`)"
 msgstr ""
 
-#: reminders\reminders.py:945
+#: reminders/reminders.py:950
 msgid ""
 "You have {len_reminders} reminders{of_this_content_type}. Use "
 "`{clean_prefix}reminder edit #ID` to edit a reminder."
 msgstr ""
 
-#: reminders\reminders.py:950
+#: reminders/reminders.py:955
 msgid " of this content type"
 msgstr ""
 
-#: reminders\reminders.py:968
+#: reminders/reminders.py:977
 #, docstring
 msgid ""
 "Remove existing Reminder(s) from their IDs.\n"
@@ -242,15 +283,15 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:980
+#: reminders/reminders.py:989
 msgid "Your reminder {reminder_id} has been successfully removed."
 msgstr ""
 
-#: reminders\reminders.py:986
+#: reminders/reminders.py:995
 msgid "Your reminders {reminders_ids} have been successfully removed."
 msgstr ""
 
-#: reminders\reminders.py:994
+#: reminders/reminders.py:1003
 #, docstring
 msgid ""
 "Edit an existing Reminder from its ID.\n"
@@ -260,7 +301,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:1012
+#: reminders/reminders.py:1026
 #, docstring
 msgid ""
 "Edit the text of an existing Reminder from its ID.\n"
@@ -270,13 +311,13 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:1028 reminders\reminders.py:1052
-#: reminders\reminders.py:1113 reminders\views.py:154 reminders\views.py:379
-#: reminders\views.py:440
+#: reminders/reminders.py:1042 reminders/reminders.py:1070
+#: reminders/reminders.py:1135 reminders/views.py:157 reminders/views.py:396
+#: reminders/views.py:460
 msgid "Your reminder **#{reminder_id}** has been successfully edited."
 msgstr ""
 
-#: reminders\reminders.py:1037
+#: reminders/reminders.py:1055
 #, docstring
 msgid ""
 "Edit the expires time of an existing Reminder from its ID.\n"
@@ -287,7 +328,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:1061
+#: reminders/reminders.py:1083
 #, docstring
 msgid ""
 "Edit the repeat of an existing Reminder from its ID.\n"
@@ -308,24 +349,24 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:1121
+#: reminders/reminders.py:1143
 #, docstring
 msgid "Clear all your existing reminders."
 msgstr ""
 
-#: reminders\reminders.py:1126 reminders\reminders.py:1257
+#: reminders/reminders.py:1148 reminders/reminders.py:1292
 msgid "⚠️ - Reminders"
 msgstr ""
 
-#: reminders\reminders.py:1127
+#: reminders/reminders.py:1149
 msgid "Do you really want to remove ALL your reminders?"
 msgstr ""
 
-#: reminders\reminders.py:1139
+#: reminders/reminders.py:1163
 msgid "All your reminders have been successfully removed."
 msgstr ""
 
-#: reminders\reminders.py:1146
+#: reminders/reminders.py:1174
 #, docstring
 msgid ""
 "Get a list of Discord timestamps for a given time. You can provide a repeat.\n"
@@ -336,127 +377,132 @@ msgid ""
 "        "
 msgstr ""
 
-#: reminders\reminders.py:1160
+#: reminders/reminders.py:1188
 msgid "Timestamps for {time}"
 msgstr ""
 
-#: reminders\reminders.py:1252
+#: reminders/reminders.py:1278
+#, docstring
+msgid "Configure Reminders."
+msgstr ""
+
+#: reminders/reminders.py:1287
 #, docstring
 msgid "Clear all existing reminders for a user."
 msgstr ""
 
-#: reminders\reminders.py:1254
+#: reminders/reminders.py:1289
 msgid "This user haven't any reminders."
 msgstr ""
 
-#: reminders\reminders.py:1258
+#: reminders/reminders.py:1293
 msgid "Do you really want to remove ALL {user.display_name}'s reminders?"
 msgstr ""
 
-#: reminders\reminders.py:1272
+#: reminders/reminders.py:1309
 msgid "All user's reminders have been successfully removed."
 msgstr ""
 
-#: reminders\reminders.py:1276
+#: reminders/reminders.py:1313
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr ""
 
-#: reminders\reminders.py:1282
+#: reminders/reminders.py:1319
 #, docstring
 msgid "Migrate Reminders from RemindMe by PhasecoreX."
 msgstr ""
 
-#: reminders\reminders.py:1289
+#: reminders/reminders.py:1329
 msgid "RemindMe by PhasecoreX has no data in this bot."
 msgstr ""
 
-#: reminders\reminders.py:1293
+#: reminders/reminders.py:1333
 msgid ""
 "RemindMe by PhasecoreX use an old/new data schema version and isn't "
 "compatible with this cog actually."
 msgstr ""
 
-#: reminders\reminders.py:1353
+#: reminders/reminders.py:1397
 msgid "Data successfully migrated from RemindMe by PhasecoreX."
 msgstr ""
 
-#: reminders\reminders.py:1357
+#: reminders/reminders.py:1401
 #, docstring
 msgid "Migrate Reminders from FIFO by Fox."
 msgstr ""
 
-#: reminders\reminders.py:1437
+#: reminders/reminders.py:1486
 msgid "Data successfully migrated from FIFO by Fox."
 msgstr ""
 
-#: reminders\types.py:401
+#: reminders/types.py:401
 msgid ", and then **{interval}**"
 msgstr ""
 
-#: reminders\types.py:405
+#: reminders/types.py:405
 msgid ", with **{nb_repeat_rules} repeat rules**"
 msgstr ""
 
-#: reminders\types.py:414
+#: reminders/types.py:414
 msgid ""
 "{state}Okay, I will dispatch {this} **{interval_string}** "
 "({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr ""
 
-#: reminders\types.py:419
+#: reminders/types.py:419
 msgid ""
 "{state}Okay, I will execute this command{destination_mention} "
 "**{interval_string}** ({timestamp}){and_every}. [Reminder "
 "**#{reminder_id}**]"
 msgstr ""
 
-#: reminders\types.py:424
+#: reminders/types.py:424
 msgid ""
 "{state}Okay, I will say {this}{destination_mention} **{interval_string}** "
 "({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr ""
 
-#: reminders\types.py:428
+#: reminders/types.py:428
 msgid ""
 "{state}Okay, I will remind {targets_mentions} of {this}{destination_mention}"
 " **{interval_string}** ({timestamp}){and_every}. [Reminder "
 "**#{reminder_id}**]"
 msgstr ""
 
-#: reminders\types.py:438
+#: reminders/types.py:438
 msgid "you"
 msgstr ""
 
-#: reminders\types.py:441
+#: reminders/types.py:441
 msgid "the event `{event_name}`"
 msgstr ""
 
-#: reminders\types.py:444
+#: reminders/types.py:444
 msgid "this command"
 msgstr ""
 
-#: reminders\types.py:448
+#: reminders/types.py:448
 msgid "this message"
 msgstr ""
 
-#: reminders\types.py:450
+#: reminders/types.py:450
 msgid "this"
 msgstr ""
 
-#: reminders\types.py:455
+#: reminders/types.py:455
 msgid "that"
 msgstr ""
 
-#: reminders\types.py:461
+#: reminders/types.py:461
 msgid " in {destination_mention}"
 msgstr ""
 
-#: reminders\types.py:469
+#: reminders/types.py:469
 msgid " in {destination} (Not found.)"
 msgstr ""
 
-#: reminders\types.py:481
+#: reminders/types.py:481
 msgid ""
 "• **Next Expires at**: {expires_at_timestamp} ({expires_in_timestamp})\n"
 "• **Created at**: {created_at_timestamp} ({created_in_timestamp})\n"
@@ -469,81 +515,81 @@ msgid ""
 "• **Jump URL**: {jump_url}\n"
 msgstr ""
 
-#: reminders\types.py:501 reminders\views.py:235 reminders\views.py:415
-#: reminders\views.py:429 reminders\views.py:514 reminders\views.py:532
+#: reminders/types.py:500 reminders/views.py:244 reminders/views.py:432
+#: reminders/views.py:448 reminders/views.py:541 reminders/views.py:562
 msgid "No existing repeat rule(s)."
 msgstr ""
 
-#: reminders\types.py:504
+#: reminders/types.py:503
 msgid "{nb_repeat_rules} repeat rules."
 msgstr ""
 
-#: reminders\types.py:511
+#: reminders/types.py:510
 msgid "Not provided."
 msgstr ""
 
-#: reminders\types.py:524
+#: reminders/types.py:523
 msgid "No content."
 msgstr ""
 
-#: reminders\types.py:543
+#: reminders/types.py:542
 msgid "No target(s)."
 msgstr ""
 
-#: reminders\types.py:546
+#: reminders/types.py:545
 msgid "In DMs"
 msgstr ""
 
-#: reminders\types.py:631
+#: reminders/types.py:630
 msgid ""
 "You asked me to remind you about {this}, {interval_string}.\n"
 "\n"
 msgstr ""
 
-#: reminders\types.py:637
+#: reminders/types.py:637
 msgid ""
 "You asked me to remind you about [this message]({message_jump_url}) from {author_mention} ({author_id}), {interval_string}.\n"
 "\n"
 msgstr ""
 
-#: reminders\types.py:653
+#: reminders/types.py:653
 msgid ""
 "This was supposed to send {interval_string} ago. I might be having network or server issues, or perhaps I just started up. Sorry about that!\n"
 "\n"
 msgstr ""
 
-#: reminders\types.py:657
+#: reminders/types.py:657
 msgid "Next trigger in {interval_string}."
 msgstr ""
 
-#: reminders\types.py:837 reminders\views.py:560
+#: reminders/types.py:833 reminders/views.py:592
 msgid "Jump to original message"
 msgstr ""
 
-#: reminders\views.py:100
+#: reminders/views.py:100
 msgid "The image URL must be a valid URL."
 msgstr ""
 
-#: reminders\views.py:189 reminders\views.py:464 reminders\views.py:572
+#: reminders/views.py:193 reminders/views.py:484 reminders/views.py:604
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: reminders\views.py:231
+#: reminders/views.py:240
 msgid "Reminder #{reminder_id} Repeat Rules"
 msgstr ""
 
-#: reminders\views.py:257 reminders\views.py:300 reminders\views.py:717
+#: reminders/views.py:269 reminders/views.py:314 reminders/views.py:774
 msgid "Reminder **#{reminder_id}** deleted."
 msgstr ""
 
-#: reminders\views.py:422
+#: reminders/views.py:440
 msgid "No existing repeat rule found with this index number."
 msgstr ""
 
-#: reminders\views.py:498
+#: reminders/views.py:522
 msgid "A maximum of 10 repeat rules per reminder is supported."
 msgstr ""
 
-#: reminders\views.py:537
+#: reminders/views.py:567
 msgid "Reminder **#{reminder_id}** edited."
 msgstr ""

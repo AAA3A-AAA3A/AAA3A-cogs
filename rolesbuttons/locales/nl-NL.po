@@ -17,74 +17,80 @@ msgstr ""
 "X-Crowdin-File-ID: 96\n"
 "Language: nl_NL\n"
 
-#: rolesbuttons\converters.py:68
+#: rolesbuttons/converters.py:71
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "De rol {role.mention} is een botintegratierol en kan niet worden toegewezen of verwijderd."
 
-#: rolesbuttons\converters.py:74
+#: rolesbuttons/converters.py:77
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "De rol {role.mention} is een integratierol en kan niet worden toegewezen of verwijderd."
 
-#: rolesbuttons\converters.py:80
+#: rolesbuttons/converters.py:83
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "De rol {role.mention} is een premium abonnementsrol en kan alleen worden toegewezen of verwijderd door Nitro de server te laten opvoeren."
 
-#: rolesbuttons\converters.py:86
+#: rolesbuttons/converters.py:89
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "De rol {role.mention} is hoger dan mijn hoogste rol in de discord hiërarchie."
 
-#: rolesbuttons\converters.py:92
+#: rolesbuttons/converters.py:95
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "De {role.mention} rol is hoger dan je hoogste rol in de discord hiërarchie."
 
-#: rolesbuttons\converters.py:108
+#: rolesbuttons/converters.py:113
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Rol moet een emoji zijn gevolgd door een rol gescheiden door `;`, `,`, `|`, of `-`."
 
-#: rolesbuttons\rolesbuttons.py:29
+#: rolesbuttons/rolesbuttons.py:29
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Ik moet de auteur van het bericht zijn. Je kunt EmbedUtils van AAA3A gebruiken om er een te versturen."
 
-#: rolesbuttons\rolesbuttons.py:38
+#: rolesbuttons/rolesbuttons.py:38
 #, docstring
 msgid "A cog to have roles-buttons!"
 msgstr "Een radertje met rollen-knoppen!"
 
-#: rolesbuttons\rolesbuttons.py:120
+#: rolesbuttons/rolesbuttons.py:123
 msgid "This message is not in Config."
 msgstr "Dit bericht staat niet in Config."
 
-#: rolesbuttons\rolesbuttons.py:123
+#: rolesbuttons/rolesbuttons.py:126
 msgid "This button is not in Config."
 msgstr "Deze knop staat niet in Config."
 
-#: rolesbuttons\rolesbuttons.py:131
+#: rolesbuttons/rolesbuttons.py:134
 msgid "The role ({role_id}) I have to give you no longer exists. Please notify an administrator of this server."
 msgstr "De rol ({role_id}) die ik je moet geven bestaat niet meer. Breng een beheerder van deze server op de hoogte."
 
-#: rolesbuttons\rolesbuttons.py:150
+#: rolesbuttons/rolesbuttons.py:154
 msgid "Role-button of {interaction.message.id} in {interaction.channel.id}."
 msgstr "Rolknop van {interaction.message.id} in {interaction.channel.id}."
 
-#: rolesbuttons\rolesbuttons.py:156
+#: rolesbuttons/rolesbuttons.py:160
 msgid "I could not add the {role.mention} ({role.id}) role to you. Please notify an administrator of this server."
 msgstr "Ik kon de rol {role.mention} ({role.id}) niet aan u toevoegen. Breng een beheerder van deze server op de hoogte."
 
-#: rolesbuttons\rolesbuttons.py:164
+#: rolesbuttons/rolesbuttons.py:168
 msgid "You now have the {role.mention} ({role.id}) role."
 msgstr "Je hebt nu de rol {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:175
+#: rolesbuttons/rolesbuttons.py:179
 msgid "I could not remove the role {role.mention} ({role.id}) role from you. Please notify an administrator of this server."
 msgstr "Ik kon de rol {role.mention} ({role.id}) niet van je verwijderen. Breng een beheerder van deze server op de hoogte."
 
-#: rolesbuttons\rolesbuttons.py:183
+#: rolesbuttons/rolesbuttons.py:187
 msgid "You no longer have the role {role.mention} ({role.id})."
 msgstr "Je hebt niet langer de rol {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:233
+#: rolesbuttons/rolesbuttons.py:223
 #, docstring
-msgid "Add a role-button for a message.\n\n"
+msgid "Group of commands to use RolesButtons."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:236
+#, docstring
+msgid "Add a role-button for a message.\n"
+"\n"
 "        (Use the number for the color.)\n"
 "        • `primary`: 1\n"
 "        • `secondary`: 2\n"
@@ -97,7 +103,8 @@ msgid "Add a role-button for a message.\n\n"
 "        • `green`: 3\n"
 "        • `red`: 4\n"
 "        "
-msgstr "Een rolknop voor een bericht toevoegen.\n\n"
+msgstr "Een rolknop voor een bericht toevoegen.\n"
+"\n"
 "        (Gebruik het nummer voor de kleur.)\n"
 "        - `primary`: 1\n"
 "        - `secundair`: 2\n"
@@ -111,130 +118,143 @@ msgstr "Een rolknop voor een bericht toevoegen.\n\n"
 "        - `rood`: 4\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:254 rolesbuttons\rolesbuttons.py:317
+#: rolesbuttons/rolesbuttons.py:257 rolesbuttons/rolesbuttons.py:321
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Ik heb niet voldoende rechten in de chatroom waar het bericht dat je hebt gespecificeerd zich bevindt.\n"
 "Ik heb de rechten nodig om de berichten in die chatroom te zien."
 
-#: rolesbuttons\rolesbuttons.py:260
+#: rolesbuttons/rolesbuttons.py:263
 msgid "You have to specify at least an emoji or a label."
 msgstr "Je moet minimaal een emoji of label toevoegen."
 
-#: rolesbuttons\rolesbuttons.py:267
+#: rolesbuttons/rolesbuttons.py:270
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "De emoji die je hebt geselecteerd lijkt ongeldig. Controleer of het een emoji is. Als je Nitro hebt, heb je misschien een aangepaste emoji van een andere server gebruikt."
 
-#: rolesbuttons\rolesbuttons.py:274 rolesbuttons\rolesbuttons.py:336
+#: rolesbuttons/rolesbuttons.py:277 rolesbuttons/rolesbuttons.py:340
 msgid "This message already has components."
 msgstr "Dit bericht heeft al onderdelen."
 
-#: rolesbuttons\rolesbuttons.py:278 rolesbuttons\rolesbuttons.py:340
+#: rolesbuttons/rolesbuttons.py:281 rolesbuttons/rolesbuttons.py:344
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "Ik kan niet meer dan 25 rollen-knoppen gebruiken voor één bericht."
 
-#: rolesbuttons\rolesbuttons.py:302
+#: rolesbuttons/rolesbuttons.py:306
 #, docstring
-msgid "Add roles-buttons for a message.\n\n"
+msgid "Add roles-buttons for a message.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
-msgstr "Rollenknoppen toevoegen voor een bericht.\n\n"
+msgstr "Rollenknoppen toevoegen voor een bericht.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:308
+#: rolesbuttons/rolesbuttons.py:312 rolesbuttons/rolesbuttons.py:390
 msgid "You have not specified any valid role-button."
 msgstr "Je hebt geen geldige rolknop opgegeven."
 
-#: rolesbuttons\rolesbuttons.py:329
+#: rolesbuttons/rolesbuttons.py:333
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Een emoji die je hebt geselecteerd lijkt ongeldig. Controleer of het een emoji is. Als je Nitro hebt, kan het zijn dat je een aangepaste emoji van een andere server hebt gebruikt."
 
-#: rolesbuttons\rolesbuttons.py:365
+#: rolesbuttons/rolesbuttons.py:373
 #, docstring
-msgid "Choose a mode for the roles-buttons of a message.\n\n"
-"        Type `add_or_remove`:\n"
-"        - Users get the role if they do not already have it, or lose it.\n"
-"        Type `add_only`:\n"
-"        - Users can only get the role, but only manual action will remove it.\n"
-"        Type `remove_only`:\n"
-"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
-"        Type `replace`:\n"
-"        - Same as add_or_remove, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+msgid "Create a message with a nice embed and roles-buttons.\n"
+"\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 Important Roles:`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 #ff0000 Important Roles:`\n"
 "        "
-msgstr "Kies een modus voor de rollen-knoppen van een bericht.\n\n"
-"        Type `add_or_remove`:\n"
-"        - Gebruikers krijgen de rol als ze die nog niet hebben, of verliezen hem.\n"
-"        Type `add_only`:\n"
-"        - Gebruikers kunnen de rol alleen krijgen, maar alleen handmatig verwijderen.\n"
-"        Type `remove_only`:\n"
-"        - Gebruikers kunnen een rol alleen kwijtraken en kunnen deze niet opnieuw krijgen zonder handmatige actie.\n"
-"        Type `vervangen`:\n"
-"        - Hetzelfde als add_or_remove, maar de rollen in dit bericht sluiten elkaar uit en als je er een krijgt, wordt de vorige verwijderd.\n"
-"        "
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:379
+#: rolesbuttons/rolesbuttons.py:382
+msgid "I don't have the permission to send messages in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:386
+msgid "I don't have the permission to add reactions in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:407
+#, docstring
+msgid "Choose a mode for the roles-buttons of a message.\n"
+"\n"
+"        Mode `add_or_remove`:\n"
+"        - Users get the role if they do not already have it, or lose it.\n"
+"        Mode `add_only`:\n"
+"        - Users can only get the role, but only manual action will remove it.\n"
+"        Mode `remove_only`:\n"
+"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
+"        Mode `replace`:\n"
+"        - Same as `add_or_remove`, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+"        "
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:421
 msgid "No role-button is configured for this message. e"
 msgstr "Er is geen rolknop geconfigureerd voor dit bericht. e"
 
-#: rolesbuttons\rolesbuttons.py:384
+#: rolesbuttons/rolesbuttons.py:427
 msgid "Mode set for the roles-buttons of this message."
 msgstr "Modus ingesteld voor de rollen-knoppen van dit bericht."
 
-#: rolesbuttons\rolesbuttons.py:390
+#: rolesbuttons/rolesbuttons.py:436
 #, docstring
-msgid "Remove a role-button for a message.\n\n"
+msgid "Remove a role-button for a message.\n"
+"\n"
 "        Use `[p]rolesbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Verwijder een rolknop voor een bericht.\n\n"
+msgstr "Verwijder een rolknop voor een bericht.\n"
+"\n"
 "        Gebruik `[p]rolesbuttons list <message>` om de configuratie-identifier te vinden.\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:397 rolesbuttons\rolesbuttons.py:426
-#: rolesbuttons\rolesbuttons.py:448
+#: rolesbuttons/rolesbuttons.py:443 rolesbuttons/rolesbuttons.py:470
+#: rolesbuttons/rolesbuttons.py:492
 msgid "No role-button is configured for this message."
 msgstr "Er is geen rolknop geconfigureerd voor dit bericht."
 
-#: rolesbuttons\rolesbuttons.py:401
+#: rolesbuttons/rolesbuttons.py:447
 msgid "I wasn't watching for this button on this message."
 msgstr "Ik lette niet op deze knop bij dit bericht."
 
-#: rolesbuttons\rolesbuttons.py:418 rolesbuttons\rolesbuttons.py:435
+#: rolesbuttons/rolesbuttons.py:462 rolesbuttons/rolesbuttons.py:479
 msgid "Roles-buttons cleared for this message."
 msgstr "Rollen-knoppen gewist voor dit bericht."
 
-#: rolesbuttons\rolesbuttons.py:422
+#: rolesbuttons/rolesbuttons.py:466
 #, docstring
 msgid "Clear all roles-buttons for a message."
 msgstr "Alle rolknoppen voor een bericht wissen."
 
-#: rolesbuttons\rolesbuttons.py:440
+#: rolesbuttons/rolesbuttons.py:484
 #, docstring
 msgid "List all roles-buttons of this server or display the settings for a specific one."
 msgstr "Alle rolknoppen van deze server weergeven of de instellingen voor een specifieke rol weergeven."
 
-#: rolesbuttons\rolesbuttons.py:454
+#: rolesbuttons/rolesbuttons.py:498
 msgid "No roles-buttons in this server."
 msgstr "Geen rollen-knoppen in deze server."
 
-#: rolesbuttons\rolesbuttons.py:456
+#: rolesbuttons/rolesbuttons.py:500
 msgid "Roles Buttons"
 msgstr "Rollen Knoppen"
 
-#: rolesbuttons\rolesbuttons.py:457
+#: rolesbuttons/rolesbuttons.py:501
 msgid "There is {len_roles_buttons} roles buttons in this server."
 msgstr "Er is {len_roles_buttons} rollenknoppen in deze server."
 
-#: rolesbuttons\rolesbuttons.py:467
+#: rolesbuttons/rolesbuttons.py:511
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Ga naar bericht: {message_jump_link}\n"
 
-#: rolesbuttons\rolesbuttons.py:488
+#: rolesbuttons/rolesbuttons.py:532
 #, docstring
 msgid "Clear all roles-buttons for a guild."
 msgstr "Wis alle rollen-knoppen voor een gilde."
 
-#: rolesbuttons\rolesbuttons.py:490
+#: rolesbuttons/rolesbuttons.py:534
 msgid "All roles-buttons purged."
 msgstr "Alle rollen-knoppen gewist."
-

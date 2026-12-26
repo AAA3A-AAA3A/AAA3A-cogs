@@ -17,155 +17,196 @@ msgstr ""
 "X-Crowdin-File-ID: 324\n"
 "Language: es_ES\n"
 
-#: webhook\webhook.py:50
+#: webhook/webhook.py:49
+msgid "That doesn't look like a valid channel or webhook link. Please provide a valid channel or webhook link."
+msgstr "No parece que ese sea un enlace válido a un canal o a un webhook. Por favor, introduce un enlace válido a un canal o a un webhook."
+
+#: webhook/webhook.py:77
 msgid "Webhook Session Initiated"
 msgstr "Sesión Webhook Iniciada"
 
-#: webhook\webhook.py:51
+#: webhook/webhook.py:78
 msgid "Session Created by {author.display_name} ({author.id})."
 msgstr "Sesión creada por {author.display_name} ({author.id})."
 
-#: webhook\webhook.py:64
+#: webhook/webhook.py:92
 msgid "Session initialization failed as provided webhook link was invalid."
 msgstr "La inicialización de la sesión falló porque el enlace webhook proporcionado no era válido."
 
-#: webhook\webhook.py:69
-msgid "I will send all messages in this channel to the webhook until the session is closed with `{ctx.clean_prefix}webhook session close` or there are 2 minutes of inactivity."
-msgstr "Enviaré todos los mensajes de este canal al webhook hasta que la sesión se cierre con `{ctx.clean_prefix}webhook session close` o haya 2 minutos de inactividad."
+#: webhook/webhook.py:97
+msgid "I will send all messages in this channel to the webhook until the session is closed with `{ctx.clean_prefix}webhook closesession` or there are 2 minutes of inactivity."
+msgstr "Enviaré todos los mensajes de este canal al webhook hasta que se cierre la sesión con `{ctx.clean_prefix}webhook closesession` o haya 2 minutos de inactividad."
 
-#: webhook\webhook.py:97
+#: webhook/webhook.py:124
 #, docstring
 msgid "Various webhook commands to create and send messages along webhooks!"
 msgstr "¡Varios comandos webhook para crear y enviar mensajes a través de webhooks!"
 
-#: webhook\webhook.py:119
+#: webhook/webhook.py:146
 msgid "That doesn't look like a webhook link."
 msgstr "Eso no parece un enlace webhook."
 
-#: webhook\webhook.py:136
+#: webhook/webhook.py:164
 msgid "Use `{ctx.prefix}help {ctx.command.qualified_name}` to see an example."
 msgstr "Utilice `{ctx.prefix}help {ctx.command.qualified_name}` para ver un ejemplo."
 
-#: webhook\webhook.py:159
+#: webhook/webhook.py:176
+msgid "The channel must be in this server."
+msgstr "El canal tiene que estar en este servidor."
+
+#: webhook/webhook.py:196
+msgid "You aren't allowed to use this command in {channel.mention}."
+msgstr "No puedes usar este comando en {channel.mention}."
+
+#: webhook/webhook.py:202
 msgid "I can not do that because I don't have the `manage_webhooks` permission."
 msgstr "No puedo hacerlo porque no tengo el permiso `manage_webhooks`."
 
-#: webhook\webhook.py:181
+#: webhook/webhook.py:213
 #, docstring
-msgid "Creates a webhook in the channel specified with the name specified.\n\n"
+msgid "Various webhook commands to create and send messages along webhooks."
+msgstr "Varios comandos de webhook para crear y enviar mensajes a través de webhooks."
+
+#: webhook/webhook.py:223
+#, docstring
+msgid "Creates a webhook in the channel specified with the name specified.\n"
+"\n"
 "        If no channel is specified then it will default to the current channel.\n"
 "        "
-msgstr "Crea un webhook en el canal especificado con el nombre especificado.\n\n"
+msgstr "Crea un webhook en el canal especificado con el nombre especificado.\n"
+"\n"
 "        Si no se especifica ningún canal, se utilizará por defecto el canal actual.\n"
 "        "
 
-#: webhook\webhook.py:200
+#: webhook/webhook.py:246
 #, docstring
 msgid "Sends a message to the specified webhook using your display name and you avatar."
 msgstr "Envía un mensaje al webhook especificado utilizando tu nombre para mostrar y tu avatar."
 
-#: webhook\webhook.py:220
+#: webhook/webhook.py:264
 #, docstring
-msgid "Sends a message a channel as a webhook using your display name and your avatar.\n\n"
+msgid "Sends a message in a channel as a webhook using your display name and your avatar.\n"
+"\n"
 "        You can attach files to the command.\n"
 "        "
-msgstr "Envía un mensaje a un canal como un webhook usando tu nombre para mostrar y tu avatar.\n\n"
+msgstr "Envía un mensaje a un canal como webhook usando tu nombre de usuario y tu avatar.\n"
+"\n"
+"Puedes adjuntar archivos al comando."
+
+#: webhook/webhook.py:297
+#, docstring
+msgid "Sends a message in a channel as a webhook using the display name and the avatar of a specified member.\n"
+"\n"
+"        You can attach files to the command.\n"
+"        "
+msgstr "Envía un mensaje a un canal como webhook utilizando el nombre de usuario y el avatar de un miembro concreto.\n"
+"\n"
+"Puedes adjuntar archivos al comando."
+
+#: webhook/webhook.py:330
+#, docstring
+msgid "Sends a message in a channel as a webhook using the reversed display name and the avatar of a specified member."
+msgstr "Envía un mensaje a un canal como webhook usando el nombre de usuario al revés y el avatar de un miembro concreto."
+
+#: webhook/webhook.py:360
+#, docstring
+msgid "Sends a message in a channel as a webhook using the reversed display name and the avatar of a specified member, and reverses the content."
+msgstr "Envía un mensaje a un canal como webhook usando el nombre de usuario al revés y el avatar de un miembro concreto, y invierte el contenido."
+
+#: webhook/webhook.py:388
+#, docstring
+msgid "Sends a message in a channel as a webhook using the reversed display name and the avatar of the author of a specified message, and reverses the content of this message."
+msgstr "Envía un mensaje a un canal como webhook utilizando el nombre de usuario invertido y el avatar del autor de un mensaje concreto, e invierte el contenido de dicho mensaje."
+
+#: webhook/webhook.py:417
+#, docstring
+msgid "Sends a message a channel as a webhook using a specified display name and a specified avatar url.\n"
+"\n"
+"        You can attach files to the command.\n"
+"        "
+msgstr "Envía un mensaje a un canal como un webhook usando un nombre de pantalla especificado y una url de avatar especificada.\n"
+"\n"
 "        Puedes adjuntar archivos al comando.\n"
 "        "
 
-#: webhook\webhook.py:254
+#: webhook/webhook.py:450
 #, docstring
-msgid "Sends a message a channel as a webhook using the display name and the avatar of a specified member.\n\n"
+msgid "Sends a message a channel as a webhook using Clyde's display name and avatar.\n"
+"\n"
 "        You can attach files to the command.\n"
 "        "
-msgstr "Envía un mensaje a un canal como webhook utilizando el nombre para mostrar y el avatar de un miembro especificado.\n\n"
+msgstr "Envía un mensaje a un canal como un webhook usando el nombre para mostrar y el avatar de Clyde.\n"
+"\n"
 "        Puedes adjuntar archivos al comando.\n"
 "        "
 
-#: webhook\webhook.py:289
-#, docstring
-msgid "Sends a message a channel as a webhook using a specified display name and a specified avatar url.\n\n"
-"        You can attach files to the command.\n"
-"        "
-msgstr "Envía un mensaje a un canal como un webhook usando un nombre de pantalla especificado y una url de avatar especificada.\n\n"
-"        Puedes adjuntar archivos al comando.\n"
-"        "
-
-#: webhook\webhook.py:323
-#, docstring
-msgid "Sends a message a channel as a webhook using Clyde's display name and avatar.\n\n"
-"        You can attach files to the command.\n"
-"        "
-msgstr "Envía un mensaje a un canal como un webhook usando el nombre para mostrar y el avatar de Clyde.\n\n"
-"        Puedes adjuntar archivos al comando.\n"
-"        "
-
-#: webhook\webhook.py:349
+#: webhook/webhook.py:477
 #, docstring
 msgid "Show all members in the server that have the permission `manage_webhooks`."
 msgstr "Mostrar todos los miembros en el servidor que tienen el permiso `manage_webhooks`."
 
-#: webhook\webhook.py:371
+#: webhook/webhook.py:499
 msgid "No one here has the permission `manage_webhooks` other than the owner."
 msgstr "Nadie aquí tiene el permiso `manage_webhooks` aparte del propietario."
 
-#: webhook\webhook.py:375
+#: webhook/webhook.py:504
 msgid "Members with the permission `manage_webhooks`"
 msgstr "Miembros con el permiso `manage_webhooks`"
 
-#: webhook\webhook.py:391
+#: webhook/webhook.py:524
 #, docstring
-msgid "Edit a message sent by a webhook.\n\n"
+msgid "Edit a message sent by a webhook.\n"
+"\n"
 "        You can attach files to the command.\n"
 "        "
-msgstr "Edita un mensaje enviado por un webhook.\n\n"
+msgstr "Edita un mensaje enviado por un webhook.\n"
+"\n"
 "        Puede adjuntar archivos al comando.\n"
 "        "
 
-#: webhook\webhook.py:411
+#: webhook/webhook.py:544
 msgid "No webhook found for this message."
 msgstr "No se ha encontrado ningún webhook para este mensaje."
 
-#: webhook\webhook.py:424
+#: webhook/webhook.py:557
 #, docstring
 msgid "Delete all webhooks in this server."
 msgstr "Borra todos los webhooks de este servidor."
 
-#: webhook\webhook.py:427
+#: webhook/webhook.py:560
 msgid "There are no webhooks in this server."
 msgstr "No hay webhooks en este servidor."
 
-#: webhook\webhook.py:431
+#: webhook/webhook.py:564
 msgid "⚠️ - Webhooks Deletion"
 msgstr "⚠️ - Eliminación de Webhooks"
 
-#: webhook\webhook.py:432
+#: webhook/webhook.py:565
 msgid "This will delete all webhooks in the server. Are you sure you want to do this?"
 msgstr "Esto borrará todos los webhooks en el servidor. ¿Estás seguro de que quieres hacer esto?"
 
-#: webhook\webhook.py:442
+#: webhook/webhook.py:577
 msgid "Deleting all webhooks..."
 msgstr "Borrar todos los webhooks..."
 
-#: webhook\webhook.py:454 webhook\webhook.py:456
+#: webhook/webhook.py:589 webhook/webhook.py:591
 msgid "{count} webhooks deleted."
 msgstr "{count} webhooks eliminados."
 
-#: webhook\webhook.py:461
+#: webhook/webhook.py:600 webhook/webhook.py:631
 #, docstring
-msgid "Initiate a session within this channel sending messages to a specified webhook link."
-msgstr "Inicia una sesión dentro de este canal enviando mensajes a un enlace webhook especificado."
+msgid "Initiate a session within this channel sending messages to a specified channel or webhook link."
+msgstr "Inicia una sesión en este canal enviando mensajes a un canal específico o a un enlace de webhook."
 
-#: webhook\webhook.py:464
-msgid "This channel already has an ongoing session. Use `{ctx.clean_prefix}webhook session close` to close it."
-msgstr "Este canal ya tiene una sesión en curso. Utilice `{ctx.clean_prefix}webhook session close` para cerrarla."
+#: webhook/webhook.py:603 webhook/webhook.py:634
+msgid "This channel already has an ongoing webhook session. Close it with `{ctx.clean_prefix}webhook closesession`."
+msgstr "Este canal ya tiene una sesión de webhook activa. Ciérrala con `{ctx.clean_prefix}webhook closesession`."
 
-#: webhook\webhook.py:475
+#: webhook/webhook.py:664
 #, docstring
 msgid "Close an ongoing webhook session in a channel."
 msgstr "Cierra una sesión de webhook en curso en un canal."
 
-#: webhook\webhook.py:479
+#: webhook/webhook.py:668
 msgid "This channel does not have an ongoing webhook session. Start one with `{ctx.clean_prefix}webhook session`."
 msgstr "Este canal no tiene una sesión de webhook en curso. Inicie una con `{ctx.clean_prefix}webhook session`."
-

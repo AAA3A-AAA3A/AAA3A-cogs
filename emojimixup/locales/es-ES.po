@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: emojimixup/emojimixup.py:30
+msgid "That's not a valid Unicode emoji or it isn't supported!"
+msgstr "¡Ese emoji Unicode no es válido o no está admitido!"
+
+#: emojimixup/emojimixup.py:36
+#, docstring
+msgid "Mix and match emojis to create new ones, from Google's Emoji Kitchen!"
+msgstr "¡Combina emojis para crear otros nuevos, con Emoji Kitchen de Google!"
+
+#: emojimixup/emojimixup.py:69
+msgid "Sorry, this mixup isn't supported!"
+msgstr "¡Lo siento, esta combinación no es compatible!"
+
+#: emojimixup/emojimixup.py:87
+#, docstring
+msgid "Mix two emojis together to create a new one! Use `random` for a random emoji."
+msgstr "¡Mezcla dos emojis para crear uno nuevo! Usa `random` para obtener un emoji al azar."
+
+#: emojimixup/emojimixup.py:94
+msgid "Provided by Google."
+msgstr "Ofrecido por Google."
+
+#: emojimixup/emojimixup.py:103
+msgid "Provided by Emoji Kitchen from Google."
+msgstr "Cortesía de Emoji Kitchen de Google."

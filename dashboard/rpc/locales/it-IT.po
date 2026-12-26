@@ -17,27 +17,108 @@ msgstr ""
 "X-Crowdin-File-ID: 310\n"
 "Language: it_IT\n"
 
-#: dashboard\rpc\__init__.py:105
+#: dashboard/rpc/__init__.py:108
 msgid "{name} Dashboard"
 msgstr "{name} Cruscotto"
 
-#: dashboard\rpc\__init__.py:113
-msgid "Hello, welcome to the **Red-DiscordBot Dashboard** for {name}! {name} is based off the popular bot **Red-DiscordBot**, an open source, multifunctional bot. It has *tons of features* including moderation, audio, economy, fun and more! Here, you can control and interact with {name}'s settings. **So what are you waiting for? Invite it now!**"
-msgstr "Salve, benvenuti nella **Red-DiscordBot Dashboard** per {name}! {name} è basato sul popolare bot **Red-DiscordBot**, un bot open source e multifunzionale. Ha *tantissime funzioni* tra cui moderazione, audio, economia, divertimento e altro ancora! Qui è possibile controllare e interagire con le impostazioni di {name}. **Quindi, cosa stai aspettando? Invitatelo ora!"
+#: dashboard/rpc/__init__.py:117
+msgid "Hello, welcome to the **Red-DiscordBot web Dashboard** for {name}! {name} is based off the popular bot **Red-DiscordBot**, an open source, multifunctional bot. It has *tons of features* including moderation, audio, economy, fun and more! Here, you can control and interact with {name}'s settings. **So what are you waiting for? Invite it now!**"
+msgstr ""
 
-#: dashboard\rpc\__init__.py:125
+#: dashboard/rpc/__init__.py:130
 msgid "Interactive Dashboard to control and interact with {name}."
 msgstr "Dashboard interattivo per controllare e interagire con {name}."
 
-#: dashboard\rpc\default_cogs.py:101
+#: dashboard/rpc/cog_management.py:31
+msgid "Successfully"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Pinned"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Enabled"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Disabled"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:32
+msgid "successfully"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:36
+msgid "Failed"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:36
+msgid "Something went wrong"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:37
+msgid "Couldn't"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:38
+msgid "could not be found"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:161
+msgid "Loaded: {packs}."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:171
+msgid "Failed to load: {packs}. Check logs for details."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:187
+msgid "Failed with reasons:\n"
+"{reasons}"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:201
+msgid "Unloaded: {packs}."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:353 dashboard/rpc/cog_management.py:388
+#: dashboard/rpc/cog_management.py:423 dashboard/rpc/cog_management.py:457
+#: dashboard/rpc/cog_management.py:495 dashboard/rpc/cog_management.py:553
+#: dashboard/rpc/cog_management.py:611
+msgid "The repo name you provided does not exist."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:432
+msgid "Repo {name} successfully removed."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:505 dashboard/rpc/cog_management.py:563
+#: dashboard/rpc/cog_management.py:621
+msgid "The cog name you provided does not exist."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:515 dashboard/rpc/cog_management.py:573
+#: dashboard/rpc/cog_management.py:631
+msgid "The cog you provided isn't installed from the repo you provided."
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:704
+msgid "Failed to sync commands: {error}"
+msgstr ""
+
+#: dashboard/rpc/cog_management.py:714
+msgid "Synced {count} commands."
+msgstr ""
+
+#: dashboard/rpc/default_cogs.py:106
 msgid "You attempted to create a new alias with the name {name}, but that name is already a command on this bot."
 msgstr "Si è tentato di creare un nuovo alias con il nome {name}, ma questo nome è già un comando su questo bot."
 
-#: dashboard\rpc\default_cogs.py:108
+#: dashboard/rpc/default_cogs.py:113
 msgid "You attempted to create a new alias with the name {name}, but the command {command} does not exist."
 msgstr "Si è tentato di creare un nuovo alias con il nome {name}, ma il comando {command} non esiste."
 
-#: dashboard\rpc\default_cogs.py:182
+#: dashboard/rpc/default_cogs.py:191
 msgid "`{command}`: "
 msgstr "{command}: "
-

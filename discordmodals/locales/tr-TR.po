@@ -17,123 +17,134 @@ msgstr ""
 "X-Crowdin-File-ID: 84\n"
 "Language: tr_TR\n"
 
-#: discordmodals\discordmodals.py:34
+#: discordmodals/discordmodals.py:34
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Mesajın yazarı ben olmalıyım. Bir tane göndermek için AAA3A tarafından sağlanan EmbedUtils'i kullanabilirsiniz."
 
-#: discordmodals\discordmodals.py:111
+#: discordmodals/discordmodals.py:116
 msgid "Error parsing YAML. Please make sure the format is valid (a YAML validator may help)"
 msgstr "YAML ayrıştırma hatası. Lütfen formatın geçerli olduğundan emin olun (bir YAML doğrulayıcı yardımcı olabilir)"
 
-#: discordmodals\discordmodals.py:130
+#: discordmodals/discordmodals.py:135
 msgid "The argument `/{arg}` is required in the root in the YAML."
 msgstr "YAML'deki kökte `/{arg}` argümanı gereklidir."
 
-#: discordmodals\discordmodals.py:135
+#: discordmodals/discordmodals.py:140
 msgid "The argument `/{arg}` is invalid in in the YAML. Check the spelling."
 msgstr "YAML'deki `/{arg}` argümanı geçersiz. Yazımını kontrol edin."
 
-#: discordmodals\discordmodals.py:145
+#: discordmodals/discordmodals.py:150
 msgid "The argument `/button/{arg}` is required in the YAML."
 msgstr "YAML'de `/button/{arg}` argümanı gereklidir."
 
-#: discordmodals\discordmodals.py:150
+#: discordmodals/discordmodals.py:155
 msgid "The argument `/button/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "YAML'deki `/button/{arg}` argümanı geçersiz. Yazımını kontrol edin."
 
-#: discordmodals\discordmodals.py:164 discordmodals\discordmodals.py:168
+#: discordmodals/discordmodals.py:170 discordmodals/discordmodals.py:174
 msgid "The argument `/button/style` must be a number between 1 and 4."
 msgstr "`/button/style` argümanı 1 ile 4 arasında bir sayı olmalıdır."
 
-#: discordmodals\discordmodals.py:176
+#: discordmodals/discordmodals.py:182
 msgid "The argument `/button/modal` must be a list of text inputs."
 msgstr "`/button/modal` argümanı metin girişlerinin bir listesi olmalıdır."
 
-#: discordmodals\discordmodals.py:188
+#: discordmodals/discordmodals.py:194
 msgid "You can only have 5 text inputs by modal."
 msgstr "Her modalda yalnızca 5 metin girişi olabilir."
 
-#: discordmodals\discordmodals.py:194
+#: discordmodals/discordmodals.py:200
 msgid "The argument `/modal/{count}/{arg}` is required in the YAML."
 msgstr "`/modal/{count}/{arg}` argümanı YAML'de gereklidir."
 
-#: discordmodals\discordmodals.py:201
+#: discordmodals/discordmodals.py:208
 msgid "The argument `/modal/{count}/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "`/modal/{count}/{arg}` argümanı YAML'de geçersiz. Yazımını kontrol edin."
 
-#: discordmodals\discordmodals.py:207
+#: discordmodals/discordmodals.py:214
 msgid "The argument `/modal/{count}/label` must be less than 45 characters long."
 msgstr "`/modal/{count}/label` argümanı 45 karakterden kısa olmalıdır."
 
-#: discordmodals\discordmodals.py:217 discordmodals\discordmodals.py:223
+#: discordmodals/discordmodals.py:224 discordmodals/discordmodals.py:230
 msgid "The argument `/modal/{count}/style` must be a number between 1 and 2."
 msgstr "`/modal/{count}/style` argümanı 1 ile 2 arasında bir sayı olmalıdır."
 
-#: discordmodals\discordmodals.py:235
+#: discordmodals/discordmodals.py:242
 msgid "The argument `/modal/{count}/required` must be a boolean (True or False)."
 msgstr "`/modal/{count}/required` argümanı bir boolean (True veya False) olmalıdır."
 
-#: discordmodals\discordmodals.py:245
+#: discordmodals/discordmodals.py:252
 msgid "The argument `/modal/{count}/default` must be less than 4000 characters long."
 msgstr "`/modal/{count}/default` argümanı 4000 karakterden kısa olmalıdır."
 
-#: discordmodals\discordmodals.py:253
+#: discordmodals/discordmodals.py:260
 msgid "The argument `/modal/{count}/placeholder` must be less than 100 characters long."
 msgstr "`/modal/{count}/placeholder` argümanı 100 karakterden kısa olmalıdır."
 
-#: discordmodals\discordmodals.py:261
+#: discordmodals/discordmodals.py:268
 msgid "The argument `/modal/{count}/min_length` must be between 0 and 4000."
 msgstr "`/modal/{count}/min_length` argümanı 0 ile 4000 arasında olmalıdır."
 
-#: discordmodals\discordmodals.py:269
+#: discordmodals/discordmodals.py:276
 msgid "The argument `/modal/{count}/max_length` must be between 0 and 4000."
 msgstr "`/modal/{count}/max_length` argümanı 0 ile 4000 arasında olmalıdır."
 
-#: discordmodals\discordmodals.py:295
+#: discordmodals/discordmodals.py:302
 msgid "The argument `/anonymous` must be a boolean (True or False)."
 msgstr "`/anonymous` argümanı bir boolean (True veya False) olmalıdır."
 
-#: discordmodals\discordmodals.py:305
+#: discordmodals/discordmodals.py:312
 msgid "The argument `/unique_answer` must be a boolean (True or False)."
 msgstr "`/unique_answer` argümanı bir boolean (True veya False) olmalıdır."
 
-#: discordmodals\discordmodals.py:351
+#: discordmodals/discordmodals.py:358
 #, docstring
 msgid "A cog to use Discord Modals, forms with graphic interface!"
 msgstr "Discord Modals, grafik arayüzlü formlar kullanmak için bir cog!"
 
-#: discordmodals\discordmodals.py:463
+#: discordmodals/discordmodals.py:464 discordmodals/discordmodals.py:487
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: discordmodals/discordmodals.py:471
 msgid "This message is not in Config."
 msgstr "Bu mesaj Konfigürasyonda bulunmuyor."
 
-#: discordmodals\discordmodals.py:511 discordmodals\discordmodals.py:603
+#: discordmodals/discordmodals.py:522 discordmodals/discordmodals.py:617
 msgid "Sorry. An error has occurred."
 msgstr "Üzgünüm. Bir hata meydana geldi."
 
-#: discordmodals\discordmodals.py:527
+#: discordmodals/discordmodals.py:541
 msgid "The channel in which I was to send the results of this Modal no longer exists. Please notify an administrator of this server."
 msgstr "Bu Modal'ın sonuçlarını göndereceğim kanal artık mevcut değil. Lütfen bu sunucunun bir yöneticisine bildirin."
 
-#: discordmodals\discordmodals.py:542
+#: discordmodals/discordmodals.py:556
 msgid "I don't have sufficient permissions in the destination channel (view channel, send messages, send embeds). Please notify an administrator of this server."
 msgstr "Hedef kanalda yeterli iznim yok (kanalı görüntüleme, mesaj gönderme, gömme gönderme). Lütfen bu sunucunun bir yöneticisine bildirin."
 
-#: discordmodals\discordmodals.py:582
+#: discordmodals/discordmodals.py:596
 msgid "The role that was to be assigned no longer exists. Please notify an administrator."
 msgstr "Atanacak rol artık mevcut değil. Lütfen bir yöneticiye bildirin."
 
-#: discordmodals\discordmodals.py:592
+#: discordmodals/discordmodals.py:606
 msgid "The role that was to be assigned could not be assigned. Please notify an administrator."
 msgstr "Atanacak rol atanamadı. Lütfen bir yöneticiye bildirin."
 
-#: discordmodals\discordmodals.py:612
+#: discordmodals/discordmodals.py:628
 msgid "Thank you for sending this Modal!"
 msgstr "Bu Modal'ı gönderdiğiniz için teşekkür ederiz!"
 
-#: discordmodals\discordmodals.py:637
+#: discordmodals/discordmodals.py:646
 #, docstring
-msgid "Add a Modal for a message.\n\n"
-"        Use YAML syntax to set up everything.\n\n"
+msgid "Group of commands to use DiscordModals."
+msgstr ""
+
+#: discordmodals/discordmodals.py:656
+#, docstring
+msgid "Add a Modal for a message.\n"
+"\n"
+"        Use YAML syntax to set up everything.\n"
+"\n"
 "        **Example:**\n"
 "        ```\n"
 "        [p]discordmodals add <message>\n"
@@ -163,8 +174,10 @@ msgid "Add a Modal for a message.\n\n"
 "        ```\n"
 "        The `emoji`, `style`, `required`, `default`, `placeholder`, `min_length`, `max_length`, `channel`, `anonymous`, `unique_answer`, `messages`, `pings`, `whitelist_roles`, `blacklist_roles` and `assign_roles` are not required.\n"
 "        "
-msgstr "Bir mesaj için Modal ekleyin.\n\n"
-"        Her şeyi ayarlamak için YAML sözdizimini kullanın.\n\n"
+msgstr "Bir mesaj için Modal ekleyin.\n"
+"\n"
+"        Her şeyi ayarlamak için YAML sözdizimini kullanın.\n"
+"\n"
 "        **Örnek:**\n"
 "        ```\n"
 "        [p]discordmodals add <mesaj>\n"
@@ -195,62 +208,61 @@ msgstr "Bir mesaj için Modal ekleyin.\n\n"
 "        `emoji`, `style`, `required`, `default`, `placeholder`, `min_length`, `max_length`, `channel`, `anonymous`, `unique_answer`, `messages`, `pings`, `whitelist_roles`, `blacklist_roles` ve `assign_roles` gerekli değildir.\n"
 "        "
 
-#: discordmodals\discordmodals.py:672
+#: discordmodals/discordmodals.py:691
 msgid "This message already has a Modal."
 msgstr "Bu mesajda zaten bir Modal var."
 
-#: discordmodals\discordmodals.py:674
+#: discordmodals/discordmodals.py:693
 msgid "This message already has components."
 msgstr "Bu mesajda zaten bileşenler var."
 
-#: discordmodals\discordmodals.py:687
+#: discordmodals/discordmodals.py:706
 msgid "Sorry. An error occurred when I tried to put the button on the message."
 msgstr "Üzgünüm. Mesaja düğmeyi koymaya çalışırken bir hata oluştu."
 
-#: discordmodals\discordmodals.py:730
+#: discordmodals/discordmodals.py:749
 msgid "Modal created."
 msgstr "Modal oluşturuldu."
 
-#: discordmodals\discordmodals.py:735
+#: discordmodals/discordmodals.py:754
 #, docstring
 msgid "List all Modals of this server or display the settings for a specific one."
 msgstr "Bu sunucunun tüm Modals'larını listeleyin veya belirli birinin ayarlarını gösterin."
 
-#: discordmodals\discordmodals.py:742
+#: discordmodals/discordmodals.py:761
 msgid "No modal is configured for this message."
 msgstr "Bu mesaj için yapılandırılmış modal yok."
 
-#: discordmodals\discordmodals.py:747
+#: discordmodals/discordmodals.py:766
 msgid "No modals in this server."
 msgstr "Bu sunucuda modal yok."
 
-#: discordmodals\discordmodals.py:749
+#: discordmodals/discordmodals.py:768
 msgid "Modals"
 msgstr "Modallar"
 
-#: discordmodals\discordmodals.py:754
+#: discordmodals/discordmodals.py:773
 msgid "There is {len_modals} modals in this server."
 msgstr "Bu sunucuda {len_modals} modal var."
 
-#: discordmodals\discordmodals.py:759
+#: discordmodals/discordmodals.py:778
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Mesaj Atlama Bağlantısı: {message_jump_link}\n"
 
-#: discordmodals\discordmodals.py:769
+#: discordmodals/discordmodals.py:788
 #, docstring
 msgid "Remove a Modal for a message."
 msgstr "Bir mesaj için Modal'ı kaldırın."
 
-#: discordmodals\discordmodals.py:772
+#: discordmodals/discordmodals.py:791
 msgid "No Modal is configured for this message."
 msgstr "Bu mesaj için yapılandırılmış bir Modal yok."
 
-#: discordmodals\discordmodals.py:782
+#: discordmodals/discordmodals.py:801
 #, docstring
 msgid "Clear all Modals for a guild."
 msgstr "Bir lonca için tüm Modal'ları temizleyin."
 
-#: discordmodals\discordmodals.py:784
+#: discordmodals/discordmodals.py:803
 msgid "All Modals purged."
 msgstr "Tüm Modal'lar temizlendi."
-

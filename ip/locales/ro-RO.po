@@ -17,26 +17,30 @@ msgstr ""
 "X-Crowdin-File-ID: 88\n"
 "Language: ro_RO\n"
 
-#: ip\ip.py:23
+#: ip/ip.py:22
 #, docstring
 msgid "A cog to get the ip address  of the bot's host machine!"
 msgstr "O rotiță pentru a obține adresa ip a mașinii gazdă a bot-ului!"
 
-#: ip\ip.py:67
+#: ip/ip.py:71
+#, docstring
+msgid "Commands group for Ip."
+msgstr ""
+
+#: ip/ip.py:75
 #, docstring
 msgid "Get the ip address of the bot's host machine."
 msgstr "Obține adresa IP a mașinii gazdă a robotului."
 
-#: ip\ip.py:72
+#: ip/ip.py:77
 msgid "The ip address of your bot is `{ip}`."
 msgstr "Adresa IP a robotului tău este `{ip}`."
 
-#: ip\ip.py:76
+#: ip/ip.py:81
 #, docstring
 msgid "Get the ip address website of the bot's host machine."
 msgstr "Obțineți adresa IP a site-ului web al mașinii gazdă a robotului."
 
-#: ip\ip.py:83
+#: ip/ip.py:85
 msgid "The Administrator Panel website is http://{ip}:{port}/."
 msgstr "Site-ul web al panoului de administrare este http://{ip}:{port}/."
-

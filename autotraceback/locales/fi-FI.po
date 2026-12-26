@@ -17,12 +17,29 @@ msgstr ""
 "X-Crowdin-File-ID: 74\n"
 "Language: fi_FI\n"
 
-#: autotraceback\autotraceback.py:34
+#: autotraceback/autotraceback.py:33
 #, docstring
 msgid "A cog to display the error traceback of a command automatically after the error!"
 msgstr "Hammasratas, joka näyttää komennon virheen jäljityksen automaattisesti virheen jälkeen!"
 
-#: autotraceback\autotraceback.py:61 autotraceback\dashboard_integration.py:35
+#: autotraceback/autotraceback.py:48
+#, docstring
+msgid "Sends to the owner the last command exception that has occurred.\n"
+"\n"
+"        If public (yes is specified), it will be sent to the chat instead.\n"
+"\n"
+"        Warning: Sending the traceback publicly can accidentally reveal sensitive information about your computer or configuration.\n"
+"\n"
+"        **Examples:**\n"
+"            - `[p]traceback` - Sends the traceback to your DMs.\n"
+"            - `[p]traceback True` - Sends the last traceback in the current context.\n"
+"\n"
+"        **Arguments:**\n"
+"            - `[public]` - Whether to send the traceback to the current context. Default is `True`.\n"
+"            - `[index]`  - The error index. `0` is the last one.\n"
+"        "
+msgstr ""
+
+#: autotraceback/autotraceback.py:70 autotraceback/dashboard_integration.py:36
 msgid "No exception has occurred yet."
 msgstr "Poikkeusta ei ole vielä tapahtunut."
-

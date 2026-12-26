@@ -2,234 +2,239 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: ctrlz\converters.py:15
+#: ctrlz/converters.py:16
 msgid "Invalid action."
 msgstr ""
 
-#: ctrlz\converters.py:27
+#: ctrlz/converters.py:28
 msgid ""
 "Invalid datetime format. Expected format is ISO (`YYYY-MM-DDTHH:MM:SS`)."
 msgstr ""
 
-#: ctrlz\converters.py:34
+#: ctrlz/converters.py:35
 msgid "The date must be within the last 7 days."
 msgstr ""
 
-#: ctrlz\ctrlz.py:27 ctrlz\ctrlz.py:33 ctrlz\ctrlz.py:48 ctrlz\ctrlz.py:54
-#: ctrlz\ctrlz.py:60 ctrlz\ctrlz.py:72
+#: ctrlz/ctrlz.py:27 ctrlz/ctrlz.py:33 ctrlz/ctrlz.py:48 ctrlz/ctrlz.py:54
+#: ctrlz/ctrlz.py:60 ctrlz/ctrlz.py:73
 msgid "The target of the audit log was not found."
 msgstr ""
 
-#: ctrlz\ctrlz.py:198
+#: ctrlz/ctrlz.py:205
 #, docstring
 msgid "Revert some actions in servers, from the audit logs!"
 msgstr ""
 
-#: ctrlz\ctrlz.py:252
+#: ctrlz/ctrlz.py:259
 msgid "Channel Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:253
+#: ctrlz/ctrlz.py:260
 msgid "Overwrite Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:254
+#: ctrlz/ctrlz.py:261
 msgid "Ban"
 msgstr ""
 
-#: ctrlz\ctrlz.py:255
+#: ctrlz/ctrlz.py:262
 msgid "Bot Add"
 msgstr ""
 
-#: ctrlz\ctrlz.py:256
+#: ctrlz/ctrlz.py:263
 msgid "Role Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:257
+#: ctrlz/ctrlz.py:264
 msgid "Invite Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:258
+#: ctrlz/ctrlz.py:265
 msgid "Webhook Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:259
+#: ctrlz/ctrlz.py:266
 msgid "Emoji Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:260
+#: ctrlz/ctrlz.py:267
 msgid "Message Pin"
 msgstr ""
 
-#: ctrlz\ctrlz.py:261
+#: ctrlz/ctrlz.py:268
 msgid "Integration Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:262
+#: ctrlz/ctrlz.py:269
 msgid "Stage Instance Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:263
+#: ctrlz/ctrlz.py:270
 msgid "Sticker Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:264
+#: ctrlz/ctrlz.py:271
 msgid "Scheduled Event Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:265
+#: ctrlz/ctrlz.py:272
 msgid "Thread Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:266
+#: ctrlz/ctrlz.py:273
 msgid "Automod Rule Create"
 msgstr ""
 
-#: ctrlz\ctrlz.py:269
+#: ctrlz/ctrlz.py:276
 msgid "Guild Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:270
+#: ctrlz/ctrlz.py:277
 msgid "Channel Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:271
+#: ctrlz/ctrlz.py:278
 msgid "Overwrite Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:272
+#: ctrlz/ctrlz.py:279
 msgid "Member Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:273
+#: ctrlz/ctrlz.py:280
 msgid "Member Role Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:274
+#: ctrlz/ctrlz.py:281
 msgid "Role Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:275
+#: ctrlz/ctrlz.py:282
 msgid "Webhook Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:276
+#: ctrlz/ctrlz.py:283
 msgid "Emoji Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:277
+#: ctrlz/ctrlz.py:284
 msgid "Stage Instance Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:278
+#: ctrlz/ctrlz.py:285
 msgid "Sticker Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:279
+#: ctrlz/ctrlz.py:286
 msgid "Scheduled Event Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:280
+#: ctrlz/ctrlz.py:287
 msgid "Thread Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:281
+#: ctrlz/ctrlz.py:288
 msgid "Automod Rule Update"
 msgstr ""
 
-#: ctrlz\ctrlz.py:284
+#: ctrlz/ctrlz.py:291
 msgid "Channel Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:285
+#: ctrlz/ctrlz.py:292
 msgid "Overwrite Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:286
+#: ctrlz/ctrlz.py:293
 msgid "Unban"
 msgstr ""
 
-#: ctrlz\ctrlz.py:287
+#: ctrlz/ctrlz.py:294
 msgid "Role Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:288
+#: ctrlz/ctrlz.py:295
 msgid "Invite Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:289
+#: ctrlz/ctrlz.py:296
 msgid "Webhook Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:290
+#: ctrlz/ctrlz.py:297
 msgid "Message Unpin"
 msgstr ""
 
-#: ctrlz\ctrlz.py:291
+#: ctrlz/ctrlz.py:298
 msgid "Scheduled Event Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:292
+#: ctrlz/ctrlz.py:299
 msgid "Automod Rule Delete"
 msgstr ""
 
-#: ctrlz\ctrlz.py:314 ctrlz\ctrlz.py:398
+#: ctrlz/ctrlz.py:321 ctrlz/ctrlz.py:405
 msgid "Unknown audit log action."
 msgstr ""
 
-#: ctrlz\ctrlz.py:316
+#: ctrlz/ctrlz.py:323
 msgid "Audit Log — {label}"
 msgstr ""
 
-#: ctrlz\ctrlz.py:326
+#: ctrlz/ctrlz.py:333
 msgid "Target:"
 msgstr ""
 
-#: ctrlz\ctrlz.py:340
+#: ctrlz/ctrlz.py:347
 msgid "Reason:"
 msgstr ""
 
-#: ctrlz\ctrlz.py:361
+#: ctrlz/ctrlz.py:368
 msgid "Before:"
 msgstr ""
 
-#: ctrlz\ctrlz.py:377
+#: ctrlz/ctrlz.py:384
 msgid "After:"
 msgstr ""
 
-#: ctrlz\ctrlz.py:400
+#: ctrlz/ctrlz.py:407
 msgid "The audit log has already been reverted."
 msgstr ""
 
-#: ctrlz\ctrlz.py:407
+#: ctrlz/ctrlz.py:414
 msgid ""
 "I don't have the necessary permissions or the target of the audit log is "
 "higher than me."
 msgstr ""
 
-#: ctrlz\ctrlz.py:413
+#: ctrlz/ctrlz.py:420
 msgid "An error occurred while reverting the audit log:\n"
 msgstr ""
 
-#: ctrlz\ctrlz.py:452
+#: ctrlz/ctrlz.py:446
+#, docstring
+msgid "Revert some actions in servers, from the audit logs."
+msgstr ""
+
+#: ctrlz/ctrlz.py:458
 #, docstring
 msgid "View the audit logs that can be reverted."
 msgstr ""
 
-#: ctrlz\ctrlz.py:461 ctrlz\ctrlz.py:487
+#: ctrlz/ctrlz.py:467 ctrlz/ctrlz.py:495
 msgid "No audit logs found."
 msgstr ""
 
-#: ctrlz\ctrlz.py:475
+#: ctrlz/ctrlz.py:483
 #, docstring
 msgid ""
 "Revert all the audit logs that can be reverted.\n"
@@ -238,74 +243,74 @@ msgid ""
 "        "
 msgstr ""
 
-#: ctrlz\views.py:21
+#: ctrlz/views.py:21
 msgid "Create Actions"
 msgstr ""
 
-#: ctrlz\views.py:22
+#: ctrlz/views.py:22
 msgid "Update Actions"
 msgstr ""
 
-#: ctrlz\views.py:23
+#: ctrlz/views.py:23
 msgid "Delete Actions"
 msgstr ""
 
-#: ctrlz\views.py:24 ctrlz\views.py:261
+#: ctrlz/views.py:24 ctrlz/views.py:271
 msgid "Revert"
 msgstr ""
 
-#: ctrlz\views.py:29
+#: ctrlz/views.py:29
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: ctrlz\views.py:249
+#: ctrlz/views.py:258
 msgid "✅ This Audit Log has been reverted successfully."
 msgstr ""
 
-#: ctrlz\views.py:283
+#: ctrlz/views.py:293
 msgid "Already Reverted"
 msgstr ""
 
-#: ctrlz\views.py:297
+#: ctrlz/views.py:307
 msgid "Ignore"
 msgstr ""
 
-#: ctrlz\views.py:300
+#: ctrlz/views.py:310
 msgid "Unignore"
 msgstr ""
 
-#: ctrlz\views.py:334
+#: ctrlz/views.py:342
 msgid "Are you sure you want to revert all these audit logs?"
 msgstr ""
 
-#: ctrlz\views.py:350
+#: ctrlz/views.py:358
 msgid "❌ There are no audit logs to revert."
 msgstr ""
 
-#: ctrlz\views.py:354
+#: ctrlz/views.py:363
 msgid "Reverting Audit Logs..."
 msgstr ""
 
-#: ctrlz\views.py:355
+#: ctrlz/views.py:364
 msgid "This may take a while."
 msgstr ""
 
-#: ctrlz\views.py:359 ctrlz\views.py:399
+#: ctrlz/views.py:368 ctrlz/views.py:408
 msgid "Progression:"
 msgstr ""
 
-#: ctrlz\views.py:363 ctrlz\views.py:405
+#: ctrlz/views.py:372 ctrlz/views.py:414
 msgid "Errors:"
 msgstr ""
 
-#: ctrlz\views.py:364
+#: ctrlz/views.py:373
 msgid "No errors yet."
 msgstr ""
 
-#: ctrlz\views.py:414
+#: ctrlz/views.py:423
 msgid "❌ Errors..."
 msgstr ""
 
-#: ctrlz\views.py:422
+#: ctrlz/views.py:431
 msgid "✅ All Audit Logs have been reverted successfully."
 msgstr ""

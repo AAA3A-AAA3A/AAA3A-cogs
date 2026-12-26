@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: guessthecandygame/guessthecandygame.py:20
+#, docstring
+msgid "Recognise the correct candy as fast as you can!"
+msgstr "Reconnaissez le bon bonbon le plus vite possible !"
+
+#: guessthecandygame/guessthecandygame.py:55
+#, docstring
+msgid "Recognise the correct candy as fast as you can..."
+msgstr "Reconnaître le bon bonbon le plus vite possible..."
+
+#: guessthecandygame/view.py:35 guessthecandygame/view.py:86
+msgid "🎃 Guess The Candy 🎃"
+msgstr "🎃 Devinez le bonbon 🎃"
+
+#: guessthecandygame/view.py:36
+msgid "Recognise the correct candy as fast as you can, from the displayed shadow!"
+msgstr "Reconnaissez le bon bonbon le plus vite possible, à partir de l'ombre affichée !"
+
+#: guessthecandygame/view.py:78
+msgid "You guessed wrong! Try again!"
+msgstr "Mauvaise réponse ! Réessayez !"
+
+#: guessthecandygame/view.py:87
+msgid "**Congratulations!** You've correctly guessed it's **{candy}**, in **{time} seconds**!"
+msgstr "**Félicitations !** Vous avez trouvé qu'il s'agit de **{candy}**, en **{time} secondes** !"

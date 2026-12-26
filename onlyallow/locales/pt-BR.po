@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: onlyallow/onlyallow.py:24
+#, docstring
+msgid "Only allow users to execute specific commands or commands from specific cogs, on specific servers! If nothing is set in a server, all cogs/commands are permitted."
+msgstr "Permita que os usuários só executem comandos específicos ou comandos de certos cogs, em servidores específicos! Se nada estiver definido em um servidor, todos os cogs/comandos serão permitidos."
+
+#: onlyallow/onlyallow.py:58
+msgid "Only specific cogs and commands are allowed in this server. Ask to a bot owner to add the cog(s) or the command(s) you want to use."
+msgstr "Só são permitidos certos cogs e comandos neste servidor. Pede pro dono do bot pra adicionar o(s) cog ou o(s) comando(s) que você quer usar."
+
+#: onlyallow/onlyallow.py:108
+#, docstring
+msgid "Only allow users to execute specific commands or commands from specific cogs, on specific servers!\n"
+"\n"
+"        If nothing is set in a server, all cogs/commands are permitted.\n"
+"        "
+msgstr "Permita que os usuários só executem comandos específicos ou comandos de certos cogs, em servidores específicos!\n"
+"\n"
+"Se nada estiver configurado no servidor, todos os cogs/comandos são permitidos."
+
+#: onlyallow/onlyallow.py:121
+#, docstring
+msgid "Add a cog to the allowed cogs list in a server or the current one."
+msgstr "Adicione um cog à lista de cogs permitidos em um servidor ou no servidor atual."
+
+#: onlyallow/onlyallow.py:125
+msgid "This cog is already in the allowed cogs list."
+msgstr "Esse cog já está na lista de cogs permitidos."
+
+#: onlyallow/onlyallow.py:137
+#, docstring
+msgid "Add a command to the allowed commands list in a server or the current one."
+msgstr "Adicione um comando à lista de comandos permitidos em um servidor ou no servidor atual."
+
+#: onlyallow/onlyallow.py:142
+msgid "This command is already in the allowed commands list."
+msgstr "Esse comando já está na lista de comandos permitidos."
+
+#: onlyallow/onlyallow.py:155
+#, docstring
+msgid "Remove a cog from the allowed cogs list in a server or the current one."
+msgstr "Remova um cog da lista de cogs permitidos em um servidor ou no servidor atual."
+
+#: onlyallow/onlyallow.py:159
+msgid "This cog isn't in the allowed cogs list."
+msgstr "Esse cog não está na lista de cogs permitidos."
+
+#: onlyallow/onlyallow.py:173
+#, docstring
+msgid "Remove a command from the allowed commands list in a server or the current one."
+msgstr "Remova um comando da lista de comandos permitidos em um servidor ou no servidor atual."
+
+#: onlyallow/onlyallow.py:177
+msgid "This command isn't in the allowed commands list."
+msgstr "Esse comando não está na lista de comandos permitidos."
+
+#: onlyallow/onlyallow.py:185
+#, docstring
+msgid "Clear the allowed cogs and commands list in a server or the current one."
+msgstr "Limpa a lista de cogs e comandos permitidos num servidor ou no servidor atual."
+
+#: onlyallow/onlyallow.py:193
+#, docstring
+msgid "List the allowed cogs and commands in the server."
+msgstr "Mostra a lista de cogs e comandos permitidos no servidor."
+
+#: onlyallow/onlyallow.py:196
+msgid "All cogs and commands are allowed in this server."
+msgstr "Todos os cogs e comandos são permitidos neste servidor."
+
+#: onlyallow/onlyallow.py:200
+msgid "Only Allow"
+msgstr "Permitir apenas"
+
+#: onlyallow/onlyallow.py:208
+msgid "Allowed Cogs"
+msgstr "Cogs permitidos"
+
+#: onlyallow/onlyallow.py:209
+msgid "Allowed Commands"
+msgstr "Comandos permitidos"

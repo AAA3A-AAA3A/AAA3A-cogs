@@ -2,61 +2,71 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: calculator\calculator.py:29
+#: calculator/calculator.py:29
 #, docstring
 msgid "A cog to do calculations from Discord with buttons!"
 msgstr ""
 
-#: calculator\calculator.py:214 calculator\calculator.py:388
-#: calculator\view.py:207 calculator\view.py:214
+#: calculator/calculator.py:215 calculator/calculator.py:390
+#: calculator/view.py:215 calculator/view.py:222
 msgid "Error!"
 msgstr ""
 
-#: calculator\calculator.py:224
+#: calculator/calculator.py:228
 msgid "{ctx.me.display_name}'s Calculator"
 msgstr ""
 
-#: calculator\calculator.py:478
+#: calculator/calculator.py:303
+#, docstring
+msgid "Calculate a simple expression."
+msgstr ""
+
+#: calculator/calculator.py:475
+#, docstring
+msgid "Commands to configure Calculator."
+msgstr ""
+
+#: calculator/calculator.py:484
 #, docstring
 msgid "Set the default state of the react calculations."
 msgstr ""
 
-#: calculator\calculator.py:486
+#: calculator/calculator.py:494
 #, docstring
 msgid "Set the default state of the auto calculations."
 msgstr ""
 
-#: calculator\calculator.py:492
+#: calculator/calculator.py:500
 #, docstring
 msgid "Set the default state of the simple embed mode."
 msgstr ""
 
-#: calculator\calculator.py:500
+#: calculator/calculator.py:510
 #, docstring
 msgid "Set the default state of the result codeblock mode."
 msgstr ""
 
-#: calculator\view.py:17 calculator\view.py:84
+#: calculator/view.py:19 calculator/view.py:86
 msgid "Exit"
 msgstr ""
 
-#: calculator\view.py:37 calculator\view.py:104
+#: calculator/view.py:39 calculator/view.py:106
 msgid "Clear"
 msgstr ""
 
-#: calculator\view.py:189
+#: calculator/view.py:196
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: calculator\view.py:280
+#: calculator/view.py:288
 msgid "Nothing in your history."
 msgstr ""

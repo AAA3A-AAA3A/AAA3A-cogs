@@ -2,196 +2,223 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: simplesanction\constants.py:18
-msgid "Here is my informations about {member.display_name} ({member.id})."
+#: simplesanction/constants.py:15
+msgid "Here is my information about {member.display_name} ({member.id})."
 msgstr ""
 
-#: simplesanction\constants.py:27
+#: simplesanction/constants.py:24
 msgid ""
 "Why do you want to warn {member.display_name} ({member.id})? (Type `cancel` "
 "to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:31
+#: simplesanction/constants.py:28
 msgid "The member {member.display_name} ({member.id}) has received a warning."
 msgstr ""
 
-#: simplesanction\constants.py:42
+#: simplesanction/constants.py:39
 msgid ""
 "Why do you want to ban {member.display_name} ({member.id})? (Type `cancel` "
 "to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:45
+#: simplesanction/constants.py:42
 msgid ""
 "Do you really want to ban {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:48
+#: simplesanction/constants.py:45
 msgid "The member {member.display_name} ({member.id}) has been banned."
 msgstr ""
 
-#: simplesanction\constants.py:57
+#: simplesanction/constants.py:54
 msgid ""
 "Why do you want to softban {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:60
+#: simplesanction/constants.py:57
 msgid ""
 "Do you really want to softban {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:63
+#: simplesanction/constants.py:60
 msgid "The member {member.display_name} ({member.id}) has been softbanned."
 msgstr ""
 
-#: simplesanction\constants.py:71
+#: simplesanction/constants.py:68
 msgid ""
 "How long do you want to tempban {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel.)"
 msgstr ""
 
-#: simplesanction\constants.py:74
+#: simplesanction/constants.py:71
 msgid ""
 "Why do you want to tempban {member.display_name} ({member.id}) during "
 "{duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:77
+#: simplesanction/constants.py:74
 msgid ""
 "Do you really want to tempban {member.display_name} ({member.id}) during "
 "{duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:80
+#: simplesanction/constants.py:77
 msgid ""
 "The member {member.display_name} ({member.id}) has been tempbanned and will "
 "be unbanned in {duration}."
 msgstr ""
 
-#: simplesanction\constants.py:91
+#: simplesanction/constants.py:88
 msgid ""
 "Why do you want to kick {member.display_name} ({member.id})? (Type `cancel` "
 "to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:94
+#: simplesanction/constants.py:91
 msgid ""
 "Do you really want to kick {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:97
+#: simplesanction/constants.py:94
 msgid "The member {member.display_name} ({member.id}) has been kicked."
 msgstr ""
 
-#: simplesanction\constants.py:106
+#: simplesanction/constants.py:103
 msgid ""
 "Why do you want to mute {member.display_name} ({member.id})? (Type `cancel` "
 "to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:109
+#: simplesanction/constants.py:106
 msgid ""
 "Do you really want to mute {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:112
+#: simplesanction/constants.py:109
 msgid "The member {member.display_name} ({member.id}) has been muted."
 msgstr ""
 
-#: simplesanction\constants.py:121
+#: simplesanction/constants.py:118
 msgid ""
 "Why do you want to mute {member.display_name} ({member.id}) in "
 "{channel.mention}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:124
+#: simplesanction/constants.py:121
 msgid ""
 "Do you really want to mute {member.display_name} ({member.id}) in "
 "{channel.mention}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:127
+#: simplesanction/constants.py:124
 msgid ""
 "The member {member.display_name} ({member.id}) has been muted in "
 "{channel.mention}."
 msgstr ""
 
-#: simplesanction\constants.py:137
+#: simplesanction/constants.py:134
 msgid ""
 "How long do you want to tempmute {member.display_name} ({member.id})? (Type "
 "`cancel` to cancel.)"
 msgstr ""
 
-#: simplesanction\constants.py:140
+#: simplesanction/constants.py:137
 msgid ""
 "Why do you want to tempmute {member.display_name} ({member.id}) during "
 "{duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:143
+#: simplesanction/constants.py:140
 msgid ""
 "Do you really want to tempmute {member.display_name} ({member.id}) during "
 "{duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr ""
 
-#: simplesanction\constants.py:146
+#: simplesanction/constants.py:143
 msgid ""
 "The member {member.display_name} ({member.id}) has been tempmuted and will "
 "be unmuted in {duration}."
 msgstr ""
 
-#: simplesanction\constants.py:156
+#: simplesanction/constants.py:153
 msgid ""
 "How long do you want to tempmute {member.display_name} ({member.id}) in "
 "{channel.mention}? (Type `cancel` to cancel.)"
 msgstr ""
 
-#: simplesanction\constants.py:159
+#: simplesanction/constants.py:156
 msgid ""
 "Why do you want to tempmute {member.display_name} ({member.id}) in "
 "{channel.mention} during {duration}? (Type `cancel` to cancel or `not` to "
 "none.)"
 msgstr ""
 
-#: simplesanction\constants.py:162
+#: simplesanction/constants.py:159
 msgid ""
 "Do you really want to tempmute {member.display_name} ({member.id}) in "
 "{channel.mention} during {duration}? (Type `cancel` to cancel or `not` to "
 "none.)"
 msgstr ""
 
-#: simplesanction\constants.py:165
+#: simplesanction/constants.py:162
 msgid ""
 "The member {member.display_name} ({member.id}) has been tempmuted in "
 "{channel.mention} and will be unmuted in {duration}."
 msgstr ""
 
-#: simplesanction\simplesanction.py:48
+#: simplesanction/simplesanction.py:47
 msgid ""
 "You're not allowed to execute the `[p]sanction` command in this channel."
 msgstr ""
 
-#: simplesanction\simplesanction.py:56
+#: simplesanction/simplesanction.py:57
 #, docstring
 msgid "A cog to sanction members, with buttons!"
 msgstr ""
 
-#: simplesanction\simplesanction.py:201
+#: simplesanction/simplesanction.py:135
+#, docstring
+msgid "Configure SimpleSanction for your server."
+msgstr ""
+
+#: simplesanction/simplesanction.py:157
+#, docstring
+msgid ""
+"\n"
+"        Sanction a member quickly and easily.\n"
+"\n"
+"        All arguments are optional and will be requested during the action if necessary. You must specify the parameters in this order.\n"
+"\n"
+"        Parameters:\n"
+"        - `user`: Server member.\t\t\t    Who is the user concerned?\n"
+"        - `confirmation`: True or False.\t\tConfirm the action directly. (Default is the recorded value)\n"
+"        - `show_author`: True or False.\t\t\tDo you want the bot to show in its embeds who is the author of the command/sanction? (Default is the recorded value)\n"
+"        - `finish_message`: True or False.\t\tDo you want the bot to show an embed just before the action summarising the action and giving the sanctioned user and the reason? (Default is the recorded value)\n"
+"        - `fake_action`: True or False.\t\t    Do you want the command to do everything as usual, but (unintentionally) forget to execute the action?\n"
+"        - `duration`: Duration. (5d, 8h, 1m...)\tIf you choose a TempBan, TempMute or TempMuteChanne, this value will be used for the duration of that action.\n"
+"        - `reason`: Text.\t\t\t\t        The reason for this action. (`not` to not specify one, unless the reason has been made falcutative in the parameters)\n"
+"\n"
+"        Short version: [p]sanction\n"
+"        Long version:  [p]sanction 10 @member true true true true true true 3d Spam.\n"
+"        "
+msgstr ""
+
+#: simplesanction/simplesanction.py:202
 #, docstring
 msgid ""
 "\n"
@@ -204,11 +231,11 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:236
+#: simplesanction/simplesanction.py:237
 #, docstring
 msgid ""
 "\n"
-"         - ℹ️ Show informations about a member.\n"
+"         - ℹ️ Show information about a member.\n"
 "\n"
 "        Examples:\n"
 "        - `[p]sanction 1 @member`: UserInfo for no reason.\n"
@@ -217,7 +244,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:272
+#: simplesanction/simplesanction.py:273
 #, docstring
 msgid ""
 "\n"
@@ -230,7 +257,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:307
+#: simplesanction/simplesanction.py:308
 #, docstring
 msgid ""
 "\n"
@@ -245,7 +272,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:344
+#: simplesanction/simplesanction.py:345
 #, docstring
 msgid ""
 "\n"
@@ -260,7 +287,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:382
+#: simplesanction/simplesanction.py:383
 #, docstring
 msgid ""
 "\n"
@@ -276,7 +303,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:420
+#: simplesanction/simplesanction.py:421
 #, docstring
 msgid ""
 "\n"
@@ -289,7 +316,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:455
+#: simplesanction/simplesanction.py:456
 #, docstring
 msgid ""
 "\n"
@@ -302,7 +329,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:490
+#: simplesanction/simplesanction.py:491
 #, docstring
 msgid ""
 "\n"
@@ -315,7 +342,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:526
+#: simplesanction/simplesanction.py:527
 #, docstring
 msgid ""
 "\n"
@@ -330,7 +357,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:564
+#: simplesanction/simplesanction.py:565
 #, docstring
 msgid ""
 "\n"
@@ -345,79 +372,79 @@ msgid ""
 "        "
 msgstr ""
 
-#: simplesanction\simplesanction.py:606 simplesanction\types.py:89
-#: simplesanction\types.py:103 simplesanction\types.py:146
-#: simplesanction\types.py:151
+#: simplesanction/simplesanction.py:607 simplesanction/types.py:88
+#: simplesanction/types.py:103 simplesanction/types.py:146
+#: simplesanction/types.py:151
 msgid "The reason was not given."
 msgstr ""
 
-#: simplesanction\simplesanction.py:610 simplesanction\view.py:99
+#: simplesanction/simplesanction.py:611 simplesanction/view.py:100
 msgid "Sanction Member"
 msgstr ""
 
-#: simplesanction\simplesanction.py:611
+#: simplesanction/simplesanction.py:612
 msgid "Which member do you want to sanction? (Type `cancel` to cancel.)"
 msgstr ""
 
-#: simplesanction\simplesanction.py:629 simplesanction\types.py:125
-#: simplesanction\types.py:148
+#: simplesanction/simplesanction.py:630 simplesanction/types.py:125
+#: simplesanction/types.py:148
 msgid "Timed out, please try again."
 msgstr ""
 
-#: simplesanction\types.py:65
+#: simplesanction/types.py:64
 msgid ""
 "The cog `{cog_required}` is not loaded. Please load it, with the command "
 "`{prefix}load {cog_required_lowered}`."
 msgstr ""
 
-#: simplesanction\types.py:82
+#: simplesanction/types.py:81
 msgid "The sanction duration."
 msgstr ""
 
-#: simplesanction\types.py:173
+#: simplesanction/types.py:173
 msgid ""
 "This cog allows you to easily sanction a server member.\n"
 "Member mention: {member.mention} - Member ID: {member.id}"
 msgstr ""
 
-#: simplesanction\types.py:197
+#: simplesanction/types.py:197
 msgid ""
 "\n"
 "*The command may have failed. If so, an error will be displayed below.*"
 msgstr ""
 
-#: simplesanction\types.py:203 simplesanction\view.py:125
+#: simplesanction/types.py:201 simplesanction/view.py:127
 msgid "Reason:"
 msgstr ""
 
-#: simplesanction\types.py:208 simplesanction\types.py:214
-#: simplesanction\view.py:128
+#: simplesanction/types.py:206 simplesanction/types.py:212
+#: simplesanction/view.py:131
 msgid "Duration:"
 msgstr ""
 
-#: simplesanction\types.py:215
+#: simplesanction/types.py:213
 msgid "Infinity"
 msgstr ""
 
-#: simplesanction\types.py:238
+#: simplesanction/types.py:236
 msgid "This command doesn't exist."
 msgstr ""
 
-#: simplesanction\types.py:243
+#: simplesanction/types.py:241
 msgid "You can't execute this command, in this context."
 msgstr ""
 
-#: simplesanction\view.py:67
+#: simplesanction/view.py:69
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: simplesanction\view.py:101
+#: simplesanction/view.py:103
 msgid ""
 "This tool allows you to easily sanction a server member.\n"
 "Member mention: {member.mention} - Member ID: {member.id}"
 msgstr ""
 
-#: simplesanction\view.py:135
+#: simplesanction/view.py:139
 msgid ""
 "You are using this command in Fake mode, so no action will be taken, but I "
 "will pretend it is the case."

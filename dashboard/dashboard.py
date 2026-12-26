@@ -416,6 +416,7 @@ class Dashboard(Cog):
             def __init__(_self) -> None:
                 super().__init__()
                 _self._message: discord.Message = None
+                _self.set_secret_button.label = _("Set Discord OAuth Secret")
 
             async def on_timeout(_self) -> None:
                 for child in _self.children:
@@ -439,7 +440,7 @@ class Dashboard(Cog):
                     return False
                 return True
 
-            @discord.ui.button(label=_("Set Discord OAuth Secret"))
+            @discord.ui.button(label="Set Discord OAuth Secret")
             async def set_secret_button(
                 _self,
                 interaction: discord.Interaction,

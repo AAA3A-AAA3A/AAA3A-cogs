@@ -1,0 +1,149 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: reach/reach.py:30 reach/reach.py:48
+#, docstring
+msgid "Check the reach of ping roles in specific channels and find the closest ping roles for the number of members you want to ping!"
+msgstr "Confira o alcance das funções de ping em canais específicos e encontre as funções de ping mais próximas para o número de membros que você quer chamar!"
+
+#: reach/reach.py:58
+#, docstring
+msgid "Check the reach of specific ping roles in a specific channel."
+msgstr "Verifica o alcance de funções específicas de ping em um canal específico."
+
+#: reach/reach.py:61
+msgid "You must provide at least one role to check reach for."
+msgstr "Você precisa indicar pelo menos uma função para verificar o alcance."
+
+#: reach/reach.py:64
+msgid "Reach Check"
+msgstr "Verificação de alcance"
+
+#: reach/reach.py:65
+msgid "**Channel:** {channel.mention} (`{channel.id}`)\n"
+msgstr "**Canal:** {channel.mention} (`{channel.id}`)\n"
+
+#: reach/reach.py:83
+msgid "\n"
+"{i}. **{role.mention}** (`{role.id}`)\n"
+"  - Human members: **{human_count}**\n"
+"  - Members with channel access: **{access_count}**\n"
+"  - Reach: **{reach}**"
+msgstr "\n"
+"{i}. **{role.mention}** (`{role.id}`)\n"
+"  - Membros humanos: **{human_count}**\n"
+"  - Membros com acesso ao canal: **{access_count}**\n"
+"  - Alcance: **{reach}**"
+
+#: reach/reach.py:95 reach/reach.py:218
+msgid "\n"
+"  - Statuses: {statuses}"
+msgstr "\n"
+"  - Status: {statuses}"
+
+#: reach/reach.py:107
+msgid "**Total:**"
+msgstr "**Total:**"
+
+#: reach/reach.py:108
+msgid "- Human members: **{human_count}**\n"
+"- Members with channel access: **{access_count}**\n"
+"- Reach: **{reach}**"
+msgstr "- Membros humanos: **{human_count}**\n"
+"- Membros com acesso ao canal: **{access_count}**\n"
+"- Alcance: **{reach}**"
+
+#: reach/reach.py:118
+msgid "\n"
+"- Statuses: {statuses}"
+msgstr "\n"
+"- Status: {statuses}"
+
+#: reach/reach.py:143
+#, docstring
+msgid "Find the closest ping roles for the amount of members you want to ping in a specific channel."
+msgstr "Descubra quais são as funções de ping mais próximas para o número de membros que você quer chamar em um canal específico."
+
+#: reach/reach.py:157
+msgid "There are no roles to search for."
+msgstr "Não há funções para pesquisar."
+
+#: reach/reach.py:193
+msgid "Reach Search Results"
+msgstr "Resultados da pesquisa no Reach"
+
+#: reach/reach.py:194
+msgid "**Channel:** {channel.mention} (`{channel.id}`)\n"
+"**Target amount:** {amount}\n"
+msgstr "**Canal:** {channel.mention} (`{channel.id}`)\n"
+"**Valor desejado:** {amount}\n"
+
+#: reach/reach.py:204
+msgid "\n"
+"{i}. **{roles}**\n"
+"  - Human members: **{human_count}**\n"
+"  - Members with channel access: **{access_count}**\n"
+"  - Reach: **{reach}**\n"
+"  - Difference from requested amount: **{difference}**"
+msgstr "\n"
+"{i}. **{roles}**\n"
+"  - Membros humanos: **{human_count}**\n"
+"  - Membros com acesso ao canal: **{access_count}**\n"
+"  - Alcance: **{reach}**\n"
+"  - Diferença em relação ao valor solicitado: **{difference}**"
+
+#: reach/reach.py:231
+msgid "{ctx.guild.name} | Checked in {time} seconds."
+msgstr "{ctx.guild.name} | Verificado em {time} segundos."
+
+#: reach/reach.py:245
+#, docstring
+msgid "Set the roles to search for. This will replace the current list of roles to search for."
+msgstr "Defina as funções que você quer pesquisar. Isso vai substituir a lista atual de funções a serem pesquisadas."
+
+#: reach/reach.py:248
+msgid "You must provide at least one role to search for."
+msgstr "Você precisa indicar pelo menos uma função para pesquisar."
+
+#: reach/reach.py:254
+#, docstring
+msgid "Add a role to the list of roles to search for."
+msgstr "Adicione uma função à lista de funções a serem pesquisadas."
+
+#: reach/reach.py:258
+msgid "This role is already in the list of roles to search for."
+msgstr "Essa função já está na lista de funções para pesquisa."
+
+#: reach/reach.py:264
+#, docstring
+msgid "Remove a role from the list of roles to search for."
+msgstr "Remova uma função da lista de funções a serem pesquisadas."
+
+#: reach/reach.py:268
+msgid "This role is not in the list of roles to search for."
+msgstr "Essa função não está na lista de funções para pesquisa."
+
+#: reach/reach.py:274
+#, docstring
+msgid "List the roles that are in the list of roles to search for."
+msgstr "Mostra os papéis que estão na lista de papéis a serem pesquisados."
+
+#: reach/reach.py:278
+msgid "There are no roles in the list of roles to search for."
+msgstr "Não há funções na lista de funções para pesquisar."
+
+#: reach/reach.py:281
+msgid "Roles to search for"
+msgstr "Funções para pesquisar"
+
+#: reach/reach.py:297
+#, docstring
+msgid "Clear the list of roles to search for."
+msgstr "Limpa a lista de funções para pesquisar."

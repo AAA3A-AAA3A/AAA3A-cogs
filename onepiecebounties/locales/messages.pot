@@ -2,38 +2,38 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-20 15:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: onepiecebounties\onepiecebounties.py:38
+#: onepiecebounties/onepiecebounties.py:38
 msgid "The bounty must be a number or a number with a suffix (`k`, `m`, `b`)."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:44
+#: onepiecebounties/onepiecebounties.py:44
 msgid "The bounty can't be higher than 100 billion."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:57
+#: onepiecebounties/onepiecebounties.py:59
 msgid ""
 "LabelChannel must be a label followed by a channel separated by either `;`, "
 "`,`, `|`, or `-`."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:62
+#: onepiecebounties/onepiecebounties.py:64
 msgid "The label must be between 1 and 50 characters long."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:64
+#: onepiecebounties/onepiecebounties.py:66
 msgid "The link must start with `https://`."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:70
+#: onepiecebounties/onepiecebounties.py:72
 #, docstring
 msgid ""
 "Give One Piece's bounties to your members, based on their time in the "
@@ -41,193 +41,208 @@ msgid ""
 " also welcome them when they join!"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:296
+#: onepiecebounties/onepiecebounties.py:322
 msgid "Pirate King"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:297
+#: onepiecebounties/onepiecebounties.py:323
 msgid "Emperor"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:298
+#: onepiecebounties/onepiecebounties.py:324
 msgid "Yonko Commander"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:299
+#: onepiecebounties/onepiecebounties.py:325
 msgid "Supernova"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:300
+#: onepiecebounties/onepiecebounties.py:326
 msgid "Grand Line"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:301
+#: onepiecebounties/onepiecebounties.py:327
 msgid "East Blue"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:302
+#: onepiecebounties/onepiecebounties.py:328
 msgid "Sailing Rookie"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:303
+#: onepiecebounties/onepiecebounties.py:329
 msgid "Sailor"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:315
+#: onepiecebounties/onepiecebounties.py:342
 msgid ""
 "Marine HQ has issued a bounty of **{bounty:,}** {berries} for "
 "**{member.display_name}**, worthy of a **{bounty_tier} Level Threat**!"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:320
-#: onepiecebounties\onepiecebounties.py:372
-#: onepiecebounties\onepiecebounties.py:441
-#: onepiecebounties\onepiecebounties.py:568
+#: onepiecebounties/onepiecebounties.py:347
+#: onepiecebounties/onepiecebounties.py:400
+#: onepiecebounties/onepiecebounties.py:469
+#: onepiecebounties/onepiecebounties.py:601
 msgid "berries"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:320
-#: onepiecebounties\onepiecebounties.py:372
-#: onepiecebounties\onepiecebounties.py:441
-#: onepiecebounties\onepiecebounties.py:568
+#: onepiecebounties/onepiecebounties.py:347
+#: onepiecebounties/onepiecebounties.py:400
+#: onepiecebounties/onepiecebounties.py:469
+#: onepiecebounties/onepiecebounties.py:601
 msgid "berry"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:350
-#: onepiecebounties\onepiecebounties.py:527
-#: onepiecebounties\onepiecebounties.py:542
-#: onepiecebounties\onepiecebounties.py:554
+#: onepiecebounties/onepiecebounties.py:375
+#, docstring
+msgid "🏴‍☠️ Get the bounty of a member."
+msgstr ""
+
+#: onepiecebounties/onepiecebounties.py:377
+#: onepiecebounties/onepiecebounties.py:555
+#: onepiecebounties/onepiecebounties.py:571
+#: onepiecebounties/onepiecebounties.py:586
 msgid "Bots don't have a bounty!"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:359
+#: onepiecebounties/onepiecebounties.py:385
+#, docstring
+msgid "🏴‍☠️ Get the bounty leaderboard."
+msgstr ""
+
+#: onepiecebounties/onepiecebounties.py:387
 msgid "🏴‍☠️ Bounty Leaderboard 🏴‍☠️"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:368
+#: onepiecebounties/onepiecebounties.py:396
 msgid "**{i}.** {member.display_name}: **{bounty:,}** {berries}"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:389
+#: onepiecebounties/onepiecebounties.py:417
 msgid "There are no bounties."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:411
+#: onepiecebounties/onepiecebounties.py:428
+#, docstring
+msgid "Configure One Piece Bounties."
+msgstr ""
+
+#: onepiecebounties/onepiecebounties.py:438
 #, docstring
 msgid "Add a bonus role to the bounty calculation."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:414
+#: onepiecebounties/onepiecebounties.py:441
 msgid "The minimum bounty can't be higher than the maximum bounty!"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:420
+#: onepiecebounties/onepiecebounties.py:448
 #, docstring
 msgid "Remove a bonus role from the bounty calculation."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:426
+#: onepiecebounties/onepiecebounties.py:454
 msgid "This role is not in the list of bonus roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:431
+#: onepiecebounties/onepiecebounties.py:459
 #, docstring
 msgid "List all bonus roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:434
+#: onepiecebounties/onepiecebounties.py:462
 msgid "There are no bonus roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:437
+#: onepiecebounties/onepiecebounties.py:465
 msgid "{role.mention}: {min_bounty:,} - {max_bounty:,} {berries}"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:448
+#: onepiecebounties/onepiecebounties.py:476
 msgid "Bonus Roles"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:449
+#: onepiecebounties/onepiecebounties.py:477
 msgid "The following roles give a bonus to the bounty calculation:"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:470
+#: onepiecebounties/onepiecebounties.py:498
 #, docstring
 msgid "Add a role to the only roles list."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:474
+#: onepiecebounties/onepiecebounties.py:502
 msgid "This role is already in the list of only roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:480
+#: onepiecebounties/onepiecebounties.py:508
 #, docstring
 msgid "Remove a role from the only roles list."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:486
+#: onepiecebounties/onepiecebounties.py:514
 msgid "This role is not in the list of only roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:491
+#: onepiecebounties/onepiecebounties.py:519
 #, docstring
 msgid "List all only roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:494
+#: onepiecebounties/onepiecebounties.py:522
 msgid "There are no only roles."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:497
+#: onepiecebounties/onepiecebounties.py:525
 msgid "{role.mention}: ONLY {only}"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:503
+#: onepiecebounties/onepiecebounties.py:531
 msgid "Only Roles"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:524
+#: onepiecebounties/onepiecebounties.py:552
 #, docstring
 msgid "Add a bonus to a member's bounty."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:539
+#: onepiecebounties/onepiecebounties.py:568
 #, docstring
 msgid "Remove a bonus from a member's bounty."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:551
+#: onepiecebounties/onepiecebounties.py:583
 #, docstring
 msgid "Clear a member's bonus."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:559
+#: onepiecebounties/onepiecebounties.py:592
 #, docstring
 msgid "List all bonuses."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:562
+#: onepiecebounties/onepiecebounties.py:595
 msgid "There are no bonuses."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:565
+#: onepiecebounties/onepiecebounties.py:598
 msgid "{member.mention}: {bonus:,} {berries}"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:575
+#: onepiecebounties/onepiecebounties.py:608
 msgid "Bonuses"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:576
+#: onepiecebounties/onepiecebounties.py:609
 msgid "The following members have a bonus to their bounty:"
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:597
+#: onepiecebounties/onepiecebounties.py:630
 #, docstring
 msgid ""
 "Set the accurate joined at date of a member in the format `YYYY-MM-DD`."
 msgstr ""
 
-#: onepiecebounties\onepiecebounties.py:602
+#: onepiecebounties/onepiecebounties.py:637
 msgid "Please provide a date in the format `YYYY-MM-DD`."
 msgstr ""

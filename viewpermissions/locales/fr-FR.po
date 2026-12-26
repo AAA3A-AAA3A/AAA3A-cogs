@@ -17,48 +17,69 @@ msgstr ""
 "X-Crowdin-File-ID: 322\n"
 "Language: fr_FR\n"
 
-#: viewpermissions\viewpermissions.py:25
+#: viewpermissions/view.py:74
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: viewpermissions/viewpermissions.py:24
 msgid "`{argument}` isn't a valid permission name"
 msgstr "`{argument}` n'est pas un nom de permission valide"
 
-#: viewpermissions\viewpermissions.py:32
+#: viewpermissions/viewpermissions.py:31
 #, docstring
 msgid "A cog to display permissions for roles and members, at guild level or in a specified channel!"
-msgstr "Un bouton pour afficher les permissions pour les rôles et les membres, au niveau de la guilde ou dans un canal spécifique !"
+msgstr "Un cog pour afficher les permissions des rôles et des membres, au niveau du serveur ou dans un salon précis !"
 
-#: viewpermissions\viewpermissions.py:197
+#: viewpermissions/viewpermissions.py:198
 msgid "Advanced "
 msgstr "Avancé "
 
-#: viewpermissions\viewpermissions.py:197
-#: viewpermissions\viewpermissions.py:251
+#: viewpermissions/viewpermissions.py:198
+#: viewpermissions/viewpermissions.py:250
 msgid "View Permissions"
 msgstr "Voir les autorisations"
 
-#: viewpermissions\viewpermissions.py:204
-#: viewpermissions\viewpermissions.py:256
+#: viewpermissions/viewpermissions.py:205
+#: viewpermissions/viewpermissions.py:255
 msgid "\n"
 "**Role(s):** {roles}"
 msgstr "\n"
-"**Rôle(s):** {roles}"
+"**Rôle(s) :** {roles}"
 
-#: viewpermissions\viewpermissions.py:208
-#: viewpermissions\viewpermissions.py:260
+#: viewpermissions/viewpermissions.py:209
+#: viewpermissions/viewpermissions.py:261
 msgid "\n"
 "**Member(s):** {members}"
 msgstr "\n"
-"**Membre(s):** {members}"
+"**Membre(s) :** {members}"
 
-#: viewpermissions\viewpermissions.py:214
+#: viewpermissions/viewpermissions.py:215
 msgid "\n"
 "**Channel:** {channel}"
 msgstr "\n"
-"**Canal:** {channel}"
+"**Salon :** {channel}"
 
-#: viewpermissions\viewpermissions.py:218
-#: viewpermissions\viewpermissions.py:266
+#: viewpermissions/viewpermissions.py:219
+#: viewpermissions/viewpermissions.py:267
 msgid "\n"
 "**Permission(s) checked:** {permissions}"
 msgstr "\n"
-"**Autorisation(s) vérifiée(s):** {permissions}"
+"**Permission(s) vérifiée(s) :** {permissions}"
 
+#: viewpermissions/viewpermissions.py:335
+#, docstring
+msgid "Display permissions for roles and members, at guild level or in a specified channel.\n"
+"\n"
+"        - You can specify several roles and members, and their permissions will be added together.\n"
+"        - If you don't provide a channel, only permissions at the guild level will be displayed.\n"
+"        - If you provide permission(s) and a channel, only these permissions will be displayed for this channel.\n"
+"        - If you provide permission(s) and no channel, all guild channels will be displayed, with a tick if all the specified permissions are true in the channel.\n"
+"        - If you provide permission(s) and no mentionables, the everyone role is used.\n"
+"        "
+msgstr "Afficher les permissions de rôles et de membres, au niveau du serveur ou dans un salon donné.\n"
+"\n"
+"- Vous pouvez indiquer plusieurs rôles et membres, leurs permissions sont alors additionnées.\n"
+"- Sans salon, seules les permissions au niveau du serveur sont affichées.\n"
+"- Avec des permissions et un salon, seules ces permissions sont affichées pour ce salon.\n"
+"- Avec des permissions sans salon, tous les salons du serveur sont affichés, cochés si toutes les permissions indiquées y sont vraies.\n"
+"- Avec des permissions sans rôle ni membre, le rôle everyone est utilisé."

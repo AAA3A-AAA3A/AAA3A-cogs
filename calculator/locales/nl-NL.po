@@ -17,29 +17,62 @@ msgstr ""
 "X-Crowdin-File-ID: 76\n"
 "Language: nl_NL\n"
 
-#: calculator\calculator.py:29
+#: calculator/calculator.py:29
 #, docstring
 msgid "A cog to do calculations from Discord with buttons!"
 msgstr "Een radertje om berekeningen te maken vanuit Discord met knoppen!"
 
-#: calculator\calculator.py:151 calculator\calculator.py:281
-#: calculator\view.py:207 calculator\view.py:214
+#: calculator/calculator.py:215 calculator/calculator.py:390
+#: calculator/view.py:215 calculator/view.py:222
 msgid "Error!"
 msgstr "Fout!"
 
-#: calculator\calculator.py:164
+#: calculator/calculator.py:228
 msgid "{ctx.me.display_name}'s Calculator"
 msgstr "{ctx.me.display_name}Rekenmachine"
 
-#: calculator\view.py:17 calculator\view.py:84
+#: calculator/calculator.py:303
+#, docstring
+msgid "Calculate a simple expression."
+msgstr ""
+
+#: calculator/calculator.py:475
+#, docstring
+msgid "Commands to configure Calculator."
+msgstr ""
+
+#: calculator/calculator.py:484
+#, docstring
+msgid "Set the default state of the react calculations."
+msgstr ""
+
+#: calculator/calculator.py:494
+#, docstring
+msgid "Set the default state of the auto calculations."
+msgstr ""
+
+#: calculator/calculator.py:500
+#, docstring
+msgid "Set the default state of the simple embed mode."
+msgstr ""
+
+#: calculator/calculator.py:510
+#, docstring
+msgid "Set the default state of the result codeblock mode."
+msgstr ""
+
+#: calculator/view.py:19 calculator/view.py:86
 msgid "Exit"
 msgstr "Ga naar"
 
-#: calculator\view.py:37 calculator\view.py:104
+#: calculator/view.py:39 calculator/view.py:106
 msgid "Clear"
 msgstr "Duidelijk"
 
-#: calculator\view.py:280
+#: calculator/view.py:196
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: calculator/view.py:288
 msgid "Nothing in your history."
 msgstr "Niets in je geschiedenis."
-

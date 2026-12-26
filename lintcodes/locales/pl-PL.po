@@ -17,105 +17,136 @@ msgstr ""
 "X-Crowdin-File-ID: 265\n"
 "Language: pl_PL\n"
 
-#: lintcodes\lintcodes.py:32
+#: lintcodes/lintcodes.py:61
+msgid "I couldn't fetch the code from this URL: {error}"
+msgstr ""
+
+#: lintcodes/lintcodes.py:64
+msgid "I couldn't fetch the code from this URL."
+msgstr ""
+
+#: lintcodes/lintcodes.py:69
 #, docstring
 msgid "A cog to lint a code from Discord, with Flake8, PyLint, MyPy, Bandit, Black, Isort, Yapf, AutoFlake8, PyRight and Ruff!"
 msgstr "Tryb do lintowania kodu z Discorda, z Flake8, PyLint, MyPy, Bandit, Black, Isort, Yapf, AutoFlake8, PyRight i Ruff!"
 
-#: lintcodes\lintcodes.py:58
+#: lintcodes/lintcodes.py:95
 msgid "File must be smaller than 20 kio."
 msgstr "Plik musi być mniejszy niż 20 kio."
 
-#: lintcodes\lintcodes.py:71
+#: lintcodes/lintcodes.py:108
 msgid "Incorrect Python file extension."
 msgstr "Nieprawidłowe rozszerzenie pliku Python."
 
-#: lintcodes\lintcodes.py:93
+#: lintcodes/lintcodes.py:124
+msgid "This gist has no files."
+msgstr ""
+
+#: lintcodes/lintcodes.py:135
 msgid "Please provide the code!"
 msgstr "Proszę podać kod!"
 
-#: lintcodes\lintcodes.py:109
+#: lintcodes/lintcodes.py:151
 msgid "Incorrect syntax, please use Markdown's syntax for your code."
 msgstr "Nieprawidłowa składnia, proszę użyć składni Markdown dla swojego kodu."
 
-#: lintcodes\lintcodes.py:113
+#: lintcodes/lintcodes.py:155
 msgid "Incorrect language identifier for your code, use `python` for the code syntax."
 msgstr "Nieprawidłowy identyfikator języka dla kodu, użyj `python` dla składni kodu."
 
-#: lintcodes\lintcodes.py:133
+#: lintcodes/lintcodes.py:175
 #, docstring
 msgid "Format code with Flake8, without flags, just the code."
 msgstr "Formatowanie kodu za pomocą Flake8, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:140
+#: lintcodes/lintcodes.py:182
 #, docstring
-msgid "Format code with Flake8, with flags.\n\n"
-"        **Supported flags:**\n\n"
+msgid "Format code with Flake8, with flags.\n"
+"\n"
+"        **Supported flags:**\n"
+"\n"
 "        - `--code <code>`\n"
 "        - `--count <yes>`\n"
 "        - `--verbose <yes>`\n"
 "        - `--statistics <yes>`\n"
-"        - `--doctests <yes>`\n\n"
-"        - `--color <auto/always/never>`\n\n"
+"        - `--doctests <yes>`\n"
+"\n"
+"        - `--color <auto/always/never>`\n"
+"\n"
 "        - `--ignore <ignore_list>`\n"
-"        - `--select <select_list>`\n\n"
+"        - `--select <select_list>`\n"
+"\n"
 "        - `--max_line_length <integer>`\n"
 "        - `--max_doc_length <integer>`\n"
 "        - `--max_complexity <integer>`\n"
 "        "
-msgstr "Formatowanie kodu za pomocą Flake8, z flagami.\n\n"
-"        **Obsługiwane flagi:**\n\n"
+msgstr "Formatowanie kodu za pomocą Flake8, z flagami.\n"
+"\n"
+"        **Obsługiwane flagi:**\n"
+"\n"
 "        - `--code <code>`\n"
 "        - `--count <yes>`\n"
 "        - `--verbose <yes>`\n"
 "        - `--statistics <yes>`\n"
-"        - `--doctests <yes>`\n\n"
-"        - `--color <auto/always/never>`\n\n"
+"        - `--doctests <yes>`\n"
+"\n"
+"        - `--color <auto/always/never>`\n"
+"\n"
 "        - ? `--ignore <ignore_list>`\n"
-"        - `--select <select_list>`\n\n"
+"        - `--select <select_list>`\n"
+"\n"
 "        - `--max_line_length <integer>`\n"
 "        - `--max_doc_length <integer>`\n"
 "        - `--max_complexity <integer>`\n"
 "        "
 
-#: lintcodes\lintcodes.py:165
+#: lintcodes/lintcodes.py:207
 #, docstring
 msgid "Format code with PyLint, without flags, just the code."
 msgstr "Formatowanie kodu za pomocą PyLint, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:172
+#: lintcodes/lintcodes.py:214
 #, docstring
-msgid "Format code with PyLint, with flags.\n\n"
+msgid "Format code with PyLint, with flags.\n"
+"\n"
 "        **Supported flags:**\n"
-"        - `--code <code>`\n\n"
-"        - `--confidence <high/control_flow/inference_failure/undefined/inference>` = `HIGH CONTROL_FLOW INFERENCE_FAILURE UNDEFINED INFERENCE`\n\n"
+"        - `--code <code>`\n"
+"\n"
+"        - `--confidence <high/control_flow/inference_failure/undefined/inference>` = `HIGH CONTROL_FLOW INFERENCE_FAILURE UNDEFINED INFERENCE`\n"
+"\n"
 "        - `--disable <disable_list>`\n"
 "        - `--enable <enable_list>`\n"
 "        "
-msgstr "Formatowanie kodu za pomocą PyLint, z flagami.\n\n"
+msgstr "Formatowanie kodu za pomocą PyLint, z flagami.\n"
+"\n"
 "        **Obsługiwane flagi:**\n"
-"        - `--code <code>`\n\n"
-"        - `--confidence <high/control_flow/inference_failure/undefined/inference>` = `HIGH CONTROL_FLOW INFERENCE_FAILURE UNDEFINED INFERENCE`\n\n"
+"        - `--code <code>`\n"
+"\n"
+"        - `--confidence <high/control_flow/inference_failure/undefined/inference>` = `HIGH CONTROL_FLOW INFERENCE_FAILURE UNDEFINED INFERENCE`\n"
+"\n"
 "        - `--disable <disable_list>`\n"
 "        - `--enable <enable_list>`\n"
 "        "
 
-#: lintcodes\lintcodes.py:188
+#: lintcodes/lintcodes.py:230
 #, docstring
 msgid "Format code with MyPy, without flags, just the code."
 msgstr "Formatowanie kodu za pomocą MyPy, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:195
+#: lintcodes/lintcodes.py:237
 #, docstring
-msgid "Format code with MyPy, with flags.\n\n"
+msgid "Format code with MyPy, with flags.\n"
+"\n"
 "        **Supported flags:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - Import Discovery:\n"
 "          - `--no_namespace_packages <yes>`\n"
 "          - `--ignore_missing_imports <yes>`\n"
 "          - `--follow_imports <skip/silent/error/normal>`\n"
 "          - `--no_site_packages <yes>`\n"
-"          - `--no_silence_site_packages <yes>`.\n\n"
+"          - `--no_silence_site_packages <yes>`.\n"
+"\n"
 "        - Disallow dynamic typing:\n"
 "          - `--disallow_any_unimported <yes>`\n"
 "          - `--disallow_any_expr <yes>`\n"
@@ -124,7 +155,8 @@ msgid "Format code with MyPy, with flags.\n\n"
 "          - `--disallow_any_generics <yes>`\n"
 "          - `--allow_any_generics <yes>`\n"
 "          - `--disallow_subclassing_any <yes>`\n"
-"          - `--allow_subclassing_any <yes>`\n\n"
+"          - `--allow_subclassing_any <yes>`\n"
+"\n"
 "        - Untyped definitions and calls:\n"
 "          - `--disallow_untyped_calls <yes>`\n"
 "          - `--allow_untyped_calls <yes>`\n"
@@ -135,12 +167,14 @@ msgid "Format code with MyPy, with flags.\n\n"
 "          - `--check_untyped_defs <yes>`\n"
 "          - `--no_check_untyped_defs <yes>`\n"
 "          - `--disallow_untyped_decorators <yes>`\n"
-"          - `--allow_untyped_decorators <yes>`\n\n"
+"          - `--allow_untyped_decorators <yes>`\n"
+"\n"
 "        - None and Optional handling:\n"
 "          - `--implicit_optional <yes>`\n"
 "          - `--no_implicit_optional <yes>`\n"
 "          - `--no_strict_optional <yes>`\n"
-"          - `--strict_optional <yes>`\n\n"
+"          - `--strict_optional <yes>`\n"
+"\n"
 "        - Configuring warnings:\n"
 "          - `--warn_redunant_casts <yes>`\n"
 "          - `--no_warn_redunant_casts <yes>`\n"
@@ -151,7 +185,8 @@ msgid "Format code with MyPy, with flags.\n\n"
 "          - `--warn_return_any <yes>`\n"
 "          - `--no_warn_return_any <yes>`\n"
 "          - `--warn_unreachable <yes>`\n"
-"          - `--no_warn_unreachable <yes>`\n\n"
+"          - `--no_warn_unreachable <yes>`\n"
+"\n"
 "        - Miscellaneous strictness flags:\n"
 "          - `--allow_untyped_globals <yes>`\n"
 "          - `--disallow_untyped_globals <yes>`\n"
@@ -163,7 +198,8 @@ msgid "Format code with MyPy, with flags.\n\n"
 "          - `--no_strict_equality <yes>`\n"
 "          - `--strict_concatenate <yes>`\n"
 "          - `--no_strict_concatenate <yes>`\n"
-"          - `--strict <yes>`\n\n"
+"          - `--strict <yes>`\n"
+"\n"
 "        - Configuring error messages:\n"
 "          - `--show_error_context <yes>`\n"
 "          - `--hide_error_context <yes>`\n"
@@ -175,15 +211,18 @@ msgid "Format code with MyPy, with flags.\n\n"
 "          - `--hide_error_codes <yes>`\n"
 "          - `--pretty <yes>`\n"
 "        "
-msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
+msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n"
+"\n"
 "        **Obsługiwane flagi:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - Import Discovery:\n"
 "          - `--no_namespace_packages <yes>`\n"
 "          - `--ignore_missing_imports <yes>`\n"
 "          - `--follow_imports <skip/silent/error/normal>`\n"
 "          - `--no_site_packages <yes>`\n"
-"          - `--no_silence_site_packages <yes>`.\n\n"
+"          - `--no_silence_site_packages <yes>`.\n"
+"\n"
 "        - Nie zezwalaj na dynamiczne wpisywanie:\n"
 "          - `--disallow_any_unimported <yes>`\n"
 "          - `--disallow_any_expr <yes>`\n"
@@ -192,7 +231,8 @@ msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
 "          - `--disallow_any_generics <yes>`\n"
 "          - `--allow_any_generics <yes>`\n"
 "          - `--disallow_subclassing_any <yes>`\n"
-"          - `--allow_subclassing_any <yes>`\n\n"
+"          - `--allow_subclassing_any <yes>`\n"
+"\n"
 "        - Nietypowe definicje i wywołania:\n"
 "          - `--disallow_untyped_calls <yes>`\n"
 "          - `--allow_untyped_calls <yes>`\n"
@@ -203,12 +243,14 @@ msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
 "          - `--check_untyped_defs <yes>`\n"
 "          - `--no_check_untyped_defs <yes>`\n"
 "          - `--disallow_untyped_decorators <yes>`\n"
-"          - `--allow_untyped_decorators <yes>`\n\n"
+"          - `--allow_untyped_decorators <yes>`\n"
+"\n"
 "        - None and Optional handling:\n"
 "          - `--implicit_optional <yes>`\n"
 "          - `--no_implicit_optional <yes>`\n"
 "          - `--no_strict_optional <yes>`\n"
-"          - `--strict_optional <yes>`\n\n"
+"          - `--strict_optional <yes>`\n"
+"\n"
 "        - Konfigurowanie ostrzeżeń:\n"
 "          - `--warn_redunant_casts <yes>`\n"
 "          - `--no_warn_redunant_casts <yes>`\n"
@@ -219,7 +261,8 @@ msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
 "          - `--warn_return_any <yes>`\n"
 "          - `--no_warn_return_any <yes>`\n"
 "          - `--warn_unreachable <yes>`\n"
-"          - `--no_warn_unreachable <yes>`\n\n"
+"          - `--no_warn_unreachable <yes>`\n"
+"\n"
 "        - Różne flagi ścisłości:\n"
 "          - `--allow_untyped_globals <yes>`\n"
 "          - `--disallow_untyped_globals <yes>`\n"
@@ -231,7 +274,8 @@ msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
 "          - `--no_strict_equality <yes>`\n"
 "          - `--strict_concatenate <yes>`\n"
 "          - `--no_strict_concatenate <yes>`\n"
-"          - `--strict <yes>`\n\n"
+"          - `--strict <yes>`\n"
+"\n"
 "        - Konfigurowanie komunikatów o błędach:\n"
 "          - `--show_error_context <yes>`\n"
 "          - `--hide_error_context <yes>`\n"
@@ -244,91 +288,110 @@ msgstr "Formatowanie kodu za pomocą MyPy, z flagami.\n\n"
 "          - `--pretty <yes>`\n"
 "        "
 
-#: lintcodes\lintcodes.py:277
+#: lintcodes/lintcodes.py:319
 #, docstring
 msgid "Format code with Bandit, without flags, just the code."
 msgstr "Formatuj kod za pomocą Bandit, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:284
+#: lintcodes/lintcodes.py:326
 #, docstring
-msgid "Format code with Bandit, with flags.\n\n"
+msgid "Format code with Bandit, with flags.\n"
+"\n"
 "        **Supported flags:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - `--read <yes>`\n"
-"        - `--verbose <yes>`\n\n"
-"        - `--skip <ignore_list>`\n\n"
+"        - `--verbose <yes>`\n"
+"\n"
+"        - `--skip <ignore_list>`\n"
+"\n"
 "        - `--level <low/medium/high>`\n"
 "        - `--confidence <low/medium/high>`\n"
 "        "
-msgstr "Formatowanie kodu za pomocą Bandit, z flagami.\n\n"
+msgstr "Formatowanie kodu za pomocą Bandit, z flagami.\n"
+"\n"
 "        **Obsługiwane flagi:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - `--read <yes>`\n"
-"        - `--verbose <yes>`\n\n"
-"        - `--skip <ignore_list>`\n\n"
+"        - `--verbose <yes>`\n"
+"\n"
+"        - `--skip <ignore_list>`\n"
+"\n"
 "        - `--level <low/medium/high>`\n"
 "        - `--confidence <low/medium/high>`\n"
 "        "
 
-#: lintcodes\lintcodes.py:303
+#: lintcodes/lintcodes.py:345
 #, docstring
 msgid "Format code with Black, without flags, just the code."
 msgstr "Formatuj kod za pomocą Black, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:309
+#: lintcodes/lintcodes.py:351
 #, docstring
 msgid "Format code with Isort, without flags, just the code."
 msgstr "Formatowanie kodu za pomocą Isort, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:315
+#: lintcodes/lintcodes.py:357
 #, docstring
 msgid "Format code with Yapf, without flags, just the code."
 msgstr "Formatuj kod za pomocą Yapf, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:321
+#: lintcodes/lintcodes.py:363
 #, docstring
 msgid "Format code with AutoPep8, without flags, just the code."
 msgstr "Formatowanie kodu za pomocą AutoPep8, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:327
+#: lintcodes/lintcodes.py:369
 #, docstring
-msgid "Format code with PyRight, without flags, just the code.\n\n"
+msgid "Format code with PyRight, without flags, just the code.\n"
+"\n"
 "        **Supported flags:**\n"
 "        - `--code <code>`\n"
 "        "
-msgstr "Formatowanie kodu za pomocą PyRight, bez flag, tylko kod.\n\n"
+msgstr "Formatowanie kodu za pomocą PyRight, bez flag, tylko kod.\n"
+"\n"
 "        **Obsługiwane flagi:**\n"
 "        - `--code <code>`\n"
 "        "
 
-#: lintcodes\lintcodes.py:338
+#: lintcodes/lintcodes.py:380
 #, docstring
 msgid "Format code with PyRight, with flags."
 msgstr "Formatowanie kodu za pomocą PyRight, z flagami."
 
-#: lintcodes\lintcodes.py:345
+#: lintcodes/lintcodes.py:387
 #, docstring
 msgid "Format code with Ruff, without flags, just the code."
 msgstr "Formatuj kod z Ruff, bez flag, tylko kod."
 
-#: lintcodes\lintcodes.py:352
+#: lintcodes/lintcodes.py:394
 #, docstring
-msgid "Format code with Ruff, with flags.\n\n"
+msgid "Format code with Ruff, with flags.\n"
+"\n"
 "        **Supported flags:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - `--ignore <ignore_list>`\n"
-"        - `--select <select_list>`\n\n"
+"        - `--select <select_list>`\n"
+"\n"
 "        - `--line_length <integer>`\n"
 "        - `--max_doc_length <integer>`\n"
 "        - `--max_complexity <integer>`\n"
 "        "
-msgstr "Formatuj kod z Ruff, z flagami.\n\n"
+msgstr "Formatuj kod z Ruff, z flagami.\n"
+"\n"
 "        **Obsługiwane flagi:**\n"
-"        - `--code <code>`\n\n"
+"        - `--code <code>`\n"
+"\n"
 "        - `--ignore <ignore_list>`\n"
-"        - `--select <select_list>`\n\n"
+"        - `--select <select_list>`\n"
+"\n"
 "        - `--line_length <integer>`\n"
 "        - `--max_doc_length <integer>`\n"
 "        - `--max_complexity <integer>`\n"
 "        "
 
+#: lintcodes/linter.py:79
+msgid "Unable to run `{shell_command}`: {error}"
+msgstr ""

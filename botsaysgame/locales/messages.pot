@@ -2,27 +2,34 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: botsaysgame\botsaysgame.py:25
+#: botsaysgame/botsaysgame.py:24
 #, docstring
 msgid ""
 "Play the Bot Says... game, where the bot says something easy to do, and you "
 "have to do it to not be eliminated!"
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:50
+#: botsaysgame/botsaysgame.py:36
+#, docstring
+msgid ""
+"Play the Bot Says... game, where the bot says something easy to do, and you "
+"have to do it to not be eliminated."
+msgstr ""
+
+#: botsaysgame/botsaysgame.py:49
 msgid "Round {round}"
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:58
+#: botsaysgame/botsaysgame.py:57
 msgid ""
 "-# Remaining players...\n"
 "{players}\n"
@@ -33,109 +40,109 @@ msgid ""
 "-# Time ends {timestamp}"
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:87
+#: botsaysgame/botsaysgame.py:87
 msgid "All players would be eliminated this round! I let you continue..."
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:97
+#: botsaysgame/botsaysgame.py:97
 msgid "No one was eliminated this round!"
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:105
+#: botsaysgame/botsaysgame.py:105
 msgid "Eliminated players this round..."
 msgstr ""
 
-#: botsaysgame\botsaysgame.py:113
+#: botsaysgame/botsaysgame.py:113
 msgid "Congratulations **{winner.display_name}**! You won the game!"
 msgstr ""
 
-#: botsaysgame\tests.py:106
+#: botsaysgame/tests.py:107
 msgid ""
-"You are not a player in this game or you are already eliminated during a "
+"You are not a player in this game, or you were already eliminated in a "
 "previous round!"
 msgstr ""
 
-#: botsaysgame\tests.py:114
+#: botsaysgame/tests.py:115
 msgid "You already succeeded in this round!"
 msgstr ""
 
-#: botsaysgame\tests.py:120
+#: botsaysgame/tests.py:121
 msgid "You are already eliminated!"
 msgstr ""
 
-#: botsaysgame\tests.py:144
+#: botsaysgame/tests.py:145
 msgid "Your answer"
 msgstr ""
 
-#: botsaysgame\tests.py:195
+#: botsaysgame/tests.py:196
 msgid "Press the {color} {type} button."
 msgstr ""
 
-#: botsaysgame\tests.py:209
+#: botsaysgame/tests.py:210
 msgid "Make a selection!"
 msgstr ""
 
-#: botsaysgame\tests.py:220
+#: botsaysgame/tests.py:221
 msgid "Select {word} from the menu below."
 msgstr ""
 
-#: botsaysgame\tests.py:230
+#: botsaysgame/tests.py:231
 msgid "Write {word} here."
 msgstr ""
 
-#: botsaysgame\tests.py:241
+#: botsaysgame/tests.py:242
 msgid "Ping __{player.name}__ here."
 msgstr ""
 
-#: botsaysgame\tests.py:253 botsaysgame\tests.py:295
+#: botsaysgame/tests.py:254 botsaysgame/tests.py:296
 msgid "Submit!"
 msgstr ""
 
-#: botsaysgame\tests.py:262
+#: botsaysgame/tests.py:263
 msgid "Quick Math! {a} - {b} = ??"
 msgstr ""
 
-#: botsaysgame\tests.py:278
+#: botsaysgame/tests.py:279
 msgid "React to this message with {emoji}."
 msgstr ""
 
-#: botsaysgame\tests.py:305
+#: botsaysgame/tests.py:306
 msgid ""
 "Click the button then provide one ENGLISH word between five and ten letters "
 "in the box provided. You can only use each word once."
 msgstr ""
 
-#: botsaysgame\view.py:21
+#: botsaysgame/view.py:21
 msgid "Join Game"
 msgstr ""
 
-#: botsaysgame\view.py:22
+#: botsaysgame/view.py:22
 msgid "Leave"
 msgstr ""
 
-#: botsaysgame\view.py:23
+#: botsaysgame/view.py:23
 msgid "View Players (1)"
 msgstr ""
 
-#: botsaysgame\view.py:24
+#: botsaysgame/view.py:24
 msgid "Start Game!"
 msgstr ""
 
-#: botsaysgame\view.py:31
+#: botsaysgame/view.py:31
 msgid "🤖 {bot.display_name} says... Game 📜"
 msgstr ""
 
-#: botsaysgame\view.py:32
+#: botsaysgame/view.py:32
 msgid ""
-"Click the button below to join the party! Please note that the maximum "
-"amount of players is 30."
+"Click the button below to **join the party**! Please note that the maximum "
+"amount of players is **30**."
 msgstr ""
 
-#: botsaysgame\view.py:39
+#: botsaysgame/view.py:39
 msgid "Rules:"
 msgstr ""
 
-#: botsaysgame\view.py:40
+#: botsaysgame/view.py:40
 msgid ""
 "- Each time the bot says something, you have to do it.\n"
 "- If you don't do it, you will be eliminated.\n"
@@ -143,50 +150,50 @@ msgid ""
 "- The last player remaining wins.\n"
 msgstr ""
 
-#: botsaysgame\view.py:48 botsaysgame\view.py:121
+#: botsaysgame/view.py:48 botsaysgame/view.py:127
 msgid "Hosted by {host.display_name}"
 msgstr ""
 
-#: botsaysgame\view.py:72
+#: botsaysgame/view.py:72
 msgid "You have already joined the game!"
 msgstr ""
 
-#: botsaysgame\view.py:77
+#: botsaysgame/view.py:78
 msgid "The game is full, you can't join!"
 msgstr ""
 
-#: botsaysgame\view.py:81 botsaysgame\view.py:98
+#: botsaysgame/view.py:83 botsaysgame/view.py:101
 msgid "View Players ({len_players})"
 msgstr ""
 
-#: botsaysgame\view.py:88
+#: botsaysgame/view.py:90
 msgid "You have joined the game!"
 msgstr ""
 
-#: botsaysgame\view.py:94
+#: botsaysgame/view.py:96
 msgid "You have not joined the game!"
 msgstr ""
 
-#: botsaysgame\view.py:105
+#: botsaysgame/view.py:108
 msgid "You have left the game!"
 msgstr ""
 
-#: botsaysgame\view.py:113
+#: botsaysgame/view.py:118
 msgid "No one has joined the game yet!"
 msgstr ""
 
-#: botsaysgame\view.py:117
+#: botsaysgame/view.py:123
 msgid "{bot} Says... Game — Players"
 msgstr ""
 
-#: botsaysgame\view.py:140
+#: botsaysgame/view.py:148
 msgid "You can't start the game!"
 msgstr ""
 
-#: botsaysgame\view.py:144
+#: botsaysgame/view.py:152
 msgid "You need at least 2 players to start the game!"
 msgstr ""
 
-#: botsaysgame\view.py:161
+#: botsaysgame/view.py:169
 msgid "You can't cancel the game!"
 msgstr ""

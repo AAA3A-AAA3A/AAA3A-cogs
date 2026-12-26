@@ -17,74 +17,80 @@ msgstr ""
 "X-Crowdin-File-ID: 96\n"
 "Language: ro_RO\n"
 
-#: rolesbuttons\converters.py:68
+#: rolesbuttons/converters.py:71
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "Rolul {role.mention} este un rol de integrare a robotului și nu poate fi atribuit sau eliminat."
 
-#: rolesbuttons\converters.py:74
+#: rolesbuttons/converters.py:77
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "Rolul {role.mention} este un rol de integrare și nu poate fi atribuit sau eliminat."
 
-#: rolesbuttons\converters.py:80
+#: rolesbuttons/converters.py:83
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "Rolul {role.mention} este un rol de abonat premium și poate fi atribuit sau eliminat doar prin creșterea Nitro pe server."
 
-#: rolesbuttons\converters.py:86
+#: rolesbuttons/converters.py:89
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "Rolul {role.mention} este mai mare decât cel mai înalt rol al meu în ierarhia discordiei."
 
-#: rolesbuttons\converters.py:92
+#: rolesbuttons/converters.py:95
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "Rolul {role.mention} este mai mare decât cel mai înalt rol al tău în ierarhia discordiei."
 
-#: rolesbuttons\converters.py:108
+#: rolesbuttons/converters.py:113
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Rolul trebuie să fie un emoji urmat de un rol separat fie de `;`, `,`, `|`, fie de `-`."
 
-#: rolesbuttons\rolesbuttons.py:29
+#: rolesbuttons/rolesbuttons.py:29
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Eu trebuie să fiu autorul mesajului. Puteți folosi EmbedUtils de AAA3A pentru a trimite unul."
 
-#: rolesbuttons\rolesbuttons.py:38
+#: rolesbuttons/rolesbuttons.py:38
 #, docstring
 msgid "A cog to have roles-buttons!"
 msgstr "O rotiță pentru a avea roluri-butoni!"
 
-#: rolesbuttons\rolesbuttons.py:120
+#: rolesbuttons/rolesbuttons.py:123
 msgid "This message is not in Config."
 msgstr "Acest mesaj nu se află în Config."
 
-#: rolesbuttons\rolesbuttons.py:123
+#: rolesbuttons/rolesbuttons.py:126
 msgid "This button is not in Config."
 msgstr "Acest buton nu se află în Config."
 
-#: rolesbuttons\rolesbuttons.py:131
+#: rolesbuttons/rolesbuttons.py:134
 msgid "The role ({role_id}) I have to give you no longer exists. Please notify an administrator of this server."
 msgstr "Rolul ({role_id}) pe care trebuie să vi-l dau nu mai există. Vă rugăm să anunțați un administrator al acestui server."
 
-#: rolesbuttons\rolesbuttons.py:150
+#: rolesbuttons/rolesbuttons.py:154
 msgid "Role-button of {interaction.message.id} in {interaction.channel.id}."
 msgstr "Butonul de rol al {interaction.message.id} în {interaction.channel.id}."
 
-#: rolesbuttons\rolesbuttons.py:156
+#: rolesbuttons/rolesbuttons.py:160
 msgid "I could not add the {role.mention} ({role.id}) role to you. Please notify an administrator of this server."
 msgstr "Nu am putut să vă adaug rolul {role.mention} ({role.id}). Vă rugăm să anunțați un administrator al acestui server."
 
-#: rolesbuttons\rolesbuttons.py:164
+#: rolesbuttons/rolesbuttons.py:168
 msgid "You now have the {role.mention} ({role.id}) role."
 msgstr "Acum aveți rolul {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:175
+#: rolesbuttons/rolesbuttons.py:179
 msgid "I could not remove the role {role.mention} ({role.id}) role from you. Please notify an administrator of this server."
 msgstr "Nu am putut elimina rolul {role.mention} ({role.id}) de la dumneavoastră. Vă rugăm să anunțați un administrator al acestui server."
 
-#: rolesbuttons\rolesbuttons.py:183
+#: rolesbuttons/rolesbuttons.py:187
 msgid "You no longer have the role {role.mention} ({role.id})."
 msgstr "Nu mai aveți rolul {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:233
+#: rolesbuttons/rolesbuttons.py:223
 #, docstring
-msgid "Add a role-button for a message.\n\n"
+msgid "Group of commands to use RolesButtons."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:236
+#, docstring
+msgid "Add a role-button for a message.\n"
+"\n"
 "        (Use the number for the color.)\n"
 "        • `primary`: 1\n"
 "        • `secondary`: 2\n"
@@ -97,7 +103,8 @@ msgid "Add a role-button for a message.\n\n"
 "        • `green`: 3\n"
 "        • `red`: 4\n"
 "        "
-msgstr "Adăugați un buton de rol pentru un mesaj.\n\n"
+msgstr "Adăugați un buton de rol pentru un mesaj.\n"
+"\n"
 "        (Folosiți numărul pentru culoare.)\n"
 "        - `primary`: 1\n"
 "        - `secundary`: 2\n"
@@ -111,130 +118,143 @@ msgstr "Adăugați un buton de rol pentru un mesaj.\n\n"
 "        - `red`: 4\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:254 rolesbuttons\rolesbuttons.py:317
+#: rolesbuttons/rolesbuttons.py:257 rolesbuttons/rolesbuttons.py:321
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Nu am suficiente permisiuni pe canalul în care se află mesajul pe care l-ați specificat.\n"
 "Am nevoie de permisiuni pentru a vedea mesajele din acel canal."
 
-#: rolesbuttons\rolesbuttons.py:260
+#: rolesbuttons/rolesbuttons.py:263
 msgid "You have to specify at least an emoji or a label."
 msgstr "Trebuie să specificați cel puțin un emoji sau o etichetă."
 
-#: rolesbuttons\rolesbuttons.py:267
+#: rolesbuttons/rolesbuttons.py:270
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Emoji-ul pe care l-ați selectat pare invalid. Verificați dacă este un emoji. Dacă aveți Nitro, este posibil să fi utilizat un emoji personalizat de pe un alt server."
 
-#: rolesbuttons\rolesbuttons.py:274 rolesbuttons\rolesbuttons.py:336
+#: rolesbuttons/rolesbuttons.py:277 rolesbuttons/rolesbuttons.py:340
 msgid "This message already has components."
 msgstr "Acest mesaj are deja componente."
 
-#: rolesbuttons\rolesbuttons.py:278 rolesbuttons\rolesbuttons.py:340
+#: rolesbuttons/rolesbuttons.py:281 rolesbuttons/rolesbuttons.py:344
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "Nu pot face mai mult de 25 de butoane de roluri pentru un mesaj."
 
-#: rolesbuttons\rolesbuttons.py:302
+#: rolesbuttons/rolesbuttons.py:306
 #, docstring
-msgid "Add roles-buttons for a message.\n\n"
+msgid "Add roles-buttons for a message.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
-msgstr "Adăugați butoane de roluri pentru un mesaj.\n\n"
+msgstr "Adăugați butoane de roluri pentru un mesaj.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3````\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:308
+#: rolesbuttons/rolesbuttons.py:312 rolesbuttons/rolesbuttons.py:390
 msgid "You have not specified any valid role-button."
 msgstr "Nu ați specificat niciun buton de rol valid."
 
-#: rolesbuttons\rolesbuttons.py:329
+#: rolesbuttons/rolesbuttons.py:333
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Un emoji pe care l-ați selectat pare invalid. Verificați dacă este un emoji. Dacă aveți Nitro, este posibil să fi utilizat un emoji personalizat de pe un alt server."
 
-#: rolesbuttons\rolesbuttons.py:365
+#: rolesbuttons/rolesbuttons.py:373
 #, docstring
-msgid "Choose a mode for the roles-buttons of a message.\n\n"
-"        Type `add_or_remove`:\n"
-"        - Users get the role if they do not already have it, or lose it.\n"
-"        Type `add_only`:\n"
-"        - Users can only get the role, but only manual action will remove it.\n"
-"        Type `remove_only`:\n"
-"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
-"        Type `replace`:\n"
-"        - Same as add_or_remove, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+msgid "Create a message with a nice embed and roles-buttons.\n"
+"\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 Important Roles:`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 #ff0000 Important Roles:`\n"
 "        "
-msgstr "Alegeți un mod pentru butoanele de roluri ale unui mesaj.\n\n"
-"        Tip `add_or_remove`:\n"
-"        - Utilizatorii primesc rolul dacă nu îl au deja sau îl pierd.\n"
-"        Tip `add_only`:\n"
-"        - Utilizatorii pot doar să primească rolul, dar numai o acțiune manuală îl va elimina.\n"
-"        Type `remove_only`:\n"
-"        - Utilizatorii pot pierde un rol doar dacă îl pierd și nu îl vor putea obține din nou fără o acțiune manuală.\n"
-"        Tip `replace`:\n"
-"        - Același lucru ca și add_or_remove, dar rolurile din acest mesaj se vor exclude reciproc, iar obținerea unuia îl va elimina pe cel anterior.\n"
-"        "
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:379
+#: rolesbuttons/rolesbuttons.py:382
+msgid "I don't have the permission to send messages in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:386
+msgid "I don't have the permission to add reactions in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:407
+#, docstring
+msgid "Choose a mode for the roles-buttons of a message.\n"
+"\n"
+"        Mode `add_or_remove`:\n"
+"        - Users get the role if they do not already have it, or lose it.\n"
+"        Mode `add_only`:\n"
+"        - Users can only get the role, but only manual action will remove it.\n"
+"        Mode `remove_only`:\n"
+"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
+"        Mode `replace`:\n"
+"        - Same as `add_or_remove`, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+"        "
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:421
 msgid "No role-button is configured for this message. e"
 msgstr "Nu este configurat niciun buton de rol pentru acest mesaj. e"
 
-#: rolesbuttons\rolesbuttons.py:384
+#: rolesbuttons/rolesbuttons.py:427
 msgid "Mode set for the roles-buttons of this message."
 msgstr "Modul stabilit pentru butoanele de roluri din acest mesaj."
 
-#: rolesbuttons\rolesbuttons.py:390
+#: rolesbuttons/rolesbuttons.py:436
 #, docstring
-msgid "Remove a role-button for a message.\n\n"
+msgid "Remove a role-button for a message.\n"
+"\n"
 "        Use `[p]rolesbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Îndepărtați un buton de rol pentru un mesaj.\n\n"
+msgstr "Îndepărtați un buton de rol pentru un mesaj.\n"
+"\n"
 "        Utilizați `[p]rolesbuttons list <message>` pentru a găsi identificatorul de configurare.\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:397 rolesbuttons\rolesbuttons.py:426
-#: rolesbuttons\rolesbuttons.py:448
+#: rolesbuttons/rolesbuttons.py:443 rolesbuttons/rolesbuttons.py:470
+#: rolesbuttons/rolesbuttons.py:492
 msgid "No role-button is configured for this message."
 msgstr "Nu este configurat niciun buton de rol pentru acest mesaj."
 
-#: rolesbuttons\rolesbuttons.py:401
+#: rolesbuttons/rolesbuttons.py:447
 msgid "I wasn't watching for this button on this message."
 msgstr "Nu am urmărit acest buton pe acest mesaj."
 
-#: rolesbuttons\rolesbuttons.py:418 rolesbuttons\rolesbuttons.py:435
+#: rolesbuttons/rolesbuttons.py:462 rolesbuttons/rolesbuttons.py:479
 msgid "Roles-buttons cleared for this message."
 msgstr "Butoanele de roluri au fost eliminate pentru acest mesaj."
 
-#: rolesbuttons\rolesbuttons.py:422
+#: rolesbuttons/rolesbuttons.py:466
 #, docstring
 msgid "Clear all roles-buttons for a message."
 msgstr "Ștergeți toate butoanele de roluri pentru un mesaj."
 
-#: rolesbuttons\rolesbuttons.py:440
+#: rolesbuttons/rolesbuttons.py:484
 #, docstring
 msgid "List all roles-buttons of this server or display the settings for a specific one."
 msgstr "Enumeră toate butoanele de roluri ale acestui server sau afișează setările pentru unul anume."
 
-#: rolesbuttons\rolesbuttons.py:454
+#: rolesbuttons/rolesbuttons.py:498
 msgid "No roles-buttons in this server."
 msgstr "Nu există butoane de roluri în acest server."
 
-#: rolesbuttons\rolesbuttons.py:456
+#: rolesbuttons/rolesbuttons.py:500
 msgid "Roles Buttons"
 msgstr "Butoane de roluri"
 
-#: rolesbuttons\rolesbuttons.py:457
+#: rolesbuttons/rolesbuttons.py:501
 msgid "There is {len_roles_buttons} roles buttons in this server."
 msgstr "Există {len_roles_buttons} butoane de roluri în acest server."
 
-#: rolesbuttons\rolesbuttons.py:467
+#: rolesbuttons/rolesbuttons.py:511
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Mesaj Jump Link: {message_jump_link}\n"
 
-#: rolesbuttons\rolesbuttons.py:488
+#: rolesbuttons/rolesbuttons.py:532
 #, docstring
 msgid "Clear all roles-buttons for a guild."
 msgstr "Șterge toate butoanele de roluri pentru o breaslă."
 
-#: rolesbuttons\rolesbuttons.py:490
+#: rolesbuttons/rolesbuttons.py:534
 msgid "All roles-buttons purged."
 msgstr "Toate rolurile-butoanele au fost eliminate."
-

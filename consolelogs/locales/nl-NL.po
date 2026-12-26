@@ -17,33 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 261\n"
 "Language: nl_NL\n"
 
-#: consolelogs\consolelogs.py:102
+#: consolelogs/consolelogs.py:106
 #, docstring
 msgid "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!"
 msgstr "Een cog om console logs weer te geven, met knoppen en filter opties, en om commando's te versturen in ingestelde kanalen!"
 
-#: consolelogs\consolelogs.py:264
+#: consolelogs/consolelogs.py:284
 msgid "No logs to display."
 msgstr "Geen logs om weer te geven."
 
-#: consolelogs\consolelogs.py:415
+#: consolelogs/consolelogs.py:392
+#, docstring
+msgid "View a console log, for a provided level/logger name."
+msgstr ""
+
+#: consolelogs/consolelogs.py:434
 #, docstring
 msgid "Scroll the console logs, for all levels/loggers or provided level/logger name."
 msgstr "Scroll door de console logs, voor alle levels/loggers of geef een naam van een level/logger."
 
-#: consolelogs\consolelogs.py:451
+#: consolelogs/consolelogs.py:469
 #, docstring
 msgid "View the console logs one by one, for all levels/loggers or provided level/logger name."
 msgstr "Bekijk de console logs één voor één, voor alle levels/loggers of geef een naam van een level/logger."
 
-#: consolelogs\consolelogs.py:462
+#: consolelogs/consolelogs.py:480
 #, docstring
 msgid "Display the stats for the bot logs since the bot start."
 msgstr "De statistieken van de botlogs sinds de botstart weergeven."
 
-#: consolelogs\consolelogs.py:495
+#: consolelogs/consolelogs.py:519
 #, docstring
-msgid "Enable errors logging in a channel.\n\n"
+msgid "Enable errors logging in a channel.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `channel`: The channel where the commands errors will be sent.\n"
 "        - `global_errors`: Log errors for the entire bot, not just the channel server.\n"
@@ -54,7 +60,8 @@ msgid "Enable errors logging in a channel.\n\n"
 "        - `guild_invite`: Add a button \"Guild Invite\" in commands errors logs, only for community servers.\n"
 "        - `ignored_cogs`: Ignore some cogs for `prefixed_commands_errors` and `slash_commands_errors`. You have to use the cog qualified_name like `ConsoleLogs` for this cog.\n"
 "        "
-msgstr "Het loggen van fouten in een kanaal inschakelen.\n\n"
+msgstr "Het loggen van fouten in een kanaal inschakelen.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `kanaal`: Het kanaal waar de fouten van de commando's naartoe worden gestuurd.\n"
 "        - `global_errors`: Log fouten voor de hele bot, niet alleen de kanaalserver.\n"
@@ -66,29 +73,32 @@ msgstr "Het loggen van fouten in een kanaal inschakelen.\n\n"
 "        - genegeerde_koggen`: Negeer sommige tandwielen voor `prefixed_commands_errors` en `slash_commands_errors`. Je moet de cog qualified_name gebruiken zoals `ConsoleLogs` voor deze cog.\n"
 "        "
 
-#: consolelogs\consolelogs.py:516
+#: consolelogs/consolelogs.py:540
 msgid "I don't have the permissions to send embeds in this channel."
 msgstr "Ik heb geen permissies om embeds te sturen in dit channel."
 
-#: consolelogs\consolelogs.py:532
+#: consolelogs/consolelogs.py:556
 msgid "Errors logging enabled in {channel.mention}."
 msgstr "Foutregistratie ingeschakeld in {channel.mention}."
 
-#: consolelogs\consolelogs.py:540
+#: consolelogs/consolelogs.py:558
+msgid "⚠️ Everyone can see this channel, and logs may contain sensitive data."
+msgstr ""
+
+#: consolelogs/consolelogs.py:569
 #, docstring
 msgid "Disable errors logging in a channel."
 msgstr "Schakel foutregistratie uit in een kanaal."
 
-#: consolelogs\consolelogs.py:543
+#: consolelogs/consolelogs.py:572
 msgid "Errors logging isn't enabled in this channel."
 msgstr "Foutregistratie is niet ingeschakeld in dit kanaal."
 
-#: consolelogs\consolelogs.py:546
+#: consolelogs/consolelogs.py:575
 msgid "Errors logging disabled in {channel.mention}."
 msgstr "Foutregistratie uitgeschakeld in {channel.mention}."
 
-#: consolelogs\consolelogs.py:550
+#: consolelogs/consolelogs.py:579
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Krijg een embed om de lusstatus te controleren."
-

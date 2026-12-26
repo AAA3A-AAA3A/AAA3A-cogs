@@ -17,42 +17,57 @@ msgstr ""
 "X-Crowdin-File-ID: 78\n"
 "Language: tr_TR\n"
 
-#: clearchannel\clearchannel.py:20
+#: clearchannel/clearchannel.py:19
 #, docstring
-msgid "A cog to delete ALL messages of a channel!\n\n"
+msgid "A cog to delete ALL messages of a channel!\n"
+"\n"
 "    ⚠ The channel will be cloned, and then **deleted**.\n"
 "    "
-msgstr "Bir kanalın TÜM mesajlarını silmek için bir çark!\n\n"
+msgstr "Bir kanalın TÜM mesajlarını silmek için bir çark!\n"
+"\n"
 "    ⚠ Kanal kopyalanacak ve ardından **silinecektir**.\n"
 "    "
 
-#: clearchannel\clearchannel.py:97
+#: clearchannel/clearchannel.py:83
+#, docstring
+msgid "Delete ALL messages from the current channel by duplicating it and then deleting it.\n"
+"\n"
+"        For security reasons, only the server owner and the bot owner can use the command. Use the \"permissions\" cog for more options.\n"
+"        ⚠ The channel will be cloned, and then **deleted**.\n"
+"        "
+msgstr ""
+
+#: clearchannel/clearchannel.py:95
 msgid "⚠️ - ClearChannel"
 msgstr "⚠️ - ClearChannel"
 
-#: clearchannel\clearchannel.py:98
+#: clearchannel/clearchannel.py:96
 msgid "Do you really want to delete ALL messages from channel {old_channel.mention} ({old_channel.id})?\n"
 "⚠ The channel will be cloned, and then **deleted**."
 msgstr "Gerçekten {old_channel.mention} ({old_channel.id}) kanalındaki TÜM mesajları silmek istiyor musunuz?\n"
 "⚠ Kanal kopyalanacak ve ardından **silinecek**."
 
-#: clearchannel\clearchannel.py:130
+#: clearchannel/clearchannel.py:132
 msgid "Clear Channel requested by {ctx.author} ({ctx.author.id})."
 msgstr "Kanal Temizleme {ctx.author} ({ctx.author.id}) tarafından talep edildi."
 
-#: clearchannel\clearchannel.py:136
+#: clearchannel/clearchannel.py:138
 msgid "🗑️-Deleted-{old_channel.name}"
 msgstr "🗑️-Silindi-{old_channel.name}"
 
-#: clearchannel\clearchannel.py:150
+#: clearchannel/clearchannel.py:154
 msgid "ClearChannel"
 msgstr "ClearChannel"
 
-#: clearchannel\clearchannel.py:151
+#: clearchannel/clearchannel.py:155
 msgid "ALL the messages in this channel have been deleted..."
 msgstr "Bu kanaldaki TÜM mesajlar silindi..."
 
-#: clearchannel\clearchannel.py:174
+#: clearchannel/clearchannel.py:180
 msgid "All messages in channel #{old_channel.name} ({old_channel.id}) have been deleted! You can find the new channel, with the same permissions: #{new_channel.name} ({new_channel.id})."
 msgstr "Kanal #{old_channel.name} ({old_channel.id}) içindeki tüm mesajlar silindi! Aynı izinlerle yeni kanalı bulabilirsiniz: #{new_channel.name} ({new_channel.id})."
 
+#: clearchannel/clearchannel.py:189
+#, docstring
+msgid "Configure ClearChannel for your server."
+msgstr ""

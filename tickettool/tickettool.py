@@ -1059,9 +1059,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         confirmation: bool | None = None,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Close an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         config = await self.get_config(ticket.guild, ticket.profile)
         if config["delete_on_close"]:
@@ -1106,9 +1107,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         confirmation: bool | None = None,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Lock an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         if isinstance(ticket.channel, discord.TextChannel):
             raise commands.UserFeedbackCheckFailure(_("Cannot execute action on a text channel."))
@@ -1148,9 +1150,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         self,
         ctx: commands.Context,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Unlock an existing locked Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         if isinstance(ticket.channel, discord.TextChannel):
             raise commands.UserFeedbackCheckFailure(_("Cannot execute action on a text channel."))
@@ -1176,9 +1179,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         new_name: str,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Rename an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         await ticket.rename(new_name, ctx.author, reason=reason)
 
@@ -1202,13 +1206,14 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         confirmation: bool | None = False,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Delete an existing Ticket.
 
         If a logs channel is defined, an html file containing all the messages of this ticket will be generated.
         (Attachments are not supported, as they are saved with their Discord link)
         """
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         config = await self.get_config(ticket.guild, ticket.profile)
         if not confirmation and not ctx.assume_yes:
@@ -1251,9 +1256,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         member: discord.Member | None = None,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Claim an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         if member is None:
             member = ctx.author
@@ -1278,9 +1284,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         self,
         ctx: commands.Context,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Unclaim an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         await ticket.unclaim_ticket(ticket.claim, ctx.author, reason=reason)
 
@@ -1304,9 +1311,10 @@ class TicketTool(settings, DashboardIntegration, Cog):
         ctx: commands.Context,
         new_owner: discord.Member,
         *,
-        reason: str | None = _("No reason provided."),
+        reason: str | None = None,
     ) -> None:
         """Change the owner of an existing Ticket."""
+        reason = reason or _("No reason provided.")
         ticket: Ticket = await self.get_ticket(ctx.channel)
         if new_owner is None:
             new_owner = ctx.author

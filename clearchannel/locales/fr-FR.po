@@ -17,42 +17,59 @@ msgstr ""
 "X-Crowdin-File-ID: 78\n"
 "Language: fr_FR\n"
 
-#: clearchannel\clearchannel.py:20
+#: clearchannel/clearchannel.py:19
 #, docstring
-msgid "A cog to delete ALL messages of a channel!\n\n"
+msgid "A cog to delete ALL messages of a channel!\n"
+"\n"
 "    ⚠ The channel will be cloned, and then **deleted**.\n"
 "    "
-msgstr "Un bouton pour supprimer TOUS les messages d'un canal !\n\n"
-"    Le canal sera cloné, puis **supprimé**.\n"
-"    "
+msgstr "Un cog pour supprimer TOUS les messages d'un salon !\n"
+"\n"
+"⚠ Le salon sera cloné, puis **supprimé**."
 
-#: clearchannel\clearchannel.py:97
+#: clearchannel/clearchannel.py:83
+#, docstring
+msgid "Delete ALL messages from the current channel by duplicating it and then deleting it.\n"
+"\n"
+"        For security reasons, only the server owner and the bot owner can use the command. Use the \"permissions\" cog for more options.\n"
+"        ⚠ The channel will be cloned, and then **deleted**.\n"
+"        "
+msgstr "Supprimer TOUS les messages du salon actuel en le dupliquant puis en le supprimant.\n"
+"\n"
+"Pour des raisons de sécurité, seuls le propriétaire du serveur et celui du bot peuvent utiliser cette commande. Utilisez le cog \"permissions\" pour plus d'options.\n"
+"⚠ Le salon sera cloné, puis **supprimé**."
+
+#: clearchannel/clearchannel.py:95
 msgid "⚠️ - ClearChannel"
 msgstr "⚠️ - ClearChannel"
 
-#: clearchannel\clearchannel.py:98
+#: clearchannel/clearchannel.py:96
 msgid "Do you really want to delete ALL messages from channel {old_channel.mention} ({old_channel.id})?\n"
 "⚠ The channel will be cloned, and then **deleted**."
-msgstr "Voulez-vous vraiment supprimer TOUS les messages du canal {old_channel.mention} ({old_channel.id}) ?\n"
-"⚠ Le canal sera cloné, puis **supprimé**."
+msgstr "Voulez-vous vraiment supprimer TOUS les messages du salon {old_channel.mention} ({old_channel.id}) ?\n"
+"⚠ Le salon sera cloné, puis **supprimé**."
 
-#: clearchannel\clearchannel.py:130
+#: clearchannel/clearchannel.py:132
 msgid "Clear Channel requested by {ctx.author} ({ctx.author.id})."
 msgstr "Clear Channel demandé par {ctx.author} ({ctx.author.id})."
 
-#: clearchannel\clearchannel.py:136
+#: clearchannel/clearchannel.py:138
 msgid "🗑️-Deleted-{old_channel.name}"
 msgstr "🗑️-Supprimé-{old_channel.name}"
 
-#: clearchannel\clearchannel.py:150
+#: clearchannel/clearchannel.py:154
 msgid "ClearChannel"
 msgstr "ClearChannel"
 
-#: clearchannel\clearchannel.py:151
+#: clearchannel/clearchannel.py:155
 msgid "ALL the messages in this channel have been deleted..."
 msgstr "Tous les messages de ce salon ont été supprimés..."
 
-#: clearchannel\clearchannel.py:174
+#: clearchannel/clearchannel.py:180
 msgid "All messages in channel #{old_channel.name} ({old_channel.id}) have been deleted! You can find the new channel, with the same permissions: #{new_channel.name} ({new_channel.id})."
-msgstr "Tous les messages du salon #{old_channel.name} ({old_channel.id}) ont été supprimés ! Vous pouvez trouver le nouveau canal, avec les mêmes permissions : #{new_channel.name} ({new_channel.id})."
+msgstr "Tous les messages du salon #{old_channel.name} ({old_channel.id}) ont été supprimés ! Vous trouverez le nouveau salon, avec les mêmes permissions : #{new_channel.name} ({new_channel.id})."
 
+#: clearchannel/clearchannel.py:189
+#, docstring
+msgid "Configure ClearChannel for your server."
+msgstr "Configurer ClearChannel pour votre serveur."

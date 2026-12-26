@@ -2,358 +2,370 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: personalreact\personalreact.py:23
+#: personalreact/personalreact.py:24
 #, docstring
 msgid ""
 "Make the bot react to messages with your mention, reply, your user ID or a "
 "custom trigger, based on roles perks!"
 msgstr ""
 
-#: personalreact\personalreact.py:284
+#: personalreact/personalreact.py:283
+#, docstring
+msgid ""
+"Make the bot react to messages with your mention, reply, your user ID or a "
+"custom trigger!"
+msgstr ""
+
+#: personalreact/personalreact.py:287
 #, docstring
 msgid "View your PersonalReact settings."
 msgstr ""
 
-#: personalreact\personalreact.py:289
+#: personalreact/personalreact.py:292
 #, docstring
 msgid "Enable PersonalReact for you."
 msgstr ""
 
-#: personalreact\personalreact.py:294 personalreact\personalreact.py:347
-#: personalreact\personalreact.py:379 personalreact\views.py:221
+#: personalreact/personalreact.py:297 personalreact/personalreact.py:350
+#: personalreact/personalreact.py:382 personalreact/views.py:221
 msgid "You aren't eligible for using PersonalReact."
 msgstr ""
 
-#: personalreact\personalreact.py:297 personalreact\views.py:227
+#: personalreact/personalreact.py:300 personalreact/views.py:227
 msgid "You don't have any reaction set."
 msgstr ""
 
-#: personalreact\personalreact.py:302
+#: personalreact/personalreact.py:305
 #, docstring
 msgid "Disable PersonalReact for you."
 msgstr ""
 
-#: personalreact\personalreact.py:307
+#: personalreact/personalreact.py:310
 #, docstring
 msgid "Allow the bot to react on the messages which ping you in replies."
 msgstr ""
 
-#: personalreact\personalreact.py:310
+#: personalreact/personalreact.py:313
 msgid "This server doesn't allow the replies trigger."
 msgstr ""
 
-#: personalreact\personalreact.py:316
+#: personalreact/personalreact.py:319
 #, docstring
 msgid "Allow the bot to react on the messages which contain your user ID."
 msgstr ""
 
-#: personalreact\personalreact.py:321
+#: personalreact/personalreact.py:324
 #, docstring
 msgid "Set a custom trigger."
 msgstr ""
 
-#: personalreact\personalreact.py:324 personalreact\views.py:260
+#: personalreact/personalreact.py:327 personalreact/views.py:262
 msgid "You aren't eligible for using the custom trigger feature."
 msgstr ""
 
-#: personalreact\personalreact.py:332
+#: personalreact/personalreact.py:335
 msgid ""
 "The custom trigger must be at least {min_custom_trigger_length} characters "
 "long."
 msgstr ""
 
-#: personalreact\personalreact.py:337 personalreact\views.py:345
+#: personalreact/personalreact.py:340 personalreact/views.py:351
 msgid "The custom trigger can't have spaces."
 msgstr ""
 
-#: personalreact\personalreact.py:342
+#: personalreact/personalreact.py:345
 #, docstring
 msgid "Set your reactions."
 msgstr ""
 
-#: personalreact\personalreact.py:352
+#: personalreact/personalreact.py:355
 msgid "You didn't provide any reaction. Do you want to clear your reactions?"
 msgstr ""
 
-#: personalreact\personalreact.py:364 personalreact\personalreact.py:396
-#: personalreact\views.py:400
+#: personalreact/personalreact.py:367 personalreact/personalreact.py:397
+#: personalreact/views.py:407
 msgid "You can't have more than {max_reactions_per_member} reactions."
 msgstr ""
 
-#: personalreact\personalreact.py:374
+#: personalreact/personalreact.py:377
 #, docstring
 msgid "Add reaction(s)."
 msgstr ""
 
-#: personalreact\personalreact.py:383 personalreact\personalreact.py:409
+#: personalreact/personalreact.py:385 personalreact/personalreact.py:411
 msgid "You need to provide at least one reaction."
 msgstr ""
 
-#: personalreact\personalreact.py:406
+#: personalreact/personalreact.py:409
 #, docstring
 msgid "Remove reaction(s)."
 msgstr ""
 
-#: personalreact\personalreact.py:420
+#: personalreact/personalreact.py:421
 #, docstring
 msgid "Ignore yourself."
 msgstr ""
 
-#: personalreact\personalreact.py:425
+#: personalreact/personalreact.py:426
 #, docstring
 msgid "Ignore bots."
 msgstr ""
 
-#: personalreact\personalreact.py:438
+#: personalreact/personalreact.py:433
+#, docstring
+msgid "Set PersonalReact settings."
+msgstr ""
+
+#: personalreact/personalreact.py:438
 #, docstring
 msgid "Set the roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:450
+#: personalreact/personalreact.py:450
 #, docstring
 msgid "Add base roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:452 personalreact\personalreact.py:472
-#: personalreact\personalreact.py:488 personalreact\personalreact.py:512
+#: personalreact/personalreact.py:452 personalreact/personalreact.py:472
+#: personalreact/personalreact.py:488 personalreact/personalreact.py:512
 msgid "You need to provide at least one role."
 msgstr ""
 
-#: personalreact\personalreact.py:458
+#: personalreact/personalreact.py:458
 msgid "You can't have more than 25 base roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:470
+#: personalreact/personalreact.py:470
 #, docstring
 msgid "Remove base roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:486
+#: personalreact/personalreact.py:486
 #, docstring
 msgid "Add custom trigger roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:496
+#: personalreact/personalreact.py:496
 msgid "You can't have more than 25 custom trigger roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:510
+#: personalreact/personalreact.py:510
 #, docstring
 msgid "Remove custom trigger roles requirements."
 msgstr ""
 
-#: personalreact\personalreact.py:525
+#: personalreact/personalreact.py:525
 #, docstring
 msgid "Clear a member's PersonalReact settings."
 msgstr ""
 
-#: personalreact\views.py:20
+#: personalreact/views.py:21
 msgid "Replies"
 msgstr ""
 
-#: personalreact\views.py:21
+#: personalreact/views.py:22
 msgid "User ID"
 msgstr ""
 
-#: personalreact\views.py:22 personalreact\views.py:330
-#: personalreact\views.py:332
+#: personalreact/views.py:23 personalreact/views.py:336
+#: personalreact/views.py:338
 msgid "Custom Trigger"
 msgstr ""
 
-#: personalreact\views.py:23
+#: personalreact/views.py:24
 msgid "Reactions"
 msgstr ""
 
-#: personalreact\views.py:24
+#: personalreact/views.py:25
 msgid "Ignore Myself"
 msgstr ""
 
-#: personalreact\views.py:25
+#: personalreact/views.py:26
 msgid "Ignore Bots"
 msgstr ""
 
-#: personalreact\views.py:39 personalreact\views.py:509
+#: personalreact/views.py:40 personalreact/views.py:519
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: personalreact\views.py:59
+#: personalreact/views.py:61
 msgid "Enable"
 msgstr ""
 
-#: personalreact\views.py:62
+#: personalreact/views.py:64
 msgid "Disable"
 msgstr ""
 
-#: personalreact\views.py:97
+#: personalreact/views.py:99
 msgid "PersonalReact"
 msgstr ""
 
-#: personalreact\views.py:107
+#: personalreact/views.py:107
 msgid "Base Roles Requirements:"
 msgstr ""
 
-#: personalreact\views.py:109 personalreact\views.py:126
+#: personalreact/views.py:109 personalreact/views.py:126
 msgid "**+ ∞** Staff"
 msgstr ""
 
-#: personalreact\views.py:117 personalreact\views.py:142
+#: personalreact/views.py:117 personalreact/views.py:142
 msgid "✅ Elligible"
 msgstr ""
 
-#: personalreact\views.py:117 personalreact\views.py:143
+#: personalreact/views.py:117 personalreact/views.py:143
 msgid " ({amount} reactions)"
 msgstr ""
 
-#: personalreact\views.py:119 personalreact\views.py:145
+#: personalreact/views.py:119 personalreact/views.py:145
 msgid "❌ Not eligible"
 msgstr ""
 
-#: personalreact\views.py:124
+#: personalreact/views.py:124
 msgid "Custom Trigger Roles Requirements:"
 msgstr ""
 
-#: personalreact\views.py:128
+#: personalreact/views.py:128
 msgid ""
 "\n"
 "**{action} {base_total_amount}** Always Allow"
 msgstr ""
 
-#: personalreact\views.py:151
+#: personalreact/views.py:151
 msgid "Triggers:"
 msgstr ""
 
-#: personalreact\views.py:153
+#: personalreact/views.py:153
 msgid "- Your mention"
 msgstr ""
 
-#: personalreact\views.py:155
+#: personalreact/views.py:155
 msgid ""
 "\n"
 "- {emoji}Replies (with @)"
 msgstr ""
 
-#: personalreact\views.py:167
+#: personalreact/views.py:167
 msgid ""
 "\n"
 "- Your User ID"
 msgstr ""
 
-#: personalreact\views.py:169
+#: personalreact/views.py:169
 msgid ""
 "\n"
 "- {emoji}Custom Trigger"
 msgstr ""
 
-#: personalreact\views.py:179 personalreact\views.py:549
+#: personalreact/views.py:179 personalreact/views.py:560
 msgid "Custom Trigger:"
 msgstr ""
 
-#: personalreact\views.py:183
+#: personalreact/views.py:183
 msgid "Not set."
 msgstr ""
 
-#: personalreact\views.py:188
+#: personalreact/views.py:188
 msgid "Reactions:"
 msgstr ""
 
-#: personalreact\views.py:197
+#: personalreact/views.py:197
 msgid "No reactions set."
 msgstr ""
 
-#: personalreact\views.py:202
+#: personalreact/views.py:202
 msgid "Ignore Myself:"
 msgstr ""
 
-#: personalreact\views.py:206
+#: personalreact/views.py:206
 msgid "Ignore Bots:"
 msgstr ""
 
-#: personalreact\views.py:240
+#: personalreact/views.py:240
 msgid "The server doesn't allow the replies trigger."
 msgstr ""
 
-#: personalreact\views.py:333
+#: personalreact/views.py:339
 msgid "Type your custom trigger..."
 msgstr ""
 
-#: personalreact\views.py:372 personalreact\views.py:432
+#: personalreact/views.py:379 personalreact/views.py:442
 msgid "Add Reaction(s)"
 msgstr ""
 
-#: personalreact\views.py:374
+#: personalreact/views.py:381
 msgid "Reaction(s)"
 msgstr ""
 
-#: personalreact\views.py:375
+#: personalreact/views.py:382
 msgid "Type the reaction(s)..."
 msgstr ""
 
-#: personalreact\views.py:417
+#: personalreact/views.py:424
 msgid "Reaction added successfully."
 msgstr ""
 
-#: personalreact\views.py:433
+#: personalreact/views.py:443
 msgid "Select reaction(s) to remove..."
 msgstr ""
 
-#: personalreact\views.py:478
+#: personalreact/views.py:488
 msgid "Reactions removed successfully."
 msgstr ""
 
-#: personalreact\views.py:494
+#: personalreact/views.py:504
 msgid "Base Roles"
 msgstr ""
 
-#: personalreact\views.py:495 personalreact\views.py:568
-#: personalreact\views.py:585
+#: personalreact/views.py:505 personalreact/views.py:577
+#: personalreact/views.py:596
 msgid "Custom Trigger Roles"
 msgstr ""
 
-#: personalreact\views.py:535
+#: personalreact/views.py:546
 msgid "PersonalReact - Roles Requirements"
 msgstr ""
 
-#: personalreact\views.py:540
+#: personalreact/views.py:551
 msgid "Base:"
 msgstr ""
 
-#: personalreact\views.py:546
+#: personalreact/views.py:557
 msgid "No base roles requirements."
 msgstr ""
 
-#: personalreact\views.py:555
+#: personalreact/views.py:566
 msgid "No custom trigger roles requirements."
 msgstr ""
 
-#: personalreact\views.py:617
+#: personalreact/views.py:628
 msgid "Select the allowed amount..."
 msgstr ""
 
-#: personalreact\views.py:618
+#: personalreact/views.py:629
 msgid "Select role(s) to add..."
 msgstr ""
 
-#: personalreact\views.py:619
+#: personalreact/views.py:630
 msgid "Select role(s) to remove..."
 msgstr ""
 
-#: personalreact\views.py:679
+#: personalreact/views.py:693
 msgid "You can't have more than 25 {_type} roles requirements."
 msgstr ""
 
-#: personalreact\views.py:701
+#: personalreact/views.py:715
 msgid "Roles requirements added successfully."
 msgstr ""
 
-#: personalreact\views.py:733
+#: personalreact/views.py:747
 msgid "Roles requirements removed successfully."
 msgstr ""

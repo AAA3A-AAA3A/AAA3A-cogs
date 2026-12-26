@@ -17,167 +17,213 @@ msgstr ""
 "X-Crowdin-File-ID: 239\n"
 "Language: el_GR\n"
 
-#: reminders\converters.py:112
+#: reminders/converters.py:120
 msgid "Invalid timezone provided."
 msgstr "Παρέχεται μη έγκυρη ζώνη ώρας."
 
-#: reminders\converters.py:539 reminders\reminders.py:908
-#: reminders\reminders.py:1108
+#: reminders/converters.py:574 reminders/reminders.py:928
+#: reminders/reminders.py:1145
 msgid "You haven't any reminders."
 msgstr "Δεν έχετε καμία υπενθύμιση."
 
-#: reminders\converters.py:548
+#: reminders/converters.py:582
 msgid "Reminder ID must be an integer."
 msgstr "Το αναγνωριστικό υπενθύμισης πρέπει να είναι ακέραιος αριθμός."
 
-#: reminders\converters.py:552
+#: reminders/converters.py:585
 msgid "You haven't any reminder with this id."
 msgstr "Δεν έχετε καμία υπενθύμιση με αυτό το αναγνωριστικό."
 
-#: reminders\reminders.py:62
+#: reminders/reminders.py:63
 msgid "You're not allowed to execute the `[p]remindme` command in this channel."
 msgstr "Δεν επιτρέπεται η εκτέλεση της εντολής `[p]remindme` σε αυτό το κανάλι."
 
-#: reminders\reminders.py:70
+#: reminders/reminders.py:71
 #, docstring
 msgid "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands scheduler, say scheduler... With 'Me Too', snooze and buttons."
 msgstr "Μην ξεχνάτε τίποτα πια! Υπενθυμίσεις σε DMs, κανάλια, χρονοπρογραμματιστή εντολών FIFO, χρονοπρογραμματιστή say... Με 'Me Too', snooze και κουμπιά."
 
-#: reminders\reminders.py:302 reminders\reminders.py:443
-#: reminders\reminders.py:641 reminders\reminders.py:758
+#: reminders/reminders.py:290
+#, docstring
+msgid "Create a reminder with optional reminder text or message.\n"
+"\n"
+"        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
+"        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
+"        **Examples:**\n"
+"        - `[p]remindme in 8min45sec to do that thing`\n"
+"        - `[p]remindme to water my plants in 2 hours`\n"
+"        - `[p]remindme in 3 days`\n"
+"        - `[p]remindme 8h`\n"
+"        - `[p]remindme every 1 week to take out the trash`\n"
+"        - `[p]remindme in 1 hour <message_link>`\n"
+"        - `[p]remindme at 10h to add some feature to my codes`\n"
+"        "
+msgstr ""
+
+#: reminders/reminders.py:312 reminders/reminders.py:455
+#: reminders/reminders.py:657 reminders/reminders.py:775
 msgid "You have reached the limit of {minimum_user_reminders} reminders per user."
 msgstr "Έχετε φτάσει στο όριο των υπενθυμίσεων {minimum_user_reminders} ανά χρήστη."
 
-#: reminders\reminders.py:324 reminders\reminders.py:465
+#: reminders/reminders.py:336 reminders/reminders.py:479
 msgid "You can't access this message."
 msgstr "Δεν μπορείτε να έχετε πρόσβαση σε αυτό το μήνυμα."
 
-#: reminders\reminders.py:333 reminders\reminders.py:474
-#: reminders\reminders.py:658 reminders\reminders.py:771
-#: reminders\reminders.py:1076
+#: reminders/reminders.py:344 reminders/reminders.py:487
+#: reminders/reminders.py:676 reminders/reminders.py:790
+#: reminders/reminders.py:1113
 msgid "You are not allowed to create repeating reminders."
 msgstr "Δεν επιτρέπεται η δημιουργία επαναλαμβανόμενων υπενθυμίσεων."
 
-#: reminders\reminders.py:347 reminders\reminders.py:488
-#: reminders\reminders.py:672 reminders\reminders.py:785
-#: reminders\reminders.py:1091
+#: reminders/reminders.py:358 reminders/reminders.py:501
+#: reminders/reminders.py:690 reminders/reminders.py:804
+#: reminders/reminders.py:1128
 msgid "The repeat timedelta must be greater than {minimum_repeat} minutes."
 msgstr "Το timedelta επανάληψης πρέπει να είναι μεγαλύτερο από {minimum_repeat} λεπτά."
 
-#: reminders\reminders.py:356 reminders\reminders.py:544
-msgid "You must provide a message or a text."
-msgstr "Πρέπει να δώσετε ένα μήνυμα ή ένα κείμενο."
-
-#: reminders\reminders.py:380 reminders\reminders.py:568
-#: reminders\reminders.py:1003
+#: reminders/reminders.py:393 reminders/reminders.py:583
+#: reminders/reminders.py:1032
 msgid "Your reminder text is too long."
 msgstr "Το κείμενο υπενθύμισης είναι πολύ μεγάλο."
 
-#: reminders\reminders.py:513
+#: reminders/reminders.py:439
+#, docstring
+msgid "Create a reminder with optional reminder text or message, in a channel with an user/role ping.\n"
+"\n"
+"        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
+"        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
+"        Examples:\n"
+"        - `[p]remind #destination @user1 @user2 @user2 in 2 hours to buy a gift`\n"
+"        "
+msgstr ""
+
+#: reminders/reminders.py:526
 msgid "You can't create a reminder in {destination}."
 msgstr "Δεν μπορείτε να δημιουργήσετε μια υπενθύμιση στο {destination}."
 
-#: reminders\reminders.py:519 reminders\reminders.py:793
+#: reminders/reminders.py:532 reminders/reminders.py:812
 msgid "I can't send messages in this channel."
 msgstr "Δεν μπορώ να στείλω μηνύματα σε αυτό το κανάλι."
 
-#: reminders\reminders.py:521
+#: reminders/reminders.py:534
 msgid "I can't send embeds in this channel."
 msgstr "Δεν μπορώ να στείλω ενσωματώσεις σε αυτό το κανάλι."
 
-#: reminders\reminders.py:530
+#: reminders/reminders.py:543
 msgid "Since you don't have the `mention_everyone` permission, you can't create a reminder that will mention more than 3 people or mention role(s)."
 msgstr "Εφόσον δεν έχετε το δικαίωμα `mention_everyone`, δεν μπορείτε να δημιουργήσετε μια υπενθύμιση που θα αναφέρει περισσότερα από 3 άτομα ή θα αναφέρει ρόλο(-ους)."
 
-#: reminders\reminders.py:536
+#: reminders/reminders.py:549
 msgid "Due to the message character limit, you can only mention a maximum of 10 users or roles."
 msgstr "Λόγω του περιορισμού των χαρακτήρων του μηνύματος, μπορείτε να αναφέρετε το πολύ 10 χρήστες ή ρόλους."
 
-#: reminders\reminders.py:626
+#: reminders/reminders.py:628
 #, docstring
-msgid "Create a FIFO/command reminder. The chosen command will be executed with you as invoker. Don't provide the prefix.\n\n"
+msgid "List, edit and delete existing reminders, or create FIFO/commands or Say reminders."
+msgstr ""
+
+#: reminders/reminders.py:641
+#, docstring
+msgid "Create a FIFO/command reminder. The chosen command will be executed with you as invoker. Don't provide the prefix.\n"
+"\n"
 "        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
 "        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
-"        Use `[p]reminder timetips` to display tips for time parsing.\n\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]reminder fifo #destination \"at 10h every day\" ping\n"
 "        "
-msgstr "Δημιουργήστε μια υπενθύμιση FIFO/εντολής. Η επιλεγμένη εντολή θα εκτελεστεί με εσάς ως προσκαλούντα. Μην δώσετε το πρόθεμα.\n\n"
+msgstr "Δημιουργήστε μια υπενθύμιση FIFO/εντολής. Η επιλεγμένη εντολή θα εκτελεστεί με εσάς ως προσκαλούντα. Μην δώσετε το πρόθεμα.\n"
+"\n"
 "        Ο καθορισμένος χρόνος μπορεί να γίνει ασαφής ανάλυση ή να χρησιμοποιήσετε τα kwargs `in`, `on` και `every` για να βρείτε έναν κανόνα επανάληψης και το κείμενό σας.\n"
 "        Δεν χρειάζεται να βάλετε εισαγωγικά γύρω από το όρισμα `time`. Για πιο ακριβή ανάλυση, μπορείτε να τοποθετήσετε εισαγωγικά γύρω από το κείμενο. Βάλτε επίσης εισαγωγικά γύρω από το time, αν περιέχει κενά.\n"
-"        Χρησιμοποιήστε το `[p]reminder timetips` για να εμφανίσετε συμβουλές για την ανάλυση της ώρας.\n\n"
+"        Χρησιμοποιήστε το `[p]reminder timetips` για να εμφανίσετε συμβουλές για την ανάλυση της ώρας.\n"
+"\n"
 "        Παραδείγματα:\n"
 "        - `[p]reminder fifo #προορισμός \"στις 10h κάθε μέρα\" ping\n"
 "        "
 
-#: reminders\reminders.py:647
+#: reminders/reminders.py:663
 msgid "You're not allowed to create FIFO/commands reminders."
 msgstr "Δεν επιτρέπεται η δημιουργία υπενθυμίσεων FIFO/εντολών."
 
-#: reminders\reminders.py:689
+#: reminders/reminders.py:707
 msgid "This command doesn't exist."
 msgstr "Αυτή η εντολή δεν υπάρχει."
 
-#: reminders\reminders.py:696
+#: reminders/reminders.py:714
 msgid "You can't execute this command, in this context."
 msgstr "Δεν μπορείτε να εκτελέσετε αυτή την εντολή, σε αυτό το πλαίσιο."
 
-#: reminders\reminders.py:700
+#: reminders/reminders.py:718
 msgid "The command `{command.qualified_name}` can't be scheduled, because it's a suspicious command."
 msgstr "Η εντολή `{command.qualified_name}` δεν μπορεί να προγραμματιστεί, επειδή είναι μια ύποπτη εντολή."
 
-#: reminders\reminders.py:743
+#: reminders/reminders.py:759
 #, docstring
-msgid "Create a reminder who will say/send text.\n\n"
+msgid "Create a reminder who will say/send text.\n"
+"\n"
 "        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule and your text.\n"
 "        You don't have to put quotes around the `time` argument. For more precise parsing, you can place quotation marks around the text. Put quotation marks around the time too, if it contains spaces.\n"
-"        Use `[p]reminder timetips` to display tips for time parsing.\n\n"
+"        Use `[p]reminder timetips` to display tips for time parsing.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]reminder say #destination \"at 9h every day\" Hello everyone!\n"
 "        "
-msgstr "Δημιουργήστε μια υπενθύμιση που θα λέει/αποστέλλει κείμενο.\n\n"
+msgstr "Δημιουργήστε μια υπενθύμιση που θα λέει/αποστέλλει κείμενο.\n"
+"\n"
 "        Ο καθορισμένος χρόνος μπορεί να αναλυθεί ασαφώς ή να χρησιμοποιήσετε τα kwargs `in`, `on` και `every` για να βρείτε έναν κανόνα επανάληψης και το κείμενό σας.\n"
 "        Δεν χρειάζεται να βάλετε εισαγωγικά γύρω από το όρισμα `time`. Για πιο ακριβή ανάλυση, μπορείτε να τοποθετήσετε εισαγωγικά γύρω από το κείμενο. Βάλτε επίσης εισαγωγικά γύρω από το time, αν περιέχει κενά.\n"
-"        Χρησιμοποιήστε το `[p]reminder timetips` για να εμφανίσετε συμβουλές για την ανάλυση της ώρας.\n\n"
+"        Χρησιμοποιήστε το `[p]reminder timetips` για να εμφανίσετε συμβουλές για την ανάλυση της ώρας.\n"
+"\n"
 "        Παραδείγματα:\n"
 "        - `[p]reminder say #destination \"at 9h every day\" Hello everyone!\n"
 "        "
 
-#: reminders\reminders.py:801
+#: reminders/reminders.py:820
 msgid "You can't or I can't send messages in this channel."
 msgstr "Δεν μπορείτε ή δεν μπορώ να στείλω μηνύματα σε αυτό το κανάλι."
 
-#: reminders\reminders.py:838
+#: reminders/reminders.py:857
 #, docstring
 msgid "Show time parsing tips."
 msgstr "Εμφάνιση συμβουλών ανάλυσης χρόνου."
 
-#: reminders\reminders.py:839
+#: reminders/reminders.py:858
 msgid "\n"
 "            Allowed **absolutes** are:\n"
 "            • `eoy` - Remind at end of year at 17:00.\n"
 "            • `eom` - Remind at end of month at 17:00.\n"
 "            • `eow` - Remind at end of working week (or next friday) at 17:00.\n"
-"            • `eod` - Remind at end of day at 17:00.\n\n"
+"            • `eod` - Remind at end of day at 17:00.\n"
+"\n"
 "            Allowed **intervals** are:\n"
 "            • `years`/`year`/`y`\n"
 "            • `months`/`month`/`mo`\n"
 "            • `weeks`/`week`/`w`\n"
 "            • `days`/`day`/`d`\n"
 "            • `hours`/`hour`/`hrs`/`hr`/`h`\n"
-"            • `minutes`/`minute`/`mins`/`min`/`m`\n\n"
+"            • `minutes`/`minute`/`mins`/`min`/`m`\n"
+"\n"
 "            You can combine **relative intervals** like this:\n"
 "            • `[in] 1y 1mo 2 days, and -5h`\n"
-"            • `on 29th may at 18h, and every year`\n\n"
+"            • `on 29th may at 18h, and every year`\n"
+"\n"
 "            **Timestamps** and **iso-timestamps** are supported:\n"
-"            • For ISO, be aware that specifying a timezone will ignore your timezone.\n\n"
+"            • For ISO, be aware that specifying a timezone will ignore your timezone.\n"
+"\n"
 "            **Dates** are supported, you can try different formats:\n"
 "            • `5 jul`, `5th july`, `july 5`\n"
 "            • `23 sept at 3pm`, `23 sept at 15:00`\n"
 "            • `2030`\n"
 "            • `[at] 10pm`\n"
 "            • `friday at 9h`\n"
-"            Note: the parser uses day-first and year-last (`01/02/03` -> `1st February 2003`).\n\n"
+"            Note: the parser uses day-first and year-last (`01/02/03` -> `1st February 2003`).\n"
+"\n"
 "            **Cron triggers** are supported:\n"
 "            • Check https://crontab.guru/.\n"
 "            "
@@ -186,306 +232,340 @@ msgstr "\n"
 "            - `eoy` - Υπενθύμιση στο τέλος του έτους στις 17:00.\n"
 "            - `eom` - Υπενθύμιση στο τέλος του μήνα στις 17:00.\n"
 "            - `eow` - Υπενθύμιση στο τέλος της εργάσιμης εβδομάδας (ή την επόμενη Παρασκευή) στις 17:00.\n"
-"            - `eod` - Υπενθύμιση στο τέλος της ημέρας στις 17:00.\n\n"
+"            - `eod` - Υπενθύμιση στο τέλος της ημέρας στις 17:00.\n"
+"\n"
 "            Τα επιτρεπόμενα **διαστήματα** είναι: - Η υπενθύμιση για την υπενθύμιση σε ένα από τα δύο έτη:\n"
 "            -\n"
 "            - `months`/`month`/`mo`\n"
 "            - `weeks`/`week`/`w`\n"
 "            - `days`/`day`/`d`\n"
 "            - `hours`/`hour`/`hrs`/`hr`/`h`\n"
-"            - `minutes`/`minute`/`mins`/`min`/`m`\n\n"
+"            - `minutes`/`minute`/`mins`/`min`/`m`\n"
+"\n"
 "            Μπορείτε να συνδυάσετε **σχετικά διαστήματα** ως εξής:\n"
 "[in] -\n"
-"            - `στις 29 Μαΐου στις 18h, και κάθε χρόνο`\n\n"
+"            - `στις 29 Μαΐου στις 18h, και κάθε χρόνο`\n"
+"\n"
 "            **Υποστηρίζονται **Χρονοσφραγίδες** και **iso-timestamps**:\n"
-"            - Για ISO, να γνωρίζετε ότι ο προσδιορισμός μιας ζώνης ώρας θα αγνοήσει τη δική σας ζώνη ώρας.\n\n"
+"            - Για ISO, να γνωρίζετε ότι ο προσδιορισμός μιας ζώνης ώρας θα αγνοήσει τη δική σας ζώνη ώρας.\n"
+"\n"
 "            Υποστηρίζονται **Ημερομηνίες**, μπορείτε να δοκιμάσετε διαφορετικές μορφές:\n"
 "            - `5 jul`, `5th july`, `july 5`\n"
 "            - `23 sept at 3pm`, `23 sept at 15:00`\n"
 "            - `2030`\n"
 "            - `[at] 10pm`\n"
 "            - `friday at 9h`\n"
-"            Σημείωση: ο αναλυτής χρησιμοποιεί day-first και year-last (`01/02/03` -> `1st February 2003`).\n\n"
+"            Σημείωση: ο αναλυτής χρησιμοποιεί day-first και year-last (`01/02/03` -> `1st February 2003`).\n"
+"\n"
 "            Υποστηρίζονται **Cron triggers**:\n"
 "            - Ελέγξτε το https://crontab.guru/.\n"
 "            "
 
-#: reminders\reminders.py:882
+#: reminders/reminders.py:894
+msgid "Time Parsing Tips"
+msgstr ""
+
+#: reminders/reminders.py:902
 #, docstring
-msgid "Set your timezone for the time converter.\n\n"
+msgid "Set your timezone for the time converter.\n"
+"\n"
 "        Timezone should be specified in the format: `Continent/City`.\n"
 "        Example: `Europe/Paris`, `America/New_York`...\n"
 "        You can find a list of valid timezones at: https://timezonedb.com/time-zones.\n"
 "        "
-msgstr "Ορίστε τη ζώνη ώρας για τον μετατροπέα ώρας.\n\n"
+msgstr "Ορίστε τη ζώνη ώρας για τον μετατροπέα ώρας.\n"
+"\n"
 "        Η ζώνη ώρας θα πρέπει να καθοριστεί με τη μορφή: `Ηπειρος/Πόλη`.\n"
 "        Παράδειγμα: `Europe/Paris`, `America/New_York`...\n"
 "        Μπορείτε να βρείτε μια λίστα με τις έγκυρες ζώνες ώρας στη διεύθυνση: https://timezonedb.com/time-zones.\n"
 "        "
 
-#: reminders\reminders.py:889
+#: reminders/reminders.py:909
 msgid "Your timezone has been set to `{timezone}`."
 msgstr "Η ζώνη ώρας σας έχει οριστεί σε `{timezone}`."
 
-#: reminders\reminders.py:900
+#: reminders/reminders.py:920
 #, docstring
-msgid "List your existing reminders.\n\n"
+msgid "List your existing reminders.\n"
+"\n"
 "        Sort options:\n"
 "        - `expire`: Display them in order of next triggering.\n"
 "        - `created`: Display them in order of creating.\n"
 "        - `id`: Display them in order of their ID.\n"
 "        "
-msgstr "Καταγράψτε τις υπάρχουσες υπενθυμίσεις σας.\n\n"
+msgstr "Καταγράψτε τις υπάρχουσες υπενθυμίσεις σας.\n"
+"\n"
 "        Επιλογές ταξινόμησης:\n"
 "        - \"Λήξη\": Εμφάνιση με τη σειρά της επόμενης ενεργοποίησης.\n"
 "        - `created`: Εμφάνιση με τη σειρά δημιουργίας.\n"
 "        - `id`: Εμφάνιση με τη σειρά του αναγνωριστικού τους.\n"
 "        "
 
-#: reminders\reminders.py:924
+#: reminders/reminders.py:944
 msgid "Your Reminders"
 msgstr "Οι υπενθυμίσεις σας"
 
-#: reminders\reminders.py:926
+#: reminders/reminders.py:946
 msgid " (Content type `{content_type}`)"
 msgstr " (Τύπος περιεχομένου `{content_type}`)"
 
-#: reminders\reminders.py:930
+#: reminders/reminders.py:950
 msgid "You have {len_reminders} reminders{of_this_content_type}. Use `{clean_prefix}reminder edit #ID` to edit a reminder."
 msgstr "Έχετε {len_reminders} υπενθυμίσεις{of_this_content_type}. Χρησιμοποιήστε `{clean_prefix}reminder edit #ID` για να επεξεργαστείτε μια υπενθύμιση."
 
-#: reminders\reminders.py:934
+#: reminders/reminders.py:955
 msgid " of this content type"
 msgstr " αυτού του τύπου περιεχομένου"
 
-#: reminders\reminders.py:953
+#: reminders/reminders.py:977
 #, docstring
-msgid "Remove existing Reminder(s) from their IDs.\n\n"
+msgid "Remove existing Reminder(s) from their IDs.\n"
+"\n"
 "        - Use `last` to remove your last created reminder.\n"
 "        - Use `next` to remove your next triggered reminder.\n"
 "        "
-msgstr "Αφαίρεση των υφιστάμενων υπενθυμίσεων από τα αναγνωριστικά τους.\n\n"
+msgstr "Αφαίρεση των υφιστάμενων υπενθυμίσεων από τα αναγνωριστικά τους.\n"
+"\n"
 "        - Χρησιμοποιήστε το `last` για να αφαιρέσετε την τελευταία υπενθύμιση που δημιουργήσατε.\n"
 "        - Χρησιμοποιήστε το `next` για να αφαιρέσετε την επόμενη υπενθύμιση που ενεργοποιήθηκε.\n"
 "        "
 
-#: reminders\reminders.py:965
+#: reminders/reminders.py:989
 msgid "Your reminder {reminder_id} has been successfully removed."
 msgstr "Η υπενθύμιση {reminder_id} έχει αφαιρεθεί επιτυχώς."
 
-#: reminders\reminders.py:971
+#: reminders/reminders.py:995
 msgid "Your reminders {reminders_ids} have been successfully removed."
 msgstr "Οι υπενθυμίσεις σας {reminders_ids} έχουν αφαιρεθεί επιτυχώς."
 
-#: reminders\reminders.py:979
+#: reminders/reminders.py:1003
 #, docstring
-msgid "Edit an existing Reminder from its ID.\n\n"
+msgid "Edit an existing Reminder from its ID.\n"
+"\n"
 "        - Use `last` to edit your last created reminder.\n"
 "        - Use `next` to edit your next triggered reminder.\n"
 "        "
-msgstr "Επεξεργαστείτε μια υπάρχουσα υπενθύμιση από το αναγνωριστικό της.\n\n"
+msgstr "Επεξεργαστείτε μια υπάρχουσα υπενθύμιση από το αναγνωριστικό της.\n"
+"\n"
 "        - Χρησιμοποιήστε το `last` για να επεξεργαστείτε την τελευταία υπενθύμιση που δημιουργήσατε.\n"
 "        - Χρησιμοποιήστε το `next` για να επεξεργαστείτε την επόμενη υπενθύμιση που θα ενεργοποιηθεί.\n"
 "        "
 
-#: reminders\reminders.py:997
+#: reminders/reminders.py:1026
 #, docstring
-msgid "Edit the text of an existing Reminder from its ID.\n\n"
+msgid "Edit the text of an existing Reminder from its ID.\n"
+"\n"
 "        - Use `last` to edit your last created reminder.\n"
 "        - Use `next` to edit your next triggered reminder.\n"
 "        "
-msgstr "Επεξεργαστείτε το κείμενο μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n\n"
+msgstr "Επεξεργαστείτε το κείμενο μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n"
+"\n"
 "        - Χρησιμοποιήστε το `last` για να επεξεργαστείτε την τελευταία υπενθύμιση που δημιουργήσατε.\n"
 "        - Χρησιμοποιήστε το `next` για να επεξεργαστείτε την επόμενη υπενθύμιση που θα ενεργοποιηθεί.\n"
 "        "
 
-#: reminders\reminders.py:1013 reminders\reminders.py:1037
-#: reminders\reminders.py:1098 reminders\views.py:154 reminders\views.py:378
-#: reminders\views.py:439
+#: reminders/reminders.py:1042 reminders/reminders.py:1070
+#: reminders/reminders.py:1135 reminders/views.py:157 reminders/views.py:396
+#: reminders/views.py:460
 msgid "Your reminder **#{reminder_id}** has been successfully edited."
 msgstr "Η υπενθύμισή σας **#{reminder_id}** έχει επεξεργαστεί επιτυχώς."
 
-#: reminders\reminders.py:1022
+#: reminders/reminders.py:1055
 #, docstring
-msgid "Edit the expires time of an existing Reminder from its ID.\n\n"
+msgid "Edit the expires time of an existing Reminder from its ID.\n"
+"\n"
 "        - Use `last` to edit your last created reminder.\n"
 "        - Use `next` to edit your next triggered reminder.\n"
 "        It's the same converter as for creation, but without the option of repetition.\n"
 "        "
-msgstr "Επεξεργαστείτε την ώρα λήξης μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n\n"
+msgstr "Επεξεργαστείτε την ώρα λήξης μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n"
+"\n"
 "        - Χρησιμοποιήστε το `last` για να επεξεργαστείτε την τελευταία υπενθύμιση που δημιουργήσατε.\n"
 "        - Χρησιμοποιήστε το `next` για να επεξεργαστείτε την επόμενη υπενθύμιση που θα ενεργοποιηθεί.\n"
 "        Είναι ο ίδιος μετατροπέας όπως και για τη δημιουργία, αλλά χωρίς την επιλογή της επανάληψης.\n"
 "        "
 
-#: reminders\reminders.py:1046
+#: reminders/reminders.py:1083
 #, docstring
-msgid "Edit the repeat of an existing Reminder from its ID.\n\n"
+msgid "Edit the repeat of an existing Reminder from its ID.\n"
+"\n"
 "        - Use `last` to edit your last created reminder.\n"
-"        - Use `next` to edit your next triggered reminder.\n\n"
+"        - Use `next` to edit your next triggered reminder.\n"
+"\n"
 "        Allowed **intervals** are:\n"
 "        • `years`/`year`/`y`\n"
 "        • `months`/`month`/`mo`\n"
 "        • `weeks`/`week`/`w`\n"
 "        • `days`/`day`/`d`\n"
 "        • `hours`/`hour`/`hrs`/`hr`/`h`\n"
-"        • `minutes`/`minute`/`mins`/`min`/`m`\n\n"
+"        • `minutes`/`minute`/`mins`/`min`/`m`\n"
+"\n"
 "        You can combine **relative intervals** like this:\n"
 "        • `1y 1mo 2 days -5h`\n"
 "        "
-msgstr "Επεξεργαστείτε την επανάληψη μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n\n"
+msgstr "Επεξεργαστείτε την επανάληψη μιας υπάρχουσας υπενθύμισης από το αναγνωριστικό της.\n"
+"\n"
 "        - Χρησιμοποιήστε το `last` για να επεξεργαστείτε την τελευταία υπενθύμιση που δημιουργήσατε.\n"
-"        - Χρησιμοποιήστε το `next` για να επεξεργαστείτε την επόμενη υπενθύμιση που θα ενεργοποιηθεί.\n\n"
+"        - Χρησιμοποιήστε το `next` για να επεξεργαστείτε την επόμενη υπενθύμιση που θα ενεργοποιηθεί.\n"
+"\n"
 "        Τα επιτρεπόμενα **διαστήματα** είναι: **Διαστήματα που επιτρέπονται για την υπενθύμιση:\n"
 "        -\n"
 "        - `months`/`month`/`mo`\n"
 "        - `weeks`/`week`/`w`\n"
 "        - `days`/`day`/`d`\n"
 "        - `hours`/`hour`/`hrs`/`hr`/`h`\n"
-"        - `minutes`/`minute`/`mins`/`min`/`m`\n\n"
+"        - `minutes`/`minute`/`mins`/`min`/`m`\n"
+"\n"
 "        Μπορείτε να συνδυάσετε **σχετικά διαστήματα** ως εξής:\n"
 "        - `1y 1mo 2 days -5h`\n"
 "        "
 
-#: reminders\reminders.py:1106
+#: reminders/reminders.py:1143
 #, docstring
 msgid "Clear all your existing reminders."
 msgstr "Διαγράψτε όλες τις υπάρχουσες υπενθυμίσεις."
 
-#: reminders\reminders.py:1111 reminders\reminders.py:1242
+#: reminders/reminders.py:1148 reminders/reminders.py:1292
 msgid "⚠️ - Reminders"
 msgstr "⚠️ - Υπενθυμίσεις"
 
-#: reminders\reminders.py:1112
+#: reminders/reminders.py:1149
 msgid "Do you really want to remove ALL your reminders?"
 msgstr "Θέλετε πραγματικά να αφαιρέσετε ΟΛΕΣ τις υπενθυμίσεις σας;"
 
-#: reminders\reminders.py:1124
+#: reminders/reminders.py:1163
 msgid "All your reminders have been successfully removed."
 msgstr "Όλες οι υπενθυμίσεις σας έχουν αφαιρεθεί επιτυχώς."
 
-#: reminders\reminders.py:1131
+#: reminders/reminders.py:1174
 #, docstring
-msgid "Get a list of Discord timestamps for a given time. You can provide a repeat.\n\n"
+msgid "Get a list of Discord timestamps for a given time. You can provide a repeat.\n"
+"\n"
 "        The specified time can be fuzzy parsed or use the kwargs `in`, `on` and `every` to find a repeat rule.\n"
 "        You don't have to put quotes around the `time` argument.\n"
 "        Use `[p]reminder timetips` to display tips for time parsing.\n"
 "        "
-msgstr "Λήψη μιας λίστας χρονοσφραγίδων Discord για μια δεδομένη χρονική στιγμή. Μπορείτε να δώσετε μια επανάληψη.\n\n"
+msgstr "Λήψη μιας λίστας χρονοσφραγίδων Discord για μια δεδομένη χρονική στιγμή. Μπορείτε να δώσετε μια επανάληψη.\n"
+"\n"
 "        Ο καθορισμένος χρόνος μπορεί να αναλυθεί ασαφώς ή να χρησιμοποιήσετε τα kwargs `in`, `on` και `every` για να βρείτε έναν κανόνα επανάληψης.\n"
 "        Δεν χρειάζεται να βάλετε εισαγωγικά γύρω από το όρισμα `time`.\n"
 "        Χρησιμοποιήστε το `[p]reminder timetips` για να εμφανίσετε συμβουλές για την ανάλυση του χρόνου.\n"
 "        "
 
-#: reminders\reminders.py:1145
+#: reminders/reminders.py:1188
 msgid "Timestamps for {time}"
 msgstr "Χρονοσφραγίδες για το {time}"
 
-#: reminders\reminders.py:1237
+#: reminders/reminders.py:1278
+#, docstring
+msgid "Configure Reminders."
+msgstr ""
+
+#: reminders/reminders.py:1287
 #, docstring
 msgid "Clear all existing reminders for a user."
 msgstr "Διαγραφή όλων των υφιστάμενων υπενθυμίσεων για έναν χρήστη."
 
-#: reminders\reminders.py:1239
+#: reminders/reminders.py:1289
 msgid "This user haven't any reminders."
 msgstr "Αυτός ο χρήστης δεν έχει καμία υπενθύμιση."
 
-#: reminders\reminders.py:1243
+#: reminders/reminders.py:1293
 msgid "Do you really want to remove ALL {user.display_name}'s reminders?"
 msgstr "Θέλετε πραγματικά να καταργήσετε ΟΛΕΣ τις υπενθυμίσεις του {user.display_name};"
 
-#: reminders\reminders.py:1257
+#: reminders/reminders.py:1309
 msgid "All user's reminders have been successfully removed."
 msgstr "Όλες οι υπενθυμίσεις του χρήστη έχουν αφαιρεθεί επιτυχώς."
 
-#: reminders\reminders.py:1261
+#: reminders/reminders.py:1313
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Πάρτε μια ενσωμάτωση για να ελέγξετε την κατάσταση των βρόχων."
 
-#: reminders\reminders.py:1267
+#: reminders/reminders.py:1319
 #, docstring
 msgid "Migrate Reminders from RemindMe by PhasecoreX."
 msgstr "Μεταφορά υπενθυμίσεων από το RemindMe by PhasecoreX."
 
-#: reminders\reminders.py:1274
+#: reminders/reminders.py:1329
 msgid "RemindMe by PhasecoreX has no data in this bot."
 msgstr "RemindMe από PhasecoreX δεν έχει δεδομένα σε αυτό το bot."
 
-#: reminders\reminders.py:1278
+#: reminders/reminders.py:1333
 msgid "RemindMe by PhasecoreX use an old/new data schema version and isn't compatible with this cog actually."
 msgstr "Το RemindMe της PhasecoreX χρησιμοποιεί μια παλιά/νέα έκδοση σχήματος δεδομένων και δεν είναι συμβατό με αυτό το γρανάζι."
 
-#: reminders\reminders.py:1336
+#: reminders/reminders.py:1397
 msgid "Data successfully migrated from RemindMe by PhasecoreX."
 msgstr "Τα δεδομένα μεταφέρθηκαν επιτυχώς από το RemindMe από την PhasecoreX."
 
-#: reminders\reminders.py:1340
+#: reminders/reminders.py:1401
 #, docstring
 msgid "Migrate Reminders from FIFO by Fox."
 msgstr "Μεταφορά των υπενθυμίσεων από τη FIFO by Fox."
 
-#: reminders\reminders.py:1420
+#: reminders/reminders.py:1486
 msgid "Data successfully migrated from FIFO by Fox."
 msgstr "Τα δεδομένα μεταφέρθηκαν επιτυχώς από τη FIFO από την Fox."
 
-#: reminders\types.py:393
+#: reminders/types.py:401
 msgid ", and then **{interval}**"
 msgstr ", και στη συνέχεια **{interval}**"
 
-#: reminders\types.py:397
+#: reminders/types.py:405
 msgid ", with **{nb_repeat_rules} repeat rules**"
 msgstr ", με **{nb_repeat_rules} κανόνες επανάληψης**"
 
-#: reminders\types.py:406
+#: reminders/types.py:414
 msgid "{state}Okay, I will dispatch {this} **{interval_string}** ({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr "{state}Εντάξει, θα στείλω {this} **{interval_string}** ({timestamp}){and_every}. [Υπενθύμιση **#{reminder_id}**]"
 
-#: reminders\types.py:411
+#: reminders/types.py:419
 msgid "{state}Okay, I will execute this command{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr "{state}Εντάξει, θα εκτελέσω αυτή την εντολή{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Υπενθύμιση **#{reminder_id}**]"
 
-#: reminders\types.py:416
+#: reminders/types.py:424
 msgid "{state}Okay, I will say {this}{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr "{state}Εντάξει, θα πω {this}{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Υπενθύμιση **#{reminder_id}**]"
 
-#: reminders\types.py:420
+#: reminders/types.py:428
 msgid "{state}Okay, I will remind {targets_mentions} of {this}{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Reminder **#{reminder_id}**]"
 msgstr "{state}Εντάξει, θα υπενθυμίσω στο {targets_mentions} το {this}{destination_mention} **{interval_string}** ({timestamp}){and_every}. [Υπενθύμιση **#{reminder_id}**]"
 
-#: reminders\types.py:429
+#: reminders/types.py:438
 msgid "you"
 msgstr "εσύ"
 
-#: reminders\types.py:431
+#: reminders/types.py:441
 msgid "the event `{event_name}`"
 msgstr "το γεγονός `{event_name}`"
 
-#: reminders\types.py:434
+#: reminders/types.py:444
 msgid "this command"
 msgstr "αυτή η εντολή"
 
-#: reminders\types.py:438
+#: reminders/types.py:448
 msgid "this message"
 msgstr "αυτό το μήνυμα"
 
-#: reminders\types.py:440
+#: reminders/types.py:450
 msgid "this"
 msgstr "αυτό το"
 
-#: reminders\types.py:445
+#: reminders/types.py:455
 msgid "that"
 msgstr "που"
 
-#: reminders\types.py:451
+#: reminders/types.py:461
 msgid " in {destination_mention}"
 msgstr " στο {destination_mention}"
 
-#: reminders\types.py:459
+#: reminders/types.py:469
 msgid " in {destination} (Not found.)"
 msgstr " στο {destination} (Δεν βρέθηκε.)"
 
-#: reminders\types.py:471
+#: reminders/types.py:481
 msgid "• **Next Expires at**: {expires_at_timestamp} ({expires_in_timestamp})\n"
 "• **Created at**: {created_at_timestamp} ({created_in_timestamp})\n"
 "• **Repeat**: {repeat}\n"
@@ -505,72 +585,81 @@ msgstr "- **Επόμενη λήξη στις**: {expires_at_timestamp} ({expires
 "- **Προορισμός**: {destination}\n"
 "- **Jump URL**: {jump_url}\n"
 
-#: reminders\types.py:490 reminders\views.py:235 reminders\views.py:414
-#: reminders\views.py:428 reminders\views.py:513 reminders\views.py:531
+#: reminders/types.py:500 reminders/views.py:244 reminders/views.py:432
+#: reminders/views.py:448 reminders/views.py:541 reminders/views.py:562
 msgid "No existing repeat rule(s)."
 msgstr "Δεν υπάρχουν κανόνες επανάληψης."
 
-#: reminders\types.py:493
+#: reminders/types.py:503
 msgid "{nb_repeat_rules} repeat rules."
 msgstr "{nb_repeat_rules} κανόνες επανάληψης."
 
-#: reminders\types.py:497
+#: reminders/types.py:510
 msgid "Not provided."
 msgstr "Δεν παρέχεται."
 
-#: reminders\types.py:510
+#: reminders/types.py:523
 msgid "No content."
 msgstr "Δεν υπάρχει περιεχόμενο."
 
-#: reminders\types.py:530
+#: reminders/types.py:542
 msgid "No target(s)."
 msgstr "Δεν υπάρχουν στόχοι."
 
-#: reminders\types.py:531
+#: reminders/types.py:545
 msgid "In DMs"
 msgstr "Σε DMs"
 
-#: reminders\types.py:613
-msgid "You asked me to remind you about {this}, {interval_string}.\n\n"
-msgstr "Μου ζητήσατε να σας υπενθυμίσω το {this}, {interval_string}.\n\n"
+#: reminders/types.py:630
+msgid "You asked me to remind you about {this}, {interval_string}.\n"
+"\n"
+msgstr "Μου ζητήσατε να σας υπενθυμίσω το {this}, {interval_string}.\n"
+"\n"
 
-#: reminders\types.py:619
-msgid "You asked me to remind you about [this message]({message_jump_url}) from {author_mention} ({author_id}), {interval_string}.\n\n"
-msgstr "Μου ζητήσατε να σας υπενθυμίσω [αυτό το μήνυμα]({message_jump_url}) από το {author_mention} ({author_id}), {interval_string}.\n\n"
+#: reminders/types.py:637
+msgid "You asked me to remind you about [this message]({message_jump_url}) from {author_mention} ({author_id}), {interval_string}.\n"
+"\n"
+msgstr "Μου ζητήσατε να σας υπενθυμίσω [αυτό το μήνυμα]({message_jump_url}) από το {author_mention} ({author_id}), {interval_string}.\n"
+"\n"
 
-#: reminders\types.py:635
-msgid "This was supposed to send {interval_string} ago. I might be having network or server issues, or perhaps I just started up. Sorry about that!\n\n"
-msgstr "Αυτό υποτίθεται ότι θα έστελνε το {interval_string} πριν. Μπορεί να έχω προβλήματα με το δίκτυο ή τον διακομιστή, ή ίσως μόλις ξεκίνησα. Συγγνώμη γι' αυτό!\n\n"
+#: reminders/types.py:653
+msgid "This was supposed to send {interval_string} ago. I might be having network or server issues, or perhaps I just started up. Sorry about that!\n"
+"\n"
+msgstr "Αυτό υποτίθεται ότι θα έστελνε το {interval_string} πριν. Μπορεί να έχω προβλήματα με το δίκτυο ή τον διακομιστή, ή ίσως μόλις ξεκίνησα. Συγγνώμη γι' αυτό!\n"
+"\n"
 
-#: reminders\types.py:639
+#: reminders/types.py:657
 msgid "Next trigger in {interval_string}."
 msgstr "Επόμενη σκανδάλη στο {interval_string}."
 
-#: reminders\types.py:792 reminders\views.py:559
+#: reminders/types.py:833 reminders/views.py:592
 msgid "Jump to original message"
 msgstr "Μετάβαση στο αρχικό μήνυμα"
 
-#: reminders\views.py:100
+#: reminders/views.py:100
 msgid "The image URL must be a valid URL."
 msgstr "Η διεύθυνση URL της εικόνας πρέπει να είναι μια έγκυρη διεύθυνση URL."
 
-#: reminders\views.py:231
+#: reminders/views.py:193 reminders/views.py:484 reminders/views.py:604
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: reminders/views.py:240
 msgid "Reminder #{reminder_id} Repeat Rules"
 msgstr "Υπενθύμιση #{reminder_id} Κανόνες επανάληψης"
 
-#: reminders\views.py:257 reminders\views.py:299 reminders\views.py:716
+#: reminders/views.py:269 reminders/views.py:314 reminders/views.py:774
 msgid "Reminder **#{reminder_id}** deleted."
 msgstr "Υπενθύμιση **#{reminder_id}** διαγράφεται."
 
-#: reminders\views.py:421
+#: reminders/views.py:440
 msgid "No existing repeat rule found with this index number."
 msgstr "Δεν βρέθηκε κανένας υπάρχων κανόνας επανάληψης με αυτόν τον αριθμό δείκτη."
 
-#: reminders\views.py:497
+#: reminders/views.py:522
 msgid "A maximum of 10 repeat rules per reminder is supported."
 msgstr "Υποστηρίζεται μέγιστος αριθμός 10 κανόνων επανάληψης ανά υπενθύμιση."
 
-#: reminders\views.py:536
+#: reminders/views.py:567
 msgid "Reminder **#{reminder_id}** edited."
 msgstr "Υπενθύμιση **#{reminder_id}** επεξεργασία."
-

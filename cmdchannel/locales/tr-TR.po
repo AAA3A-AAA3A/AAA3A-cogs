@@ -17,70 +17,84 @@ msgstr ""
 "X-Crowdin-File-ID: 80\n"
 "Language: tr_TR\n"
 
-#: cmdchannel\cmdchannel.py:17
+#: cmdchannel/cmdchannel.py:17
 #, docstring
 msgid "A cog to send the result of a command to another channel!"
 msgstr "Bir komutun sonucunu başka bir kanala göndermek için bir cog!"
 
-#: cmdchannel\cmdchannel.py:75
+#: cmdchannel/cmdchannel.py:69
+#, docstring
+msgid "Use `[p]cmdchannel`, `[p]cmduser` and `[p]cmduserchannel`."
+msgstr ""
+
+#: cmdchannel/cmdchannel.py:85
 #, docstring
 msgid "Act as if the command had been typed in the channel of your choice.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmdchannel`!\n"
 "        "
 msgstr "Komut seçtiğiniz kanalda yazılmış gibi davranın.\n"
-"        Eğer bu bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n\n"
+"        Eğer bu bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n"
+"\n"
 "        Kullanım `[p]cmdchannel`!\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:83 cmdchannel\cmdchannel.py:151
+#: cmdchannel/cmdchannel.py:93 cmdchannel/cmdchannel.py:168
 msgid "To send commands to another server, you must be there."
 msgstr "Başka bir sunucuya komut göndermek için orada olmalısınız."
 
-#: cmdchannel\cmdchannel.py:106
+#: cmdchannel/cmdchannel.py:98
+msgid "You don't have permission to send messages in {channel.mention}."
+msgstr ""
+
+#: cmdchannel/cmdchannel.py:123
 #, docstring
 msgid "Act as if the command had been typed by imitating the specified user.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmduser`!\n"
 "        "
 msgstr "Belirtilen kullanıcıyı taklit ederek komut yazılmış gibi davranır.\n"
-"        Eğer bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n\n"
+"        Eğer bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n"
+"\n"
 "        Kullanım `[p]cmduser`!\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:115 cmdchannel\cmdchannel.py:156
+#: cmdchannel/cmdchannel.py:132 cmdchannel/cmdchannel.py:173
 msgid "To be able to run a command as another user, the cog Dev must be loaded, to make sure you know what you are doing."
 msgstr "Başka bir kullanıcı olarak komut çalıştırabilmek için, cog Dev yüklenmiş olmalı, ne yaptığınızı bildiğinizden emin olunmalıdır."
 
-#: cmdchannel\cmdchannel.py:139
+#: cmdchannel/cmdchannel.py:156
 #, docstring
 msgid "Act as if the command had been typed in the channel of your choice by imitating the specified user.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmduserchannel`!\n"
 "        "
 msgstr "Belirtilen kullanıcıyı taklit ederek seçtiğiniz kanalda komut yazılmış gibi davranın.\n"
-"        Eğer bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n\n"
+"        Eğer bir komut ise önek girilmemelidir. Komut geçersizse sadece bir mesaj olacaktır.\n"
+"\n"
 "        Kullanım `[p]cmduserchannel`!\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:173
+#: cmdchannel/cmdchannel.py:190
 #, docstring
 msgid "Test variables."
 msgstr "Test değişkenleri."
 
-#: cmdchannel\cmdchannel.py:175
+#: cmdchannel/cmdchannel.py:192
 msgid "Testvar"
 msgstr "Testvar"
 
-#: cmdchannel\cmdchannel.py:176
+#: cmdchannel/cmdchannel.py:193
 msgid "Variables:"
 msgstr "Değişkenler:"
 
-#: cmdchannel\cmdchannel.py:177
+#: cmdchannel/cmdchannel.py:194
 msgid "Author:"
 msgstr "Yazar:"
 
-#: cmdchannel\cmdchannel.py:178
+#: cmdchannel/cmdchannel.py:195
 msgid "Channel:"
 msgstr "Kanal:"
-

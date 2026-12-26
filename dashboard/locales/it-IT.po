@@ -17,55 +17,74 @@ msgstr ""
 "X-Crowdin-File-ID: 308\n"
 "Language: it_IT\n"
 
-#: dashboard\dashboard.py:32
+#: dashboard/dashboard.py:33
 msgid "This is not a valid URL."
 msgstr "Questo non è un URL valido."
 
-#: dashboard\dashboard.py:35
+#: dashboard/dashboard.py:36
 msgid "This is not a valid Dashboard redirect URI: it must end with `/callback`."
 msgstr "Questo non è un URI di reindirizzamento valido per Dashboard: deve terminare con `/callback`."
 
-#: dashboard\dashboard.py:44
+#: dashboard/dashboard.py:45
 msgid "This third party is not available."
 msgstr "Questa terza parte non è disponibile."
 
-#: dashboard\dashboard.py:50
+#: dashboard/dashboard.py:51
 #, docstring
-msgid "Interact with your bot through a web Dashboard!\n\n"
+msgid "Interact with your bot through a web Dashboard!\n"
+"\n"
 "    **Installation guide:** https://red-web-dashboard.readthedocs.io/en/latest\n"
 "    ⚠️ This package is a fork of Neuro Assassin's work, and isn't endorsed by the Org at all.\n"
 "    "
-msgstr "Interagisci con il tuo bot attraverso una Dashboard web!\n\n"
+msgstr "Interagisci con il tuo bot attraverso una Dashboard web!\n"
+"\n"
 "    **Guida all'installazione:** https://red-web-dashboard.readthedocs.io/en/latest\n"
 "    ⚠️ Questo pacchetto è un fork del lavoro di Neuro Assassin e non è assolutamente approvato dall'Org.\n"
 "    "
 
-#: dashboard\dashboard.py:347
+#: dashboard/dashboard.py:367
+#, docstring
+msgid "Get the link to the Dashboard."
+msgstr ""
+
+#: dashboard/dashboard.py:370
 msgid "Red-Web-Dashboard is not installed. Check <https://red-web-dashboard.readthedocs.io>."
 msgstr "Red-Web-Dashboard non è installato. Controllare <https://red-web-dashboard.readthedocs.io>."
 
-#: dashboard\dashboard.py:352
+#: dashboard/dashboard.py:375
 msgid "You can't access the Dashboard."
 msgstr "Non è possibile accedere al Dashboard."
 
-#: dashboard\dashboard.py:354
+#: dashboard/dashboard.py:377
 msgid "Red-Web-Dashboard"
 msgstr "Cruscotto rosso"
 
-#: dashboard\dashboard.py:374
+#: dashboard/dashboard.py:392
+#, docstring
+msgid "Configure Dashboard."
+msgstr ""
+
+#: dashboard/dashboard.py:396
 #, docstring
 msgid "Set the client secret needed for Discord OAuth."
 msgstr "Impostare il segreto del client necessario per Discord OAuth."
 
-#: dashboard\dashboard.py:383
+#: dashboard/dashboard.py:405
 msgid "Discord Secret"
 msgstr "Segreto di discordia"
 
-#: dashboard\dashboard.py:391
+#: dashboard/dashboard.py:413
 msgid "Discord OAuth secret set."
 msgstr "Set di segreti OAuth di Discord."
 
-#: dashboard\dashboard.py:427
+#: dashboard/dashboard.py:419
+msgid "Set Discord OAuth Secret"
+msgstr ""
+
+#: dashboard/dashboard.py:437
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: dashboard/dashboard.py:453
 msgid "Click on the button below to set a secret for Discord OAuth."
 msgstr "Fare clic sul pulsante sottostante per impostare un segreto per Discord OAuth."
-

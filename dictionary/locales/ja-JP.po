@@ -17,16 +17,24 @@ msgstr ""
 "X-Crowdin-File-ID: 229\n"
 "Language: ja_JP\n"
 
-#: dictionary\dictionary.py:23
+#: dictionary/dictionary.py:24
 #, docstring
 msgid "A cog to search an english term/word in the dictionary! Synonyms, antonyms, phonetics (with audio)..."
 msgstr "辞書で英単語を検索するための歯車です！類義語、反意語、音声（音声付き）...。"
 
-#: dictionary\dictionary.py:86
+#: dictionary/dictionary.py:86
+#, docstring
+msgid "Search a word in the english dictionnary."
+msgstr ""
+
+#: dictionary/dictionary.py:89
 msgid "Word not found in English dictionary."
 msgstr "英語の辞書に載っていない単語。"
 
-#: dictionary\view.py:33
+#: dictionary/view.py:33
 msgid "View the source"
 msgstr "ソースを見る"
 
+#: dictionary/view.py:46
+msgid "You are not allowed to use this interaction."
+msgstr ""

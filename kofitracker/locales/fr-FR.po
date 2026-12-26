@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: kofitracker/kofitracker.py:48
+#, docstring
+msgid "Track donations, subscriptions and shop orders on Ko-fi!"
+msgstr "Suivez les dons, les abonnements et les commandes de la boutique sur Ko-fi !"
+
+#: kofitracker/kofitracker.py:137
+msgid "New {type} on {display_name}'s Ko-fi"
+msgstr "Nouveau : {type} sur le Ko-fi de {display_name}"
+
+#: kofitracker/kofitracker.py:153
+msgid "Amount:"
+msgstr "Montant :"
+
+#: kofitracker/kofitracker.py:158
+msgid "Message:"
+msgstr "Message :"
+
+#: kofitracker/kofitracker.py:161
+msgid "Tier:"
+msgstr "Palier :"
+
+#: kofitracker/kofitracker.py:165
+msgid "(First Subscription Payment)"
+msgstr "(Premier paiement de l'abonnement)"
+
+#: kofitracker/kofitracker.py:170
+msgid "Shop Items:"
+msgstr "Articles de la boutique :"
+
+#: kofitracker/kofitracker.py:181
+msgid "Shipping Details:"
+msgstr "Informations de livraison :"
+
+#: kofitracker/kofitracker.py:182
+msgid "**{full_name}**\n"
+"{street_address}\n"
+"{city}, {state_or_province} {postal_code}\n"
+"{country} ({country_code})\n"
+"{telephone}"
+msgstr "**{full_name}**\n"
+"{street_address}\n"
+"{city}, {state_or_province} {postal_code}\n"
+"{country} ({country_code})\n"
+"{telephone}"
+
+#: kofitracker/kofitracker.py:193
+msgid "Email:"
+msgstr "E-mail :"
+
+#: kofitracker/kofitracker.py:204
+msgid "Received from Ko-fi."
+msgstr "Reçu de Ko-fi."
+
+#: kofitracker/kofitracker.py:211 kofitracker/kofitracker.py:278
+msgid "Support {display_name} on Ko-fi!"
+msgstr "Soutenez {display_name} sur Ko-fi !"
+
+#: kofitracker/kofitracker.py:228
+#, docstring
+msgid "Get the details of a Ko-fi profile."
+msgstr "Obtenir les détails d'un profil Ko-fi."
+
+#: kofitracker/kofitracker.py:233
+msgid "This Ko-fi pagedoes not exist."
+msgstr "Cette page Ko-fi n'existe pas."
+
+#: kofitracker/kofitracker.py:236
+msgid "{display_name}'s Ko-fi"
+msgstr "Ko-fi de {display_name}"
+
+#: kofitracker/kofitracker.py:242
+msgid "About Me:"
+msgstr "À propos :"
+
+#: kofitracker/kofitracker.py:244
+msgid "Received Amount:"
+msgstr "Montant reçu :"
+
+#: kofitracker/kofitracker.py:250
+msgid "Goal Title:"
+msgstr "Titre de l'objectif :"
+
+#: kofitracker/kofitracker.py:255
+msgid "Goal Description:"
+msgstr "Description de l'objectif :"
+
+#: kofitracker/kofitracker.py:260
+msgid "Current Percentage:"
+msgstr "Pourcentage actuel :"
+
+#: kofitracker/kofitracker.py:265
+msgid "Of Goal Total:"
+msgstr "Sur un objectif total de :"
+
+#: kofitracker/kofitracker.py:270
+msgid "Fetched from Ko-fi."
+msgstr "Récupéré depuis Ko-fi."
+
+#: kofitracker/kofitracker.py:291
+#, docstring
+msgid "Commands to configure KoFiTracker."
+msgstr "Commandes de configuration de KoFiTracker."
+
+#: kofitracker/kofitracker.py:304
+#, docstring
+msgid "Add a Ko-fi page to track.\n"
+"\n"
+"        ⚠ **Note:** If you choose to show personal details, the user's email and shipping details will be shown to everyone in the channel.\n"
+"        "
+msgstr "Ajouter une page Ko-fi à suivre.\n"
+"\n"
+"⚠ **Remarque :** si vous choisissez d'afficher les données personnelles, l'e-mail et les informations de livraison de l'utilisateur seront visibles de tous dans le salon."
+
+#: kofitracker/kofitracker.py:315
+msgid "This Ko-fi pageis already being tracked."
+msgstr "Cette page Ko-fi est déjà suivie."
+
+#: kofitracker/kofitracker.py:331
+#, docstring
+msgid "Remove a Ko-fi page from tracking."
+msgstr "Retirer une page Ko-fi du suivi."
+
+#: kofitracker/kofitracker.py:337
+msgid "This Ko-fi pageis not being tracked."
+msgstr "Cette page Ko-fi n'est pas suivie."
+
+#: kofitracker/kofitracker.py:347
+#, docstring
+msgid "List the Ko-fi pages being tracked."
+msgstr "Lister les pages Ko-fi suivies."
+
+#: kofitracker/kofitracker.py:352
+msgid "No Ko-fi pages are being tracked."
+msgstr "Aucune page Ko-fi n'est suivie."
+
+#: kofitracker/kofitracker.py:354
+msgid "Ko-fi Pages being tracked in {channel}"
+msgstr "Pages Ko-fi suivies dans {channel}"
+
+#: kofitracker/kofitracker.py:372
+#, docstring
+msgid "Instructions on how to set up KoFiTracker."
+msgstr "Instructions pour configurer KoFiTracker."
+
+#: kofitracker/kofitracker.py:375
+msgid "Red-Web-Dashboard is not installed. Check <https://red-web-dashboard.readthedocs.io>."
+msgstr "Red-Web-Dashboard n'est pas installé. Consultez <https://red-web-dashboard.readthedocs.io>."
+
+#: kofitracker/kofitracker.py:380
+msgid "You can't access the Dashboard."
+msgstr "Vous ne pouvez pas accéder au tableau de bord."
+
+#: kofitracker/kofitracker.py:382
+msgid "KoFiTracker Instructions"
+msgstr "Instructions de KoFiTracker"
+
+#: kofitracker/kofitracker.py:384
+msgid "**1.** Go to [Ko-fi](https://ko-fi.com) and log in.\n"
+"**2.** Go to your page and click on the `Settings` button.\n"
+"**3.** Go to the `Webhooks` section in `More`.\n"
+"**4.** Set the webhook URL to {webhook_url} and click on `Update`.\n"
+"**5.** Copy the `Verification Token` and use it with the command `{prefix}setkofitracker add <kofi_page_url> <verification_token>`."
+msgstr "**1.** Allez sur [Ko-fi](https://ko-fi.com) et connectez-vous.\n"
+"**2.** Allez sur votre page et cliquez sur le bouton `Settings`.\n"
+"**3.** Allez dans la section `Webhooks` sous `More`.\n"
+"**4.** Définissez l'URL du webhook sur {webhook_url} et cliquez sur `Update`.\n"
+"**5.** Copiez le `Verification Token` et utilisez-le avec la commande `{prefix}setkofitracker add <kofi_page_url> <verification_token>`."

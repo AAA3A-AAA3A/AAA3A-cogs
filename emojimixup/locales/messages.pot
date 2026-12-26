@@ -2,32 +2,39 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: emojimixup\emojimixup.py:30
+#: emojimixup/emojimixup.py:30
 msgid "That's not a valid Unicode emoji or it isn't supported!"
 msgstr ""
 
-#: emojimixup\emojimixup.py:37
+#: emojimixup/emojimixup.py:36
 #, docstring
 msgid "Mix and match emojis to create new ones, from Google's Emoji Kitchen!"
 msgstr ""
 
-#: emojimixup\emojimixup.py:70
+#: emojimixup/emojimixup.py:69
 msgid "Sorry, this mixup isn't supported!"
 msgstr ""
 
-#: emojimixup\emojimixup.py:95
+#: emojimixup/emojimixup.py:87
+#, docstring
+msgid ""
+"Mix two emojis together to create a new one! Use `random` for a random "
+"emoji."
+msgstr ""
+
+#: emojimixup/emojimixup.py:94
 msgid "Provided by Google."
 msgstr ""
 
-#: emojimixup\emojimixup.py:104
+#: emojimixup/emojimixup.py:103
 msgid "Provided by Emoji Kitchen from Google."
 msgstr ""

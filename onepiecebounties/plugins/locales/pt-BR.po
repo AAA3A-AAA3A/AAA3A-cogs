@@ -1,0 +1,137 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: onepiecebounties/plugins/welcome.py:44
+msgid "## 🏴‍☠️ {member.mention} has joined **{guild.name}**!\n"
+msgstr "## 🏴‍☠️ {member.mention} entrou na **{guild.name}**!\n"
+
+#: onepiecebounties/plugins/welcome.py:63
+msgid "Toast"
+msgstr "Toast"
+
+#: onepiecebounties/plugins/welcome.py:64
+msgid "Log Pose"
+msgstr "Log Pose"
+
+#: onepiecebounties/plugins/welcome.py:82
+msgid "The member you are trying to toast is no longer in the server."
+msgstr "O membro que você está tentando homenagear não está mais no servidor."
+
+#: onepiecebounties/plugins/welcome.py:87
+msgid "You can't toast yourself!"
+msgstr "Não dá pra fazer um “toast” pra você mesmo!"
+
+#: onepiecebounties/plugins/welcome.py:91
+msgid "You've already toasted this member!"
+msgstr "Você já mandou um “toast” pra esse membro!"
+
+#: onepiecebounties/plugins/welcome.py:96
+msgid "{user.mention} grins widely: \"To {new_member.mention} joining our grand voyage!\""
+msgstr "{user.mention} sorri de orelha a orelha: “Bem-vindo, {new_member.mention}, à nossa grande viagem!”"
+
+#: onepiecebounties/plugins/welcome.py:97
+msgid "{user.mention} raises a flag: \"Another brave soul for our pirate crew!\""
+msgstr "{user.mention} aciona um aviso: “Mais uma alma corajosa para nossa tripulação pirata!”"
+
+#: onepiecebounties/plugins/welcome.py:98
+msgid "{user.mention}: \"May your log pose always point to adventure, {new_member.mention}!\""
+msgstr "{user.mention}: “Que sua pose de log sempre aponte para a aventura, {new_member.mention}!”"
+
+#: onepiecebounties/plugins/welcome.py:101
+msgid "{user.mention} slams down a mug: \"To finding nakama in the vast blue sea!\""
+msgstr "{user.mention} bate a caneca na mesa: “Um brinde a encontrar nakama no vasto mar azul!”"
+
+#: onepiecebounties/plugins/welcome.py:102
+msgid "{user.mention} declares: \"Even the Pirate King needs a reliable crew like {new_member.mention}!\""
+msgstr "{user.mention} diz: “Até o Rei dos Piratas precisa de uma tripulação de confiança como {new_member.mention}!”"
+
+#: onepiecebounties/plugins/welcome.py:105
+msgid "{user.mention}: \"To dreams as vast as the Grand Line!\""
+msgstr "{user.mention}: “Que os sonhos sejam tão vastos quanto a Grand Line!”"
+
+#: onepiecebounties/plugins/welcome.py:106
+msgid "{user.mention} toasts: \"May your bounty rise with each adventure, {new_member.mention}!\""
+msgstr "{user.mention} exibe a mensagem: “Que sua recompensa aumente a cada aventura, {new_member.mention}!”"
+
+#: onepiecebounties/plugins/welcome.py:109
+msgid "{user.mention}: \"The Will of D lives on in our new nakama!\""
+msgstr "{user.mention}: “A Vontade de D continua viva em nosso novo nakama!”"
+
+#: onepiecebounties/plugins/welcome.py:110
+msgid "{user.mention} raises a barrel of sake: \"To the treasures we'll find together!\""
+msgstr "{user.mention} levanta um barril de saquê: “Aos tesouros que vamos encontrar juntos!”"
+
+#: onepiecebounties/plugins/welcome.py:111
+msgid "{user.mention}: \"Even Gol D. Roger would welcome {new_member.mention} aboard!\""
+msgstr "{user.mention}: “Até mesmo Gol D. Roger daria as boas-vindas a {new_member.mention} a bordo!”"
+
+#: onepiecebounties/plugins/welcome.py:112
+msgid "{user.mention} cheers: \"Your wanted poster just joined our wall of fame, {new_member.mention}!\""
+msgstr "{user.mention} comemora: “Seu pôster de procurado acabou de entrar no nosso quadro de honra, {new_member.mention}!”"
+
+#: onepiecebounties/plugins/welcome.py:115
+msgid "{user.mention}: \"To sailing beyond the Red Line with our new crewmate!\""
+msgstr "{user.mention}: “Vamos navegar além da Linha Vermelha com nosso novo companheiro de tripulação!”"
+
+#: onepiecebounties/plugins/welcome.py:116
+msgid "{user.mention} toasts: \"Even the All Blue isn't as vast as the adventures ahead!\""
+msgstr "{user.mention} exibe a mensagem: “Nem mesmo o All Blue é tão vasto quanto as aventuras que estão por vir!”"
+
+#: onepiecebounties/plugins/welcome.py:117
+msgid "{user.mention}: \"May your spirit be as unbreakable as Luffy's will, {new_member.mention}!\""
+msgstr "{user.mention}: “Que seu espírito seja tão inquebrantável quanto a vontade do Luffy, {new_member.mention}!”"
+
+#: onepiecebounties/plugins/welcome.py:120
+msgid "{user.mention} shares a toast: \"To finding our own Laugh Tale together!\""
+msgstr "{user.mention} compartilha uma mensagem: “Para encontrarmos juntos a nossa própria ‘Laugh Tale’!”"
+
+#: onepiecebounties/plugins/welcome.py:137
+msgid "# Navigator's Guide\n"
+"\n"
+"Welcome aboard the {guild.name} ship! Here's your Log Pose to navigate our waters:\n"
+msgstr "# Guia do Navegador\n"
+"\n"
+"Bem-vindo a bordo do navio {guild.name}! Aqui está o seu Log Pose para navegar pelas nossas águas:\n"
+
+#: onepiecebounties/plugins/welcome.py:142
+msgid "\n"
+"\n"
+"*It's not about the destination, it's about the journey!*"
+msgstr "\n"
+"\n"
+"*O importante não é o destino, e sim a jornada!*"
+
+#: onepiecebounties/plugins/welcome.py:153
+msgid "# Bounty System\n"
+"\n"
+"In our crew, everyone gets a bounty when they join!\n"
+"\n"
+"**Bounty Tiers:**\n"
+"{tiers}\n"
+"\n"
+"Be active and helpful to raise your bounty over time!\n"
+"*\"Your bounty doesn't determine your worth to the crew.\"*"
+msgstr "# Sistema de recompensas\n"
+"\n"
+"Na nossa equipe, todo mundo ganha uma recompensa quando entra!\n"
+"\n"
+"**Níveis de recompensa: **\n"
+"{tiers}\n"
+"\n"
+"Seja ativo e prestativo para aumentar sua recompensa com o tempo!\n"
+"*“A recompensa oferecida por sua cabeça não define o quanto você vale para a tripulação.”*"
+
+#: onepiecebounties/plugins/welcome.py:161
+msgid "berries"
+msgstr "berries"
+
+#: onepiecebounties/plugins/welcome.py:161
+msgid "berry"
+msgstr "berry"

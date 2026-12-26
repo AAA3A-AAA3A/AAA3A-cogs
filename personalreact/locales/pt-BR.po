@@ -1,0 +1,362 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: personalreact/personalreact.py:24
+#, docstring
+msgid "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!"
+msgstr "Faça o bot reagir a mensagens que mencionem você, respondam a você, incluam seu ID de usuário ou um gatilho personalizado, com base nos privilégios das funções!"
+
+#: personalreact/personalreact.py:283
+#, docstring
+msgid "Make the bot react to messages with your mention, reply, your user ID or a custom trigger!"
+msgstr "Faz o bot reagir a mensagens que mencionem você, respondam a você, incluam seu ID de usuário ou tenham um gatilho personalizado!"
+
+#: personalreact/personalreact.py:287
+#, docstring
+msgid "View your PersonalReact settings."
+msgstr "Veja suas configurações do PersonalReact."
+
+#: personalreact/personalreact.py:292
+#, docstring
+msgid "Enable PersonalReact for you."
+msgstr "Ative o PersonalReact pra você."
+
+#: personalreact/personalreact.py:297 personalreact/personalreact.py:350
+#: personalreact/personalreact.py:382 personalreact/views.py:221
+msgid "You aren't eligible for using PersonalReact."
+msgstr "Você não está qualificado para usar o PersonalReact."
+
+#: personalreact/personalreact.py:300 personalreact/views.py:227
+msgid "You don't have any reaction set."
+msgstr "Você não tem nenhuma reação definida."
+
+#: personalreact/personalreact.py:305
+#, docstring
+msgid "Disable PersonalReact for you."
+msgstr "Desativar o PersonalReact pra você."
+
+#: personalreact/personalreact.py:310
+#, docstring
+msgid "Allow the bot to react on the messages which ping you in replies."
+msgstr "Permita que o bot reaja às mensagens que te marcam nas respostas."
+
+#: personalreact/personalreact.py:313
+msgid "This server doesn't allow the replies trigger."
+msgstr "Esse servidor não permite o gatilho de respostas."
+
+#: personalreact/personalreact.py:319
+#, docstring
+msgid "Allow the bot to react on the messages which contain your user ID."
+msgstr "Permita que o bot reaja às mensagens que contenham seu ID de usuário."
+
+#: personalreact/personalreact.py:324
+#, docstring
+msgid "Set a custom trigger."
+msgstr "Defina um gatilho personalizado."
+
+#: personalreact/personalreact.py:327 personalreact/views.py:262
+msgid "You aren't eligible for using the custom trigger feature."
+msgstr "Você não está habilitado a usar o recurso de gatilho personalizado."
+
+#: personalreact/personalreact.py:335
+msgid "The custom trigger must be at least {min_custom_trigger_length} characters long."
+msgstr "O gatilho personalizado precisa ter pelo menos {min_custom_trigger_length} caracteres."
+
+#: personalreact/personalreact.py:340 personalreact/views.py:351
+msgid "The custom trigger can't have spaces."
+msgstr "O gatilho personalizado não pode ter espaços."
+
+#: personalreact/personalreact.py:345
+#, docstring
+msgid "Set your reactions."
+msgstr "Defina suas reações."
+
+#: personalreact/personalreact.py:355
+msgid "You didn't provide any reaction. Do you want to clear your reactions?"
+msgstr "Você não deixou nenhuma reação. Quer apagar suas reações?"
+
+#: personalreact/personalreact.py:367 personalreact/personalreact.py:397
+#: personalreact/views.py:407
+msgid "You can't have more than {max_reactions_per_member} reactions."
+msgstr "Você não pode ter mais do que {max_reactions_per_member} reações."
+
+#: personalreact/personalreact.py:377
+#, docstring
+msgid "Add reaction(s)."
+msgstr "Adicionar reação(ões)."
+
+#: personalreact/personalreact.py:385 personalreact/personalreact.py:411
+msgid "You need to provide at least one reaction."
+msgstr "Você precisa enviar pelo menos uma reação."
+
+#: personalreact/personalreact.py:409
+#, docstring
+msgid "Remove reaction(s)."
+msgstr "Remover reação(ões)."
+
+#: personalreact/personalreact.py:421
+#, docstring
+msgid "Ignore yourself."
+msgstr "Ignora a ti mesmo."
+
+#: personalreact/personalreact.py:426
+#, docstring
+msgid "Ignore bots."
+msgstr "Ignora os bots."
+
+#: personalreact/personalreact.py:433
+#, docstring
+msgid "Set PersonalReact settings."
+msgstr "Defina as configurações do PersonalReact."
+
+#: personalreact/personalreact.py:438
+#, docstring
+msgid "Set the roles requirements."
+msgstr "Defina os requisitos das funções."
+
+#: personalreact/personalreact.py:450
+#, docstring
+msgid "Add base roles requirements."
+msgstr "Adicionar requisitos para funções básicas."
+
+#: personalreact/personalreact.py:452 personalreact/personalreact.py:472
+#: personalreact/personalreact.py:488 personalreact/personalreact.py:512
+msgid "You need to provide at least one role."
+msgstr "Você precisa definir pelo menos uma função."
+
+#: personalreact/personalreact.py:458
+msgid "You can't have more than 25 base roles requirements."
+msgstr "Você não pode ter mais do que 25 requisitos de funções básicas."
+
+#: personalreact/personalreact.py:470
+#, docstring
+msgid "Remove base roles requirements."
+msgstr "Remover os requisitos de funções básicas."
+
+#: personalreact/personalreact.py:486
+#, docstring
+msgid "Add custom trigger roles requirements."
+msgstr "Adicione requisitos personalizados para funções de gatilho."
+
+#: personalreact/personalreact.py:496
+msgid "You can't have more than 25 custom trigger roles requirements."
+msgstr "Você não pode ter mais do que 25 requisitos de funções de acionamento personalizadas."
+
+#: personalreact/personalreact.py:510
+#, docstring
+msgid "Remove custom trigger roles requirements."
+msgstr "Remova os requisitos de funções de gatilho personalizadas."
+
+#: personalreact/personalreact.py:525
+#, docstring
+msgid "Clear a member's PersonalReact settings."
+msgstr "Limpar as configurações do PersonalReact de um membro."
+
+#: personalreact/views.py:21
+msgid "Replies"
+msgstr "Respostas"
+
+#: personalreact/views.py:22
+msgid "User ID"
+msgstr "ID do usuário"
+
+#: personalreact/views.py:23 personalreact/views.py:336
+#: personalreact/views.py:338
+msgid "Custom Trigger"
+msgstr "Gatilho personalizado"
+
+#: personalreact/views.py:24
+msgid "Reactions"
+msgstr "Reações"
+
+#: personalreact/views.py:25
+msgid "Ignore Myself"
+msgstr "Ignorar a mim mesmo"
+
+#: personalreact/views.py:26
+msgid "Ignore Bots"
+msgstr "Ignorar bots"
+
+#: personalreact/views.py:40 personalreact/views.py:519
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: personalreact/views.py:61
+msgid "Enable"
+msgstr "Ativar"
+
+#: personalreact/views.py:64
+msgid "Disable"
+msgstr "Desativar"
+
+#: personalreact/views.py:99
+msgid "PersonalReact"
+msgstr "PersonalReact"
+
+#: personalreact/views.py:107
+msgid "Base Roles Requirements:"
+msgstr "Requisitos básicos das funções:"
+
+#: personalreact/views.py:109 personalreact/views.py:126
+msgid "**+ ∞** Staff"
+msgstr "**+ ∞** Equipe"
+
+#: personalreact/views.py:117 personalreact/views.py:142
+msgid "✅ Elligible"
+msgstr "✅ Qualificado"
+
+#: personalreact/views.py:117 personalreact/views.py:143
+msgid " ({amount} reactions)"
+msgstr " ({amount} reações)"
+
+#: personalreact/views.py:119 personalreact/views.py:145
+msgid "❌ Not eligible"
+msgstr "❌ Não se qualifica"
+
+#: personalreact/views.py:124
+msgid "Custom Trigger Roles Requirements:"
+msgstr "Requisitos para funções de acionamento personalizadas:"
+
+#: personalreact/views.py:128
+msgid "\n"
+"**{action} {base_total_amount}** Always Allow"
+msgstr "\n"
+"**{action} {base_total_amount}** Sempre permitir"
+
+#: personalreact/views.py:151
+msgid "Triggers:"
+msgstr "Gatilhos:"
+
+#: personalreact/views.py:153
+msgid "- Your mention"
+msgstr "- Sua menção"
+
+#: personalreact/views.py:155
+msgid "\n"
+"- {emoji}Replies (with @)"
+msgstr "\n"
+"- {emoji}Respostas (com @)"
+
+#: personalreact/views.py:167
+msgid "\n"
+"- Your User ID"
+msgstr "\n"
+"- Seu ID de usuário"
+
+#: personalreact/views.py:169
+msgid "\n"
+"- {emoji}Custom Trigger"
+msgstr "\n"
+"- {emoji}Gatilho personalizado"
+
+#: personalreact/views.py:179 personalreact/views.py:560
+msgid "Custom Trigger:"
+msgstr "Gatilho personalizado:"
+
+#: personalreact/views.py:183
+msgid "Not set."
+msgstr "Não definido."
+
+#: personalreact/views.py:188
+msgid "Reactions:"
+msgstr "Reações:"
+
+#: personalreact/views.py:197
+msgid "No reactions set."
+msgstr "Nenhuma reação definida."
+
+#: personalreact/views.py:202
+msgid "Ignore Myself:"
+msgstr "Ignorar a mim mesmo:"
+
+#: personalreact/views.py:206
+msgid "Ignore Bots:"
+msgstr "Ignorar bots:"
+
+#: personalreact/views.py:240
+msgid "The server doesn't allow the replies trigger."
+msgstr "O servidor não permite o gatilho de respostas."
+
+#: personalreact/views.py:339
+msgid "Type your custom trigger..."
+msgstr "Digite seu gatilho personalizado..."
+
+#: personalreact/views.py:379 personalreact/views.py:442
+msgid "Add Reaction(s)"
+msgstr "Adicionar reação(ões)"
+
+#: personalreact/views.py:381
+msgid "Reaction(s)"
+msgstr "Reação(ões)"
+
+#: personalreact/views.py:382
+msgid "Type the reaction(s)..."
+msgstr "Digite a(s) reação(ões)..."
+
+#: personalreact/views.py:424
+msgid "Reaction added successfully."
+msgstr "Reação adicionada com sucesso."
+
+#: personalreact/views.py:443
+msgid "Select reaction(s) to remove..."
+msgstr "Selecione a(s) reação(ões) que deseja remover..."
+
+#: personalreact/views.py:488
+msgid "Reactions removed successfully."
+msgstr "Reações removidas com sucesso."
+
+#: personalreact/views.py:504
+msgid "Base Roles"
+msgstr "Funções básicas"
+
+#: personalreact/views.py:505 personalreact/views.py:577
+#: personalreact/views.py:596
+msgid "Custom Trigger Roles"
+msgstr "Funções de acionamento personalizadas"
+
+#: personalreact/views.py:546
+msgid "PersonalReact - Roles Requirements"
+msgstr "PersonalReact - Requisitos de funções"
+
+#: personalreact/views.py:551
+msgid "Base:"
+msgstr "Base:"
+
+#: personalreact/views.py:557
+msgid "No base roles requirements."
+msgstr "Não há requisitos de funções básicas."
+
+#: personalreact/views.py:566
+msgid "No custom trigger roles requirements."
+msgstr "Não há requisitos de funções de gatilho personalizadas."
+
+#: personalreact/views.py:628
+msgid "Select the allowed amount..."
+msgstr "Escolha o valor permitido..."
+
+#: personalreact/views.py:629
+msgid "Select role(s) to add..."
+msgstr "Selecione a(s) função(ões) a ser(em) adicionada(s)..."
+
+#: personalreact/views.py:630
+msgid "Select role(s) to remove..."
+msgstr "Selecione a(s) função(ões) a ser(em) removida(s)..."
+
+#: personalreact/views.py:693
+msgid "You can't have more than 25 {_type} roles requirements."
+msgstr "Você não pode ter mais de 25 requisitos de funções do tipo {_type}."
+
+#: personalreact/views.py:715
+msgid "Roles requirements added successfully."
+msgstr "Requisitos de funções adicionados com sucesso."
+
+#: personalreact/views.py:747
+msgid "Roles requirements removed successfully."
+msgstr "Os requisitos das funções foram removidos com sucesso."

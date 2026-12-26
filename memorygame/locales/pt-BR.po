@@ -17,29 +17,59 @@ msgstr ""
 "X-Crowdin-File-ID: 185\n"
 "Language: pt_BR\n"
 
-#: memorygame\memorygame.py:27
+#: memorygame/memorygame.py:26
 #, docstring
-msgid "A cog to play to Memory game, with buttons, leaderboard and Red bank!"
-msgstr "Uma engrenagem para jogar ao Jogo da Memória, com botões, quadro de líderes e banco vermelho!"
+msgid "Play the Memory game, with buttons, leaderboard and Red bank!"
+msgstr "Jogue o jogo da Memória, com botões, placar de líderes e o Banco Vermelho!"
 
-#: memorygame\memorygame.py:167
+#: memorygame/memorygame.py:119
+#, docstring
+msgid "Play the Memory game. Choose between `3x3`, `4x4` and `5x5` versions."
+msgstr "Jogue o jogo da Memória. Escolha entre as versões `3x3`, `4x4` e `5x5`."
+
+#: memorygame/memorygame.py:137
+#, docstring
+msgid "Show MemoryGame leaderboard."
+msgstr "Mostrar a tabela de classificação do MemoryGame."
+
+#: memorygame/memorygame.py:145
 msgid "No one has played this game yet."
 msgstr "Ainda ninguém jogou este jogo."
 
-#: memorygame\memorygame.py:210
+#: memorygame/memorygame.py:172
+msgid "MemoryGame Leaderboard"
+msgstr "Tabela de classificação do MemoryGame"
+
+#: memorygame/memorygame.py:183
+#, docstring
+msgid "Group of commands to set MemoryGame."
+msgstr "Conjunto de comandos para configurar o MemoryGame."
+
+#: memorygame/memorygame.py:187
 #, docstring
 msgid "Reset leaderboard in the guild."
 msgstr "Redefinir a tabela de classificação na guilda."
 
-#: memorygame\view.py:231
+#: memorygame/view.py:62 memorygame/view.py:232 memorygame/view.py:255
+msgid "Memory Game"
+msgstr "Jogo da Memória"
+
+#: memorygame/view.py:63
+msgid "Find all the pairs of emojis!"
+msgstr "Encontre todos os pares de emojis!"
+
+#: memorygame/view.py:75
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: memorygame/view.py:236
 msgid "You won in {game_time} seconds, with {tries} tries and {wrong_matches} wrong matches!"
 msgstr "Ganhou em {game_time} segundos, com {tries} tentativas e {wrong_matches} partidas erradas!"
 
-#: memorygame\view.py:235
+#: memorygame/view.py:240
 msgid " You win {final_prize} credits on the bank economy system!"
 msgstr " Ganhaste {final_prize} créditos no sistema de economia bancária!"
 
-#: memorygame\view.py:255
+#: memorygame/view.py:259
 msgid "You lose, because you tried too many times ({tries} tries and {wrong_matches} wrong matches)."
 msgstr "Perdeu, porque tentou demasiadas vezes ({tries} tentativas e {wrong_matches} partidas erradas)."
-

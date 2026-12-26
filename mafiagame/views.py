@@ -788,7 +788,7 @@ class SelectTargetsView(discord.ui.View):
                     await interaction.response.send_message(
                         _(
                             "You have selected {target.member.mention}! If you don't select your second target, you will perform your special action.",
-                        ),
+                        ).format(target=target),
                         ephemeral=True,
                     )
             elif len(select.values) < self.targets_number and self.player.role.name != "War":
@@ -1488,7 +1488,7 @@ class GamblerView(discord.ui.View):
                 emoji="🟥",
                 label=_("Red Dice"),
                 value="red",
-                description=_("20% chance of success"),
+                description=_("35% chance of success"),
             )
 
     async def on_timeout(self) -> None:
@@ -1522,7 +1522,6 @@ class FamineApocalypseSelectView(discord.ui.View):
         self.apocalypses: list[FamineApocalypse] = apocalypses
         self._message: discord.Message = None
 
-        _: Translator = Translator("MafiaGame", __file__)
         for apocalypse in self.apocalypses:
             self.select.add_option(
                 label=_(apocalypse.name),

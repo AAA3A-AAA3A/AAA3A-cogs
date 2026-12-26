@@ -17,70 +17,84 @@ msgstr ""
 "X-Crowdin-File-ID: 80\n"
 "Language: ja_JP\n"
 
-#: cmdchannel\cmdchannel.py:17
+#: cmdchannel/cmdchannel.py:17
 #, docstring
 msgid "A cog to send the result of a command to another channel!"
 msgstr "コマンドの結果を別のチャンネルに送るためのコグ！"
 
-#: cmdchannel\cmdchannel.py:75
+#: cmdchannel/cmdchannel.py:69
+#, docstring
+msgid "Use `[p]cmdchannel`, `[p]cmduser` and `[p]cmduserchannel`."
+msgstr ""
+
+#: cmdchannel/cmdchannel.py:85
 #, docstring
 msgid "Act as if the command had been typed in the channel of your choice.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmdchannel`!\n"
 "        "
 msgstr "選択したチャンネルでコマンドが入力されたかのように動作する。\n"
-"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n\n"
+"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n"
+"\n"
 "[p]cmdchannel`を使用する！\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:83 cmdchannel\cmdchannel.py:151
+#: cmdchannel/cmdchannel.py:93 cmdchannel/cmdchannel.py:168
 msgid "To send commands to another server, you must be there."
 msgstr "他のサーバーにコマンドを送るには、その場にいる必要があります。"
 
-#: cmdchannel\cmdchannel.py:106
+#: cmdchannel/cmdchannel.py:98
+msgid "You don't have permission to send messages in {channel.mention}."
+msgstr ""
+
+#: cmdchannel/cmdchannel.py:123
 #, docstring
 msgid "Act as if the command had been typed by imitating the specified user.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmduser`!\n"
 "        "
 msgstr "指定されたユーザーを真似て、コマンドが入力されたかのように動作する。\n"
-"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n\n"
+"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n"
+"\n"
 "[p]cmduser`を使用する！\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:115 cmdchannel\cmdchannel.py:156
+#: cmdchannel/cmdchannel.py:132 cmdchannel/cmdchannel.py:173
 msgid "To be able to run a command as another user, the cog Dev must be loaded, to make sure you know what you are doing."
 msgstr "他のユーザーとしてコマンドを実行できるようにするには、cog Devをロードして、自分が何をしているかを確認する必要があります。"
 
-#: cmdchannel\cmdchannel.py:139
+#: cmdchannel/cmdchannel.py:156
 #, docstring
 msgid "Act as if the command had been typed in the channel of your choice by imitating the specified user.\n"
-"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n\n"
+"        The prefix must not be entered if it is a command. It will be a message only, if the command is invalid.\n"
+"\n"
 "        Use `[p]cmduserchannel`!\n"
 "        "
 msgstr "指定されたユーザーを真似ることで、指定したチャンネルでコマンドが入力されたかのように振る舞う。\n"
-"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n\n"
+"        コマンドの場合、接頭辞は入力してはならない。コマンドが無効な場合はメッセージのみとなる。\n"
+"\n"
 "[p]cmduserchannel`を使用してください！\n"
 "        "
 
-#: cmdchannel\cmdchannel.py:173
+#: cmdchannel/cmdchannel.py:190
 #, docstring
 msgid "Test variables."
 msgstr "テスト変数。"
 
-#: cmdchannel\cmdchannel.py:175
+#: cmdchannel/cmdchannel.py:192
 msgid "Testvar"
 msgstr "テストバー"
 
-#: cmdchannel\cmdchannel.py:176
+#: cmdchannel/cmdchannel.py:193
 msgid "Variables:"
 msgstr "変数です："
 
-#: cmdchannel\cmdchannel.py:177
+#: cmdchannel/cmdchannel.py:194
 msgid "Author:"
 msgstr "著者"
 
-#: cmdchannel\cmdchannel.py:178
+#: cmdchannel/cmdchannel.py:195
 msgid "Channel:"
 msgstr "チャンネルです："
-

@@ -17,50 +17,64 @@ msgstr ""
 "X-Crowdin-File-ID: 100\n"
 "Language: tr_TR\n"
 
-#: sudo\sudo.py:41
+#: sudo/sudo.py:42
 #, docstring
-msgid "A cog to allow bot owners to be normal users in terms of permissions!\n\n"
+msgid "A cog to allow bot owners to be normal users in terms of permissions!\n"
+"\n"
 "    ⚠️ This cog makes bot owners unable to be perceived as bot owners in commands while the cog is loaded unless the `[p]su` command is used.\n"
 "    "
-msgstr "Bot sahiplerinin izinler açısından normal kullanıcılar olmasına izin veren bir cog!\n\n"
+msgstr "Bot sahiplerinin izinler açısından normal kullanıcılar olmasına izin veren bir cog!\n"
+"\n"
 "    ⚠️ Bu cog, `[p]su` komutu kullanılmadıkça cog yüklü olduğu sürece bot sahiplerinin bot sahibi olarak algılanamamasına neden olur.\n"
 "    "
 
-#: sudo\sudo.py:105
+#: sudo/sudo.py:98
 #, docstring
-msgid "Sudo as the owner of the bot.\n\n"
+msgid "Use `[p]su`, `[p]unsu`, `[p]sudo` and `[p]sutimeout`."
+msgstr ""
+
+#: sudo/sudo.py:105
+#, docstring
+msgid "Sudo as the owner of the bot.\n"
+"\n"
 "        Use `[p]su`!\n"
 "        "
-msgstr "Botun sahibi olarak Sudo yapın.\n\n"
+msgstr "Botun sahibi olarak Sudo yapın.\n"
+"\n"
 "        `[p]su` kullanın!\n"
 "        "
 
-#: sudo\sudo.py:114
+#: sudo/sudo.py:114
 #, docstring
-msgid "Unsudo as normal user.\n\n"
+msgid "Unsudo as normal user.\n"
+"\n"
 "        Use `[p]unsu`!\n"
 "        "
-msgstr "Normal kullanıcı olarak Unsudo yapın.\n\n"
+msgstr "Normal kullanıcı olarak Unsudo yapın.\n"
+"\n"
 "        `[p]unsu` kullanın!\n"
 "        "
 
-#: sudo\sudo.py:125
+#: sudo/sudo.py:125
 #, docstring
-msgid "Rise as the bot owner for the specified command only.\n\n"
+msgid "Rise as the bot owner for the specified command only.\n"
+"\n"
 "        Use `[p]sudo`!\n"
 "        "
-msgstr "Yalnızca belirtilen komut için bot sahibi olarak yükselin.\n\n"
+msgstr "Yalnızca belirtilen komut için bot sahibi olarak yükselin.\n"
+"\n"
 "        `[p]sudo` kullanın!\n"
 "        "
 
-#: sudo\sudo.py:154
+#: sudo/sudo.py:151
 #, docstring
 msgid "Sudo as the owner of the bot for the specified timeout.\n"
-"        The time should be between 10 seconds and 1 day.\n\n"
+"        The time should be between 10 seconds and 1 day.\n"
+"\n"
 "        Use `[p]sutimeout`!\n"
 "        "
 msgstr "Belirtilen zaman aşımı süresi için botun sahibi olarak Sudo yapın.\n"
-"        Süre 10 saniye ile 1 gün arasında olmalıdır.\n\n"
+"        Süre 10 saniye ile 1 gün arasında olmalıdır.\n"
+"\n"
 "        `[p]sutimeout` kullanın!\n"
 "        "
-

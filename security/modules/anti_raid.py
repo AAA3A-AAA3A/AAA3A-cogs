@@ -19,7 +19,9 @@ from security.modules.module import Module
 from security.utils import get_correct_timeout_duration, similarity_ratio_check
 from security.views import DurationConverter, SettingsView, ToggleModuleButton
 
-_: Translator = Translator("Security", __file__)
+
+def _(untranslated: str) -> str:  # `redgettext` will find these strings.
+    return untranslated
 
 
 @dataclass
@@ -83,6 +85,8 @@ FLAGS: dict[
         "pairwise": True,
     },
 }
+
+_: Translator = Translator("Security", __file__)
 
 
 class AntiRaidModule(Module):
@@ -176,7 +180,7 @@ class AntiRaidModule(Module):
                 "name": _("Flags (only accounts that meet these criteria will be affected):"),
                 "value": "\n".join(
                     [
-                        f"- {flag['emoji']} {flag['name']}: {'✅' if config['flags'][flag_value] else '❌'}"
+                        f"- {flag['emoji']} {_(flag['name'])}: {'✅' if config['flags'][flag_value] else '❌'}"
                         for flag_value, flag in FLAGS.items()
                     ]
                 ),
@@ -214,7 +218,7 @@ class AntiRaidModule(Module):
             options=[
                 discord.SelectOption(
                     emoji=flag["emoji"],
-                    label=flag["name"],
+                    label=_(flag["name"]),
                     value=flag_value,
                     default=config["flags"][flag_value],
                 )

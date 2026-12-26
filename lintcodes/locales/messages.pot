@@ -2,50 +2,62 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: lintcodes\lintcodes.py:32
+#: lintcodes/lintcodes.py:61
+msgid "I couldn't fetch the code from this URL: {error}"
+msgstr ""
+
+#: lintcodes/lintcodes.py:64
+msgid "I couldn't fetch the code from this URL."
+msgstr ""
+
+#: lintcodes/lintcodes.py:69
 #, docstring
 msgid ""
 "A cog to lint a code from Discord, with Flake8, PyLint, MyPy, Bandit, Black,"
 " Isort, Yapf, AutoFlake8, PyRight and Ruff!"
 msgstr ""
 
-#: lintcodes\lintcodes.py:58
+#: lintcodes/lintcodes.py:95
 msgid "File must be smaller than 20 kio."
 msgstr ""
 
-#: lintcodes\lintcodes.py:71
+#: lintcodes/lintcodes.py:108
 msgid "Incorrect Python file extension."
 msgstr ""
 
-#: lintcodes\lintcodes.py:93
+#: lintcodes/lintcodes.py:124
+msgid "This gist has no files."
+msgstr ""
+
+#: lintcodes/lintcodes.py:135
 msgid "Please provide the code!"
 msgstr ""
 
-#: lintcodes\lintcodes.py:109
+#: lintcodes/lintcodes.py:151
 msgid "Incorrect syntax, please use Markdown's syntax for your code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:113
+#: lintcodes/lintcodes.py:155
 msgid ""
 "Incorrect language identifier for your code, use `python` for the code "
 "syntax."
 msgstr ""
 
-#: lintcodes\lintcodes.py:133
+#: lintcodes/lintcodes.py:175
 #, docstring
 msgid "Format code with Flake8, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:140
+#: lintcodes/lintcodes.py:182
 #, docstring
 msgid ""
 "Format code with Flake8, with flags.\n"
@@ -69,12 +81,12 @@ msgid ""
 "        "
 msgstr ""
 
-#: lintcodes\lintcodes.py:165
+#: lintcodes/lintcodes.py:207
 #, docstring
 msgid "Format code with PyLint, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:172
+#: lintcodes/lintcodes.py:214
 #, docstring
 msgid ""
 "Format code with PyLint, with flags.\n"
@@ -89,12 +101,12 @@ msgid ""
 "        "
 msgstr ""
 
-#: lintcodes\lintcodes.py:188
+#: lintcodes/lintcodes.py:230
 #, docstring
 msgid "Format code with MyPy, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:195
+#: lintcodes/lintcodes.py:237
 #, docstring
 msgid ""
 "Format code with MyPy, with flags.\n"
@@ -175,12 +187,12 @@ msgid ""
 "        "
 msgstr ""
 
-#: lintcodes\lintcodes.py:277
+#: lintcodes/lintcodes.py:319
 #, docstring
 msgid "Format code with Bandit, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:284
+#: lintcodes/lintcodes.py:326
 #, docstring
 msgid ""
 "Format code with Bandit, with flags.\n"
@@ -198,27 +210,27 @@ msgid ""
 "        "
 msgstr ""
 
-#: lintcodes\lintcodes.py:303
+#: lintcodes/lintcodes.py:345
 #, docstring
 msgid "Format code with Black, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:309
+#: lintcodes/lintcodes.py:351
 #, docstring
 msgid "Format code with Isort, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:315
+#: lintcodes/lintcodes.py:357
 #, docstring
 msgid "Format code with Yapf, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:321
+#: lintcodes/lintcodes.py:363
 #, docstring
 msgid "Format code with AutoPep8, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:327
+#: lintcodes/lintcodes.py:369
 #, docstring
 msgid ""
 "Format code with PyRight, without flags, just the code.\n"
@@ -228,17 +240,17 @@ msgid ""
 "        "
 msgstr ""
 
-#: lintcodes\lintcodes.py:338
+#: lintcodes/lintcodes.py:380
 #, docstring
 msgid "Format code with PyRight, with flags."
 msgstr ""
 
-#: lintcodes\lintcodes.py:345
+#: lintcodes/lintcodes.py:387
 #, docstring
 msgid "Format code with Ruff, without flags, just the code."
 msgstr ""
 
-#: lintcodes\lintcodes.py:352
+#: lintcodes/lintcodes.py:394
 #, docstring
 msgid ""
 "Format code with Ruff, with flags.\n"
@@ -253,4 +265,8 @@ msgid ""
 "        - `--max_doc_length <integer>`\n"
 "        - `--max_complexity <integer>`\n"
 "        "
+msgstr ""
+
+#: lintcodes/linter.py:79
+msgid "Unable to run `{shell_command}`: {error}"
 msgstr ""

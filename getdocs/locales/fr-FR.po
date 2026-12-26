@@ -17,24 +17,76 @@ msgstr ""
 "X-Crowdin-File-ID: 183\n"
 "Language: fr_FR\n"
 
-#: getdocs\getdocs.py:226 getdocs\getdocs.py:347 getdocs\getdocs.py:410
+#: getdocs/getdocs.py:227 getdocs/getdocs.py:350 getdocs/getdocs.py:413
 msgid "Please provide a valid documentations source."
 msgstr "Veuillez fournir une source de documentation valide."
 
-#: getdocs\getdocs.py:237
+#: getdocs/getdocs.py:238
 #, docstring
 msgid "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources."
-msgstr "Un rouage pour obtenir et afficher des documentations dans Discord ! Utilisez `[p]listsources` pour obtenir une liste de toutes les sources disponibles."
+msgstr "Un cog pour obtenir et afficher des documentations dans Discord ! Utilisez `[p]listsources` pour obtenir la liste de toutes les sources disponibles."
 
-#: getdocs\getdocs.py:366 getdocs\getdocs.py:1724
+#: getdocs/getdocs.py:336
+#, docstring
+msgid "\n"
+"        View rich documentation for a specific node/query.\n"
+"\n"
+"        The name must be exact, or else rtfm is invoked instead.\n"
+"\n"
+"        Arguments:\n"
+"        - `source`: The name of the documentation to use. Defaults to the one configured with `[p]setgetdocs defaultsource`.\n"
+"        - `query`: The documentation node/query. (`random` to get a random documentation)\n"
+"        "
+msgstr "Voir la documentation détaillée d'un nœud ou d'une recherche précise.\n"
+"\n"
+"Le nom doit être exact, sinon rtfm est exécutée à la place.\n"
+"\n"
+"Arguments :\n"
+"- `source` : nom de la documentation à utiliser. Par défaut, celle configurée avec `[p]setgetdocs defaultsource`.\n"
+"- `query` : le nœud de documentation ou la recherche. (`random` pour une documentation au hasard)"
+
+#: getdocs/getdocs.py:369 getdocs/getdocs.py:1788
 msgid "RTFM caching isn't finished."
-msgstr "RTFM La mise en cache n'est pas terminée."
+msgstr "La mise en cache de RTFM n'est pas terminée."
 
-#: getdocs\getdocs.py:421
+#: getdocs/getdocs.py:399
+#, docstring
+msgid "\n"
+"        Show all items matching your search.\n"
+"\n"
+"        Arguments:\n"
+"        - `source`: The name of the documentation to use. Defaults to the one configured with `[p]setgetdocs defaultsource`.\n"
+"        - `limit`: The limit of objects to be sent.\n"
+"        - `with_std`: Also display links to non-API documentation.\n"
+"        - `query`: Your search. (`events` to get all dpy events, for `discord.py`, `redbot` and `pylav` source only)\n"
+"        "
+msgstr "Afficher tous les éléments correspondant à votre recherche.\n"
+"\n"
+"Arguments :\n"
+"- `source` : nom de la documentation à utiliser. Par défaut, celle configurée avec `[p]setgetdocs defaultsource`.\n"
+"- `limit` : nombre maximal d'objets à envoyer.\n"
+"- `with_std` : afficher aussi les liens vers la documentation hors API.\n"
+"- `query` : votre recherche. (`events` pour obtenir tous les évènements de dpy, pour les sources `discord.py`, `redbot` et `pylav` uniquement)"
+
+#: getdocs/getdocs.py:424 getdocs/view.py:58 getdocs/view.py:98
 msgid "No results found."
 msgstr "Aucun résultat n'a été trouvé."
 
-#: getdocs\getdocs.py:573
+#: getdocs/getdocs.py:554
+#, docstring
+msgid "\n"
+"        Shows a list of all sources, those that are available or those that are disabled.\n"
+"        "
+msgstr "Afficher la liste de toutes les sources, disponibles ou désactivées."
+
+#: getdocs/getdocs.py:579
+#, docstring
+msgid "\n"
+"        Commands to configure GetDocs.\n"
+"        "
+msgstr "Commandes de configuration de GetDocs."
+
+#: getdocs/getdocs.py:590
 #, docstring
 msgid "\n"
 "        Enable Documentations source(s).\n"
@@ -43,15 +95,15 @@ msgstr "\n"
 "        Activer la (les) source(s) de documentation.\n"
 "        "
 
-#: getdocs\getdocs.py:580
+#: getdocs/getdocs.py:597
 msgid "The source `{source}` is already enabled."
 msgstr "La source `{source}` est déjà activée."
 
-#: getdocs\getdocs.py:584 getdocs\getdocs.py:614
+#: getdocs/getdocs.py:601 getdocs/getdocs.py:633
 msgid "The source `{source}` doesn't exist."
 msgstr "La source `{source}` n'existe pas."
 
-#: getdocs\getdocs.py:603
+#: getdocs/getdocs.py:622
 #, docstring
 msgid "\n"
 "        Disable Documentations source(s).\n"
@@ -60,11 +112,11 @@ msgstr "\n"
 "        Désactiver la (les) source(s) de documentations.\n"
 "        "
 
-#: getdocs\getdocs.py:610
+#: getdocs/getdocs.py:629
 msgid "The source `{source}` is already disabled."
 msgstr "La source `{source}` est déjà désactivée."
 
-#: getdocs\getdocs.py:621
+#: getdocs/getdocs.py:640
 #, docstring
 msgid "\n"
 "        Show stats about all documentations sources.\n"
@@ -73,8 +125,15 @@ msgstr "\n"
 "        Afficher les statistiques de toutes les sources de documentation.\n"
 "        "
 
-#: getdocs\getdocs.py:655
+#: getdocs/getdocs.py:676
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Obtenir un embed pour vérifier l'état des boucles."
 
+#: getdocs/view.py:22
+msgid "Select an option."
+msgstr "Sélectionnez une option."
+
+#: getdocs/view.py:71
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."

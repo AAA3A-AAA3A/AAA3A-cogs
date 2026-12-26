@@ -62,6 +62,8 @@ class WordleGameView(discord.ui.View):
         self.has_won: bool = False
         self.attempts: list[str] = []
         self._message: discord.Message = None
+        self.explanation.label = _("Explanation")
+        self.cancel.label = _("Cancel")
 
     async def start(self, ctx: commands.Context) -> tuple[bool, list[str]]:
         self.ctx: commands.Context = ctx
@@ -184,7 +186,7 @@ class WordleGameView(discord.ui.View):
         await self.cancel.callback(None)
 
     @discord.ui.button(
-        label=_("Explanation"),
+        label="Explanation",
         style=discord.ButtonStyle.secondary,
         custom_id="WordleGameView_explanation",
     )
@@ -210,7 +212,7 @@ class WordleGameView(discord.ui.View):
             ephemeral=True,
         )
 
-    @discord.ui.button(emoji="✖️", label=_("Cancel"), style=discord.ButtonStyle.danger)
+    @discord.ui.button(emoji="✖️", label="Cancel", style=discord.ButtonStyle.danger)
     async def cancel(
         self,
         interaction: discord.Interaction | None,

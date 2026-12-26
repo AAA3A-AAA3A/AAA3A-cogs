@@ -17,65 +17,90 @@ msgstr ""
 "X-Crowdin-File-ID: 316\n"
 "Language: uk_UA\n"
 
-#: linkquoter\converters.py:45 linkquoter\converters.py:57
+#: linkquoter/converters.py:47 linkquoter/converters.py:59
 msgid "Can't read messages in {channel.mention}."
 msgstr "Не вдається прочитати повідомлення на {channel.mention}."
 
-#: linkquoter\converters.py:49
+#: linkquoter/converters.py:51
 msgid "Can't read message history in {channel.mention}."
 msgstr "Не вдається прочитати історію повідомлень на {channel.mention}."
 
-#: linkquoter\converters.py:65
+#: linkquoter/converters.py:67
 msgid "I can only quote messages from servers."
 msgstr "Я можу цитувати лише повідомлення з серверів."
 
-#: linkquoter\converters.py:69
+#: linkquoter/converters.py:71
 msgid "Messages from NSFW channels cannot be quoted in non-NSFW channels."
 msgstr "Повідомлення з каналів NSFW не можуть бути процитовані в каналах, які не є NSFW."
 
-#: linkquoter\converters.py:82
+#: linkquoter/converters.py:84
 msgid "This server is not opted in to quote messages from other servers."
 msgstr "Цей сервер не налаштований на цитування повідомлень з інших серверів."
 
-#: linkquoter\converters.py:86
+#: linkquoter/converters.py:88
 msgid "That server is not opted in to allow its messages to be quoted in other servers."
 msgstr "Цей сервер не має дозволу на цитування його повідомлень на інших серверах."
 
-#: linkquoter\converters.py:95
+#: linkquoter/converters.py:97
 msgid "You don't have permission to read messages in that channel."
 msgstr "У вас немає дозволу на читання повідомлень у цьому каналі."
 
-#: linkquoter\linkquoter.py:56
+#: linkquoter/linkquoter.py:35
+msgid "Jump to Message!"
+msgstr ""
+
+#: linkquoter/linkquoter.py:46
+msgid "Linked by {invoker.display_name}"
+msgstr ""
+
+#: linkquoter/linkquoter.py:55
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: linkquoter/linkquoter.py:80
 #, docstring
 msgid "Quote any Discord message from its link!"
 msgstr "Процитуйте будь-яке повідомлення Discord за його посиланням!"
 
-#: linkquoter\linkquoter.py:218
+#: linkquoter/linkquoter.py:248
 msgid "{author.display_name} said..."
 msgstr "{author.display_name} сказав..."
 
-#: linkquoter\linkquoter.py:244
+#: linkquoter/linkquoter.py:266
+msgid "*NSFW* "
+msgstr ""
+
+#: linkquoter/linkquoter.py:273
 msgid "Attachments:"
 msgstr "Вкладення:"
 
-#: linkquoter\linkquoter.py:255
+#: linkquoter/linkquoter.py:290
 msgid "Stickers:"
 msgstr "Наклейки:"
 
-#: linkquoter\linkquoter.py:267
+#: linkquoter/linkquoter.py:308
 msgid "Replying to:"
 msgstr "Відповідаючи на:"
 
-#: linkquoter\linkquoter.py:268
+#: linkquoter/linkquoter.py:309
 msgid "Click to view attachments."
 msgstr "Клацніть, щоб переглянути вкладення."
 
-#: linkquoter\linkquoter.py:337
+#: linkquoter/linkquoter.py:333
+#, docstring
+msgid "Quote a message from a link."
+msgstr ""
+
+#: linkquoter/linkquoter.py:378
+#, docstring
+msgid "Commands to configure LinkQuoter."
+msgstr ""
+
+#: linkquoter/linkquoter.py:383
 #, docstring
 msgid "Migrate config from LinkQuoter by Phen."
 msgstr "Перенесіть конфіг з LinkQuoter від Phen."
 
-#: linkquoter\linkquoter.py:362
+#: linkquoter/linkquoter.py:408
 msgid "Data successfully migrated from LinkQuoter by Phen."
 msgstr "Дані успішно перенесено з LinkQuoter від Phen."
-

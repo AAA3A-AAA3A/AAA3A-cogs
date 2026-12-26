@@ -716,7 +716,7 @@ class Ticket:
                     reason=reason,
                 )
                 await logschannel.send(
-                    _("Report on the lock of the ticket {ticket.id}."),
+                    _("Report on the lock of the ticket {ticket.id}.").format(ticket=self),
                     embed=embed,
                 )
         await self.channel.edit(locked=True, reason=_reason)
@@ -757,7 +757,7 @@ class Ticket:
                     reason=reason,
                 )
                 await logschannel.send(
-                    _("Report on the unlock of the ticket {ticket.id}."),
+                    _("Report on the unlock of the ticket {ticket.id}.").format(ticket=self),
                     embed=embed,
                 )
         await self.channel.edit(locked=False, reason=_reason)

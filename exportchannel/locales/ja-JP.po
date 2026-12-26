@@ -17,7 +17,7 @@ msgstr ""
 "X-Crowdin-File-ID: 146\n"
 "Language: ja_JP\n"
 
-#: exportchannel\exportchannel.py:22
+#: exportchannel/exportchannel.py:21
 msgid "Here is the transcript's {mode} file of the messages in the channel {channel.mention} ({channel.id}).\n"
 "Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "There are {count_messages} exported messages.\n"
@@ -27,122 +27,156 @@ msgstr "チャンネル {channel.mention} ({channel.id}) のメッセージの�
 " {count_messages} エクスポートされたメッセージがあります。\n"
 "Discordから他のユーザーのメッセージをエクスポートすることは、TOSを尊重しないことを忘れないでください。"
 
-#: exportchannel\exportchannel.py:25
+#: exportchannel/exportchannel.py:24
 msgid "[Click here to view the transcript.]({url})"
 msgstr "[記録はこちら]({url})"
 
-#: exportchannel\exportchannel.py:45
+#: exportchannel/exportchannel.py:46
 #, docstring
 msgid "A cog to export all or a part of the messages of a channel in an html file!"
 msgstr "チャンネルのメッセージの全部または一部をhtmlファイルに書き出すための歯車！"
 
-#: exportchannel\exportchannel.py:57
+#: exportchannel/exportchannel.py:58
 msgid "Sorry, I can't read the content of the messages in {channel.mention} ({channel.id})."
 msgstr "申し訳ありませんが、 {channel.mention} ({channel.id}) のメッセージの内容は読めません。"
 
-#: exportchannel\exportchannel.py:103
+#: exportchannel/exportchannel.py:106
 msgid "Sorry. I could not find any messages."
 msgstr "すみません。メッセージが見つかりませんでした。"
 
-#: exportchannel\exportchannel.py:192
+#: exportchannel/exportchannel.py:184
 #, docstring
-msgid "Export all of a channel's messages to an html file.\n\n"
+msgid "Export all or a part of the messages of a channel in an html file."
+msgstr ""
+
+#: exportchannel/exportchannel.py:194
+#, docstring
+msgid "Export all of a channel's messages to an html file.\n"
+"\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルの全メッセージをhtmlファイルにエクスポートします。\n\n"
+msgstr "チャンネルの全メッセージをhtmlファイルにエクスポートします。\n"
+"\n"
 "        注意：すべての添付ファイルとユーザーアバターは、このファイル内のDiscordリンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることは、TOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:232
+#: exportchannel/exportchannel.py:217 exportchannel/exportchannel.py:264
+#: exportchannel/exportchannel.py:314 exportchannel/exportchannel.py:364
+#: exportchannel/exportchannel.py:414 exportchannel/exportchannel.py:466
+#: exportchannel/exportchannel.py:514 exportchannel/exportchannel.py:566
+msgid "Transcript Link"
+msgstr ""
+
+#: exportchannel/exportchannel.py:225 exportchannel/exportchannel.py:272
+#: exportchannel/exportchannel.py:322 exportchannel/exportchannel.py:372
+#: exportchannel/exportchannel.py:422 exportchannel/exportchannel.py:474
+#: exportchannel/exportchannel.py:522 exportchannel/exportchannel.py:574
+msgid "View transcript"
+msgstr ""
+
+#: exportchannel/exportchannel.py:240
 #, docstring
-msgid "Export a specific message in an html file.\n\n"
+msgid "Export a specific message in an html file.\n"
+"\n"
 "        Specify the message to export, with its ID or its link.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "特定のメッセージをhtmlファイルにエクスポートします。\n\n"
+msgstr "特定のメッセージをhtmlファイルにエクスポートします。\n"
+"\n"
 "        エクスポートするメッセージのIDまたはリンクを指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターは、このファイルの Discord リンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:275
+#: exportchannel/exportchannel.py:289
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the number of messages since the end of the channel.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n\n"
+msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n"
+"\n"
 "        チャンネル終了時からのメッセージ数を指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイルの Discord リンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:321
+#: exportchannel/exportchannel.py:339
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the before message (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n\n"
+msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n"
+"\n"
 "        ビフォアメッセージ（idまたはリンク）または有効なスノーフレークを指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイル内のDiscordリンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:367
+#: exportchannel/exportchannel.py:389
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the after message (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n\n"
+msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n"
+"\n"
 "        アフターメッセージ（idまたはリンク）または有効なスノーフレークを指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイルのDiscordリンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:414
+#: exportchannel/exportchannel.py:440
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the before and after messages (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n\n"
+msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n"
+"\n"
 "        前後のメッセージ（idまたはリンク）または有効なsnowflakeを指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイルのDiscordリンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:461
+#: exportchannel/exportchannel.py:491
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the user/member (id, name or mention).\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部をhtmlファイルにエクスポートする。\n\n"
+msgstr "チャンネルのメッセージの一部をhtmlファイルにエクスポートする。\n"
+"\n"
 "        ユーザー/メンバー（id、名前または言及）を指定します。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイルのDiscordリンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
 
-#: exportchannel\exportchannel.py:508
+#: exportchannel/exportchannel.py:540
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the bool option.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n\n"
+msgstr "チャンネルのメッセージの一部を html ファイルに書き出す。\n"
+"\n"
 "        boolオプションを指定してください。\n"
 "        注意: すべての添付ファイルとユーザーアバターはこのファイルの Discord リンクと一緒に保存されます。\n"
 "        Discordから他のユーザーのメッセージをエクスポートすることはTOSを尊重しないことを忘れないでください。\n"
 "        "
-

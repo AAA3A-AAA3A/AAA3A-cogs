@@ -17,42 +17,57 @@ msgstr ""
 "X-Crowdin-File-ID: 78\n"
 "Language: ja_JP\n"
 
-#: clearchannel\clearchannel.py:20
+#: clearchannel/clearchannel.py:19
 #, docstring
-msgid "A cog to delete ALL messages of a channel!\n\n"
+msgid "A cog to delete ALL messages of a channel!\n"
+"\n"
 "    ⚠ The channel will be cloned, and then **deleted**.\n"
 "    "
-msgstr "チャンネルの全メッセージを削除する歯車！\n\n"
+msgstr "チャンネルの全メッセージを削除する歯車！\n"
+"\n"
 "    チャンネルはクローンされ、**削除**されます。\n"
 "    "
 
-#: clearchannel\clearchannel.py:97
+#: clearchannel/clearchannel.py:83
+#, docstring
+msgid "Delete ALL messages from the current channel by duplicating it and then deleting it.\n"
+"\n"
+"        For security reasons, only the server owner and the bot owner can use the command. Use the \"permissions\" cog for more options.\n"
+"        ⚠ The channel will be cloned, and then **deleted**.\n"
+"        "
+msgstr ""
+
+#: clearchannel/clearchannel.py:95
 msgid "⚠️ - ClearChannel"
 msgstr "⚠️ - ClearChannel"
 
-#: clearchannel\clearchannel.py:98
+#: clearchannel/clearchannel.py:96
 msgid "Do you really want to delete ALL messages from channel {old_channel.mention} ({old_channel.id})?\n"
 "⚠ The channel will be cloned, and then **deleted**."
 msgstr "本当にチャンネル {old_channel.mention} ({old_channel.id}) から全てのメッセージを削除したいですか？\n"
 "⚠ チャンネルはクローンされ、**削除**されます。"
 
-#: clearchannel\clearchannel.py:130
+#: clearchannel/clearchannel.py:132
 msgid "Clear Channel requested by {ctx.author} ({ctx.author.id})."
 msgstr "クリアチャンネルは、 {ctx.author} ({ctx.author.id})に依頼しました。"
 
-#: clearchannel\clearchannel.py:136
+#: clearchannel/clearchannel.py:138
 msgid "🗑️-Deleted-{old_channel.name}"
 msgstr "🗑️-Deleted-{old_channel.name}"
 
-#: clearchannel\clearchannel.py:150
+#: clearchannel/clearchannel.py:154
 msgid "ClearChannel"
 msgstr "ClearChannel"
 
-#: clearchannel\clearchannel.py:151
+#: clearchannel/clearchannel.py:155
 msgid "ALL the messages in this channel have been deleted..."
 msgstr "このチャンネルのメッセージはすべて削除されました...。"
 
-#: clearchannel\clearchannel.py:174
+#: clearchannel/clearchannel.py:180
 msgid "All messages in channel #{old_channel.name} ({old_channel.id}) have been deleted! You can find the new channel, with the same permissions: #{new_channel.name} ({new_channel.id})."
 msgstr "チャンネル #{old_channel.name} ({old_channel.id}) のメッセージはすべて削除されました！同じパーミッションで新しいチャンネルを見つけることができます: #{new_channel.name} ({new_channel.id})."
 
+#: clearchannel/clearchannel.py:189
+#, docstring
+msgid "Configure ClearChannel for your server."
+msgstr ""

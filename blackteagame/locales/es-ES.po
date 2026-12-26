@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: blackteagame/blackteagame.py:35
+#, docstring
+msgid "Play the Black Tea game, in multiple languages!"
+msgstr "¡Juega al juego Black Tea en varios idiomas!"
+
+#: blackteagame/blackteagame.py:72
+#, docstring
+msgid "Play the Black Tea game, in multiple languages."
+msgstr "Juega al juego Black Tea, disponible en varios idiomas."
+
+#: blackteagame/blackteagame.py:91
+msgid "☕ {player.mention}, type a word containing: **{letters}**"
+msgstr "☕ {player.mention}, escribe una palabra que contenga: **{letters}**"
+
+#: blackteagame/blackteagame.py:133
+msgid "💥 Time's up: -1 HP (Left: **{left}** HP)"
+msgstr "💥 Se acabó el tiempo: -1 HP (Izquierda: **{left}** HP)"
+
+#: blackteagame/blackteagame.py:137
+msgid "🚪 **{player.mention} eliminated!**"
+msgstr "🚪 ** ¡{player.mention} ha sido eliminado! **"
+
+#: blackteagame/blackteagame.py:143
+msgid "Congratulations **{winner.display_name}**! You won the game!"
+msgstr "¡Enhorabuena **{winner.display_name}**! ¡Has ganado la partida!"
+
+#: blackteagame/view.py:42
+msgid "Join Game"
+msgstr "Unirte al juego"
+
+#: blackteagame/view.py:43
+msgid "Leave"
+msgstr "Salir"
+
+#: blackteagame/view.py:44
+msgid "View Players (1)"
+msgstr "Ver jugadores (1)"
+
+#: blackteagame/view.py:45
+msgid "Start Game!"
+msgstr "¡Empieza el juego!"
+
+#: blackteagame/view.py:52
+msgid "{flag} Black Tea Game ☕"
+msgstr "{flag} Juego Black Tea ☕"
+
+#: blackteagame/view.py:55
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **50**."
+msgstr "¡Haz clic en el botón de abajo para **unirte a la fiesta**! Ten en cuenta que el número máximo de jugadores es **50**."
+
+#: blackteagame/view.py:62
+msgid "Rules:"
+msgstr "Normas:"
+
+#: blackteagame/view.py:63
+msgid "- Each time the bot asks you, you have a few seconds to respond with a word containing the 3 provided letters. Already used words are not allowed.\n"
+"- If you fail to respond in time, you lose 1 HP. If you lose all your HP, you are out of the game.\n"
+"- The last player remaining wins the game!\n"
+msgstr "- Cada vez que el bot te pregunte, tienes unos segundos para responder con una palabra que contenga las tres letras que te ha dado. No puedes usar palabras que ya hayas usado.\n"
+"- Si no respondes a tiempo, pierdes 1 HP. Si pierdes todos tus HP, quedas fuera del juego.\n"
+"- ¡El último jugador que quede gana la partida!\n"
+
+#: blackteagame/view.py:70 blackteagame/view.py:149
+msgid "Hosted by {host.display_name}"
+msgstr "Presentado por {host.display_name}"
+
+#: blackteagame/view.py:94
+msgid "You have already joined the game!"
+msgstr "¡Ya te has unido al juego!"
+
+#: blackteagame/view.py:100
+msgid "The game is full, you can't join!"
+msgstr "¡El juego está lleno, no puedes unirte!"
+
+#: blackteagame/view.py:105 blackteagame/view.py:123
+msgid "View Players ({len_players})"
+msgstr "Ver jugadores ({len_players})"
+
+#: blackteagame/view.py:112
+msgid "You have joined the game!"
+msgstr "¡Ya te has unido al juego!"
+
+#: blackteagame/view.py:118
+msgid "You have not joined the game!"
+msgstr "¡Aún no te has unido al juego!"
+
+#: blackteagame/view.py:130
+msgid "You have left the game!"
+msgstr "¡Te has salido del juego!"
+
+#: blackteagame/view.py:140
+msgid "No one has joined the game yet!"
+msgstr "¡Todavía no se ha unido nadie al juego!"
+
+#: blackteagame/view.py:145
+msgid "Black Tea Game — Players"
+msgstr "Black Tea Game — Jugadores"
+
+#: blackteagame/view.py:170
+msgid "You can't start the game!"
+msgstr "¡No puedes iniciar el juego!"
+
+#: blackteagame/view.py:174
+msgid "You need at least 2 players to start the game!"
+msgstr "¡Necesitas al menos 2 jugadores para empezar la partida!"
+
+#: blackteagame/view.py:191
+msgid "You can't cancel the game!"
+msgstr "¡No puedes cancelar la partida!"

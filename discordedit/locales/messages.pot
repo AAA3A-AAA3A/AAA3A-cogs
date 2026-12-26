@@ -2,75 +2,80 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-20 15:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: discordedit\discordedit.py:23
+#: discordedit/discordedit.py:23
 #, docstring
 msgid ""
 "A cog to edit Discord default objects, like guilds, roles, text channels, "
 "voice channels, threads and AutoMod!"
 msgstr ""
 
-#: discordedit\editautomod.py:18 discordedit\editguild.py:27
-#: discordedit\editrole.py:25 discordedit\edittextchannel.py:27
-#: discordedit\editthread.py:32 discordedit\editvoicechannel.py:27
-#: discordedit\view.py:18
+#: discordedit/editautomod.py:17 discordedit/editguild.py:27
+#: discordedit/editrole.py:25 discordedit/edittextchannel.py:28
+#: discordedit/editthread.py:32 discordedit/editvoicechannel.py:28
+#: discordedit/view.py:18
 msgid ""
 "I attempted to do something that Discord denied me permissions for. Your command failed to successfully complete.\n"
 "{error}"
 msgstr ""
 
-#: discordedit\editautomod.py:30
+#: discordedit/editautomod.py:29
 msgid "Invalid rule ID."
 msgstr ""
 
-#: discordedit\editautomod.py:34
+#: discordedit/editautomod.py:33
 msgid "Rule not found."
 msgstr ""
 
-#: discordedit\editautomod.py:43 discordedit\editautomod.py:72
+#: discordedit/editautomod.py:42 discordedit/editautomod.py:74
 msgid "Invalid JSON."
 msgstr ""
 
-#: discordedit\editautomod.py:50
+#: discordedit/editautomod.py:49
 msgid ""
 "Invalid data. Must be a dict with `trigger_type` and `trigger_metadara` "
 "keys."
 msgstr ""
 
-#: discordedit\editautomod.py:55
+#: discordedit/editautomod.py:54
 msgid "Invalid trigger type."
 msgstr ""
 
-#: discordedit\editautomod.py:61
+#: discordedit/editautomod.py:61
 msgid "Invalid trigger metadata."
 msgstr ""
 
-#: discordedit\editautomod.py:75 discordedit\editautomod.py:85
+#: discordedit/editautomod.py:77 discordedit/editautomod.py:87
 msgid "Invalid data. Must be a list of dicts with `type` and `data` keys."
 msgstr ""
 
-#: discordedit\editautomod.py:90
+#: discordedit/editautomod.py:92
 msgid "Invalid action type."
 msgstr ""
 
-#: discordedit\editautomod.py:97
+#: discordedit/editautomod.py:100
 msgid "Invalid action metadata."
 msgstr ""
 
-#: discordedit\editautomod.py:104
+#: discordedit/editautomod.py:107
 #, docstring
 msgid "A cog to edit AutoMod rules!"
 msgstr ""
 
-#: discordedit\editautomod.py:126
+#: discordedit/editautomod.py:117
+#, docstring
+msgid "Commands for edit an AutoMod rule."
+msgstr ""
+
+#: discordedit/editautomod.py:128
 #, docstring
 msgid ""
 "Create an AutoMod rule.\n"
@@ -88,25 +93,25 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editautomod.py:152
+#: discordedit/editautomod.py:157
 msgid "AutoMod rule {rule.name} ({rule.id}) created."
 msgstr ""
 
-#: discordedit\editautomod.py:160
+#: discordedit/editautomod.py:165
 #, docstring
 msgid "List all AutoMod rules in the current guild."
 msgstr ""
 
-#: discordedit\editautomod.py:166
+#: discordedit/editautomod.py:171
 msgid "List of AutoMod rules in {guild.name} ({guild.id})"
 msgstr ""
 
-#: discordedit\editautomod.py:181
+#: discordedit/editautomod.py:190
 #, docstring
 msgid "Edit AutoMod rule name."
 msgstr ""
 
-#: discordedit\editautomod.py:217
+#: discordedit/editautomod.py:226
 #, docstring
 msgid ""
 "Edit AutoMod rule trigger.\n"
@@ -117,7 +122,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editautomod.py:241
+#: discordedit/editautomod.py:250
 #, docstring
 msgid ""
 "Edit AutoMod rule actions.\n"
@@ -128,103 +133,108 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editautomod.py:261
+#: discordedit/editautomod.py:273
 #, docstring
 msgid "Edit AutoMod rule enabled."
 msgstr ""
 
-#: discordedit\editautomod.py:280
+#: discordedit/editautomod.py:292
 #, docstring
 msgid "Edit AutoMod rule exempt roles."
 msgstr ""
 
-#: discordedit\editautomod.py:303
+#: discordedit/editautomod.py:313
 #, docstring
 msgid "Edit AutoMod rule exempt channels."
 msgstr ""
 
-#: discordedit\editautomod.py:321
+#: discordedit/editautomod.py:331
 #, docstring
 msgid "Delete automod rule."
 msgstr ""
 
-#: discordedit\editautomod.py:325
+#: discordedit/editautomod.py:335
 msgid "⚠️ - Delete AutoMod rule"
 msgstr ""
 
-#: discordedit\editautomod.py:326 discordedit\editautomod.py:333
+#: discordedit/editautomod.py:336 discordedit/editautomod.py:343
 msgid ""
 "Do you really want to delete the AutoMod rule {rule.name} ({rule.id}) in "
 "{guild.name} ({guild.id})?"
 msgstr ""
 
-#: discordedit\editautomod.py:409 discordedit\editautomod.py:432
+#: discordedit/editautomod.py:423 discordedit/editautomod.py:447
 msgid "Rule `{rule.name} ({rule.id})` edited."
 msgstr ""
 
-#: discordedit\editautomod.py:467 discordedit\view.py:90
+#: discordedit/editautomod.py:483 discordedit/view.py:97
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: discordedit\editautomod.py:629
+#: discordedit/editautomod.py:653
 msgid ""
 "Select channels/roles to exempt for the AutoMod rule `{rule.name} "
 "({rule.id})`."
 msgstr ""
 
-#: discordedit\editautomod.py:652
+#: discordedit/editautomod.py:678
 msgid "Rule `{rule.name} ({rule.id})` enabled."
 msgstr ""
 
-#: discordedit\editautomod.py:654
+#: discordedit/editautomod.py:680
 msgid "Rule {rule.name} `{rule.id}` disabled."
 msgstr ""
 
-#: discordedit\editautomod.py:673
+#: discordedit/editautomod.py:699
 msgid "Rule `{rule.name} ({rule.id})` deleted."
 msgstr ""
 
-#: discordedit\editguild.py:47
+#: discordedit/editguild.py:49
 msgid "Converting to `Locale` failed for parameter `preferred_locale`."
 msgstr ""
 
-#: discordedit\editguild.py:59 discordedit\editguild.py:67
+#: discordedit/editguild.py:61 discordedit/editguild.py:68
 msgid ""
 "The verification level must be `none`, `low`, `medium`, `high`, `highest`, "
 "`0`, `1`, `2`, `3` or `4`."
 msgstr ""
 
-#: discordedit\editguild.py:78 discordedit\editguild.py:82
-#: discordedit\editguild.py:90
+#: discordedit/editguild.py:79 discordedit/editguild.py:82
+#: discordedit/editguild.py:90
 msgid "The video quality mode must be `0` or `1`."
 msgstr ""
 
-#: discordedit\editguild.py:98
+#: discordedit/editguild.py:98
 #, docstring
 msgid "A cog to edit guilds!"
 msgstr ""
 
-#: discordedit\editguild.py:119
+#: discordedit/editguild.py:108
+#, docstring
+msgid "Commands for edit a guild."
+msgstr ""
+
+#: discordedit/editguild.py:118
 #, docstring
 msgid "Create a guild with the bot as owner."
 msgstr ""
 
-#: discordedit\editguild.py:137
+#: discordedit/editguild.py:136
 #, docstring
 msgid "Clone a guild."
 msgstr ""
 
-#: discordedit\editguild.py:159
+#: discordedit/editguild.py:161
 #, docstring
 msgid "Edit guild name."
 msgstr ""
 
-#: discordedit\editguild.py:175
+#: discordedit/editguild.py:180
 #, docstring
 msgid "Edit guild description."
 msgstr ""
 
-#: discordedit\editguild.py:193
+#: discordedit/editguild.py:198
 #, docstring
 msgid ""
 "Edit guild icon.\n"
@@ -233,7 +243,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editguild.py:228
+#: discordedit/editguild.py:237
 #, docstring
 msgid ""
 "Edit guild banner.\n"
@@ -242,13 +252,13 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editguild.py:235
+#: discordedit/editguild.py:244
 msgid ""
 "This server doesn't have the `BANNER` feature. This server needs more boosts"
 " to perform this action."
 msgstr ""
 
-#: discordedit\editguild.py:269
+#: discordedit/editguild.py:282
 #, docstring
 msgid ""
 "Edit guild splash.\n"
@@ -257,13 +267,13 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editguild.py:276
+#: discordedit/editguild.py:289
 msgid ""
 "This server doesn't have the `INVITE_SPLASH` feature. This server needs more"
 " boosts to perform this action."
 msgstr ""
 
-#: discordedit\editguild.py:310
+#: discordedit/editguild.py:327
 #, docstring
 msgid ""
 "Edit guild discovery splash.\n"
@@ -272,73 +282,73 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editguild.py:317
+#: discordedit/editguild.py:334
 msgid ""
 "This server doesn't have the `DISCOVERABLE` feature. This server needs more "
 "boosts to perform this action."
 msgstr ""
 
-#: discordedit\editguild.py:349
+#: discordedit/editguild.py:370
 #, docstring
 msgid "Edit guild community state."
 msgstr ""
 
-#: discordedit\editguild.py:365
+#: discordedit/editguild.py:389
 #, docstring
 msgid "Edit guild afkchannel."
 msgstr ""
 
-#: discordedit\editguild.py:379
+#: discordedit/editguild.py:403
 #, docstring
 msgid "Edit guild afk timeout."
 msgstr ""
 
-#: discordedit\editguild.py:399
+#: discordedit/editguild.py:423
 #, docstring
 msgid "Edit guild owner (if the bot is bot owner)."
 msgstr ""
 
-#: discordedit\editguild.py:404
+#: discordedit/editguild.py:428
 msgid ":⚠️ - Change Guild Owner"
 msgstr ""
 
-#: discordedit\editguild.py:405 discordedit\editguild.py:412
+#: discordedit/editguild.py:429 discordedit/editguild.py:436
 msgid ""
 "Do you really want to change guild owner of the guild {guild.name} "
 "({guild.id})?"
 msgstr ""
 
-#: discordedit\editguild.py:432
+#: discordedit/editguild.py:458
 #, docstring
 msgid "Edit guild verification level."
 msgstr ""
 
-#: discordedit\editguild.py:450
+#: discordedit/editguild.py:479
 #, docstring
 msgid "Edit guild notification level."
 msgstr ""
 
-#: discordedit\editguild.py:466
+#: discordedit/editguild.py:497
 #, docstring
 msgid "Edit guild explicit content filter."
 msgstr ""
 
-#: discordedit\editguild.py:480
+#: discordedit/editguild.py:511
 #, docstring
 msgid "Edit guild vanity code."
 msgstr ""
 
-#: discordedit\editguild.py:496
+#: discordedit/editguild.py:529
 #, docstring
 msgid "Edit guild system channel."
 msgstr ""
 
-#: discordedit\editguild.py:512
+#: discordedit/editguild.py:547
 #, docstring
 msgid "Edit guild system channel flags."
 msgstr ""
 
-#: discordedit\editguild.py:528
+#: discordedit/editguild.py:565
 #, docstring
 msgid ""
 "Edit guild preferred locale.\n"
@@ -376,130 +386,135 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editguild.py:576
+#: discordedit/editguild.py:615
 #, docstring
 msgid "Edit guild rules channel."
 msgstr ""
 
-#: discordedit\editguild.py:594
+#: discordedit/editguild.py:633
 #, docstring
 msgid "Edit guild public updates channel."
 msgstr ""
 
-#: discordedit\editguild.py:614
+#: discordedit/editguild.py:655
 #, docstring
 msgid "Edit guild premium progress bar enabled."
 msgstr ""
 
-#: discordedit\editguild.py:630
+#: discordedit/editguild.py:671
 #, docstring
 msgid "Edit guild discoverable state."
 msgstr ""
 
-#: discordedit\editguild.py:646
+#: discordedit/editguild.py:689
 #, docstring
 msgid "Edit guild invites disabled state."
 msgstr ""
 
-#: discordedit\editguild.py:660
+#: discordedit/editguild.py:703
 #, docstring
 msgid "Edit guild invites widget enabled state."
 msgstr ""
 
-#: discordedit\editguild.py:676
+#: discordedit/editguild.py:721
 #, docstring
 msgid "Edit guild invites widget channel."
 msgstr ""
 
-#: discordedit\editguild.py:694
+#: discordedit/editguild.py:743
 #, docstring
 msgid "Edit guild invites raid alerts disabled state."
 msgstr ""
 
-#: discordedit\editguild.py:712
+#: discordedit/editguild.py:765
 #, docstring
 msgid "Edit guild invites safety alerts channel."
 msgstr ""
 
-#: discordedit\editguild.py:731
+#: discordedit/editguild.py:784
 #, docstring
 msgid "Delete guild (if the bot is owner)."
 msgstr ""
 
-#: discordedit\editguild.py:736
+#: discordedit/editguild.py:789
 msgid "⚠️ - Delete Guild"
 msgstr ""
 
-#: discordedit\editguild.py:737 discordedit\editguild.py:744
+#: discordedit/editguild.py:790 discordedit/editguild.py:797
 msgid "Do you really want to delete the guild {guild.name} ({guild.id})?"
 msgstr ""
 
-#: discordedit\editguild.py:762
+#: discordedit/editguild.py:815
 #, docstring
 msgid "View and edit guild."
 msgstr ""
 
-#: discordedit\editrole.py:50
+#: discordedit/editrole.py:53
 msgid "The position must be an integer."
 msgstr ""
 
-#: discordedit\editrole.py:54
+#: discordedit/editrole.py:57
 msgid ""
 "The indicated position must be between 1 and {max_guild_roles_position}."
 msgstr ""
 
-#: discordedit\editrole.py:69 discordedit\edittextchannel.py:57
-#: discordedit\editvoicechannel.py:57
+#: discordedit/editrole.py:72 discordedit/edittextchannel.py:58
+#: discordedit/editvoicechannel.py:58
 msgid "This permission is invalid."
 msgstr ""
 
-#: discordedit\editrole.py:92
+#: discordedit/editrole.py:95
 #, docstring
 msgid "A cog to edit roles!"
 msgstr ""
 
-#: discordedit\editrole.py:104
+#: discordedit/editrole.py:106
 msgid ""
 "I can not let you edit @{role.name} ({role.id}) because that role is higher "
 "than or equal to your highest role in the Discord hierarchy."
 msgstr ""
 
-#: discordedit\editrole.py:110
+#: discordedit/editrole.py:112
 msgid ""
 "I can not edit @{role.name} ({role.id}) because that role is higher than or "
 "equal to my highest role in the Discord hierarchy."
 msgstr ""
 
-#: discordedit\editrole.py:132
+#: discordedit/editrole.py:123
+#, docstring
+msgid "Commands for edit a role."
+msgstr ""
+
+#: discordedit/editrole.py:133
 #, docstring
 msgid "Create a role."
 msgstr ""
 
-#: discordedit\editrole.py:150
+#: discordedit/editrole.py:151
 #, docstring
 msgid "List all roles in the current guild."
 msgstr ""
 
-#: discordedit\editrole.py:156
+#: discordedit/editrole.py:157
 msgid "List of roles in {guild.name} ({guild.id})"
 msgstr ""
 
-#: discordedit\editrole.py:169
+#: discordedit/editrole.py:174
 #, docstring
 msgid "Edit role name."
 msgstr ""
 
-#: discordedit\editrole.py:185
+#: discordedit/editrole.py:193
 #, docstring
 msgid "Edit role color."
 msgstr ""
 
-#: discordedit\editrole.py:201
+#: discordedit/editrole.py:212
 #, docstring
 msgid "Edit role hoist."
 msgstr ""
 
-#: discordedit\editrole.py:222
+#: discordedit/editrole.py:233
 #, docstring
 msgid ""
 "Edit role display icon.\n"
@@ -508,18 +523,18 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editrole.py:228
+#: discordedit/editrole.py:239
 msgid ""
 "This server doesn't have the `ROLE_ICONS` feature. This server needs more "
 "boosts to perform this action."
 msgstr ""
 
-#: discordedit\editrole.py:272
+#: discordedit/editrole.py:288
 #, docstring
 msgid "Edit role mentionable."
 msgstr ""
 
-#: discordedit\editrole.py:290
+#: discordedit/editrole.py:309
 #, docstring
 msgid ""
 "Edit role position.\n"
@@ -528,7 +543,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editrole.py:313
+#: discordedit/editrole.py:332
 #, docstring
 msgid ""
 "Edit role permissions.\n"
@@ -567,68 +582,73 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editrole.py:350 discordedit\edittextchannel.py:564
-#: discordedit\editvoicechannel.py:464
+#: discordedit/editrole.py:369 discordedit/edittextchannel.py:560
+#: discordedit/editvoicechannel.py:475
 msgid "You need to provide at least one permission."
 msgstr ""
 
-#: discordedit\editrole.py:356
+#: discordedit/editrole.py:375
 msgid "You don't have the permission `{permission_name}` in this guild."
 msgstr ""
 
-#: discordedit\editrole.py:378
+#: discordedit/editrole.py:397
 #, docstring
 msgid "Delete a role."
 msgstr ""
 
-#: discordedit\editrole.py:383
+#: discordedit/editrole.py:402
 msgid "⚠️ - Delete role"
 msgstr ""
 
-#: discordedit\editrole.py:384 discordedit\editrole.py:391
+#: discordedit/editrole.py:403 discordedit/editrole.py:410
 msgid "Do you really want to delete the role {role.mention} ({role.id})?"
 msgstr ""
 
-#: discordedit\editrole.py:412
+#: discordedit/editrole.py:431
 #, docstring
 msgid "View and edit role."
 msgstr ""
 
-#: discordedit\edittextchannel.py:68 discordedit\edittextchannel.py:72
+#: discordedit/edittextchannel.py:69 discordedit/edittextchannel.py:72
 msgid "The channel type must be `text`, `news`, `0` or `5`."
 msgstr ""
 
-#: discordedit\edittextchannel.py:77
+#: discordedit/edittextchannel.py:77
 #, docstring
 msgid "A cog to edit text channels!"
 msgstr ""
 
-#: discordedit\edittextchannel.py:97
+#: discordedit/edittextchannel.py:95
 msgid ""
 "I can not edit the text channel {channel.mention} ({channel.id}) because I "
 "don't have the `manage_channel` permission."
 msgstr ""
 
-#: discordedit\edittextchannel.py:119
+#: discordedit/edittextchannel.py:106 discordedit/editthread.py:139
+#, docstring
+msgid "Commands for edit a text channel."
+msgstr ""
+
+#: discordedit/edittextchannel.py:116
 #, docstring
 msgid "Create a text channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:137
+#: discordedit/edittextchannel.py:134
 #, docstring
 msgid "List all text channels in the current guild."
 msgstr ""
 
-#: discordedit\edittextchannel.py:143
+#: discordedit/edittextchannel.py:140
 msgid "List of text channels in {guild.name} ({guild.id})"
 msgstr ""
 
-#: discordedit\edittextchannel.py:162
+#: discordedit/edittextchannel.py:159
 #, docstring
 msgid "Clone a text channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:189
+#: discordedit/edittextchannel.py:186
 #, docstring
 msgid ""
 "Create an invite for a text channel.\n"
@@ -640,17 +660,17 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:224
+#: discordedit/edittextchannel.py:221
 #, docstring
 msgid "Edit text channel name."
 msgstr ""
 
-#: discordedit\edittextchannel.py:249
+#: discordedit/edittextchannel.py:246
 #, docstring
 msgid "Edit text channel topic."
 msgstr ""
 
-#: discordedit\edittextchannel.py:274
+#: discordedit/edittextchannel.py:271
 #, docstring
 msgid ""
 "Edit text channel position.\n"
@@ -660,22 +680,22 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:302
+#: discordedit/edittextchannel.py:299
 #, docstring
 msgid "Edit text channel nsfw."
 msgstr ""
 
-#: discordedit\edittextchannel.py:328
+#: discordedit/edittextchannel.py:325
 #, docstring
 msgid "Edit text channel syncpermissions with category."
 msgstr ""
 
-#: discordedit\edittextchannel.py:354
+#: discordedit/edittextchannel.py:351
 #, docstring
 msgid "Edit text channel category."
 msgstr ""
 
-#: discordedit\edittextchannel.py:378
+#: discordedit/edittextchannel.py:375
 #, docstring
 msgid ""
 "Edit text channel slowmode delay.\n"
@@ -684,7 +704,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:408
+#: discordedit/edittextchannel.py:405
 #, docstring
 msgid ""
 "Edit text channel type.\n"
@@ -695,7 +715,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:439
+#: discordedit/edittextchannel.py:437
 #, docstring
 msgid ""
 "Edit text channel default auto archive duration.\n"
@@ -704,7 +724,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:468
+#: discordedit/edittextchannel.py:467
 #, docstring
 msgid ""
 "Edit text channel default thread slowmode delay.\n"
@@ -713,7 +733,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:501
+#: discordedit/edittextchannel.py:498
 #, docstring
 msgid ""
 "Edit text channel overwrites/permissions.\n"
@@ -753,60 +773,66 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\edittextchannel.py:549 discordedit\editvoicechannel.py:449
+#: discordedit/edittextchannel.py:546 discordedit/editvoicechannel.py:461
 msgid "You need to provide a role or user you want to edit permissions for."
 msgstr ""
 
-#: discordedit\edittextchannel.py:570 discordedit\editvoicechannel.py:470
+#: discordedit/edittextchannel.py:554 discordedit/editvoicechannel.py:469
+msgid ""
+"You can't change the permissions of a role/member higher up the hierarchy "
+"than your top role."
+msgstr ""
+
+#: discordedit/edittextchannel.py:566 discordedit/editvoicechannel.py:481
 msgid "You don't have the permission `{permission_name}` in this channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:595 discordedit\editvoicechannel.py:495
+#: discordedit/edittextchannel.py:605 discordedit/editvoicechannel.py:520
 msgid "You can't remove permissions from you in this channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:605 discordedit\editvoicechannel.py:505
+#: discordedit/edittextchannel.py:615 discordedit/editvoicechannel.py:530
 msgid "You can't remove permissions from the bot in this channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:624
+#: discordedit/edittextchannel.py:634
 #, docstring
 msgid "Delete a text channel."
 msgstr ""
 
-#: discordedit\edittextchannel.py:634
+#: discordedit/edittextchannel.py:644
 msgid "⚠️ - Delete text channel"
 msgstr ""
 
-#: discordedit\edittextchannel.py:635 discordedit\edittextchannel.py:642
+#: discordedit/edittextchannel.py:645 discordedit/edittextchannel.py:652
 msgid ""
 "Do you really want to delete the text channel {channel.mention} "
 "({channel.id})?"
 msgstr ""
 
-#: discordedit\edittextchannel.py:661
+#: discordedit/edittextchannel.py:673
 #, docstring
 msgid "View and edit text channel."
 msgstr ""
 
-#: discordedit\editthread.py:91
+#: discordedit/editthread.py:95
 msgid ""
 "Emoji Role must be an emoji followed by a role separated by either `;`, `,`,"
 " `|`, or `-`."
 msgstr ""
 
-#: discordedit\editthread.py:101
+#: discordedit/editthread.py:105
 #, docstring
 msgid "A cog to edit threads!"
 msgstr ""
 
-#: discordedit\editthread.py:122
+#: discordedit/editthread.py:128
 msgid ""
 "I can not edit the thread {thread.mention} ({thread.id}) because you don't "
 "have the `manage_channel` permission."
 msgstr ""
 
-#: discordedit\editthread.py:146
+#: discordedit/editthread.py:151
 #, docstring
 msgid ""
 "Create a thread.\n"
@@ -815,51 +841,51 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editthread.py:170
+#: discordedit/editthread.py:175
 #, docstring
 msgid "List all threads in the current guild."
 msgstr ""
 
-#: discordedit\editthread.py:178
+#: discordedit/editthread.py:183
 msgid "List of threads in {guild.name} ({guild.id})"
 msgstr ""
 
-#: discordedit\editthread.py:194
+#: discordedit/editthread.py:199
 #, docstring
 msgid "Edit thread name."
 msgstr ""
 
-#: discordedit\editthread.py:215
+#: discordedit/editthread.py:223
 #, docstring
 msgid "Edit thread archived."
 msgstr ""
 
-#: discordedit\editthread.py:237
+#: discordedit/editthread.py:248
 #, docstring
 msgid "Edit thread locked."
 msgstr ""
 
-#: discordedit\editthread.py:260
+#: discordedit/editthread.py:274
 #, docstring
 msgid "Edit thread pinned."
 msgstr ""
 
-#: discordedit\editthread.py:284
+#: discordedit/editthread.py:298
 #, docstring
 msgid "Edit thread invitable."
 msgstr ""
 
-#: discordedit\editthread.py:310
+#: discordedit/editthread.py:324
 #, docstring
 msgid "Edit thread auto archive duration."
 msgstr ""
 
-#: discordedit\editthread.py:334
+#: discordedit/editthread.py:348
 #, docstring
 msgid "Edit thread slowmode delay."
 msgstr ""
 
-#: discordedit\editthread.py:358
+#: discordedit/editthread.py:372
 #, docstring
 msgid ""
 "Edit thread applied tags.\n"
@@ -871,70 +897,75 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editthread.py:388
+#: discordedit/editthread.py:402
 #, docstring
 msgid "Add member to thread."
 msgstr ""
 
-#: discordedit\editthread.py:413
+#: discordedit/editthread.py:425
 #, docstring
 msgid "Remove member from thread."
 msgstr ""
 
-#: discordedit\editthread.py:434
+#: discordedit/editthread.py:446
 #, docstring
 msgid "Delete a thread."
 msgstr ""
 
-#: discordedit\editthread.py:444
+#: discordedit/editthread.py:456
 msgid "⚠️ - Delete thread"
 msgstr ""
 
-#: discordedit\editthread.py:445 discordedit\editthread.py:452
+#: discordedit/editthread.py:457 discordedit/editthread.py:464
 msgid ""
 "Do you really want to delete the thread {thread.mention} ({thread.id})?"
 msgstr ""
 
-#: discordedit\editthread.py:467
+#: discordedit/editthread.py:479
 #, docstring
 msgid "View and edit thread."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:66 discordedit\editvoicechannel.py:70
+#: discordedit/editvoicechannel.py:67 discordedit/editvoicechannel.py:70
 msgid "The video quality mode must be `1` or `2`."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:75
+#: discordedit/editvoicechannel.py:75
 #, docstring
 msgid "A cog to edit voice channels!"
 msgstr ""
 
-#: discordedit\editvoicechannel.py:95
+#: discordedit/editvoicechannel.py:97
 msgid ""
 "I can not edit the voice channel {channel.mention} ({channel.id}) because I "
 "don't have the `manage_channel` permission."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:117
+#: discordedit/editvoicechannel.py:108
+#, docstring
+msgid "Commands for edit a voice channel."
+msgstr ""
+
+#: discordedit/editvoicechannel.py:118
 #, docstring
 msgid "Create a voice channel."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:135
+#: discordedit/editvoicechannel.py:136
 #, docstring
 msgid "List all voice channels in the current guild."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:141
+#: discordedit/editvoicechannel.py:142
 msgid "List of voice channels in {guild.name} ({guild.id})"
 msgstr ""
 
-#: discordedit\editvoicechannel.py:160
+#: discordedit/editvoicechannel.py:161
 #, docstring
 msgid "Clone a voice channel."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:182
+#: discordedit/editvoicechannel.py:183
 #, docstring
 msgid ""
 "Create an invite for a voice channel.\n"
@@ -946,12 +977,12 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:212
+#: discordedit/editvoicechannel.py:213
 #, docstring
 msgid "Edit voice channel name."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:228
+#: discordedit/editvoicechannel.py:232
 #, docstring
 msgid ""
 "Edit voice channel bitrate.\n"
@@ -963,12 +994,12 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:252
+#: discordedit/editvoicechannel.py:259
 #, docstring
 msgid "Edit voice channel nsfw."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:273
+#: discordedit/editvoicechannel.py:280
 #, docstring
 msgid ""
 "Edit voice channel user limit.\n"
@@ -977,7 +1008,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:292
+#: discordedit/editvoicechannel.py:303
 #, docstring
 msgid ""
 "Edit voice channel position.\n"
@@ -987,17 +1018,17 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:312
+#: discordedit/editvoicechannel.py:326
 #, docstring
 msgid "Edit voice channel sync permissions."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:333
+#: discordedit/editvoicechannel.py:347
 #, docstring
 msgid "Edit voice channel category."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:352
+#: discordedit/editvoicechannel.py:366
 #, docstring
 msgid ""
 "Edit voice channel slowmode delay.\n"
@@ -1006,7 +1037,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:377
+#: discordedit/editvoicechannel.py:391
 #, docstring
 msgid ""
 "Edit voice channel video quality mode.\n"
@@ -1016,7 +1047,7 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:406
+#: discordedit/editvoicechannel.py:418
 #, docstring
 msgid ""
 "Edit voice channel overwrites/permissions.\n"
@@ -1056,26 +1087,26 @@ msgid ""
 "        "
 msgstr ""
 
-#: discordedit\editvoicechannel.py:524
+#: discordedit/editvoicechannel.py:549
 #, docstring
 msgid "Delete voice channel."
 msgstr ""
 
-#: discordedit\editvoicechannel.py:529
+#: discordedit/editvoicechannel.py:554
 msgid "⚠️ - Delete voice channel"
 msgstr ""
 
-#: discordedit\editvoicechannel.py:530 discordedit\editvoicechannel.py:537
+#: discordedit/editvoicechannel.py:555 discordedit/editvoicechannel.py:562
 msgid ""
 "Do you really want to delete the voice channel {channel.mention} "
 "({channel.id})?"
 msgstr ""
 
-#: discordedit\editvoicechannel.py:556
+#: discordedit/editvoicechannel.py:583
 #, docstring
 msgid "View and edit voice channel."
 msgstr ""
 
-#: discordedit\view.py:122
+#: discordedit/view.py:132
 msgid "You are not allowed to execute this command."
 msgstr ""

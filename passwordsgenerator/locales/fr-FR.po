@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: passwordsgenerator/passwordsgenerator.py:32
+#, docstring
+msgid "Generate random and possibly easier to remember passwords with specific requirements!"
+msgstr "Générez des mots de passe aléatoires, éventuellement plus faciles à retenir, avec des critères précis !"
+
+#: passwordsgenerator/passwordsgenerator.py:72
+msgid "No word matches these lengths."
+msgstr "Aucun mot ne correspond à ces longueurs."
+
+#: passwordsgenerator/passwordsgenerator.py:89
+msgid "Generated Password"
+msgstr "Mot de passe généré"
+
+#: passwordsgenerator/passwordsgenerator.py:98
+msgid "Length:"
+msgstr "Longueur :"
+
+#: passwordsgenerator/passwordsgenerator.py:102
+msgid "Strength:"
+msgstr "Robustesse :"
+
+#: passwordsgenerator/passwordsgenerator.py:118
+#, docstring
+msgid "Generate a random password."
+msgstr "Générer un mot de passe aléatoire."
+
+#: passwordsgenerator/view.py:47
+msgid "Ephemeral"
+msgstr "Éphémère"
+
+#: passwordsgenerator/view.py:48 passwordsgenerator/view.py:212
+msgid "Lengths"
+msgstr "Longueurs"
+
+#: passwordsgenerator/view.py:49
+msgid "Include Characters"
+msgstr "Inclure des caractères"
+
+#: passwordsgenerator/view.py:50
+msgid "Hashes"
+msgstr "Empreintes"
+
+#: passwordsgenerator/view.py:79
+msgid "Easy to Remember"
+msgstr "Facile à retenir"
+
+#: passwordsgenerator/view.py:82
+msgid "Upper Characters"
+msgstr "Majuscules"
+
+#: passwordsgenerator/view.py:87
+msgid "Lower Characters"
+msgstr "Minuscules"
+
+#: passwordsgenerator/view.py:92
+msgid "Digits"
+msgstr "Chiffres"
+
+#: passwordsgenerator/view.py:97
+msgid "Special Characters"
+msgstr "Caractères spéciaux"
+
+#: passwordsgenerator/view.py:114
+msgid "Random"
+msgstr "Aléatoire"
+
+#: passwordsgenerator/view.py:127
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: passwordsgenerator/view.py:196
+msgid "Password Hashes:"
+msgstr "Empreintes du mot de passe :"
+
+#: passwordsgenerator/view.py:250
+msgid "You must enter a valid number."
+msgstr "Vous devez saisir un nombre valide."
+
+#: passwordsgenerator/view.py:256
+msgid "The value must be positive."
+msgstr "La valeur doit être positive."
+
+#: passwordsgenerator/view.py:262
+msgid "The value must be less than 100."
+msgstr "La valeur doit être inférieure à 100."

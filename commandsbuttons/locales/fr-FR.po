@@ -17,34 +17,44 @@ msgstr ""
 "X-Crowdin-File-ID: 181\n"
 "Language: fr_FR\n"
 
-#: commandsbuttons\commandsbuttons.py:30
+#: commandsbuttons/commandsbuttons.py:29
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
-msgstr "Je dois être l'auteur du message. Vous pouvez utiliser EmbedUtils by AAA3A pour en envoyer un."
+msgstr "Je dois être l'auteur du message. Vous pouvez utiliser EmbedUtils de AAA3A pour en envoyer un."
 
-#: commandsbuttons\commandsbuttons.py:39
+#: commandsbuttons/commandsbuttons.py:38
 #, docstring
 msgid "A cog to allow a user to execute a command by clicking on a button!"
 msgstr "Un cog pour permettre à un utilisateur d'exécuter une commande en cliquant sur un bouton !"
 
-#: commandsbuttons\commandsbuttons.py:119
+#: commandsbuttons/commandsbuttons.py:121
 msgid "This message is not in Config."
 msgstr "Ce message n'est pas dans Config."
 
-#: commandsbuttons\commandsbuttons.py:124
+#: commandsbuttons/commandsbuttons.py:127
 msgid "This button is not in Config."
 msgstr "Ce bouton n'est pas dans Config."
 
-#: commandsbuttons\commandsbuttons.py:173
+#: commandsbuttons/commandsbuttons.py:144
+msgid "Invoke Command"
+msgstr "Exécuter la commande"
+
+#: commandsbuttons/commandsbuttons.py:179
 msgid "This command doesn't exist."
 msgstr "Cette commande n'existe pas."
 
-#: commandsbuttons\commandsbuttons.py:178
+#: commandsbuttons/commandsbuttons.py:184
 msgid "You are not allowed to execute this command."
 msgstr "Vous n'êtes pas autorisé à exécuter cette commande."
 
-#: commandsbuttons\commandsbuttons.py:234
+#: commandsbuttons/commandsbuttons.py:230
 #, docstring
-msgid "Add a command-button for a message.\n\n"
+msgid "Group of commands to use CommandsButtons."
+msgstr "Groupe de commandes pour utiliser CommandsButtons."
+
+#: commandsbuttons/commandsbuttons.py:243
+#, docstring
+msgid "Add a command-button for a message.\n"
+"\n"
 "        (Use the number for the color.)\n"
 "        • `primary`: 1\n"
 "        • `secondary`: 2\n"
@@ -57,137 +67,139 @@ msgid "Add a command-button for a message.\n\n"
 "        • `green`: 3\n"
 "        • `red`: 4\n"
 "        "
-msgstr "Ajouter un bouton de commande pour un message.\n\n"
-"        (Utilisez le numéro de la couleur.)\n"
-"        - `primary` : 1\n"
-"        - `secondaire` : 2\n"
-"        - `success` : 3\n"
-"        - `danger` : 4\n"
-"        # Alias\n"
-"        - `blurple` : 1\n"
-"        - `grey` : 2\n"
-"        - `gray` : 2\n"
-"        - `green` : 3\n"
-"        - `red` : 4\n"
-"        "
+msgstr "Ajouter un bouton de commande à un message.\n"
+"\n"
+"(Utilisez le numéro de la couleur.)\n"
+"• `primary`: 1\n"
+"• `secondary`: 2\n"
+"• `success`: 3\n"
+"• `danger`: 4\n"
+"# Alias\n"
+"• `blurple`: 1\n"
+"• `grey`: 2\n"
+"• `gray`: 2\n"
+"• `green`: 3\n"
+"• `red`: 4"
 
-#: commandsbuttons\commandsbuttons.py:255
-#: commandsbuttons\commandsbuttons.py:332
+#: commandsbuttons/commandsbuttons.py:264
+#: commandsbuttons/commandsbuttons.py:342
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
-msgstr "Je n'ai pas les permissions suffisantes dans le canal où se trouve le message que vous avez spécifié.\n"
-"J'ai besoin des permissions pour voir les messages dans ce canal."
+msgstr "Je n'ai pas les permissions suffisantes dans le salon où se trouve le message indiqué.\n"
+"J'ai besoin de la permission de voir les messages dans ce salon."
 
-#: commandsbuttons\commandsbuttons.py:270
+#: commandsbuttons/commandsbuttons.py:279
 msgid "You have not specified a correct command."
 msgstr "Vous n'avez pas spécifié une commande correcte."
 
-#: commandsbuttons\commandsbuttons.py:272
+#: commandsbuttons/commandsbuttons.py:281
 msgid "You can't execute yourself this command."
 msgstr "Vous ne pouvez pas exécuter vous-même cette commande."
 
-#: commandsbuttons\commandsbuttons.py:275
+#: commandsbuttons/commandsbuttons.py:284
 msgid "You have to specify at least an emoji or a label."
-msgstr "Vous devez spécifier au moins un emoji ou une étiquette."
+msgstr "Vous devez indiquer au moins un emoji ou un libellé."
 
-#: commandsbuttons\commandsbuttons.py:282
+#: commandsbuttons/commandsbuttons.py:291
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "L'emoji que vous avez sélectionné ne semble pas valide. Vérifiez qu'il s'agit bien d'un emoji. Si vous avez Nitro, vous avez peut-être utilisé un emoji personnalisé provenant d'un autre serveur."
 
-#: commandsbuttons\commandsbuttons.py:289
-#: commandsbuttons\commandsbuttons.py:359
+#: commandsbuttons/commandsbuttons.py:298
+#: commandsbuttons/commandsbuttons.py:369
 msgid "This message already has components."
-msgstr "Ce message comporte déjà des éléments."
+msgstr "Ce message a déjà des composants."
 
-#: commandsbuttons\commandsbuttons.py:293
+#: commandsbuttons/commandsbuttons.py:302
 msgid "I can't do more than 25 commands-buttons for one message."
 msgstr "Je ne peux pas faire plus de 25 commandes-boutons pour un message."
 
-#: commandsbuttons\commandsbuttons.py:317
+#: commandsbuttons/commandsbuttons.py:327
 #, docstring
-msgid "Add commands-buttons for a message.\n\n"
+msgid "Add commands-buttons for a message.\n"
+"\n"
 "        ```[p]commandsbuttons bulk <message> \":reaction1:|ping\" \":reaction2:|ping\" :reaction3:|ping\"```\n"
 "        "
-msgstr "Ajouter des boutons de commande pour un message.\n\n"
-"        ```[p]commandes-boutons bulk <message> \":reaction1:|ping\" \":reaction2:|ping\" :reaction3:|ping\"```\n"
-"        "
+msgstr "Ajouter des boutons de commande à un message.\n"
+"\n"
+"```[p]commandsbuttons bulk <message> \":reaction1:|ping\" \":reaction2:|ping\" :reaction3:|ping\"```"
 
-#: commandsbuttons\commandsbuttons.py:323
+#: commandsbuttons/commandsbuttons.py:333
 msgid "You have not specified any valid command-button."
 msgstr "Vous n'avez pas spécifié de bouton de commande valide."
 
-#: commandsbuttons\commandsbuttons.py:345
+#: commandsbuttons/commandsbuttons.py:355
 msgid "At least one of these commands is invalid."
 msgstr "Au moins une de ces commandes n'est pas valide."
 
-#: commandsbuttons\commandsbuttons.py:352
+#: commandsbuttons/commandsbuttons.py:362
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "L'emoji que vous avez sélectionné ne semble pas valide. Vérifiez qu'il s'agit bien d'un emoji. Si vous avez Nitro, vous avez peut-être utilisé un emoji personnalisé provenant d'un autre serveur."
 
-#: commandsbuttons\commandsbuttons.py:363
+#: commandsbuttons/commandsbuttons.py:373
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "Je ne peux pas mettre plus de 25 boutons de rôle pour un message."
 
-#: commandsbuttons\commandsbuttons.py:385
+#: commandsbuttons/commandsbuttons.py:399
 #, docstring
-msgid "Remove a command-button for a message.\n\n"
+msgid "Remove a command-button for a message.\n"
+"\n"
 "        Use `[p]commandsbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Supprimer un bouton de commande pour un message.\n\n"
+msgstr "Supprimer un bouton de commande pour un message.\n"
+"\n"
 "        Utilisez `[p]commandsbuttons list <message>` pour trouver l'identifiant de la configuration.\n"
 "        "
 
-#: commandsbuttons\commandsbuttons.py:392
-#: commandsbuttons\commandsbuttons.py:418
-#: commandsbuttons\commandsbuttons.py:439
+#: commandsbuttons/commandsbuttons.py:406
+#: commandsbuttons/commandsbuttons.py:432
+#: commandsbuttons/commandsbuttons.py:453
 msgid "No command-button is configured for this message."
 msgstr "Aucun bouton de commande n'est configuré pour ce message."
 
-#: commandsbuttons\commandsbuttons.py:396
+#: commandsbuttons/commandsbuttons.py:410
 msgid "I wasn't watching for this button on this message."
-msgstr "Je ne regardais pas pour ce bouton sur ce message."
+msgstr "Je ne surveillais pas ce bouton sur ce message."
 
-#: commandsbuttons\commandsbuttons.py:410
-#: commandsbuttons\commandsbuttons.py:426
+#: commandsbuttons/commandsbuttons.py:424
+#: commandsbuttons/commandsbuttons.py:440
 msgid "Commands-buttons cleared for this message."
 msgstr "Commandes-boutons effacés pour ce message."
 
-#: commandsbuttons\commandsbuttons.py:414
+#: commandsbuttons/commandsbuttons.py:428
 #, docstring
 msgid "Clear all commands-buttons for a message."
 msgstr "Effacer toutes les commandes-boutons d'un message."
 
-#: commandsbuttons\commandsbuttons.py:431
+#: commandsbuttons/commandsbuttons.py:445
 #, docstring
 msgid "List all commands-buttons of this server or display the settings for a specific one."
 msgstr "Liste tous les boutons de commande de ce serveur ou affiche les paramètres d'un bouton spécifique."
 
-#: commandsbuttons\commandsbuttons.py:445
+#: commandsbuttons/commandsbuttons.py:459
 msgid "No commands-buttons in this server."
 msgstr "Il n'y a pas de boutons de commande dans ce serveur."
 
-#: commandsbuttons\commandsbuttons.py:447
+#: commandsbuttons/commandsbuttons.py:461
 msgid "Commands Buttons"
 msgstr "Boutons de commande"
 
-#: commandsbuttons\commandsbuttons.py:448
+#: commandsbuttons/commandsbuttons.py:462
 msgid "There is {len_commands_buttons} commands buttons in this server."
 msgstr "Il y a {len_commands_buttons} boutons de commande dans ce serveur."
 
-#: commandsbuttons\commandsbuttons.py:458
+#: commandsbuttons/commandsbuttons.py:472
 msgid "Message Jump Link: {message_jump_link}\n"
-msgstr "Message Jump Link : {message_jump_link}\n"
+msgstr "Lien vers le message : {message_jump_link}\n"
 
-#: commandsbuttons\commandsbuttons.py:479
+#: commandsbuttons/commandsbuttons.py:493
 #, docstring
 msgid "Clear all commands-buttons for a guild."
-msgstr "Effacer toutes les commandes-boutons d'une guilde."
+msgstr "Effacer tous les boutons de commande d'un serveur."
 
-#: commandsbuttons\commandsbuttons.py:481
+#: commandsbuttons/commandsbuttons.py:495
 msgid "All commands-buttons purged."
 msgstr "Toutes les commandes-boutons sont purgées."
 
-#: commandsbuttons\converters.py:64
+#: commandsbuttons/converters.py:68
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
-msgstr "Emoji Le rôle doit être un emoji suivi d'un rôle séparé par `;`, `,`, `|`, ou `-`."
-
+msgstr "Emoji Role doit être un emoji suivi d'un rôle, séparés par `;`, `,`, `|` ou `-`."

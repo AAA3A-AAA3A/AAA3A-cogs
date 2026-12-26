@@ -17,160 +17,179 @@ msgstr ""
 "X-Crowdin-File-ID: 330\n"
 "Language: tr_TR\n"
 
-#: disurlvotestracker\converter.py:21
+#: disurlvotestracker/converter.py:22
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "{role.mention} rolü bir bot entegrasyon rolüdür ve atanamaz veya kaldırılamaz."
 
-#: disurlvotestracker\converter.py:27
+#: disurlvotestracker/converter.py:28
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "{role.mention} rolü bir entegrasyon rolüdür ve atanamaz veya kaldırılamaz."
 
-#: disurlvotestracker\converter.py:33
+#: disurlvotestracker/converter.py:34
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "{role.mention} rolü bir premium abone rolüdür ve yalnızca Nitro sunucuyu boostlayarak atanabilir veya kaldırılabilir."
 
-#: disurlvotestracker\converter.py:39
+#: disurlvotestracker/converter.py:40
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "{role.mention} rolü benim rolümden daha yüksek."
 
-#: disurlvotestracker\converter.py:45
+#: disurlvotestracker/converter.py:46
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "{role.mention} rolü, senin rolünden daha yüksek."
 
-#: disurlvotestracker\dashboard_integration.py:38
-#: disurlvotestracker\dashboard_integration.py:72
-#: disurlvotestracker\disurlvotestracker.py:320
-#: disurlvotestracker\disurlvotestracker.py:352
+#: disurlvotestracker/dashboard_integration.py:50
+#: disurlvotestracker/dashboard_integration.py:107
+#: disurlvotestracker/disurlvotestracker.py:435
+#: disurlvotestracker/disurlvotestracker.py:489
+#: disurlvotestracker/disurlvotestracker.py:590
 msgid "DisurlVotesTracker is not enabled in this server."
 msgstr "DisurlVotesTracker bu sunucuda etkin değil."
 
-#: disurlvotestracker\dashboard_integration.py:46
+#: disurlvotestracker/dashboard_integration.py:64
 msgid "No votes found in this server."
 msgstr "Bu sunucuda oy bulunamadı."
 
-#: disurlvotestracker\dashboard_integration.py:62
-#: disurlvotestracker\dashboard_integration.py:106
+#: disurlvotestracker/dashboard_integration.py:84
+#: disurlvotestracker/dashboard_integration.py:149
 msgid "Total: {total} vote{s}"
 msgstr "Toplam: {total} oy{s}"
 
-#: disurlvotestracker\dashboard_integration.py:90
+#: disurlvotestracker/dashboard_integration.py:129
 msgid "No monthly votes found in this server."
 msgstr "Bu sunucuda aylık oy bulunamadı."
 
-#: disurlvotestracker\disurlvotestracker.py:27
+#: disurlvotestracker/disurlvotestracker.py:41
 #, docstring
 msgid "Track votes on Disurl, assign roles to voters and remind them to vote!"
 msgstr "Disurl'de oyları takip edin, seçmenlere roller atayın ve onlara oy vermelerini hatırlatın!"
 
-#: disurlvotestracker\disurlvotestracker.py:181
+#: disurlvotestracker/disurlvotestracker.py:198
 msgid "Voted on Disurl! (12 hours)"
 msgstr "Disurl'de oylandı! (12 saat)"
 
-#: disurlvotestracker\disurlvotestracker.py:196
+#: disurlvotestracker/disurlvotestracker.py:240
 msgid "New vote for {guild.name}!"
 msgstr "{guild.name}için yeni oy!"
 
-#: disurlvotestracker\disurlvotestracker.py:199
+#: disurlvotestracker/disurlvotestracker.py:249
 msgid "{member.mention} voted on Disurl!\n"
-"`{number_member_votes} vote{s_1} this month & {number_member_monthly_votes} lifetime vote{s_2}`"
-msgstr "{member.mention} Disurl'e oy verdi!\n"
-"`{number_member_votes} oy{s_1} bu ay & {number_member_monthly_votes} ömür boyu oy{s_2}`"
+"`{number_member_monthly_votes} vote{s_2} this month & {number_member_votes} lifetime vote{s_1}`"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:208
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:260
+msgid "\n"
+"\n"
 "{member.display_name} received the role {voters_role.mention} for the next 12 hours."
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "{member.display_name} önümüzdeki 12 saat boyunca {voters_role.mention} rolünü üstlendi."
 
-#: disurlvotestracker\disurlvotestracker.py:209
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:263
+msgid "\n"
+"\n"
 "You could vote on [Disurl](https://disurl.me/server/{guild.id}/vote) here again in 12 hours!"
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "Disurl](https://disurl.me/server/{guild.id}/vote) için 12 saat içinde burada tekrar oy verebilirsiniz!"
 
-#: disurlvotestracker\disurlvotestracker.py:210
-msgid "Thanks for supporting the server! | User ID: {member.id}"
-msgstr "Sunucuyu desteklediğiniz için teşekkürler! | Kullanıcı Kimliği: {member.id}"
+#: disurlvotestracker/disurlvotestracker.py:267
+msgid "Thanks for supporting this server! | User ID: {member.id}"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:266
+#: disurlvotestracker/disurlvotestracker.py:344
 msgid "Voters role expired! (12 hours)"
 msgstr "Seçmen rolü sona erdi! (12 saat)"
 
-#: disurlvotestracker\disurlvotestracker.py:275
+#: disurlvotestracker/disurlvotestracker.py:361
 msgid "Vote on Disurl!"
 msgstr "Disurl'e oy verin!"
 
-#: disurlvotestracker\disurlvotestracker.py:277
-msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting the server!**"
-msgstr "{member.mention}'e oy vermeyi unutmayın **[Disurl](https://disurl.me/server/{guild.id}/vote)**! Bu oylamadan 12 saat sonra tekrar oy verebilirsiniz. **Sunucuyu desteklediğiniz için teşekkürler!**"
+#: disurlvotestracker/disurlvotestracker.py:366
+msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting this server!**"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:318
+#: disurlvotestracker/disurlvotestracker.py:428
+#, docstring
+msgid "Commands to interact with DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:432
 #, docstring
 msgid "Show the lifetime leaderboard of voters."
 msgstr "Oy verenlerin ömür boyu liderlik tablosunu gösterin."
 
-#: disurlvotestracker\disurlvotestracker.py:328
-#: disurlvotestracker\disurlvotestracker.py:370
+#: disurlvotestracker/disurlvotestracker.py:446
+#: disurlvotestracker/disurlvotestracker.py:514
 msgid "No voters found."
 msgstr "Seçmen bulunamadı."
 
-#: disurlvotestracker\disurlvotestracker.py:330
+#: disurlvotestracker/disurlvotestracker.py:448
 msgid "Leaderboard"
 msgstr "Liderlik Tablosu"
 
-#: disurlvotestracker\disurlvotestracker.py:333
+#: disurlvotestracker/disurlvotestracker.py:452
 msgid "{ctx.guild.name} | {total} Lifetime Vote{s}"
 msgstr "{ctx.guild.name} | {total} Ömür Boyu Oy{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:336
+#: disurlvotestracker/disurlvotestracker.py:462
 msgid "You are at position {author_index} with {number_member_lifetime_votes} vote{s}."
 msgstr "{number_member_lifetime_votes} oy{s}ile {author_index} konumundasınız."
 
-#: disurlvotestracker\disurlvotestracker.py:350
+#: disurlvotestracker/disurlvotestracker.py:486
 #, docstring
 msgid "Show the monthly leaderboard of voters."
 msgstr "Oy verenlerin aylık liderlik tablosunu gösterin."
 
-#: disurlvotestracker\disurlvotestracker.py:372
+#: disurlvotestracker/disurlvotestracker.py:516
 msgid "Monthly Leaderboard"
 msgstr "Aylık Liderlik Tablosu"
 
-#: disurlvotestracker\disurlvotestracker.py:375
+#: disurlvotestracker/disurlvotestracker.py:520
 msgid "{ctx.guild.name} | {total} Monthly Vote{s}"
 msgstr "{ctx.guild.name} | {total} Aylık Oylama{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:378
+#: disurlvotestracker/disurlvotestracker.py:530
 msgid "You are at position {author_index} with {number_member_monthly_votes} vote{s}."
 msgstr "{number_member_monthly_votes} oy{s}ile {author_index} konumundasınız."
 
-#: disurlvotestracker\disurlvotestracker.py:400
+#: disurlvotestracker/disurlvotestracker.py:556
+#, docstring
+msgid "Commands to configure DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:561
 #, docstring
 msgid "Instructions on how to set up DisurlVotesTracker."
 msgstr "DisurlVotesTracker'ın nasıl kurulacağına ilişkin talimatlar."
 
-#: disurlvotestracker\disurlvotestracker.py:403
+#: disurlvotestracker/disurlvotestracker.py:564
 msgid "Red-Web-Dashboard is not installed. Check <https://red-web-dashboard.readthedocs.io>."
 msgstr "Red-Web-Dashboard yüklü değil. <https://red-web-dashboard.readthedocs.io> adresini kontrol edin."
 
-#: disurlvotestracker\disurlvotestracker.py:408
+#: disurlvotestracker/disurlvotestracker.py:569
 msgid "You can't access the Dashboard."
 msgstr "Dashboard'a erişemezsiniz."
 
-#: disurlvotestracker\disurlvotestracker.py:410
+#: disurlvotestracker/disurlvotestracker.py:571
 msgid "DisurlVotesTracker Instructions"
 msgstr "DisurlVotesTracker Talimatları"
 
-#: disurlvotestracker\disurlvotestracker.py:412
-msgid "1. Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
-"2. Set the Disurl API authorization key with the key which you provided on Disurl.\n"
-"3. Set the votes channel where vote notifications will be sent.\n"
-"4. Set the optional the voters role that will be assigned to voters.\n"
-"5. Optionally, toggle the vote reminder.\n"
-"6. Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.7. Enable the cog."
-msgstr "1. Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) adresine gidin ve webhook URL'sini `{webhook_url}` olarak ayarlayın.\n"
-"2. Disurl API yetkilendirme anahtarını Disurl'de sağladığınız anahtar ile ayarlayın.\n"
-"3. Oy bildirimlerinin gönderileceği oy kanalını ayarlayın.\n"
-"4. Seçmenlere atanacak isteğe bağlı seçmen rolünü ayarlayın.\n"
-"5. İsteğe bağlı olarak, oy hatırlatıcısını değiştirin.\n"
-"6. İsteğe bağlı olarak, `custom_vote_message` ve `custom_vote_reminder_message` ayarlarını yapın. Çarkı etkinleştirin."
+#: disurlvotestracker/disurlvotestracker.py:573
+msgid "**1.** Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
+"**2.** Set the Disurl API authorization key with the key which you provided on Disurl.\n"
+"**3.** Set the votes channel where vote notifications will be sent.\n"
+"**4.** Set the optional the voters role that will be assigned to voters.\n"
+"**5.** Optionally, toggle the vote reminder.\n"
+"**6.** Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.\n"
+"**7.** Enable the cog."
+msgstr ""
 
+#: disurlvotestracker/disurlvotestracker.py:587
+#, docstring
+msgid "Reset the leaderboards."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:600
+#, docstring
+msgid "Get an embed for check loop status."
+msgstr ""

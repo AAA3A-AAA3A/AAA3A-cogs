@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: fastclickgame/fastclickgame.py:23 fastclickgame/fastclickgame.py:98
+#, docstring
+msgid "Play to click on the right button as fast as you can!"
+msgstr "¡Juega y haz clic en el botón de la derecha lo más rápido que puedas!"
+
+#: fastclickgame/fastclickgame.py:107
+#, docstring
+msgid "Play Fast Click Game with multiple rounds."
+msgstr "Juega al juego «Fast Click» con varias rondas."
+
+#: fastclickgame/fastclickgame.py:112
+#, docstring
+msgid "Play Fast Click Game with another player."
+msgstr "Juega al «Fast Click Game» con otro jugador."
+
+#: fastclickgame/fastclickgame.py:114
+msgid "You can't play with yourself."
+msgstr "No puedes jugar contigo mismo."
+
+#: fastclickgame/fastclickgame.py:116 fastclickgame/view.py:55
+msgid "Fast Click Game"
+msgstr "Juego de clics rápidos"
+
+#: fastclickgame/fastclickgame.py:118
+msgid "Do you want to play Fast Click Game with {ctx.author.mention}?"
+msgstr "¿Quieres jugar al Fast Click Game con {ctx.author.mention}?"
+
+#: fastclickgame/fastclickgame.py:135
+#, docstring
+msgid "Show Fast Click Game leaderboard."
+msgstr "Mostrar la tabla de clasificación de Fast Click Game."
+
+#: fastclickgame/fastclickgame.py:143
+msgid "No one has played this game yet."
+msgstr "Todavía nadie ha jugado a este juego."
+
+#: fastclickgame/fastclickgame.py:181
+#, docstring
+msgid "Group of commands to set FastClickGame."
+msgstr "Conjunto de comandos para configurar FastClickGame."
+
+#: fastclickgame/fastclickgame.py:185
+#, docstring
+msgid "Reset leaderboard in the guild."
+msgstr "Restablecer la tabla de clasificación del servidor."
+
+#: fastclickgame/view.py:59
+msgid "⏳ The game will start {timestamp}, first one to click the 🟩 button wins.\n"
+"> **{rounds} round{s}** to play."
+msgstr "⏳ El juego empezará a las {timestamp}; el primero en hacer clic en el botón 🟩 gana.\n"
+"> **{rounds} ronda{s}** para jugar."
+
+#: fastclickgame/view.py:75
+msgid "Fast Click Game - Round {current_round}/{total_rounds}"
+msgstr "Fast Click Game - Ronda {current_round} de {total_rounds}"
+
+#: fastclickgame/view.py:79
+msgid "🖱️ To win you must be the first to press the 🟩 button."
+msgstr "🖱️ Para ganar, tienes que ser el primero en pulsar el botón 🟩."
+
+#: fastclickgame/view.py:92
+msgid "No one clicked the button in time."
+msgstr "Nadie pulsó el botón a tiempo."
+
+#: fastclickgame/view.py:96
+msgid "🏆 {winner.mention} has won this round!\n"
+msgstr "🏆 ¡{winner.mention} ha ganado esta ronda!\n"
+
+#: fastclickgame/view.py:97
+msgid "🖱️ They clicked the button in **{click_time}s**.\n"
+msgstr "🖱️ Han hecho clic en el botón de ** hace {click_time} s **.\n"
+
+#: fastclickgame/view.py:99
+msgid "⏳ Next round starting {timestamp}...\n"
+msgstr "⏳ La próxima ronda empieza a las {timestamp}...\n"
+
+#: fastclickgame/view.py:125
+msgid "Fast Click Game - Winner{s}"
+msgstr "Juego Fast Click: Ganadore{s}"
+
+#: fastclickgame/view.py:126
+msgid "**🏆 {winners} won with {fastest_clicks} fastest click{s}!**"
+msgstr "**🏆 ¡{winners} han ganado con {fastest_clicks} clics más rápidos{s}!**"
+
+#: fastclickgame/view.py:134
+msgid "🖱️ Clicks"
+msgstr "🖱️ Clics"
+
+#: fastclickgame/view.py:136
+msgid "click"
+msgstr "Haz clic"
+
+#: fastclickgame/view.py:167
+msgid "You are not allowed to use this interaction."
+msgstr "No puedes usar esta interacción."

@@ -133,7 +133,7 @@ class RolesButtons(Cog):
             await interaction.followup.send(
                 _(
                     "The role ({role_id}) I have to give you no longer exists. Please notify an administrator of this server.",
-                ).format(role=role),
+                ).format(role_id=role_id),
                 ephemeral=True,
             )
             return

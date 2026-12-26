@@ -17,128 +17,166 @@ msgstr ""
 "X-Crowdin-File-ID: 104\n"
 "Language: pt_BR\n"
 
-#: transferchannel\transferchannel.py:24
-#: transferchannel\transferchannel.py:334
-#: transferchannel\transferchannel.py:368
+#: transferchannel/transferchannel.py:24
+#: transferchannel/transferchannel.py:358
+#: transferchannel/transferchannel.py:396
 msgid "There are {count_messages} transfered messages from {source.mention} to {destination.mention}."
 msgstr "Há {count_messages} mensagens transferidas de {source.mention} para {destination.mention}."
 
-#: transferchannel\transferchannel.py:46
+#: transferchannel/transferchannel.py:48
 #, docstring
 msgid "A cog to transfer messages from a channel to another channel, with many options!"
 msgstr "Uma engrenagem para transferir mensagens de um canal para outro canal, com muitas opções!"
 
-#: transferchannel\transferchannel.py:94
+#: transferchannel/transferchannel.py:98
 msgid "Sorry, I can't read the content of the messages in {source.mention} ({source.id})."
 msgstr "Desculpe, não consigo ler o conteúdo das mensagens em {source.mention} ({source.id})."
 
-#: transferchannel\transferchannel.py:101
+#: transferchannel/transferchannel.py:105
 msgid "I need to have all the permissions to send messages with embeds in {destination.guild.name} ({destination.guild.id})."
 msgstr "Preciso de ter todas as permissões para enviar mensagens com incorporações em {destination.guild.name} ({destination.guild.id})."
 
-#: transferchannel\transferchannel.py:107
+#: transferchannel/transferchannel.py:111
 msgid "I need to have all the permission to create webhooks in {destination.guild.name} ({destination.guild.id}). You can use embeds or text messages by adding `embeds`/`messages` to your command."
 msgstr "Preciso ter todas as permissões para criar webhooks em {destination.guild.name} ({destination.guild.id}). Você pode usar incorporações ou mensagens de texto adicionando `embeds`/`messages` ao seu comando."
 
-#: transferchannel\transferchannel.py:155
+#: transferchannel/transferchannel.py:161
 msgid "Sorry. I could not find any messages."
 msgstr "Desculpe-me. Não consegui encontrar nenhuma mensagem."
 
-#: transferchannel\transferchannel.py:236
+#: transferchannel/transferchannel.py:252
 msgid "**Author:** {message.author.mention} ({message.author.id})"
 msgstr "**Autor:** {message.author.mention} ({message.author.id})"
 
-#: transferchannel\transferchannel.py:239
+#: transferchannel/transferchannel.py:255
 msgid "**Channel:** <#{message.channel.id}>"
 msgstr "**Channel:** <#{message.channel.id}>"
 
-#: transferchannel\transferchannel.py:240
+#: transferchannel/transferchannel.py:256
 msgid "**Time (UTC):** {iso_format}"
 msgstr "**Time (UTC):** {iso_format}"
 
-#: transferchannel\transferchannel.py:290
+#: transferchannel/transferchannel.py:290
 #, docstring
-msgid "Transfer all messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer messages from a channel to another channel, with many options. This might take a long time.\n"
+"        You can specify the id of a channel from another server.\n"
+"\n"
+"        `source` is partial name or ID of the source channel\n"
+"        `destination` is partial name or ID of the destination channel\n"
+"        `way` is the used way\n"
+"        - `embed` Do you want to transfer the message as an embed?\n"
+"        - `webhook` Do you want to send the messages with webhooks (name and avatar of the original author)?\n"
+"        - `message`Do you want to transfer the message as a simple message?\n"
+"        Remember that transfering other users' messages does not respect the TOS."
+msgstr "Transfere mensagens de um canal para outro, com várias opções. Isso pode demorar um pouco.\n"
+"Você pode especificar o ID de um canal de outro servidor.\n"
+"\n"
+"`source` é o nome parcial ou o ID do canal de origem\n"
+"`destination` é o nome parcial ou o ID do canal de destino\n"
+"`way` é a forma usada\n"
+"- `embed`. Quer enviar a mensagem como um embed?\n"
+"- `webhook`. Quer enviar as mensagens com webhooks (nome e avatar do autor original)?\n"
+"- `message`Quer enviar a mensagem como uma mensagem simples?\n"
+"Lembra que repassar mensagens de outros usuários vai contra os Termos de Serviço."
+
+#: transferchannel/transferchannel.py:310
+#, docstring
+msgid "Transfer all messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir todas as mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir todas as mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:318
+#: transferchannel/transferchannel.py:342
 #, docstring
-msgid "Transfer a specific message to another channel. This might take a long time.\n\n"
+msgid "Transfer a specific message to another channel. This might take a long time.\n"
+"\n"
 "        Specify the message to transfer, with its ID or its link.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma mensagem específica para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma mensagem específica para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique a mensagem a ser transferida, com sua ID ou seu link.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:351
+#: transferchannel/transferchannel.py:377
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the number of messages since the end of the channel.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique o número de mensagens desde o final do canal.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:383
+#: transferchannel/transferchannel.py:411
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the before message (id or link) or a valid Discord snowflake.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique a mensagem anterior (id ou link) ou um floco de neve válido do Discord.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:415
+#: transferchannel/transferchannel.py:447
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the after message (id or link) or a valid Discord snowflake.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique a mensagem posterior (id ou link) ou um floco de neve válido do Discord.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:448
+#: transferchannel/transferchannel.py:484
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the between messages (id or link) or a valid snowflake.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique as mensagens intermediárias (id ou link) ou um floco de neve válido.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:481
+#: transferchannel/transferchannel.py:521
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the user/member (id, name or mention).\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique o usuário/membro (id, nome ou menção).\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
 
-#: transferchannel\transferchannel.py:514
+#: transferchannel/transferchannel.py:556
 #, docstring
-msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n\n"
+msgid "Transfer a part of the messages from a channel to another channel. This might take a long time.\n"
+"\n"
 "        Specify the bool option.\n"
 "        Remember that transfering other users' messages does not respect the TOS.\n"
 "        "
-msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n\n"
+msgstr "Transferir uma parte das mensagens de um canal para outro canal. Isso pode levar muito tempo.\n"
+"\n"
 "        Especifique a opção bool.\n"
 "        Lembre-se de que a transferência de mensagens de outros usuários não respeita os Termos de Serviço.\n"
 "        "
-

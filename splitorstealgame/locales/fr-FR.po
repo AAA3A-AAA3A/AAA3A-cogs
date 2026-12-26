@@ -17,20 +17,45 @@ msgstr ""
 "X-Crowdin-File-ID: 241\n"
 "Language: fr_FR\n"
 
-#: splitorstealgame\splitorstealgame.py:19
+#: splitorstealgame/splitorstealgame.py:18
 #, docstring
-msgid "A cog to play a match of SplitOrSteal game!"
-msgstr "Un rouage pour jouer un match du jeu SplitOrSteal !"
+msgid "A cog to play a match of Split Or Steal game!"
+msgstr "Un cog pour jouer une partie de Split Or Steal !"
 
-#: splitorstealgame\view.py:33
+#: splitorstealgame/splitorstealgame.py:27
+#, docstring
+msgid "\n"
+"        Play a match of Split Or Steal game.\n"
+"\n"
+"        Two player will have to click the button that they choose (`split` or `steal`).\n"
+"        • If both choose `split` both of them win.\n"
+"        • If both choose `steal`, both loose.\n"
+"        • if one chooses `split` and one chooses `steal`, the one who choose `steal` will win.\n"
+"        "
+msgstr "Jouer une partie de Split Or Steal.\n"
+"\n"
+"Deux joueurs doivent cliquer sur le bouton de leur choix (`split` ou `steal`).\n"
+"• Si les deux choisissent `split`, ils gagnent tous les deux.\n"
+"• Si les deux choisissent `steal`, ils perdent tous les deux.\n"
+"• Si l'un choisit `split` et l'autre `steal`, celui qui choisit `steal` gagne."
+
+#: splitorstealgame/view.py:32
+msgid "Split Or Steal Game"
+msgstr "Jeu Split Or Steal"
+
+#: splitorstealgame/view.py:35
 msgid "Join the game by clicking on the button below. 2 players will be selected randomly."
 msgstr "Participez au jeu en cliquant sur le bouton ci-dessous. 2 joueurs seront sélectionnés au hasard."
 
-#: splitorstealgame\view.py:49
+#: splitorstealgame/view.py:40
+msgid "End time for joining:"
+msgstr "Fin des inscriptions :"
+
+#: splitorstealgame/view.py:54
 msgid "At least two players are needed to play."
 msgstr "Il faut au moins deux joueurs pour jouer."
 
-#: splitorstealgame\view.py:58
+#: splitorstealgame/view.py:64
 msgid "The two players are {player_A.mention} and {player_B.mention}.\n"
 "You have to click the button that you choose (`split` or `steal`).\n"
 "• If you both choose `split` both of them win.\n"
@@ -42,43 +67,50 @@ msgstr "Les deux joueurs sont {player_A.mention} et {player_B.mention}.\n"
 "- Si vous choisissez tous les deux `steal`, vous perdez tous les deux.\n"
 "- Si l'un d'entre vous choisit `split` et l'un d'entre vous choisit `steal`, celui qui a choisi `steal` gagnera."
 
-#: splitorstealgame\view.py:84
+#: splitorstealgame/view.py:73
+msgid "End time for play:"
+msgstr "Fin du temps de jeu :"
+
+#: splitorstealgame/view.py:93
 msgid "At least one player has stopped playing."
 msgstr "Au moins un joueur a arrêté de jouer."
 
-#: splitorstealgame\view.py:87
+#: splitorstealgame/view.py:96
 msgid "{player_A.display_name} and {player_B.display_name}, you both chose `split` and therefore both win."
 msgstr "{player_A.display_name} et {player_B.display_name}, vous avez tous les deux choisi `split` et donc tous les deux gagnent."
 
-#: splitorstealgame\view.py:93
+#: splitorstealgame/view.py:102
 msgid "{player_A.display_name} and {player_B.display_name}, you both chose `steal` and therefore both loose."
 msgstr "{player_A.display_name} et {player_B.display_name}, vous avez tous les deux choisi `steal` et donc tous les deux perdent."
 
-#: splitorstealgame\view.py:99
+#: splitorstealgame/view.py:108
 msgid "{player_A.display_name} chose `steal` and {player_B.display_name} chose `split`, and therefore {player_A.display_name} win."
 msgstr "{player_A.display_name} a choisi `steal` et {player_B.display_name} a choisi `split`, et donc {player_A.display_name} gagne."
 
-#: splitorstealgame\view.py:105
+#: splitorstealgame/view.py:114
 msgid "{player_B.display_name} chose `steal` and {player_A.display_name} chose `split`, and therefore {player_B.display_name} win."
 msgstr "{player_B.display_name} a choisi `steal` et {player_A.display_name} a choisi `split`, et donc {player_B.display_name} gagne."
 
-#: splitorstealgame\view.py:137
-msgid "You have already joined this game."
-msgstr "Vous avez déjà participé à ce jeu."
+#: splitorstealgame/view.py:123
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
 
-#: splitorstealgame\view.py:141
+#: splitorstealgame/view.py:149
+msgid "You have already joined this game."
+msgstr "Vous avez déjà rejoint ce jeu."
+
+#: splitorstealgame/view.py:154
 msgid "You have joined this game."
 msgstr "Vous avez rejoint ce jeu."
 
-#: splitorstealgame\view.py:149 splitorstealgame\view.py:164
+#: splitorstealgame/view.py:164 splitorstealgame/view.py:181
 msgid "You have already chose `{original_response}`."
 msgstr "Vous avez déjà choisi `{original_response}`."
 
-#: splitorstealgame\view.py:156
+#: splitorstealgame/view.py:171
 msgid "You have chose `split`."
 msgstr "Vous avez choisi `split`."
 
-#: splitorstealgame\view.py:171
+#: splitorstealgame/view.py:188
 msgid "You have chose `steal`."
 msgstr "Vous avez choisi `steal`."
-

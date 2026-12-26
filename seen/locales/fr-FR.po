@@ -17,192 +17,197 @@ msgstr ""
 "X-Crowdin-File-ID: 150\n"
 "Language: fr_FR\n"
 
-#: seen\seen.py:24
+#: seen/seen.py:24
 #, docstring
 msgid "A cog to check when a member/role/channel/category/user/guild was last active!"
-msgstr "Un bouton pour vérifier quand un membre/rôle/canal/catégorie/utilisateur/guilde a été actif pour la dernière fois !"
+msgstr "Un cog pour vérifier quand un membre, un rôle, un salon, une catégorie, un utilisateur ou un serveur a été actif pour la dernière fois !"
 
-#: seen\seen.py:931
+#: seen/seen.py:922
 msgid "[This message]({message_link}) has been sent by {member_mention}."
 msgstr "[Ce message]({message_link}) a été envoyé par {member_mention}."
 
-#: seen\seen.py:935
+#: seen/seen.py:927
 msgid "[This message]({message_link}) has been edited by {member_mention}."
 msgstr "[Ce message]({message_link}) a été édité par {member_mention}."
 
-#: seen\seen.py:939
+#: seen/seen.py:931
 msgid "The reaction {reaction} has been added to [this message]({message_link}) by {member_mention}."
 msgstr "La réaction {reaction} a été ajoutée à [ce message]({message_link}) par {member_mention}."
 
-#: seen\seen.py:947
+#: seen/seen.py:939
 msgid "The reaction {reaction} has been removed to the [this message]({message_link}) by {member_mention}."
-msgstr "La réaction {reaction} a été supprimée dans [ce message]({message_link}) par {member_mention}."
+msgstr "La réaction {reaction} a été retirée de [ce message]({message_link}) par {member_mention}."
 
-#: seen\seen.py:979
+#: seen/seen.py:967
 msgid "This {object_type} is in the ignored users list (`{prefix}seen ignoreme`)."
 msgstr "Ce {object_type} est dans la liste des utilisateurs ignorés (`{prefix}seen ignoreme`)."
 
-#: seen\seen.py:1046
+#: seen/seen.py:1034
 msgid "**The user {_object.mention} was seen {seen}.**"
 msgstr "**L'utilisateur {_object.mention} a été vu {seen}.**"
 
-#: seen\seen.py:1054
+#: seen/seen.py:1043
 msgid "**The member {_object.mention} was seen {seen}.**"
 msgstr "**Le membre {_object.mention} a été vu {seen}.**"
 
-#: seen\seen.py:1062
+#: seen/seen.py:1052
 msgid "**The role {_object.mention} was seen {seen}.**"
 msgstr "**Le rôle {_object.mention} a été vu {seen}.**"
 
-#: seen\seen.py:1070
+#: seen/seen.py:1061
 msgid "**The text channel {_object.mention} was seen {seen}.**"
-msgstr "**Le canal de texte {_object.mention} a été vu {seen}.**"
+msgstr "**Le salon textuel {_object.mention} a été vu {seen}.**"
 
-#: seen\seen.py:1078
+#: seen/seen.py:1070
 msgid "**The category {_object.name} was seen {seen}.**"
 msgstr "**La catégorie {_object.name} a été vue {seen}.**"
 
-#: seen\seen.py:1086
+#: seen/seen.py:1079
 msgid "**The guild {_object.name} was seen {seen}.**"
-msgstr "**Le serveur {_object.name} a été vue {seen}.**"
+msgstr "**Le serveur {_object.name} a été vu {seen}.**"
 
-#: seen\seen.py:1234
+#: seen/seen.py:1208
+#, docstring
+msgid "Check when a member/role/channel/category was last active!"
+msgstr "Vérifiez la dernière activité d'un membre, d'un rôle, d'un salon ou d'une catégorie !"
+
+#: seen/seen.py:1224
 #, docstring
 msgid "Check when a member was last active!"
 msgstr "Vérifiez quand un membre a été actif pour la dernière fois !"
 
-#: seen\seen.py:1254
+#: seen/seen.py:1242
 #, docstring
 msgid "Check when a role was last active!"
 msgstr "Vérifier quand un rôle a été actif pour la dernière fois !"
 
-#: seen\seen.py:1273
+#: seen/seen.py:1259
 #, docstring
 msgid "Check when a channel was last active!"
-msgstr "Vérifier quand un canal a été actif pour la dernière fois !"
+msgstr "Vérifier quand un salon a été actif pour la dernière fois !"
 
-#: seen\seen.py:1280
+#: seen/seen.py:1266
 msgid "You do not have permission to view this channel."
-msgstr "Vous n'avez pas l'autorisation de visionner ce canal."
+msgstr "Vous n'avez pas la permission de voir ce salon."
 
-#: seen\seen.py:1296
+#: seen/seen.py:1280
 #, docstring
 msgid "Check when a category was last active!"
 msgstr "Vérifiez quand une catégorie a été active pour la dernière fois !"
 
-#: seen\seen.py:1308
+#: seen/seen.py:1292
 msgid "You do not have permission to view any of the channels in this category."
-msgstr "Vous n'avez pas l'autorisation de visionner les canaux de cette catégorie."
+msgstr "Vous n'avez la permission de voir aucun salon de cette catégorie."
 
-#: seen\seen.py:1325
+#: seen/seen.py:1307
 #, docstring
 msgid "Check when a old member was last active!"
-msgstr "Vérifiez quand un ancien membre a été actif pour la dernière fois !"
+msgstr "Vérifier quand un ancien membre a été actif pour la dernière fois !"
 
-#: seen\seen.py:1353
+#: seen/seen.py:1334
 #, docstring
 msgid "Check when a guild was last active!"
-msgstr "Vérifier quand une guilde a été active pour la dernière fois !"
+msgstr "Vérifier quand un serveur a été actif pour la dernière fois !"
 
-#: seen\seen.py:1373
+#: seen/seen.py:1352
 #, docstring
 msgid "Check when a user was last active!"
 msgstr "Vérifier quand un utilisateur a été actif pour la dernière fois !"
 
-#: seen\seen.py:1392
+#: seen/seen.py:1369
 #, docstring
 msgid "Check when a old user was last active!"
 msgstr "Vérifier quand un ancien utilisateur a été actif pour la dernière fois !"
 
-#: seen\seen.py:1417
+#: seen/seen.py:1391
 #, docstring
-msgid "View a Seen Board for members/roles/channels/categories/guilds/users!\n\n"
+msgid "View a Seen Board for members/roles/channels/categories/guilds/users!\n"
+"\n"
 "        `bots` is a parameter for `members` and `users`. `include_role` and `exclude_role` are parameters for only `members`.\n"
 "        "
-msgstr "Voir un Seen Board pour members/roles/channels/categories/guilds/users !\n\n"
-"        `bots` est un paramètre pour `members` et `users`. `include_role` et `exclude_role` sont des paramètres pour seulement `members`.\n"
-"        "
+msgstr "Voir un classement Seen pour les membres, rôles, salons, catégories, serveurs ou utilisateurs !\n"
+"\n"
+"`bots` est un paramètre de `members` et `users`. `include_role` et `exclude_role` sont des paramètres de `members` uniquement."
 
-#: seen\seen.py:1423
+#: seen/seen.py:1397
 msgid "You're not allowed to view the Seen board for guilds and users."
-msgstr "Vous n'êtes pas autorisé à consulter le tableau Seen pour les guildes et les utilisateurs."
+msgstr "Vous n'êtes pas autorisé à consulter le classement Seen des serveurs et des utilisateurs."
 
-#: seen\seen.py:1438
+#: seen/seen.py:1412
 #, docstring
 msgid "Get Config data stats."
 msgstr "Obtenir les statistiques des données de configuration."
 
-#: seen\seen.py:1472
+#: seen/seen.py:1446
 #, docstring
 msgid "Enable or disable a listener."
-msgstr "Activer ou désactiver un auditeur."
+msgstr "Activer ou désactiver un écouteur."
 
-#: seen\seen.py:1478
+#: seen/seen.py:1452
 msgid "Listener enabled for this/these type(s)."
-msgstr "Ecoute activée pour ce(s) type(s)."
+msgstr "Écouteur activé pour ce ou ces types."
 
-#: seen\seen.py:1480
+#: seen/seen.py:1454
 msgid "Listener disabled for this/these type(s)."
-msgstr "Ecoute désactivée pour ce(s) type(s)."
+msgstr "Écouteur désactivé pour ce ou ces types."
 
-#: seen\seen.py:1484
+#: seen/seen.py:1458
 #, docstring
 msgid "Asking Seen to ignore your actions."
-msgstr "Demander à Seen d'ignorer ses actes."
+msgstr "Demander à Seen d'ignorer vos actions."
 
-#: seen\seen.py:1492
+#: seen/seen.py:1466
 msgid "You will no longer be seen by this cog and the data I held on you have been deleted."
 msgstr "Vous ne serez plus vu par ce cog et les données que je détenais sur vous ont été supprimées."
 
-#: seen\seen.py:1499
+#: seen/seen.py:1473
 msgid "You'll be seen again by this cog."
-msgstr "Vous serez revu par ce rouage."
+msgstr "Ce cog vous verra de nouveau."
 
-#: seen\seen.py:1504
+#: seen/seen.py:1478
 #, docstring
 msgid "Ignore or unignore a specific user."
-msgstr "Ignorer ou désignera un utilisateur spécifique."
+msgstr "Ignorer ou ne plus ignorer un utilisateur."
 
-#: seen\seen.py:1511
+#: seen/seen.py:1485
 msgid "{user.mention} ({user.id}) will no longer be seen by this cog, and their data has been deleted."
-msgstr "{user.mention} ({user.id}) ne seront plus vus par ce cog, et leurs données ont été supprimées."
+msgstr "{user.mention} ({user.id}) ne sera plus vu par ce cog, et ses données ont été supprimées."
 
-#: seen\seen.py:1520
+#: seen/seen.py:1494
 msgid "{user.mention} ({user.id}) will be seen again by this cog."
-msgstr "{user.mention} ({user.id}) sera revu par ce rouage."
+msgstr "Ce cog verra de nouveau {user.mention} ({user.id})."
 
-#: seen\seen.py:1528
+#: seen/seen.py:1502
 #, docstring
 msgid "Get an embed for check loop status."
-msgstr "Obtenir un embed pour vérifier l'état de la boucle."
+msgstr "Obtenir un embed pour vérifier l'état des boucles."
 
-#: seen\seen.py:1539
+#: seen/seen.py:1513
 #, docstring
 msgid "Purge Config for a specified _type or all."
-msgstr "Purge Config pour un _type spécifié ou pour tous."
+msgstr "Purger la configuration pour un _type donné ou pour tous."
 
-#: seen\seen.py:1546
+#: seen/seen.py:1520
 msgid "All Seen data purged."
 msgstr "Toutes les données Seen sont purgées."
 
-#: seen\seen.py:1558
+#: seen/seen.py:1532
 msgid "Seen data purged for this type."
-msgstr "Voir les données purgées pour ce type."
+msgstr "Les données Seen de ce type ont été purgées."
 
-#: seen\seen.py:1563
+#: seen/seen.py:1537
 #, docstring
 msgid "Migrate Seen from Seen by Aikaterna."
-msgstr "Migrer Vu de Vu par Aikaterna."
+msgstr "Migrer les données de Seen d'Aikaterna."
 
-#: seen\seen.py:1570
+#: seen/seen.py:1546
 msgid "Seen by Aikaterna has no data in this bot."
 msgstr "Seen by Aikaterna n'a pas de données dans ce bot."
 
-#: seen\seen.py:1574
+#: seen/seen.py:1549
 msgid "Seen by Aikaterna use an old/new data schema version and isn't compatible with this cog actually."
-msgstr "Vu par Aikaterna utilise une version ancienne/nouvelle du schéma de données et n'est pas compatible avec ce rouage."
+msgstr "Seen d'Aikaterna utilise une version ancienne ou nouvelle du schéma de données et n'est pas compatible avec ce cog pour le moment."
 
-#: seen\seen.py:1637
+#: seen/seen.py:1612
 msgid "Data successfully migrated from Seen by Aikaterna."
 msgstr "Migration réussie des données de Seen by Aikaterna."
-

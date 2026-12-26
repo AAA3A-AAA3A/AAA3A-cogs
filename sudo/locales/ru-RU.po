@@ -17,50 +17,64 @@ msgstr ""
 "X-Crowdin-File-ID: 100\n"
 "Language: ru_RU\n"
 
-#: sudo\sudo.py:41
+#: sudo/sudo.py:42
 #, docstring
-msgid "A cog to allow bot owners to be normal users in terms of permissions!\n\n"
+msgid "A cog to allow bot owners to be normal users in terms of permissions!\n"
+"\n"
 "    ⚠️ This cog makes bot owners unable to be perceived as bot owners in commands while the cog is loaded unless the `[p]su` command is used.\n"
 "    "
-msgstr "Cog, позволяющий владельцам ботов быть обычными пользователями с точки зрения прав доступа!\n\n"
+msgstr "Cog, позволяющий владельцам ботов быть обычными пользователями с точки зрения прав доступа!\n"
+"\n"
 "    ⚠️ Эта шестеренка делает так, что владельцы ботов не могут восприниматься как владельцы ботов в командах, пока шестеренка загружена, если только не используется команда `[p]su`.\n"
 "    "
 
-#: sudo\sudo.py:105
+#: sudo/sudo.py:98
 #, docstring
-msgid "Sudo as the owner of the bot.\n\n"
+msgid "Use `[p]su`, `[p]unsu`, `[p]sudo` and `[p]sutimeout`."
+msgstr ""
+
+#: sudo/sudo.py:105
+#, docstring
+msgid "Sudo as the owner of the bot.\n"
+"\n"
 "        Use `[p]su`!\n"
 "        "
-msgstr "Sudo как владелец бота.\n\n"
+msgstr "Sudo как владелец бота.\n"
+"\n"
 "        Используйте `[p]su`!\n"
 "        "
 
-#: sudo\sudo.py:114
+#: sudo/sudo.py:114
 #, docstring
-msgid "Unsudo as normal user.\n\n"
+msgid "Unsudo as normal user.\n"
+"\n"
 "        Use `[p]unsu`!\n"
 "        "
-msgstr "Unsudo как обычный пользователь.\n\n"
+msgstr "Unsudo как обычный пользователь.\n"
+"\n"
 "        Используйте `[p]unsu`!\n"
 "        "
 
-#: sudo\sudo.py:125
+#: sudo/sudo.py:125
 #, docstring
-msgid "Rise as the bot owner for the specified command only.\n\n"
+msgid "Rise as the bot owner for the specified command only.\n"
+"\n"
 "        Use `[p]sudo`!\n"
 "        "
-msgstr "Встаньте в качестве владельца бота только для указанной команды.\n\n"
+msgstr "Встаньте в качестве владельца бота только для указанной команды.\n"
+"\n"
 "        Используйте `[p]sudo`!\n"
 "        "
 
-#: sudo\sudo.py:154
+#: sudo/sudo.py:151
 #, docstring
 msgid "Sudo as the owner of the bot for the specified timeout.\n"
-"        The time should be between 10 seconds and 1 day.\n\n"
+"        The time should be between 10 seconds and 1 day.\n"
+"\n"
 "        Use `[p]sutimeout`!\n"
 "        "
 msgstr "Sudo в качестве владельца бота в течение указанного тайм-аута.\n"
-"        Время должно быть от 10 секунд до 1 дня.\n\n"
+"        Время должно быть от 10 секунд до 1 дня.\n"
+"\n"
 "        Используйте `[p]sutimeout`!\n"
 "        "
-

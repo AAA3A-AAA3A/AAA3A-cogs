@@ -17,66 +17,73 @@ msgstr ""
 "X-Crowdin-File-ID: 163\n"
 "Language: es_ES\n"
 
-#: discordedit\discordedit.py:23
+#: discordedit/discordedit.py:23
 #, docstring
 msgid "A cog to edit Discord default objects, like guilds, roles, text channels, voice channels, threads and AutoMod!"
 msgstr "Un engranaje para editar objetos predeterminados de Discord, como gremios, roles, canales de texto, canales de voz, hilos y AutoMod!"
 
-#: discordedit\editautomod.py:18 discordedit\editguild.py:27
-#: discordedit\editrole.py:25 discordedit\edittextchannel.py:27
-#: discordedit\editthread.py:32 discordedit\editvoicechannel.py:27
-#: discordedit\view.py:18
+#: discordedit/editautomod.py:17 discordedit/editguild.py:27
+#: discordedit/editrole.py:25 discordedit/edittextchannel.py:28
+#: discordedit/editthread.py:32 discordedit/editvoicechannel.py:28
+#: discordedit/view.py:18
 msgid "I attempted to do something that Discord denied me permissions for. Your command failed to successfully complete.\n"
 "{error}"
 msgstr "Intenté hacer algo para lo que Discord me denegó los permisos. Tu comando no se ha completado correctamente.\n"
 "{error}"
 
-#: discordedit\editautomod.py:30
+#: discordedit/editautomod.py:29
 msgid "Invalid rule ID."
 msgstr "ID de regla no válida."
 
-#: discordedit\editautomod.py:34
+#: discordedit/editautomod.py:33
 msgid "Rule not found."
 msgstr "Regla no encontrada."
 
-#: discordedit\editautomod.py:43 discordedit\editautomod.py:72
+#: discordedit/editautomod.py:42 discordedit/editautomod.py:74
 msgid "Invalid JSON."
 msgstr "JSON no válido."
 
-#: discordedit\editautomod.py:50
+#: discordedit/editautomod.py:49
 msgid "Invalid data. Must be a dict with `trigger_type` and `trigger_metadara` keys."
 msgstr "Datos no válidos. Debe ser un dict con las claves `trigger_type` y `trigger_metadara`."
 
-#: discordedit\editautomod.py:55
+#: discordedit/editautomod.py:54
 msgid "Invalid trigger type."
 msgstr "Tipo de activador no válido."
 
-#: discordedit\editautomod.py:61
+#: discordedit/editautomod.py:61
 msgid "Invalid trigger metadata."
 msgstr "Metadatos de activación no válidos."
 
-#: discordedit\editautomod.py:75 discordedit\editautomod.py:85
+#: discordedit/editautomod.py:77 discordedit/editautomod.py:87
 msgid "Invalid data. Must be a list of dicts with `type` and `data` keys."
 msgstr "Datos no válidos. Debe ser una lista de dicts con claves `type` y `data`."
 
-#: discordedit\editautomod.py:90
+#: discordedit/editautomod.py:92
 msgid "Invalid action type."
 msgstr "Tipo de acción no válido."
 
-#: discordedit\editautomod.py:97
+#: discordedit/editautomod.py:100
 msgid "Invalid action metadata."
 msgstr "Metadatos de acción no válidos."
 
-#: discordedit\editautomod.py:104
+#: discordedit/editautomod.py:107
 #, docstring
 msgid "A cog to edit AutoMod rules!"
 msgstr "Un engranaje para editar las reglas de AutoMod!"
 
-#: discordedit\editautomod.py:126
+#: discordedit/editautomod.py:117
 #, docstring
-msgid "Create an AutoMod rule.\n\n"
+msgid "Commands for edit an AutoMod rule."
+msgstr "Comandos para editar una regla de AutoMod."
+
+#: discordedit/editautomod.py:128
+#, docstring
+msgid "Create an AutoMod rule.\n"
+"\n"
 "        event_type:\n"
-"        - message_send = 1\n\n"
+"        - message_send = 1\n"
+"\n"
 "        `trigger` and `actions` arguments must be JSON with specified keys. Warning, remove all spaces in the trigger dict.\n"
 "        trigger:\n"
 "        - `trigger_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-types\n"
@@ -85,9 +92,11 @@ msgid "Create an AutoMod rule.\n\n"
 "        - `action_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-types\n"
 "        - `action_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-metadata\n"
 "        "
-msgstr "Crear una regla AutoMod.\n\n"
+msgstr "Crear una regla AutoMod.\n"
+"\n"
 "        event_type:\n"
-"        - message_send = 1\n\n"
+"        - message_send = 1\n"
+"\n"
 "        Los argumentos `trigger` y `actions` deben ser JSON con las claves especificadas. Atención, elimine todos los espacios en el dict del disparador.\n"
 "        disparador:\n"
 "        - `trigger_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-types\n"
@@ -97,245 +106,267 @@ msgstr "Crear una regla AutoMod.\n\n"
 "        - `action_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-metadata\n"
 "        "
 
-#: discordedit\editautomod.py:152
+#: discordedit/editautomod.py:157
 msgid "AutoMod rule {rule.name} ({rule.id}) created."
 msgstr "Regla AutoMod {rule.name} ({rule.id}) creada."
 
-#: discordedit\editautomod.py:160
+#: discordedit/editautomod.py:165
 #, docstring
 msgid "List all AutoMod rules in the current guild."
 msgstr "Lista todas las reglas AutoMod en el gremio actual."
 
-#: discordedit\editautomod.py:166
+#: discordedit/editautomod.py:171
 msgid "List of AutoMod rules in {guild.name} ({guild.id})"
 msgstr "Lista de reglas AutoMod en {guild.name} ({guild.id})"
 
-#: discordedit\editautomod.py:181
+#: discordedit/editautomod.py:190
 #, docstring
 msgid "Edit AutoMod rule name."
 msgstr "Editar el nombre de la regla AutoMod."
 
-#: discordedit\editautomod.py:217
+#: discordedit/editautomod.py:226
 #, docstring
-msgid "Edit AutoMod rule trigger.\n\n"
+msgid "Edit AutoMod rule trigger.\n"
+"\n"
 "        trigger:\n"
 "        - `trigger_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-types\n"
 "        - `trigger_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-metadata\n"
 "        "
-msgstr "Editar disparador de regla AutoMod.\n\n"
+msgstr "Editar disparador de regla AutoMod.\n"
+"\n"
 "        disparador:\n"
 "        - `trigger_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-types\n"
 "        - `trigger_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-trigger-metadata\n"
 "        "
 
-#: discordedit\editautomod.py:241
+#: discordedit/editautomod.py:250
 #, docstring
-msgid "Edit AutoMod rule actions.\n\n"
+msgid "Edit AutoMod rule actions.\n"
+"\n"
 "        actions:\n"
 "        - `action_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-types\n"
 "        - `action_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-metadata\n"
 "        "
-msgstr "Editar las acciones de la regla AutoMod.\n\n"
+msgstr "Editar las acciones de la regla AutoMod.\n"
+"\n"
 "        actions:\n"
 "        - `action_type`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-types\n"
 "        - `action_metadata`: https://discord.com/developers/docs/resources/auto-moderation#auto-moderation-rule-object-action-metadata\n"
 "        "
 
-#: discordedit\editautomod.py:261
+#: discordedit/editautomod.py:273
 #, docstring
 msgid "Edit AutoMod rule enabled."
 msgstr "Editar regla AutoMod activada."
 
-#: discordedit\editautomod.py:280
+#: discordedit/editautomod.py:292
 #, docstring
 msgid "Edit AutoMod rule exempt roles."
 msgstr "Editar roles exentos de la regla AutoMod."
 
-#: discordedit\editautomod.py:303
+#: discordedit/editautomod.py:313
 #, docstring
 msgid "Edit AutoMod rule exempt channels."
 msgstr "Editar canales exentos de la regla AutoMod."
 
-#: discordedit\editautomod.py:321
+#: discordedit/editautomod.py:331
 #, docstring
 msgid "Delete automod rule."
 msgstr "Borrar regla automod."
 
-#: discordedit\editautomod.py:325
+#: discordedit/editautomod.py:335
 msgid "⚠️ - Delete AutoMod rule"
 msgstr "⚠️ - Borrar regla AutoMod"
 
-#: discordedit\editautomod.py:326 discordedit\editautomod.py:333
+#: discordedit/editautomod.py:336 discordedit/editautomod.py:343
 msgid "Do you really want to delete the AutoMod rule {rule.name} ({rule.id}) in {guild.name} ({guild.id})?"
 msgstr "¿Realmente desea eliminar la regla AutoMod {rule.name} ({rule.id}) en {guild.name} ({guild.id})?"
 
-#: discordedit\editautomod.py:409 discordedit\editautomod.py:432
+#: discordedit/editautomod.py:423 discordedit/editautomod.py:447
 msgid "Rule `{rule.name} ({rule.id})` edited."
 msgstr "Regla `{rule.name} ({rule.id})` editada."
 
-#: discordedit\editautomod.py:623
+#: discordedit/editautomod.py:483 discordedit/view.py:97
+msgid "You are not allowed to use this interaction."
+msgstr "No puedes usar esta interacción."
+
+#: discordedit/editautomod.py:653
 msgid "Select channels/roles to exempt for the AutoMod rule `{rule.name} ({rule.id})`."
 msgstr "Seleccione los canales/roles a eximir para la regla AutoMod `{rule.name} ({rule.id})`."
 
-#: discordedit\editautomod.py:645
+#: discordedit/editautomod.py:678
 msgid "Rule `{rule.name} ({rule.id})` enabled."
 msgstr "Regla `{rule.name} ({rule.id})` activada."
 
-#: discordedit\editautomod.py:647
+#: discordedit/editautomod.py:680
 msgid "Rule {rule.name} `{rule.id}` disabled."
 msgstr "Regla {rule.name} `{rule.id}` desactivada."
 
-#: discordedit\editautomod.py:665
+#: discordedit/editautomod.py:699
 msgid "Rule `{rule.name} ({rule.id})` deleted."
 msgstr "Regla `{rule.name} ({rule.id})` suprimida."
 
-#: discordedit\editguild.py:47
+#: discordedit/editguild.py:49
 msgid "Converting to `Locale` failed for parameter `preferred_locale`."
 msgstr "La conversión a `Locale` falló para el parámetro `preferred_locale`."
 
-#: discordedit\editguild.py:59 discordedit\editguild.py:67
+#: discordedit/editguild.py:61 discordedit/editguild.py:68
 msgid "The verification level must be `none`, `low`, `medium`, `high`, `highest`, `0`, `1`, `2`, `3` or `4`."
-msgstr "El nivel de verificación debe ser \"ninguno\", \"bajo\", \"medio\", \"alto\", \"máximo\", \"0\", \"1\", \"2\", \"3\" o \"4\"."
+msgstr "El nivel de verificación debe ser `none`, `low`, `medium`, `high`, `highest`, `0`, `1`, `2`, `3` o `4`."
 
-#: discordedit\editguild.py:78 discordedit\editguild.py:82
-#: discordedit\editguild.py:90
+#: discordedit/editguild.py:79 discordedit/editguild.py:82
+#: discordedit/editguild.py:90
 msgid "The video quality mode must be `0` or `1`."
 msgstr "El modo de calidad de vídeo debe ser `0` o `1`."
 
-#: discordedit\editguild.py:98
+#: discordedit/editguild.py:98
 #, docstring
 msgid "A cog to edit guilds!"
 msgstr "Un engranaje para editar gremios!"
 
-#: discordedit\editguild.py:119
+#: discordedit/editguild.py:108
+#, docstring
+msgid "Commands for edit a guild."
+msgstr "Comandos para editar un servidor."
+
+#: discordedit/editguild.py:118
 #, docstring
 msgid "Create a guild with the bot as owner."
 msgstr "Crea un gremio con el bot como propietario."
 
-#: discordedit\editguild.py:137
+#: discordedit/editguild.py:136
 #, docstring
 msgid "Clone a guild."
 msgstr "Clonar un gremio."
 
-#: discordedit\editguild.py:159
+#: discordedit/editguild.py:161
 #, docstring
 msgid "Edit guild name."
 msgstr "Editar nombre de gremio."
 
-#: discordedit\editguild.py:175
+#: discordedit/editguild.py:180
 #, docstring
 msgid "Edit guild description."
 msgstr "Editar descripción del gremio."
 
-#: discordedit\editguild.py:193
+#: discordedit/editguild.py:198
 #, docstring
-msgid "Edit guild icon.\n\n"
+msgid "Edit guild icon.\n"
+"\n"
 "        You can use an URL or upload an attachment.\n"
 "        "
-msgstr "Editar icono de gremio.\n\n"
+msgstr "Editar icono de gremio.\n"
+"\n"
 "        Puede utilizar una URL o cargar un archivo adjunto.\n"
 "        "
 
-#: discordedit\editguild.py:228
+#: discordedit/editguild.py:237
 #, docstring
-msgid "Edit guild banner.\n\n"
+msgid "Edit guild banner.\n"
+"\n"
 "        You can use an URL or upload an attachment.\n"
 "        "
-msgstr "Editar banner de gremio.\n\n"
+msgstr "Editar banner de gremio.\n"
+"\n"
 "        Puedes usar una URL o subir un archivo adjunto.\n"
 "        "
 
-#: discordedit\editguild.py:235
+#: discordedit/editguild.py:244
 msgid "This server doesn't have the `BANNER` feature. This server needs more boosts to perform this action."
 msgstr "Este servidor no tiene la función `BANNER`. Este servidor necesita más boosts para realizar esta acción."
 
-#: discordedit\editguild.py:269
+#: discordedit/editguild.py:282
 #, docstring
-msgid "Edit guild splash.\n\n"
+msgid "Edit guild splash.\n"
+"\n"
 "        You can use an URL or upload an attachment.\n"
 "        "
-msgstr "Editar splash de gremio.\n\n"
+msgstr "Editar splash de gremio.\n"
+"\n"
 "        Puedes usar una URL o subir un archivo adjunto.\n"
 "        "
 
-#: discordedit\editguild.py:276
+#: discordedit/editguild.py:289
 msgid "This server doesn't have the `INVITE_SPLASH` feature. This server needs more boosts to perform this action."
 msgstr "Este servidor no tiene la función `INVITE_SPLASH`. Este servidor necesita más boosts para realizar esta acción."
 
-#: discordedit\editguild.py:310
+#: discordedit/editguild.py:327
 #, docstring
-msgid "Edit guild discovery splash.\n\n"
+msgid "Edit guild discovery splash.\n"
+"\n"
 "        You can use an URL or upload an attachment.\n"
 "        "
-msgstr "Editar splash de descubrimiento de gremio.\n\n"
+msgstr "Editar splash de descubrimiento de gremio.\n"
+"\n"
 "        Puedes usar una URL o subir un archivo adjunto.\n"
 "        "
 
-#: discordedit\editguild.py:317
+#: discordedit/editguild.py:334
 msgid "This server doesn't have the `DISCOVERABLE` feature. This server needs more boosts to perform this action."
 msgstr "Este servidor no tiene la función `DISCOVERABLE`. Este servidor necesita más boosts para realizar esta acción."
 
-#: discordedit\editguild.py:349
+#: discordedit/editguild.py:370
 #, docstring
 msgid "Edit guild community state."
 msgstr "Editar estado de comunidad de gremio."
 
-#: discordedit\editguild.py:365
+#: discordedit/editguild.py:389
 #, docstring
 msgid "Edit guild afkchannel."
 msgstr "Editar afkchannel gremio."
 
-#: discordedit\editguild.py:379
+#: discordedit/editguild.py:403
 #, docstring
 msgid "Edit guild afk timeout."
 msgstr "Editar guild afk timeout."
 
-#: discordedit\editguild.py:399
+#: discordedit/editguild.py:423
 #, docstring
 msgid "Edit guild owner (if the bot is bot owner)."
 msgstr "Editar propietario de gremio (si el bot es propietario de bot)."
 
-#: discordedit\editguild.py:404
+#: discordedit/editguild.py:428
 msgid ":⚠️ - Change Guild Owner"
 msgstr ":⚠️ - Cambiar propietario de gremio"
 
-#: discordedit\editguild.py:405 discordedit\editguild.py:412
+#: discordedit/editguild.py:429 discordedit/editguild.py:436
 msgid "Do you really want to change guild owner of the guild {guild.name} ({guild.id})?"
 msgstr "¿De verdad quieres cambiar de gremio propietario del gremio {guild.name} ({guild.id})?"
 
-#: discordedit\editguild.py:432
+#: discordedit/editguild.py:458
 #, docstring
 msgid "Edit guild verification level."
 msgstr "Editar nivel de verificación del gremio."
 
-#: discordedit\editguild.py:450
+#: discordedit/editguild.py:479
 #, docstring
 msgid "Edit guild notification level."
 msgstr "Editar el nivel de notificación del gremio."
 
-#: discordedit\editguild.py:466
+#: discordedit/editguild.py:497
 #, docstring
 msgid "Edit guild explicit content filter."
 msgstr "Editar filtro de contenido explícito del gremio."
 
-#: discordedit\editguild.py:480
+#: discordedit/editguild.py:511
 #, docstring
 msgid "Edit guild vanity code."
 msgstr "Editar código de vanidad del gremio."
 
-#: discordedit\editguild.py:496
+#: discordedit/editguild.py:529
 #, docstring
 msgid "Edit guild system channel."
 msgstr "Editar canal del sistema de gremios."
 
-#: discordedit\editguild.py:512
+#: discordedit/editguild.py:547
 #, docstring
 msgid "Edit guild system channel flags."
 msgstr "Editar banderas de canal del sistema de gremios."
 
-#: discordedit\editguild.py:528
+#: discordedit/editguild.py:565
 #, docstring
-msgid "Edit guild preferred locale.\n\n"
+msgid "Edit guild preferred locale.\n"
+"\n"
 "        american_english = 'en-US'\n"
 "        british_english = 'en-GB'\n"
 "        bulgarian = 'bg'\n"
@@ -367,7 +398,8 @@ msgid "Edit guild preferred locale.\n\n"
 "        ukrainian = 'uk'\n"
 "        vietnamese = 'vi'\n"
 "        "
-msgstr "Editar configuración regional preferida del gremio.\n\n"
+msgstr "Editar configuración regional preferida del gremio.\n"
+"\n"
 "        american_english = 'en-US'\n"
 "        british_english = 'en-GB'\n"
 "        bulgarian = 'bg'\n"
@@ -400,155 +432,166 @@ msgstr "Editar configuración regional preferida del gremio.\n\n"
 "        vietnamita = 'vi'\n"
 "        "
 
-#: discordedit\editguild.py:576
+#: discordedit/editguild.py:615
 #, docstring
 msgid "Edit guild rules channel."
 msgstr "Editar canal de reglas del gremio."
 
-#: discordedit\editguild.py:594
+#: discordedit/editguild.py:633
 #, docstring
 msgid "Edit guild public updates channel."
 msgstr "Editar canal de actualizaciones públicas del gremio."
 
-#: discordedit\editguild.py:614
+#: discordedit/editguild.py:655
 #, docstring
 msgid "Edit guild premium progress bar enabled."
 msgstr "Barra de progreso activada."
 
-#: discordedit\editguild.py:630
+#: discordedit/editguild.py:671
 #, docstring
 msgid "Edit guild discoverable state."
 msgstr "Editar estado descubrible del gremio."
 
-#: discordedit\editguild.py:646
+#: discordedit/editguild.py:689
 #, docstring
 msgid "Edit guild invites disabled state."
 msgstr "Editar gremio invita estado desactivado."
 
-#: discordedit\editguild.py:660
+#: discordedit/editguild.py:703
 #, docstring
 msgid "Edit guild invites widget enabled state."
 msgstr "Estado activado del widget Editar invitaciones de gremio."
 
-#: discordedit\editguild.py:676
+#: discordedit/editguild.py:721
 #, docstring
 msgid "Edit guild invites widget channel."
 msgstr "Editar canal de widget de invitaciones de gremio."
 
-#: discordedit\editguild.py:694
+#: discordedit/editguild.py:743
 #, docstring
 msgid "Edit guild invites raid alerts disabled state."
 msgstr "Editar gremio invita raid alertas estado desactivado."
 
-#: discordedit\editguild.py:712
+#: discordedit/editguild.py:765
 #, docstring
 msgid "Edit guild invites safety alerts channel."
 msgstr "Editar gremio invita canal de alertas de seguridad."
 
-#: discordedit\editguild.py:731
+#: discordedit/editguild.py:784
 #, docstring
 msgid "Delete guild (if the bot is owner)."
 msgstr "Borrar gremio (si el bot es propietario)."
 
-#: discordedit\editguild.py:736
+#: discordedit/editguild.py:789
 msgid "⚠️ - Delete Guild"
 msgstr "⚠️ - Borrar gremio"
 
-#: discordedit\editguild.py:737 discordedit\editguild.py:744
+#: discordedit/editguild.py:790 discordedit/editguild.py:797
 msgid "Do you really want to delete the guild {guild.name} ({guild.id})?"
 msgstr "¿De verdad quieres borrar el gremio {guild.name} ({guild.id})?"
 
-#: discordedit\editguild.py:762
+#: discordedit/editguild.py:815
 #, docstring
 msgid "View and edit guild."
 msgstr "Ver y editar gremio."
 
-#: discordedit\editrole.py:50
+#: discordedit/editrole.py:53
 msgid "The position must be an integer."
 msgstr "La posición debe ser un número entero."
 
-#: discordedit\editrole.py:54
+#: discordedit/editrole.py:57
 msgid "The indicated position must be between 1 and {max_guild_roles_position}."
 msgstr "La posición indicada debe estar comprendida entre 1 y {max_guild_roles_position}."
 
-#: discordedit\editrole.py:69 discordedit\edittextchannel.py:57
-#: discordedit\editvoicechannel.py:57
+#: discordedit/editrole.py:72 discordedit/edittextchannel.py:58
+#: discordedit/editvoicechannel.py:58
 msgid "This permission is invalid."
 msgstr "Este permiso no es válido."
 
-#: discordedit\editrole.py:92
+#: discordedit/editrole.py:95
 #, docstring
 msgid "A cog to edit roles!"
 msgstr "¡Un engranaje para editar roles!"
 
-#: discordedit\editrole.py:104
+#: discordedit/editrole.py:106
 msgid "I can not let you edit @{role.name} ({role.id}) because that role is higher than or equal to your highest role in the Discord hierarchy."
 msgstr "No puedo dejarte editar @{role.name} ({role.id}) porque ese rol es superior o igual a tu rol más alto en la jerarquía de Discord."
 
-#: discordedit\editrole.py:110
+#: discordedit/editrole.py:112
 msgid "I can not edit @{role.name} ({role.id}) because that role is higher than or equal to my highest role in the Discord hierarchy."
 msgstr "No puedo editar @{role.name} ({role.id}) porque ese rol es superior o igual a mi rol más alto en la jerarquía de Discord."
 
-#: discordedit\editrole.py:132
+#: discordedit/editrole.py:123
+#, docstring
+msgid "Commands for edit a role."
+msgstr "Comandos para editar un rol."
+
+#: discordedit/editrole.py:133
 #, docstring
 msgid "Create a role."
 msgstr "Crea un rol."
 
-#: discordedit\editrole.py:150
+#: discordedit/editrole.py:151
 #, docstring
 msgid "List all roles in the current guild."
 msgstr "Enumera todos los roles del gremio actual."
 
-#: discordedit\editrole.py:156
+#: discordedit/editrole.py:157
 msgid "List of roles in {guild.name} ({guild.id})"
 msgstr "Lista de funciones en {guild.name} ({guild.id})"
 
-#: discordedit\editrole.py:169
+#: discordedit/editrole.py:174
 #, docstring
 msgid "Edit role name."
 msgstr "Editar nombre de rol."
 
-#: discordedit\editrole.py:185
+#: discordedit/editrole.py:193
 #, docstring
 msgid "Edit role color."
 msgstr "Editar color de rol."
 
-#: discordedit\editrole.py:201
+#: discordedit/editrole.py:212
 #, docstring
 msgid "Edit role hoist."
 msgstr "Editar la elevación del rol."
 
-#: discordedit\editrole.py:222
+#: discordedit/editrole.py:233
 #, docstring
-msgid "Edit role display icon.\n\n"
+msgid "Edit role display icon.\n"
+"\n"
 "        `display_icon` can be an Unicode emoji, a custom emoji or an url. You can also upload an attachment.\n"
 "        "
-msgstr "Editar el icono de visualización del rol.\n\n"
+msgstr "Editar el icono de visualización del rol.\n"
+"\n"
 "        `display_icon` puede ser un emoji Unicode, un emoji personalizado o una url. También puede cargar un archivo adjunto.\n"
 "        "
 
-#: discordedit\editrole.py:228
+#: discordedit/editrole.py:239
 msgid "This server doesn't have the `ROLE_ICONS` feature. This server needs more boosts to perform this action."
 msgstr "Este servidor no tiene la característica `ROLE_ICONS`. Este servidor necesita más boosts para realizar esta acción."
 
-#: discordedit\editrole.py:272
+#: discordedit/editrole.py:288
 #, docstring
 msgid "Edit role mentionable."
 msgstr "Editar papel mencionable."
 
-#: discordedit\editrole.py:290
+#: discordedit/editrole.py:309
 #, docstring
-msgid "Edit role position.\n\n"
+msgid "Edit role position.\n"
+"\n"
 "        Warning: The role with a position 1 is the highest role in the Discord hierarchy.\n"
 "        "
-msgstr "Editar posición de rol.\n\n"
+msgstr "Editar posición de rol.\n"
+"\n"
 "        Atención: El rol con posición 1 es el rol más alto en la jerarquía de Discordia.\n"
 "        "
 
-#: discordedit\editrole.py:313
+#: discordedit/editrole.py:332
 #, docstring
-msgid "Edit role permissions.\n\n"
-"        You must possess the permissions you wish to modify.\n\n"
+msgid "Edit role permissions.\n"
+"\n"
+"        You must possess the permissions you wish to modify.\n"
+"\n"
 "        • `create_instant_invite`\n"
 "        • `manage_channels`\n"
 "        • `add_reactions`\n"
@@ -579,194 +622,212 @@ msgid "Edit role permissions.\n\n"
 "        • `external_stickers`\n"
 "        • `send_messages_in_threads`\n"
 "        "
-msgstr "Editar permisos de rol.\n\n"
-"        Debe poseer los permisos que desea modificar.\n\n"
-"        - `create_instant_invite`\n"
-"        - `manage_channels`\n"
-"        - `add_reactions`\n"
-"        - `priority_speaker`\n"
-"        - `stream`\n"
-"        - `read_messages`\n"
-"        - `send_messages`\n"
-"        - `send_tts_messages`\n"
-"        - `manage_messages`\n"
-"        - `embed_links`\n"
-"        - `attach_files`\n"
-"        - `read_message_history`\n"
-"        - `mention_everyone`\n"
-"        - `external_emojis`\n"
-"        - `connect` - `speak`\n"
-"        - `speak`\n"
-"        - `mute_members`\n"
-"        - `deafen_members`\n"
-"        - `move_members`\n"
-"        - `use_voice_activation`\n"
-"        - `manage_roles`\n"
-"        - `manage_webhooks`\n"
-"        - `use_application_commands` - `request_to_speak`\n"
-"        -\n"
-"        - `manage_threads`\n"
-"        - `create_public_threads`\n"
-"        - `create_private_threads`\n"
-"        - `external_stickers`\n"
-"        - `send_messages_in_threads`\n"
-"        "
+msgstr "Editar los permisos de un rol.\n"
+"\n"
+"Debes tener los permisos que quieres modificar.\n"
+"\n"
+"• `create_instant_invite`\n"
+"• `manage_channels`\n"
+"• `add_reactions`\n"
+"• `priority_speaker`\n"
+"• `stream`\n"
+"• `read_messages`\n"
+"• `send_messages`\n"
+"• `send_tts_messages`\n"
+"• `manage_messages`\n"
+"• `embed_links`\n"
+"• `attach_files`\n"
+"• `read_message_history`\n"
+"• `mention_everyone`\n"
+"• `external_emojis`\n"
+"• `connect`\n"
+"• `speak`\n"
+"• `mute_members`\n"
+"• `deafen_members`\n"
+"• `move_members`\n"
+"• `use_voice_activation`\n"
+"• `manage_roles`\n"
+"• `manage_webhooks`\n"
+"• `use_application_commands`\n"
+"• `request_to_speak`\n"
+"• `manage_threads`\n"
+"• `create_public_threads`\n"
+"• `create_private_threads`\n"
+"• `external_stickers`\n"
+"• `send_messages_in_threads`"
 
-#: discordedit\editrole.py:350 discordedit\edittextchannel.py:564
-#: discordedit\editvoicechannel.py:464
+#: discordedit/editrole.py:369 discordedit/edittextchannel.py:560
+#: discordedit/editvoicechannel.py:475
 msgid "You need to provide at least one permission."
 msgstr "Debe proporcionar al menos un permiso."
 
-#: discordedit\editrole.py:356
-msgid "You don't have the permission {permission_name} in this guild."
-msgstr "Usted no tiene el permiso {permission_name} en este gremio."
+#: discordedit/editrole.py:375
+msgid "You don't have the permission `{permission_name}` in this guild."
+msgstr "No tienes el permiso `{permission_name}` en este servidor."
 
-#: discordedit\editrole.py:378
+#: discordedit/editrole.py:397
 #, docstring
 msgid "Delete a role."
 msgstr "Borrar un rol."
 
-#: discordedit\editrole.py:383
+#: discordedit/editrole.py:402
 msgid "⚠️ - Delete role"
 msgstr "⚠️ - Eliminar función"
 
-#: discordedit\editrole.py:384 discordedit\editrole.py:391
+#: discordedit/editrole.py:403 discordedit/editrole.py:410
 msgid "Do you really want to delete the role {role.mention} ({role.id})?"
 msgstr "¿Realmente quieres borrar el rol {role.mention} ({role.id})?"
 
-#: discordedit\editrole.py:412
+#: discordedit/editrole.py:431
 #, docstring
 msgid "View and edit role."
 msgstr "Ver y editar rol."
 
-#: discordedit\edittextchannel.py:68 discordedit\edittextchannel.py:72
+#: discordedit/edittextchannel.py:69 discordedit/edittextchannel.py:72
 msgid "The channel type must be `text`, `news`, `0` or `5`."
 msgstr "El tipo de canal debe ser `text`, `news`, `0` o `5`."
 
-#: discordedit\edittextchannel.py:77
+#: discordedit/edittextchannel.py:77
 #, docstring
 msgid "A cog to edit text channels!"
 msgstr "Un engranaje para editar canales de texto!"
 
-#: discordedit\edittextchannel.py:97
+#: discordedit/edittextchannel.py:95
 msgid "I can not edit the text channel {channel.mention} ({channel.id}) because I don't have the `manage_channel` permission."
 msgstr "No puedo editar el canal de texto {channel.mention} ({channel.id}) porque no tengo el permiso `manage_channel`."
 
-#: discordedit\edittextchannel.py:119
+#: discordedit/edittextchannel.py:106 discordedit/editthread.py:139
+#, docstring
+msgid "Commands for edit a text channel."
+msgstr "Comandos para editar un canal de texto."
+
+#: discordedit/edittextchannel.py:116
 #, docstring
 msgid "Create a text channel."
 msgstr "Crea un canal de texto."
 
-#: discordedit\edittextchannel.py:137
+#: discordedit/edittextchannel.py:134
 #, docstring
 msgid "List all text channels in the current guild."
 msgstr "Lista todos los canales de texto del gremio actual."
 
-#: discordedit\edittextchannel.py:143
+#: discordedit/edittextchannel.py:140
 msgid "List of text channels in {guild.name} ({guild.id})"
 msgstr "Lista de canales de texto en {guild.name} ({guild.id})"
 
-#: discordedit\edittextchannel.py:162
+#: discordedit/edittextchannel.py:159
 #, docstring
 msgid "Clone a text channel."
 msgstr "Clonar un canal de texto."
 
-#: discordedit\edittextchannel.py:189
+#: discordedit/edittextchannel.py:186
 #, docstring
-msgid "Create an invite for a text channel.\n\n"
+msgid "Create an invite for a text channel.\n"
+"\n"
 "        `max_age`: How long the invite should last in days. If it's 0 then the invite doesn't expire.\n"
 "        `max_uses`: How many uses the invite could be used for. If it's 0 then there are unlimited uses.\n"
 "        `temporary`: Denotes that the invite grants temporary membership (i.e. they get kicked after they disconnect).\n"
 "        `unique`: Indicates if a unique invite URL should be created. Defaults to True. If this is set to False then it will return a previously created invite.\n"
 "        "
-msgstr "Crear una invitación para un canal de texto.\n\n"
-"        `max_age`: La duración de la invitación en días. Si es 0 la invitación no caduca.\n"
-"        `max_uses`: Para cuántos usos se puede utilizar la invitación. Si es 0 entonces los usos son ilimitados.\n"
-"        temporal`: Denota que la invitación otorga membresía temporal (es decir, son expulsados después de desconectarse).\n"
-"        `unique`: Indica si se debe crear una URL de invitación única. Por defecto es True. Si se establece en False, devolverá una invitación creada previamente.\n"
-"        "
+msgstr "Crear una invitación para un canal de texto.\n"
+"\n"
+"`max_age`: Cuántos días dura la invitación. Con 0, la invitación no caduca.\n"
+"`max_uses`: Cuántas veces se puede usar la invitación. Con 0, los usos son ilimitados.\n"
+"`temporary`: La invitación concede una membresía temporal (se expulsa al miembro cuando se desconecta).\n"
+"`unique`: Indica si se debe crear una URL de invitación única. Por defecto es True. Con False, se devuelve una invitación creada anteriormente."
 
-#: discordedit\edittextchannel.py:224
+#: discordedit/edittextchannel.py:221
 #, docstring
 msgid "Edit text channel name."
 msgstr "Editar el nombre del canal de texto."
 
-#: discordedit\edittextchannel.py:249
+#: discordedit/edittextchannel.py:246
 #, docstring
 msgid "Edit text channel topic."
 msgstr "Editar tema del canal de texto."
 
-#: discordedit\edittextchannel.py:274
+#: discordedit/edittextchannel.py:271
 #, docstring
-msgid "Edit text channel position.\n\n"
+msgid "Edit text channel position.\n"
+"\n"
 "        Warning: Only text channels are taken into account. Channel 1 is the highest positioned text channel.\n"
-"        Channels cannot be moved to a position that takes them out of their current category.\n"
+"        Channels can't be moved to a position that takes them out of their current category.\n"
 "        "
-msgstr "Editar posición del canal de texto.\n\n"
-"        Atención: Sólo se tienen en cuenta los canales de texto. El canal 1 es el canal de texto mejor posicionado.\n"
-"        Los canales no pueden moverse a una posición que los saque de su categoría actual.\n"
-"        "
+msgstr "Editar la posición del canal de texto.\n"
+"\n"
+"Atención: Solo se tienen en cuenta los canales de texto. El canal 1 es el canal de texto situado en la posición más alta.\n"
+"Los canales no se pueden mover a una posición que los saque de su categoría actual."
 
-#: discordedit\edittextchannel.py:302
+#: discordedit/edittextchannel.py:299
 #, docstring
 msgid "Edit text channel nsfw."
 msgstr "Editar canal de texto nsfw."
 
-#: discordedit\edittextchannel.py:328
+#: discordedit/edittextchannel.py:325
 #, docstring
 msgid "Edit text channel syncpermissions with category."
 msgstr "Editar canal de texto syncpermissions con categoría."
 
-#: discordedit\edittextchannel.py:354
+#: discordedit/edittextchannel.py:351
 #, docstring
 msgid "Edit text channel category."
 msgstr "Editar categoría de canal de texto."
 
-#: discordedit\edittextchannel.py:378
+#: discordedit/edittextchannel.py:375
 #, docstring
-msgid "Edit text channel slowmode delay.\n\n"
+msgid "Edit text channel slowmode delay.\n"
+"\n"
 "        Specifies the slowmode rate limit for user in this channel. A value of 0s disables slowmode. The maximum value possible is 21600s.\n"
 "        "
-msgstr "Editar retardo de modo lento del canal de texto.\n\n"
+msgstr "Editar retardo de modo lento del canal de texto.\n"
+"\n"
 "        Especifica el límite de velocidad en modo lento para el usuario en este canal. Un valor de 0s desactiva el modo lento. El valor máximo posible es 21600s.\n"
 "        "
 
-#: discordedit\edittextchannel.py:408
+#: discordedit/edittextchannel.py:405
 #, docstring
-msgid "Edit text channel type.\n\n"
+msgid "Edit text channel type.\n"
+"\n"
 "        `text`: 0\n"
 "        `news`: 5\n"
 "        Currently, only conversion between ChannelType.text and ChannelType.news is supported. This is only available to guilds that contain NEWS in Guild.features.\n"
 "        "
-msgstr "Editar tipo de canal de texto.\n\n"
+msgstr "Editar tipo de canal de texto.\n"
+"\n"
 "        `text`: 0\n"
 "        `news`: 5\n"
 "        Actualmente, sólo se admite la conversión entre ChannelType.text y ChannelType.news. Esto sólo está disponible para los gremios que contienen NEWS en Guild.features.\n"
 "        "
 
-#: discordedit\edittextchannel.py:439
+#: discordedit/edittextchannel.py:437
 #, docstring
-msgid "Edit text channel default auto archive duration.\n\n"
+msgid "Edit text channel default auto archive duration.\n"
+"\n"
 "        The new default auto archive duration in minutes for threads created in this channel. Must be one of `60`, `1440`, `4320`, or `10080`.\n"
 "        "
-msgstr "Editar la duración por defecto del archivo automático del canal de texto.\n\n"
+msgstr "Editar la duración por defecto del archivo automático del canal de texto.\n"
+"\n"
 "        La nueva duración por defecto en minutos para los hilos creados en este canal. Debe ser uno de `60`, `1440`, `4320`, o `10080`.\n"
 "        "
 
-#: discordedit\edittextchannel.py:468
+#: discordedit/edittextchannel.py:467
 #, docstring
-msgid "Edit text channel default thread slowmode delay.\n\n"
+msgid "Edit text channel default thread slowmode delay.\n"
+"\n"
 "        The new default thread slowmode delay in seconds for threads created in this channel. Must be between 0 and 21600 (6 hours) seconds.\n"
 "        "
-msgstr "Editar el retardo por defecto del canal de texto.\n\n"
+msgstr "Editar el retardo por defecto del canal de texto.\n"
+"\n"
 "        El nuevo retardo por defecto en segundos para los hilos creados en este canal. Debe estar entre 0 y 21600 (6 horas) segundos.\n"
 "        "
 
-#: discordedit\edittextchannel.py:501
+#: discordedit/edittextchannel.py:498
 #, docstring
-msgid "Edit text channel overwrites/permissions.\n\n"
+msgid "Edit text channel overwrites/permissions.\n"
+"\n"
 "        You may not specify `True` or `False` to reset the permission(s).\n"
-"        You must possess the permissions you wish to modify.\n\n"
+"        You must possess the permissions you wish to modify.\n"
+"\n"
 "        • `create_instant_invite`\n"
 "        • `manage_channels`\n"
 "        • `add_reactions`\n"
@@ -797,9 +858,11 @@ msgid "Edit text channel overwrites/permissions.\n\n"
 "        • `external_stickers`\n"
 "        • `send_messages_in_threads`\n"
 "        "
-msgstr "Editar sobreescrituras/permisos del canal de texto.\n\n"
+msgstr "Editar sobreescrituras/permisos del canal de texto.\n"
+"\n"
 "        No puede especificar `True` o `False` para restablecer los permisos.\n"
-"        Debe poseer los permisos que desea modificar.\n\n"
+"        Debe poseer los permisos que desea modificar.\n"
+"\n"
 "        - `create_instant_invite`\n"
 "        - `manage_channels`\n"
 "        - `add_reactions`\n"
@@ -831,276 +894,301 @@ msgstr "Editar sobreescrituras/permisos del canal de texto.\n\n"
 "        - `send_messages_in_threads`\n"
 "        "
 
-#: discordedit\edittextchannel.py:549 discordedit\editvoicechannel.py:449
+#: discordedit/edittextchannel.py:546 discordedit/editvoicechannel.py:461
 msgid "You need to provide a role or user you want to edit permissions for."
 msgstr "Debe indicar el rol o usuario para el que desea editar los permisos."
 
-#: discordedit\edittextchannel.py:570 discordedit\editvoicechannel.py:470
-msgid "You don't have the permission {permission_name} in this channel."
-msgstr "Usted no tiene el permiso {permission_name} en este canal."
+#: discordedit/edittextchannel.py:554 discordedit/editvoicechannel.py:469
+msgid "You can't change the permissions of a role/member higher up the hierarchy than your top role."
+msgstr "No puedes cambiar los permisos de un rol o miembro que esté por encima de tu rol más alto en la jerarquía."
 
-#: discordedit\edittextchannel.py:595 discordedit\editvoicechannel.py:495
-msgid "You cannot remove permissions from you in this channel."
-msgstr "No puedes quitarte permisos en este canal."
+#: discordedit/edittextchannel.py:566 discordedit/editvoicechannel.py:481
+msgid "You don't have the permission `{permission_name}` in this channel."
+msgstr "No tienes el permiso `{permission_name}` en este canal."
 
-#: discordedit\edittextchannel.py:605 discordedit\editvoicechannel.py:505
-msgid "You cannot remove permissions from the bot in this channel."
-msgstr "No puedes quitar permisos al bot en este canal."
+#: discordedit/edittextchannel.py:605 discordedit/editvoicechannel.py:520
+msgid "You can't remove permissions from you in this channel."
+msgstr "No puedes quitarte los permisos en este canal."
 
-#: discordedit\edittextchannel.py:624
+#: discordedit/edittextchannel.py:615 discordedit/editvoicechannel.py:530
+msgid "You can't remove permissions from the bot in this channel."
+msgstr "No puedes quitarle los permisos al bot en este canal."
+
+#: discordedit/edittextchannel.py:634
 #, docstring
 msgid "Delete a text channel."
 msgstr "Borrar un canal de texto."
 
-#: discordedit\edittextchannel.py:634
+#: discordedit/edittextchannel.py:644
 msgid "⚠️ - Delete text channel"
 msgstr "⚠️ - Borrar canal de texto"
 
-#: discordedit\edittextchannel.py:635 discordedit\edittextchannel.py:642
+#: discordedit/edittextchannel.py:645 discordedit/edittextchannel.py:652
 msgid "Do you really want to delete the text channel {channel.mention} ({channel.id})?"
 msgstr "¿Realmente quieres borrar el canal de texto {channel.mention} ({channel.id})?"
 
-#: discordedit\edittextchannel.py:661
+#: discordedit/edittextchannel.py:673
 #, docstring
 msgid "View and edit text channel."
 msgstr "Ver y editar canal de texto."
 
-#: discordedit\editthread.py:91
+#: discordedit/editthread.py:95
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji El rol debe ser un emoji seguido de un rol separado por `;`, `,`, `|`, o `-`."
 
-#: discordedit\editthread.py:101
+#: discordedit/editthread.py:105
 #, docstring
 msgid "A cog to edit threads!"
 msgstr "Un engranaje para editar hilos!"
 
-#: discordedit\editthread.py:122
+#: discordedit/editthread.py:128
 msgid "I can not edit the thread {thread.mention} ({thread.id}) because you don't have the `manage_channel` permission."
 msgstr "No puedo editar el hilo {thread.mention} ({thread.id}) porque no tienes el permiso `manage_channel`."
 
-#: discordedit\editthread.py:146
+#: discordedit/editthread.py:151
 #, docstring
-msgid "Create a thread.\n\n"
+msgid "Create a thread.\n"
+"\n"
 "        You'll join it automatically.\n"
 "        "
-msgstr "Crea un hilo.\n\n"
+msgstr "Crea un hilo.\n"
+"\n"
 "        Te unirás a él automáticamente.\n"
 "        "
 
-#: discordedit\editthread.py:170
+#: discordedit/editthread.py:175
 #, docstring
 msgid "List all threads in the current guild."
 msgstr "Lista todos los hilos del gremio actual."
 
-#: discordedit\editthread.py:178
+#: discordedit/editthread.py:183
 msgid "List of threads in {guild.name} ({guild.id})"
 msgstr "Lista de temas en {guild.name} ({guild.id})"
 
-#: discordedit\editthread.py:194
+#: discordedit/editthread.py:199
 #, docstring
 msgid "Edit thread name."
 msgstr "Editar el nombre del hilo."
 
-#: discordedit\editthread.py:215
+#: discordedit/editthread.py:223
 #, docstring
 msgid "Edit thread archived."
 msgstr "Editar hilo archivado."
 
-#: discordedit\editthread.py:237
+#: discordedit/editthread.py:248
 #, docstring
 msgid "Edit thread locked."
 msgstr "Editar hilo cerrado."
 
-#: discordedit\editthread.py:260
+#: discordedit/editthread.py:274
 #, docstring
 msgid "Edit thread pinned."
 msgstr "Editar hilo anclado."
 
-#: discordedit\editthread.py:284
+#: discordedit/editthread.py:298
 #, docstring
 msgid "Edit thread invitable."
 msgstr "Editar hilo invitable."
 
-#: discordedit\editthread.py:310
+#: discordedit/editthread.py:324
 #, docstring
 msgid "Edit thread auto archive duration."
 msgstr "Editar hilo auto archivar duración."
 
-#: discordedit\editthread.py:334
+#: discordedit/editthread.py:348
 #, docstring
 msgid "Edit thread slowmode delay."
 msgstr "Editar hilo retardo slowmode."
 
-#: discordedit\editthread.py:358
+#: discordedit/editthread.py:372
 #, docstring
-msgid "Edit thread applied tags.\n\n"
+msgid "Edit thread applied tags.\n"
+"\n"
 "        ```\n"
 "        [p]editthread appliedtags \"<name>|<emoji>|[moderated]\"\n"
 "        [p]editthread appliedtags \"Reporting|⚠️|True\" \"Bug|🐛\"\n"
 "        ```\n"
 "        "
-msgstr "Etiquetas aplicadas en el hilo de edición.\n\n"
+msgstr "Etiquetas aplicadas en el hilo de edición.\n"
+"\n"
 "        ```\n"
 "        [p]editthread appliedtags \"<name>|<emoji>|[moderated]\"\n"
 "        [p]editthread appliedtags \"Reporting|⚠️|True\" \"Bug|🐛\"\n"
 "        ```\n"
 "        "
 
-#: discordedit\editthread.py:388
+#: discordedit/editthread.py:402
 #, docstring
 msgid "Add member to thread."
 msgstr "Añadir miembro al hilo."
 
-#: discordedit\editthread.py:413
+#: discordedit/editthread.py:425
 #, docstring
 msgid "Remove member from thread."
 msgstr "Eliminar miembro del hilo."
 
-#: discordedit\editthread.py:434
+#: discordedit/editthread.py:446
 #, docstring
 msgid "Delete a thread."
 msgstr "Borrar una conversación."
 
-#: discordedit\editthread.py:444
+#: discordedit/editthread.py:456
 msgid "⚠️ - Delete thread"
 msgstr "⚠️ - Borrar hilo"
 
-#: discordedit\editthread.py:445 discordedit\editthread.py:452
+#: discordedit/editthread.py:457 discordedit/editthread.py:464
 msgid "Do you really want to delete the thread {thread.mention} ({thread.id})?"
 msgstr "¿De verdad quieres borrar el hilo {thread.mention} ({thread.id})?"
 
-#: discordedit\editthread.py:467
+#: discordedit/editthread.py:479
 #, docstring
 msgid "View and edit thread."
 msgstr "Ver y editar tema."
 
-#: discordedit\editvoicechannel.py:66 discordedit\editvoicechannel.py:70
+#: discordedit/editvoicechannel.py:67 discordedit/editvoicechannel.py:70
 msgid "The video quality mode must be `1` or `2`."
 msgstr "El modo de calidad de vídeo debe ser `1` o `2`."
 
-#: discordedit\editvoicechannel.py:75
+#: discordedit/editvoicechannel.py:75
 #, docstring
 msgid "A cog to edit voice channels!"
 msgstr "Un engranaje para editar canales de voz!"
 
-#: discordedit\editvoicechannel.py:95
+#: discordedit/editvoicechannel.py:97
 msgid "I can not edit the voice channel {channel.mention} ({channel.id}) because I don't have the `manage_channel` permission."
 msgstr "No puedo editar el canal de voz {channel.mention} ({channel.id}) porque no tengo el permiso `manage_channel`."
 
-#: discordedit\editvoicechannel.py:117
+#: discordedit/editvoicechannel.py:108
+#, docstring
+msgid "Commands for edit a voice channel."
+msgstr "Comandos para editar un canal de voz."
+
+#: discordedit/editvoicechannel.py:118
 #, docstring
 msgid "Create a voice channel."
 msgstr "Crea un canal de voz."
 
-#: discordedit\editvoicechannel.py:135
+#: discordedit/editvoicechannel.py:136
 #, docstring
 msgid "List all voice channels in the current guild."
 msgstr "Lista todos los canales de voz del gremio actual."
 
-#: discordedit\editvoicechannel.py:141
+#: discordedit/editvoicechannel.py:142
 msgid "List of voice channels in {guild.name} ({guild.id})"
 msgstr "Lista de canales de voz en {guild.name} ({guild.id})"
 
-#: discordedit\editvoicechannel.py:160
+#: discordedit/editvoicechannel.py:161
 #, docstring
 msgid "Clone a voice channel."
 msgstr "Clonar un canal de voz."
 
-#: discordedit\editvoicechannel.py:182
+#: discordedit/editvoicechannel.py:183
 #, docstring
-msgid "Create an invite for a voice channel.\n\n"
+msgid "Create an invite for a voice channel.\n"
+"\n"
 "        `max_age`: How long the invite should last in days. If it's 0 then the invite doesn't expire.\n"
 "        `max_uses`: How many uses the invite could be used for. If it's 0 then there are unlimited uses.\n"
 "        `temporary`: Denotes that the invite grants temporary membership (i.e. they get kicked after they disconnect).\n"
 "        `unique`: Indicates if a unique invite URL should be created. Defaults to True. If this is set to False then it will return a previously created invite.\n"
 "        "
-msgstr "Crear una invitación para un canal de voz.\n\n"
-"        edad_máx: La duración de la invitación en días. Si es 0 la invitación no caduca.\n"
-"        `max_uses`: Para cuántos usos se puede utilizar la invitación. Si es 0 entonces los usos son ilimitados.\n"
-"        temporal`: Denota que la invitación otorga membresía temporal (es decir, son expulsados después de desconectarse).\n"
-"        `unique`: Indica si se debe crear una URL de invitación única. Por defecto es True. Si se establece en False, devolverá una invitación creada previamente.\n"
-"        "
+msgstr "Crear una invitación para un canal de voz.\n"
+"\n"
+"`max_age`: Cuántos días dura la invitación. Con 0, la invitación no caduca.\n"
+"`max_uses`: Cuántas veces se puede usar la invitación. Con 0, los usos son ilimitados.\n"
+"`temporary`: La invitación concede una membresía temporal (se expulsa al miembro cuando se desconecta).\n"
+"`unique`: Indica si se debe crear una URL de invitación única. Por defecto es True. Con False, se devuelve una invitación creada anteriormente."
 
-#: discordedit\editvoicechannel.py:212
+#: discordedit/editvoicechannel.py:213
 #, docstring
 msgid "Edit voice channel name."
 msgstr "Editar el nombre del canal de voz."
 
-#: discordedit\editvoicechannel.py:228
+#: discordedit/editvoicechannel.py:232
 #, docstring
-msgid "Edit voice channel bitrate.\n\n"
+msgid "Edit voice channel bitrate.\n"
+"\n"
 "        It must be a number between 8000 and\n"
 "        Level 1: 128000\n"
 "        Level 2: 256000\n"
 "        Level 3: 384000\n"
 "        "
-msgstr "Edita el bitrate del canal de voz.\n\n"
+msgstr "Edita el bitrate del canal de voz.\n"
+"\n"
 "        Debe ser un número entre 8000 y\n"
 "        Nivel 1: 128000\n"
 "        Nivel 2: 256000\n"
 "        Nivel 3: 384000\n"
 "        "
 
-#: discordedit\editvoicechannel.py:252
+#: discordedit/editvoicechannel.py:259
 #, docstring
 msgid "Edit voice channel nsfw."
 msgstr "Editar canal de voz nsfw."
 
-#: discordedit\editvoicechannel.py:273
+#: discordedit/editvoicechannel.py:280
 #, docstring
-msgid "Edit voice channel user limit.\n\n"
+msgid "Edit voice channel user limit.\n"
+"\n"
 "        It must be a number between 0 and 99.\n"
 "        "
-msgstr "Edita el límite de usuarios del canal de voz.\n\n"
+msgstr "Edita el límite de usuarios del canal de voz.\n"
+"\n"
 "        Debe ser un número entre 0 y 99.\n"
 "        "
 
-#: discordedit\editvoicechannel.py:292
+#: discordedit/editvoicechannel.py:303
 #, docstring
-msgid "Edit voice channel position.\n\n"
+msgid "Edit voice channel position.\n"
+"\n"
 "        Warning: Only voice channels are taken into account. Channel 1 is the highest positioned voice channel.\n"
-"        Channels cannot be moved to a position that takes them out of their current category.\n"
+"        Channels can't be moved to a position that takes them out of their current category.\n"
 "        "
-msgstr "Editar la posición del canal de voz.\n\n"
-"        Atención: Sólo se tienen en cuenta los canales de voz. El canal 1 es el canal vocal mejor posicionado.\n"
-"        Los canales no pueden moverse a una posición que los saque de su categoría actual.\n"
-"        "
+msgstr "Editar la posición del canal de voz.\n"
+"\n"
+"Atención: Solo se tienen en cuenta los canales de voz. El canal 1 es el canal de voz situado más arriba.\n"
+"Los canales no se pueden mover a una posición que los saque de su categoría actual."
 
-#: discordedit\editvoicechannel.py:312
+#: discordedit/editvoicechannel.py:326
 #, docstring
 msgid "Edit voice channel sync permissions."
 msgstr "Edita los permisos de sincronización del canal de voz."
 
-#: discordedit\editvoicechannel.py:333
+#: discordedit/editvoicechannel.py:347
 #, docstring
 msgid "Edit voice channel category."
 msgstr "Editar categoría de canal de voz."
 
-#: discordedit\editvoicechannel.py:352
+#: discordedit/editvoicechannel.py:366
 #, docstring
-msgid "Edit voice channel slowmode delay.\n\n"
+msgid "Edit voice channel slowmode delay.\n"
+"\n"
 "        Specifies the slowmode rate limit for user in this channel. A value of 0s disables slowmode. The maximum value possible is 21600s.\n"
 "        "
-msgstr "Editar retardo de modo lento del canal de voz.\n\n"
+msgstr "Editar retardo de modo lento del canal de voz.\n"
+"\n"
 "        Especifica el límite de velocidad en modo lento para el usuario en este canal. Un valor de 0s desactiva el modo lento. El valor máximo posible es 21600s.\n"
 "        "
 
-#: discordedit\editvoicechannel.py:377
+#: discordedit/editvoicechannel.py:391
 #, docstring
-msgid "Edit voice channel video quality mode.\n\n"
+msgid "Edit voice channel video quality mode.\n"
+"\n"
 "        auto = 1\n"
 "        full = 2\n"
 "        "
-msgstr "Editar el modo de calidad de vídeo del canal de voz.\n\n"
+msgstr "Editar el modo de calidad de vídeo del canal de voz.\n"
+"\n"
 "        auto = 1\n"
 "        full = 2\n"
 "        "
 
-#: discordedit\editvoicechannel.py:406
+#: discordedit/editvoicechannel.py:418
 #, docstring
-msgid "Edit voice channel overwrites/permissions.\n\n"
+msgid "Edit voice channel overwrites/permissions.\n"
+"\n"
 "        You may not specify `True` or `False` to reset the overwrite(s).\n"
-"        You must possess the permissions you wish to modify.\n\n"
+"        You must possess the permissions you wish to modify.\n"
+"\n"
 "        • `create_instant_invite`\n"
 "        • `manage_channels`\n"
 "        • `add_reactions`\n"
@@ -1131,9 +1219,11 @@ msgid "Edit voice channel overwrites/permissions.\n\n"
 "        • `external_stickers`\n"
 "        • `send_messages_in_threads`\n"
 "        "
-msgstr "Edita las sobreescrituras/permisos de los canales de voz.\n\n"
+msgstr "Edita las sobreescrituras/permisos de los canales de voz.\n"
+"\n"
 "        No puede especificar `Verdadero` o `Falso` para restablecer la(s) sobreescritura(s).\n"
-"        Debe poseer los permisos que desea modificar.\n\n"
+"        Debe poseer los permisos que desea modificar.\n"
+"\n"
 "        - `create_instant_invite`\n"
 "        - `manage_channels`\n"
 "        - `add_reactions`\n"
@@ -1165,25 +1255,24 @@ msgstr "Edita las sobreescrituras/permisos de los canales de voz.\n\n"
 "        - `send_messages_in_threads`\n"
 "        "
 
-#: discordedit\editvoicechannel.py:524
+#: discordedit/editvoicechannel.py:549
 #, docstring
 msgid "Delete voice channel."
 msgstr "Borrar canal de voz."
 
-#: discordedit\editvoicechannel.py:529
+#: discordedit/editvoicechannel.py:554
 msgid "⚠️ - Delete voice channel"
 msgstr "⚠️ - Borrar canal de voz"
 
-#: discordedit\editvoicechannel.py:530 discordedit\editvoicechannel.py:537
+#: discordedit/editvoicechannel.py:555 discordedit/editvoicechannel.py:562
 msgid "Do you really want to delete the voice channel {channel.mention} ({channel.id})?"
 msgstr "¿Realmente quieres borrar el canal de voz {channel.mention} ({channel.id})?"
 
-#: discordedit\editvoicechannel.py:556
+#: discordedit/editvoicechannel.py:583
 #, docstring
 msgid "View and edit voice channel."
 msgstr "Ver y editar el canal de voz."
 
-#: discordedit\view.py:120
+#: discordedit/view.py:132
 msgid "You are not allowed to execute this command."
 msgstr "No está permitido ejecutar este comando."
-

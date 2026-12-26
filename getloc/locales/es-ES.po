@@ -17,16 +17,23 @@ msgstr ""
 "X-Crowdin-File-ID: 148\n"
 "Language: es_ES\n"
 
-#: getloc\getloc.py:58
+#: getloc/getloc.py:60
 #, docstring
 msgid "A cog to display information about a location based on its address or geographical coordinates!"
 msgstr "Un engranaje para mostrar información sobre un lugar a partir de su dirección o coordenadas geográficas!"
 
-#: getloc\getloc.py:151
+#: getloc/getloc.py:162
+#, docstring
+msgid "Display information about a location.\n"
+"        You can provide a full address or gps coordinates.\n"
+"        "
+msgstr "Mostrar información sobre una ubicación.\n"
+"Puedes indicar una dirección completa o las coordenadas GPS."
+
+#: getloc/getloc.py:170
 msgid "An error has occurred. Please try again."
 msgstr "Se ha producido un error. Por favor, inténtelo de nuevo."
 
-#: getloc\getloc.py:154
+#: getloc/getloc.py:173
 msgid "The address or contact details you have provided do not lead to any results. Are you sure of your input?"
 msgstr "La dirección o los datos de contacto que ha facilitado no conducen a ningún resultado. ¿Está seguro de lo que ha introducido?"
-

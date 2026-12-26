@@ -1,0 +1,846 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: security/security.py:77
+msgid "Could not find a member, role, text channel, voice channel, category channel, or webhook."
+msgstr "Aucun membre, rôle, salon textuel, salon vocal, catégorie ou webhook trouvé."
+
+#: security/security.py:88
+msgid "Invalid action."
+msgstr "Action non valide."
+
+#: security/security.py:107
+msgid "Could not find a member or user with the provided argument. You can also use `any` to apply to any."
+msgstr "Aucun membre ou utilisateur trouvé avec l'argument fourni. Vous pouvez aussi utiliser `any` pour l'appliquer à tous."
+
+#: security/security.py:115
+#, docstring
+msgid "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!"
+msgstr "Protégez vos serveurs contre les membres indésirables, le spam, mais aussi les attaques de type nuke et bien plus ! Comprend un système de quarantaine et de journal de modération, et de nombreux modules comme Auto Mod, Reports, Logging, Anti Nuke, Protected Roles et d'autres !"
+
+#: security/security.py:198
+msgid "Quarantined"
+msgstr "Mis en quarantaine"
+
+#: security/security.py:204
+msgid "Unquarantined"
+msgstr "Sorti de quarantaine"
+
+#: security/security.py:210
+msgid "Timed Out"
+msgstr "Exclu temporairement"
+
+#: security/security.py:216
+msgid "Untimed Out"
+msgstr "Exclusion levée"
+
+#: security/security.py:222
+msgid "Detected"
+msgstr "Détecté"
+
+#: security/security.py:320
+msgid "Tried to bypass the trusted admin or higher check."
+msgstr "A tenté de contourner la vérification « administrateur de confiance ou supérieur »."
+
+#: security/security.py:322
+msgid "{author.mention} (`{author}`) tried to bypass the check of the `{command}` command."
+msgstr "{author.mention} (`{author}`) a tenté de contourner la vérification de la commande `{command}`."
+
+#: security/security.py:337
+msgid "Don't try to bypass the checks!"
+msgstr "N'essayez pas de contourner les vérifications !"
+
+#: security/security.py:422
+msgid "Security Health Score"
+msgstr "Score de sécurité"
+
+#: security/security.py:522
+msgid "👑 New server owner detected! 👑"
+msgstr "👑 Nouveau propriétaire du serveur détecté ! 👑"
+
+#: security/security.py:523
+msgid "You're the new owner of **{guild.name}**! You are now considered the main owner of this server and can manage settings and Extra Owners.\n"
+"\n"
+"Security was already configured there, you should **check its settings to ensure everything is set up correctly**, by executing the `{prefix}security` command.\n"
+"Furthermore, you must **regenerate the recovery key**, as the previous owner had access to it and in case you lose your account."
+msgstr "Vous êtes le nouveau propriétaire de **{guild.name}** ! Vous êtes désormais considéré comme le propriétaire principal de ce serveur et pouvez gérer les paramètres et les Extra Owners.\n"
+"\n"
+"La sécurité y était déjà configurée : vous devriez **vérifier ses paramètres pour vous assurer que tout est bien réglé**, avec la commande `{prefix}security`.\n"
+"Vous devez aussi **régénérer la clé de récupération**, car l'ancien propriétaire y avait accès, et elle vous servira si vous perdez votre compte."
+
+#: security/security.py:592
+msgid "This member is already quarantined."
+msgstr "Ce membre est déjà en quarantaine."
+
+#: security/security.py:594
+msgid "You can't quarantine a trusted admin or higher."
+msgstr "Vous ne pouvez pas mettre en quarantaine un administrateur de confiance ou supérieur."
+
+#: security/security.py:597
+msgid "This member is immune to quarantine because they are higher or equal than me in the role hierarchy."
+msgstr "Ce membre ne peut pas être mis en quarantaine, car son rang est supérieur ou égal au mien dans la hiérarchie des rôles."
+
+#: security/security.py:602 security/security.py:691
+msgid "I don't have permission to manage roles in this guild."
+msgstr "Je n'ai pas la permission de gérer les rôles sur ce serveur."
+
+#: security/security.py:605
+msgid "Confirm Quarantine"
+msgstr "Confirmer la quarantaine"
+
+#: security/security.py:606
+msgid "Are you sure you want to quarantine {member.mention}?"
+msgstr "Voulez-vous vraiment mettre {member.mention} en quarantaine ?"
+
+#: security/security.py:651
+msgid "Failed to quarantine {member.mention}: {error}"
+msgstr "Impossible de mettre {member.mention} en quarantaine : {error}"
+
+#: security/security.py:689
+msgid "This member is not quarantined."
+msgstr "Ce membre n'est pas en quarantaine."
+
+#: security/security.py:694
+msgid "Confirm Unquarantine"
+msgstr "Confirmer la sortie de quarantaine"
+
+#: security/security.py:695
+msgid "Are you sure you want to unquarantine {member.mention}?"
+msgstr "Voulez-vous vraiment sortir {member.mention} de quarantaine ?"
+
+#: security/security.py:740
+msgid "Failed to unquarantine {member.mention}: {error}"
+msgstr "Impossible de sortir {member.mention} de quarantaine : {error}"
+
+#: security/security.py:765
+msgid "Quarantines"
+msgstr "Quarantaines"
+
+#: security/security.py:766
+msgid "Unquarantines"
+msgstr "Sorties de quarantaine"
+
+#: security/security.py:767
+msgid "Timeouts"
+msgstr "Exclusions temporaires"
+
+#: security/security.py:768
+msgid "Untimeouts"
+msgstr "Exclusions levées"
+
+#: security/security.py:769
+msgid "Mutes"
+msgstr "Mises en sourdine"
+
+#: security/security.py:770
+msgid "Unmutes"
+msgstr "Sourdines levées"
+
+#: security/security.py:771
+msgid "Kicks"
+msgstr "Expulsions"
+
+#: security/security.py:772
+msgid "Bans"
+msgstr "Bannissements"
+
+#: security/security.py:773
+msgid "Detections"
+msgstr "Détections"
+
+#: security/security.py:774
+msgid "Reports"
+msgstr "Signalements"
+
+#: security/security.py:777
+msgid "Weekly Security Digest {emoji}"
+msgstr "Résumé hebdomadaire de sécurité {emoji}"
+
+#: security/security.py:791
+msgid "No moderation activity was recorded this week."
+msgstr "Aucune activité de modération n'a été enregistrée cette semaine."
+
+#: security/security.py:841
+msgid "{member.display_name} has been quarantined! {emoji}"
+msgstr "{member.display_name} a été mis en quarantaine ! {emoji}"
+
+#: security/security.py:845
+msgid "{member.display_name} has been unquarantined! {emoji}"
+msgstr "{member.display_name} est sorti de quarantaine ! {emoji}"
+
+#: security/security.py:849
+msgid "{member.display_name} has been timed out for {duration}! {emoji}"
+msgstr "{member.display_name} a été exclu temporairement pour {duration} ! {emoji}"
+
+#: security/security.py:856
+msgid "{member.display_name} has been untimed out! {emoji}"
+msgstr "L'exclusion de {member.display_name} a été levée ! {emoji}"
+
+#: security/security.py:860
+msgid "{member.display_name} has been muted for {duration}! {emoji}"
+msgstr "{member.display_name} a été rendu muet pour {duration} ! {emoji}"
+
+#: security/security.py:865
+msgid "{member.display_name} has been unmuted! {emoji}"
+msgstr "{member.display_name} n'est plus muet ! {emoji}"
+
+#: security/security.py:869
+msgid "{member.display_name} has been kicked! {emoji}"
+msgstr "{member.display_name} a été expulsé ! {emoji}"
+
+#: security/security.py:873
+msgid "{member.display_name} has been banned! {emoji}"
+msgstr "{member.display_name} a été banni ! {emoji}"
+
+#: security/security.py:877
+msgid "{member.display_name} has been detected! {emoji}"
+msgstr "{member.display_name} a été détecté ! {emoji}"
+
+#: security/security.py:891
+msgid "{emoji} **Member:** {member.mention} (`{member}`) {member_emoji}"
+msgstr "{emoji} **Membre :** {member.mention} (`{member}`) {member_emoji}"
+
+#: security/security.py:897 security/views.py:249
+msgid "\n"
+"{emoji} **Issued by:** {issued_by.mention} (`{issued_by}`) {issued_by_emoji}"
+msgstr "\n"
+"{emoji} **Par :** {issued_by.mention} (`{issued_by}`) {issued_by_emoji}"
+
+#: security/security.py:904
+msgid "\n"
+"{emoji} **Reason:** *{reason}*"
+msgstr "\n"
+"{emoji} **Raison :** *{reason}*"
+
+#: security/security.py:906
+msgid "No reason provided."
+msgstr "Aucune raison fournie."
+
+#: security/security.py:967
+msgid "{member.mention} (`{member}`) sent {count} trigger message{s}."
+msgstr "{member.mention} (`{member}`) a déclenché la détection avec {count} message{s}."
+
+#: security/security.py:997
+msgid "\n"
+"{emoji} **Trigger Message{s}:**\n"
+msgstr "\n"
+"{emoji} **Déclencheur{s} :**\n"
+
+#: security/security.py:1041
+msgid "{member.display_name}, you have been quarantined! {emoji}"
+msgstr "{member.display_name}, vous avez été mis en quarantaine ! {emoji}"
+
+#: security/security.py:1045
+msgid "{member.display_name}, you have been unquarantined! {emoji}"
+msgstr "{member.display_name}, vous êtes sorti de quarantaine ! {emoji}"
+
+#: security/security.py:1048
+msgid "{member.display_name}, you have been timed out for {duration}! {emoji}"
+msgstr "{member.display_name}, vous avez été exclu temporairement pour {duration} ! {emoji}"
+
+#: security/security.py:1055
+msgid "{member.display_name}, you have been untimed out! {emoji}"
+msgstr "{member.display_name}, votre exclusion a été levée ! {emoji}"
+
+#: security/security.py:1059
+msgid "{member.display_name}, you have been muted for {duration}! {emoji}"
+msgstr "{member.display_name}, vous avez été rendu muet pour {duration} ! {emoji}"
+
+#: security/security.py:1066
+msgid "{member.display_name}, you have been unmuted! {emoji}"
+msgstr "{member.display_name}, vous n'êtes plus muet ! {emoji}"
+
+#: security/security.py:1070
+msgid "{member.display_name}, you have been kicked! {emoji}"
+msgstr "{member.display_name}, vous avez été expulsé ! {emoji}"
+
+#: security/security.py:1074
+msgid "{member.display_name}, you have been banned! {emoji}"
+msgstr "{member.display_name}, vous avez été banni ! {emoji}"
+
+#: security/security.py:1116
+msgid "Failed to create the quarantine role: {error}"
+msgstr "Impossible de créer le rôle de quarantaine : {error}"
+
+#: security/security.py:1126
+msgid "Failed to update the quarantine role: {error}"
+msgstr "Impossible de mettre à jour le rôle de quarantaine : {error}"
+
+#: security/security.py:1181
+msgid "This channel is used for modlogs by Security."
+msgstr "Ce salon sert aux journaux de modération de Security."
+
+#: security/security.py:1197
+msgid "Failed to create the modlog channel: {error}"
+msgstr "Impossible de créer le salon des journaux de modération : {error}"
+
+#: security/security.py:1208
+msgid "Member joined while already quarantined."
+msgstr "Le membre a rejoint le serveur alors qu'il était déjà en quarantaine."
+
+#: security/security.py:1210
+msgid "Member {member.mention} (`{member}`) was quarantined before leaving the server."
+msgstr "Le membre {member.mention} (`{member}`) était en quarantaine avant de quitter le serveur."
+
+#: security/security.py:1215
+msgid "{member.mention} (`{member}`) has joined again while already quarantined."
+msgstr "{member.mention} (`{member}`) est revenu alors qu'il était déjà en quarantaine."
+
+#: security/security.py:1258
+msgid "Tried to edit roles of a quarantined member."
+msgstr "Tentative de modification des rôles d'un membre en quarantaine."
+
+#: security/security.py:1260
+msgid "Member {member.mention} (`{member}`) tried to {action} to/from the quarantined member {quarantined_member.mention} (`{quarantined_member.id}`)."
+msgstr "Le membre {member.mention} (`{member}`) a tenté de {action} à propos du membre en quarantaine {quarantined_member.mention} (`{quarantined_member.id}`)."
+
+#: security/security.py:1268
+msgid "add the role{s} {roles}"
+msgstr "ajouter à son profil : rôle{s} {roles}"
+
+#: security/security.py:1283
+msgid "remove the role{s} {roles}"
+msgstr "retirer de son profil : rôle{s} {roles}"
+
+#: security/security.py:1346
+msgid "⚠️ I left or was kicked from {guild.name}! ⚠️"
+msgstr "⚠️ J'ai quitté {guild.name} ou j'en ai été expulsé ! ⚠️"
+
+#: security/security.py:1347
+msgid "**The Security system can't function properly without me! If you're not responsible for this, you must check what is happening in your server IMMEDIATELY!**"
+msgstr "**Le système de sécurité ne peut pas fonctionner correctement sans moi ! Si vous n'en êtes pas responsable, vous devez vérifier IMMÉDIATEMENT ce qui se passe sur votre serveur !**"
+
+#: security/security.py:1383
+#, docstring
+msgid "Quarantine a member."
+msgstr "Mettre un membre en quarantaine."
+
+#: security/security.py:1405
+#, docstring
+msgid "Unquarantine a member."
+msgstr "Sortir un membre de quarantaine."
+
+#: security/security.py:1427
+#, docstring
+msgid "Whitelist a member, role, text channel, voice channel, category channel, or webhook from Security."
+msgstr "Mettre sur liste blanche de Security un membre, un rôle, un salon textuel, un salon vocal, une catégorie ou un webhook."
+
+#: security/security.py:1432
+msgid "You can't whitelist a trusted admin or higher, they are already fully whitelisted from Security."
+msgstr "Vous ne pouvez pas mettre sur liste blanche un administrateur de confiance ou supérieur, qui l'est déjà entièrement dans Security."
+
+#: security/security.py:1454
+#, docstring
+msgid "View the last audit log entries for the server or a member/user."
+msgstr "Voir les dernières entrées du journal d'audit du serveur ou d'un membre ou utilisateur."
+
+#: security/security.py:1530
+msgid "No audit log entries found."
+msgstr "Aucune entrée de journal d'audit trouvée."
+
+#: security/security.py:1559
+#, docstring
+msgid "View the last payouts for the server or a member/user."
+msgstr "Voir les derniers versements du serveur ou d'un membre ou utilisateur."
+
+#: security/security.py:1580
+msgid "No payouts found."
+msgstr "Aucun versement trouvé."
+
+#: security/security.py:1582
+msgid "Last Payouts ({number})"
+msgstr "Derniers versements ({number})"
+
+#: security/security.py:1601
+msgid "**{emoji} Issued by:** {display}\n"
+msgstr "**{emoji} Émis par :** {display}\n"
+
+#: security/security.py:1608
+msgid "**{emoji} Recipient:** {display}\n"
+msgstr "**{emoji} Destinataire :** {display}\n"
+
+#: security/security.py:1618
+msgid "\n"
+"- **Issued by:** {display}"
+msgstr "\n"
+"- **Émis par :** {display}"
+
+#: security/security.py:1627
+msgid "\n"
+"- **Recipient:** {display}"
+msgstr "\n"
+"- **Destinataire :** {display}"
+
+#: security/security.py:1635
+msgid "\n"
+"- **Message:** {message_jump_url}"
+msgstr "\n"
+"- **Message :** {message_jump_url}"
+
+#: security/security.py:1643
+msgid " — Issuer Leaderboard"
+msgstr " — Classement des émetteurs"
+
+#: security/security.py:1655
+msgid " — Recipient Leaderboard"
+msgstr " — Classement des destinataires"
+
+#: security/security.py:1672
+msgid "**🔢 Sorted by:** {sorted_by}\n"
+msgstr "**🔢 Trié par :** {sorted_by}\n"
+
+#: security/security.py:1673
+msgid "Payouts"
+msgstr "Versements"
+
+#: security/security.py:1673
+msgid "Amount"
+msgstr "Montant"
+
+#: security/security.py:1677
+msgid "**{i}.** {display} - **{total_payouts}** payout{s}"
+msgstr "**{i}.** {display} - **{total_payouts}** versement{s}"
+
+#: security/security.py:1703
+msgid "\n"
+"- ⏣ {total_amount} & {total_items} item{s}"
+msgstr "\n"
+"- ⏣ {total_amount} et {total_items} objet{s}"
+
+#: security/security.py:1738
+msgid "**{emoji} Total:** **⏣ {total_amount} & {total_items} item{s}**\n"
+msgstr "**{emoji} Total :** **⏣ {total_amount} et {total_items} objet{s}**\n"
+
+#: security/security.py:1787
+#, docstring
+msgid "Manage Security settings."
+msgstr "Gérer les paramètres de Security."
+
+#: security/security.py:1831
+msgid "Security Recovery Key"
+msgstr "Clé de récupération de Security"
+
+#: security/security.py:1832
+msgid "- Use [**Google Authenticator**](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2) or a similar app to scan the QR code below.\n"
+"- This will allow you to recover access to Security in this server, as an Extra Owner.\n"
+"- **Keep this key safe**, as it is the only way to recover access to Security if you lose your account.\n"
+"- This key is only valid for this server and will not work in other servers, and won't give you Discord ownership.\n"
+"**Do not share this key with anyone else! Anyone could use it to gain full access to Security in this server!**"
+msgstr "- Utilisez [**Google Authenticator**](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2) ou une application similaire pour scanner le QR code ci-dessous.\n"
+"- Vous pourrez ainsi retrouver l'accès à Security sur ce serveur, en tant qu'Extra Owner.\n"
+"- **Conservez cette clé en lieu sûr** : c'est le seul moyen de retrouver l'accès à Security si vous perdez votre compte.\n"
+"- Cette clé n'est valable que pour ce serveur, ne fonctionne pas sur d'autres et ne donne pas la propriété Discord.\n"
+"**Ne partagez cette clé avec personne ! N'importe qui pourrait s'en servir pour obtenir un accès complet à Security sur ce serveur !**"
+
+#: security/security.py:1861
+#, docstring
+msgid "Recover access to Security."
+msgstr "Retrouver l'accès à Security."
+
+#: security/security.py:1863
+msgid "You are not a member of this server."
+msgstr "Vous n'êtes pas membre de ce serveur."
+
+#: security/security.py:1866
+msgid "You already have access to Security as an Extra Owner or higher in this server."
+msgstr "Vous avez déjà accès à Security sur ce serveur, en tant qu'Extra Owner ou plus."
+
+#: security/security.py:1873
+msgid "This server does not have a recovery key set."
+msgstr "Ce serveur n'a pas de clé de récupération."
+
+#: security/security.py:1880
+msgid "The provided recovery key or code is invalid."
+msgstr "La clé ou le code de récupération fourni n'est pas valide."
+
+#: security/security.py:1887
+msgid "Recovered access to Security."
+msgstr "Accès à Security retrouvé."
+
+#: security/security.py:1891
+msgid "✅ You have successfully recovered access to Security in **{guild.name}**."
+msgstr "✅ Vous avez retrouvé l'accès à Security sur **{guild.name}**."
+
+#: security/views.py:82
+msgid "Select whitelist types."
+msgstr "Choisissez les types de liste blanche."
+
+#: security/views.py:83
+msgid "Select protected roles to whitelist."
+msgstr "Choisissez les rôles protégés à mettre sur liste blanche."
+
+#: security/views.py:86
+msgid "Cancel"
+msgstr "Annuler"
+
+#: security/views.py:87
+msgid "Save"
+msgstr "Enregistrer"
+
+#: security/views.py:99
+msgid "{emoji} Security Whitelist"
+msgstr "{emoji} Liste blanche de Security"
+
+#: security/views.py:113 security/views.py:487 security/views.py:1033
+msgid "{guild.name} | Developed by AAA3A"
+msgstr "{guild.name} | Développé par AAA3A"
+
+#: security/views.py:142
+msgid "👤 **Target:** {member.mention} (`{member}`) {member_emoji}"
+msgstr "👤 **Cible :** {member.mention} (`{member}`) {member_emoji}"
+
+#: security/views.py:177
+msgid "{emoji} **Target:** {role.mention} (`{role}`)"
+msgstr "{emoji} **Cible :** {role.mention} (`{role}`)"
+
+#: security/views.py:183
+msgid "{emoji} **Target:** {webhook.name} (`{webhook.id}`)"
+msgstr "{emoji} **Cible :** {webhook.name} (`{webhook.id}`)"
+
+#: security/views.py:189
+msgid "{emoji} **Target:** {channel.mention} (`{channel}`)"
+msgstr "{emoji} **Cible :** {channel.mention} (`{channel}`)"
+
+#: security/views.py:199
+msgid "ℹ️ Your staff members always possess these whitelist types: {staff_whitelist_types}."
+msgstr "ℹ️ Les membres de votre staff possèdent toujours ces types de liste blanche : {staff_whitelist_types}."
+
+#: security/views.py:213
+msgid "\n"
+"⏳ **Duration:** {duration} (will be changed back after)"
+msgstr "\n"
+"⏳ **Durée :** {duration} (sera rétabli ensuite)"
+
+#: security/views.py:234 security/views.py:441 security/views.py:1196
+#: security/views.py:1203
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: security/views.py:245
+msgid "\n"
+"⏲️ **Expiration:** {F_timestamp} ({R_timestamp})"
+msgstr "\n"
+"⏲️ **Expiration :** {F_timestamp} ({R_timestamp})"
+
+#: security/views.py:263
+msgid "**Protected Roles Whitelist:** {protected_roles}"
+msgstr "**Liste blanche des rôles protégés :** {protected_roles}"
+
+#: security/views.py:370
+msgid "Reset Recovery Key"
+msgstr "Réinitialiser la clé de récupération"
+
+#: security/views.py:371
+msgid "Create Quarantine Role"
+msgstr "Créer le rôle de quarantaine"
+
+#: security/views.py:372
+msgid "Create Modlog Channel"
+msgstr "Créer le salon des journaux"
+
+#: security/views.py:373
+msgid "Select Quarantine Role"
+msgstr "Choisissez le rôle de quarantaine"
+
+#: security/views.py:374
+msgid "Select Modlog Channel"
+msgstr "Choisissez le salon des journaux"
+
+#: security/views.py:375
+msgid "Select Modlog Ping Role"
+msgstr "Choisissez le rôle à mentionner"
+
+#: security/views.py:376
+msgid "Manage Extra Owners"
+msgstr "Gérer les Extra Owners"
+
+#: security/views.py:377
+msgid "Manage Trusted Admins"
+msgstr "Gérer les administrateurs de confiance"
+
+#: security/views.py:378
+msgid "Allow Bot Owners"
+msgstr "Autoriser les propriétaires du bot"
+
+#: security/views.py:379
+msgid "Show Logs"
+msgstr "Voir les journaux"
+
+#: security/views.py:387
+msgid "Overview"
+msgstr "Vue d'ensemble"
+
+#: security/views.py:394
+msgid "Authority Members"
+msgstr "Membres d'autorité"
+
+#: security/views.py:395
+msgid "Manage Extra Owners and Trusted Admins."
+msgstr "Gérer les Extra Owners et les administrateurs de confiance."
+
+#: security/views.py:480
+msgid "Invoked by {author.display_name} ({author.id}) {member_emoji}"
+msgstr "Demandé par {author.display_name} ({author.id}) {member_emoji}"
+
+#: security/views.py:495
+msgid "Security — Overview"
+msgstr "Security — Vue d'ensemble"
+
+#: security/views.py:520
+msgid "**Quarantine Role:** {quarantine_role}\n"
+"**Modlog Channel:** {modlog_channel}\n"
+"**Modlog Ping Role:** {modlog_ping_role}"
+msgstr "**Rôle de quarantaine :** {quarantine_role}\n"
+"**Salon des journaux :** {modlog_channel}\n"
+"**Rôle mentionné dans les journaux :** {modlog_ping_role}"
+
+#: security/views.py:527 security/views.py:530
+msgid "Not set (Automatically created when needed)"
+msgstr "Non défini (créé automatiquement au besoin)"
+
+#: security/views.py:533
+msgid "Not set"
+msgstr "Non défini"
+
+#: security/views.py:546
+msgid "\n"
+"⚠️ The bot can't manage {count} role(s) that are higher or equal than its top role: they are considered immune, but can't access features and settings."
+msgstr "\n"
+"⚠️ Le bot ne peut pas gérer {count} rôle(s) placés au niveau de son rôle le plus haut ou au-dessus : ils sont considérés comme immunisés, mais n'accèdent pas aux fonctionnalités ni aux paramètres."
+
+#: security/views.py:584
+msgid "Security — Authority Members"
+msgstr "Security — Membres d'autorité"
+
+#: security/views.py:585
+msgid "💥 Trusted Admins and Extra Owners are **100% immune** to Security, meaning they will **NEVER** be punished by Security for anything they do.\n"
+"**You should only give these levels to people you really trust!**"
+msgstr "💥 Les administrateurs de confiance et les Extra Owners sont **immunisés à 100 %** contre Security : ils ne seront **JAMAIS** sanctionnés par Security, quoi qu'ils fassent.\n"
+"**Ne donnez ces niveaux qu'à des personnes en qui vous avez vraiment confiance !**"
+
+#: security/views.py:603
+msgid "Extra Owners ({count}/5):"
+msgstr "Extra Owners ({count}/5) :"
+
+#: security/views.py:611
+msgid "⚙️ *They can change **all settings** of Security, and can also manage Trusted Admins.*"
+msgstr "⚙️ *Ils peuvent modifier **tous les paramètres** de Security, et gérer les administrateurs de confiance.*"
+
+#: security/views.py:617
+msgid "Trusted Admins ({count}/8):"
+msgstr "Administrateurs de confiance ({count}/8) :"
+
+#: security/views.py:625
+msgid "⚙️ *They can change **most settings** of Security.*"
+msgstr "⚙️ *Ils peuvent modifier **la plupart des paramètres** de Security.*"
+
+#: security/views.py:634
+msgid "Weekly Digest:"
+msgstr "Résumé hebdomadaire :"
+
+#: security/views.py:635
+msgid "{status} A weekly summary of the moderation activity (auto mod actions, quarantines, reports, etc.) is posted in the modlog channel."
+msgstr "{status} Un résumé hebdomadaire de l'activité de modération (actions auto mod, quarantaines, signalements, etc.) est publié dans le salon des journaux."
+
+#: security/views.py:639
+msgid "\n"
+"🕒 **Next Digest:** {next_digest}"
+msgstr "\n"
+"🕒 **Prochain résumé :** {next_digest}"
+
+#: security/views.py:655
+msgid "Allow Bot Owners:"
+msgstr "Autoriser les propriétaires du bot :"
+
+#: security/views.py:656
+msgid "{status} Bot owners are treated as **Extra Owners** and are **100% immune** to Security."
+msgstr "{status} Les propriétaires du bot sont traités comme des **Extra Owners** et sont **immunisés à 100 %** contre Security."
+
+#: security/views.py:662 security/views.py:662
+msgid "Weekly Digest"
+msgstr "Résumé hebdomadaire"
+
+#: security/views.py:745
+msgid "⚠️ Are you sure you want to reset the recovery key? This will invalidate the current key and generate a new one."
+msgstr "⚠️ Voulez-vous vraiment réinitialiser la clé de récupération ? La clé actuelle sera invalidée et une nouvelle sera générée."
+
+#: security/views.py:756
+msgid "⚠️ Failed to reset recovery key: {error}"
+msgstr "⚠️ Impossible de réinitialiser la clé de récupération : {error}"
+
+#: security/views.py:775
+msgid "⚠️ Failed to create quarantine role: {error}"
+msgstr "⚠️ Impossible de créer le rôle de quarantaine : {error}"
+
+#: security/views.py:780
+msgid "✅ Quarantine role has been created successfully."
+msgstr "✅ Le rôle de quarantaine a été créé."
+
+#: security/views.py:800
+msgid "⚠️ Failed to create modlog channel: {error}"
+msgstr "⚠️ Impossible de créer le salon des journaux : {error}"
+
+#: security/views.py:805
+msgid "✅ Modlog channel has been created successfully."
+msgstr "✅ Le salon des journaux a été créé."
+
+#: security/views.py:826
+msgid "⚠️ The selected role is not assignable by the bot. Please select a role that the bot can assign."
+msgstr "⚠️ Le bot ne peut pas attribuer le rôle choisi. Choisissez un rôle que le bot peut attribuer."
+
+#: security/views.py:834
+msgid "⚠️ Quarantine role will lose all its permissions and overwrites will be added to each channel, when needed."
+msgstr "⚠️ Le rôle de quarantaine perdra toutes ses permissions, et des permissions spécifiques seront ajoutées à chaque salon, au besoin."
+
+#: security/views.py:842
+msgid "✅ Quarantine role will be created when needed."
+msgstr "✅ Le rôle de quarantaine sera créé au besoin."
+
+#: security/views.py:867
+msgid "⚠️ The selected channel is not accessible by the bot. Please select a channel that the bot can access."
+msgstr "⚠️ Le bot n'a pas accès au salon choisi. Choisissez un salon auquel le bot a accès."
+
+#: security/views.py:875
+msgid "✅ Modlog channel is now set."
+msgstr "✅ Le salon des journaux est défini."
+
+#: security/views.py:881
+msgid "⚠️ Modlog channel will be created when needed."
+msgstr "⚠️ Le salon des journaux sera créé au besoin."
+
+#: security/views.py:900
+msgid "✅ Modlog ping role is now set."
+msgstr "✅ Le rôle à mentionner dans les journaux est défini."
+
+#: security/views.py:903
+msgid "⚠️ Modlog ping role removed."
+msgstr "⚠️ Le rôle à mentionner dans les journaux a été retiré."
+
+#: security/views.py:924 security/views.py:978
+msgid "⚠️ This member is higher than Extra Owners."
+msgstr "⚠️ Ce membre est placé plus haut que les Extra Owners."
+
+#: security/views.py:932
+msgid "✅ Member {member.mention} **is no longer an Extra Owner**."
+msgstr "✅ {member.mention} **n'est plus Extra Owner**."
+
+#: security/views.py:948
+msgid "⚠️ You can't add more than **5 Extra Owners**."
+msgstr "⚠️ Vous ne pouvez pas ajouter plus de **5 Extra Owners**."
+
+#: security/views.py:955
+msgid "✅ Member {member.mention} **is now an Extra Owner**."
+msgstr "✅ {member.mention} **est désormais Extra Owner**."
+
+#: security/views.py:986
+msgid "✅ Member {member.mention} **is no longer a Trusted Admin**."
+msgstr "✅ {member.mention} **n'est plus administrateur de confiance**."
+
+#: security/views.py:1002
+msgid "⚠️ You can't add more than **8 Trusted Admins**."
+msgstr "⚠️ Vous ne pouvez pas ajouter plus de **8 administrateurs de confiance**."
+
+#: security/views.py:1009
+msgid "✅ Member {member.mention} **is now a Trusted Admin**."
+msgstr "✅ {member.mention} **est désormais administrateur de confiance**."
+
+#: security/views.py:1026
+msgid "ℹ️ No logs available."
+msgstr "ℹ️ Aucun journal disponible."
+
+#: security/views.py:1029
+msgid "Security Logs"
+msgstr "Journaux de Security"
+
+#: security/views.py:1041
+msgid "🕒 {timestamp} — Issued by {issued_by}\n"
+"{differences}"
+msgstr "🕒 {timestamp} — Par {issued_by}\n"
+"{differences}"
+
+#: security/views.py:1120
+msgid "✅ Weekly Digest has been **{status}**."
+msgstr "✅ Le résumé hebdomadaire a été **{status}**."
+
+#: security/views.py:1121 security/views.py:1142 security/views.py:1167
+msgid "enabled"
+msgstr "activé"
+
+#: security/views.py:1121 security/views.py:1142 security/views.py:1167
+msgid "disabled"
+msgstr "désactivé"
+
+#: security/views.py:1141
+msgid "✅ Bot owners being treated as Extra Owners has been **{status}**."
+msgstr "✅ Le traitement des propriétaires du bot comme Extra Owners a été **{status}**."
+
+#: security/views.py:1152
+msgid "Disable"
+msgstr "Désactiver"
+
+#: security/views.py:1152
+msgid "Enable"
+msgstr "Activer"
+
+#: security/views.py:1165
+msgid "✅ Module **{module}** has been **{status}**."
+msgstr "✅ Le module **{module}** a été **{status}**."
+
+#: security/views.py:1248
+msgid "Unquarantine"
+msgstr "Sortir de quarantaine"
+
+#: security/views.py:1251
+msgid "Untimeout"
+msgstr "Lever l'exclusion"
+
+#: security/views.py:1253
+msgid "Unmute"
+msgstr "Rendre la parole"
+
+#: security/views.py:1271
+msgid "View Context Message"
+msgstr "Voir le message en contexte"
+
+#: security/views.py:1295
+msgid "You are not allowed to use this action."
+msgstr "Vous n'êtes pas autorisé à utiliser cette action."
+
+#: security/views.py:1326
+msgid "⚠️ Are you sure you want to {action} {member.mention}?"
+msgstr "⚠️ Voulez-vous vraiment appliquer l'action « {action} » à {member.mention} ?"
+
+#: security/views.py:1336
+msgid "{action} Duration"
+msgstr "{action} : durée"
+
+#: security/views.py:1340
+msgid "Duration:"
+msgstr "Durée :"
+
+#: security/views.py:1341
+msgid "Enter the duration (e.g. 3h)..."
+msgstr "Saisissez la durée (par ex. 3h)..."
+
+#: security/views.py:1353
+msgid "Invalid duration: {error}"
+msgstr "Durée non valide : {error}"
+
+#: security/views.py:1361
+msgid "**Security Action View** - {action}"
+msgstr "**Action de sécurité** - {action}"
+
+#: security/views.py:1406
+msgid "⚠️ Failed to perform action **{action}** on {member.mention}: {error}"
+msgstr "⚠️ Impossible d'appliquer l'action **{action}** à {member.mention} : {error}"
+
+#: security/views.py:1427
+msgid "✅ Action **{action}** has been successfully performed on {member.mention}."
+msgstr "✅ L'action **{action}** a été appliquée à {member.mention}."

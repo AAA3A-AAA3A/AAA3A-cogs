@@ -17,20 +17,29 @@ msgstr ""
 "X-Crowdin-File-ID: 231\n"
 "Language: pl_PL\n"
 
-#: draw\draw.py:40
+#: draw/draw.py:39
 #, docstring
 msgid "A cog to make pixel arts on Discord!"
 msgstr "Trybik do tworzenia pixel artów na Discordzie!"
 
-#: draw\draw.py:165
+#: draw/draw.py:164
+#, docstring
+msgid "Make a pixel art on Discord."
+msgstr ""
+
+#: draw/draw.py:169
 msgid "This message isn't in the cache."
 msgstr "Tej wiadomości nie ma w pamięci podręcznej."
 
-#: draw\start_view.py:94 draw\start_view.py:103
+#: draw/start_view.py:60 draw/view.py:535
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: draw/start_view.py:95 draw/start_view.py:104
 msgid "Create a new Draw Board with `height = {height}`, `width = {width}` and `background = {background}`."
 msgstr "Utwórz nową tablicę Draw Board z `height = {height}`, `width = {width}` i `background = {background}`."
 
-#: draw\view.py:332
+#: draw/view.py:336
 msgid "Please type all the colors you want to add. They can be either or all of:\n"
 "• The hex codes (e.g. `ff64c4` or `ff64c4ff` to include alpha) **separated by space**,\n"
 "• The RGB(A) values separated by space or comma or both (e.g. `(255 100 196)` or `(255, 100, 196, 125)`) of each color **surrounded by brackets**\n"
@@ -42,17 +51,16 @@ msgstr "Wpisz wszystkie kolory, które chcesz dodać. Mogą to być kody heksade
 "- Dowolne emoji, którego główny kolor chcesz wyodrębnić (np. 🐸 da 77b255)\n"
 "- Dowolny plik obrazu (zostanie wyodrębnionych pierwszych 5 kolorów)."
 
-#: draw\view.py:402
+#: draw/view.py:408
 msgid "Please send a message containing the emojis you want to add to your palette. E.g. `😎 I like turtles 🐢`."
 msgstr "Wyślij wiadomość zawierającą emotikony, które chcesz dodać do swojej palety. Na przykład `😎 Lubię żółwie 🐢`."
 
-#: draw\view.py:810
+#: draw/view.py:824
 msgid "Please type the cell you want to move the cursor to. e.g. `A1`, `a1`, `A10`, `A`, `10`, etc."
 msgstr "Wpisz komórkę, do której chcesz przenieść kursor, np. `A1`, `a1`, `A10`, `A`, `10` itd."
 
-#: draw\view.py:939
+#: draw/view.py:964
 msgid "Please type the cells with the main colors names. One color for each line, separated from the cell by a \":\". Example: `A1:red\n"
 "B7-C9:green`."
 msgstr "Wpisz komórki z nazwami głównych kolorów. Jeden kolor dla każdej linii, oddzielony od komórki znakiem \":\". Przykład: `A1:czerwony\n"
 "B7-C9:zielony`."
-

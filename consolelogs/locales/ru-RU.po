@@ -17,33 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 261\n"
 "Language: ru_RU\n"
 
-#: consolelogs\consolelogs.py:102
+#: consolelogs/consolelogs.py:106
 #, docstring
 msgid "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!"
 msgstr "Ког для отображения журналов консоли, с кнопками и опциями фильтрации, а также для отправки команд ошибок в настроенных каналах!"
 
-#: consolelogs\consolelogs.py:264
+#: consolelogs/consolelogs.py:284
 msgid "No logs to display."
 msgstr "Нет журналов для отображения."
 
-#: consolelogs\consolelogs.py:415
+#: consolelogs/consolelogs.py:392
+#, docstring
+msgid "View a console log, for a provided level/logger name."
+msgstr ""
+
+#: consolelogs/consolelogs.py:434
 #, docstring
 msgid "Scroll the console logs, for all levels/loggers or provided level/logger name."
 msgstr "Прокрутка журналов консоли для всех уровней/логгеров или указанного уровня/имени блоггера."
 
-#: consolelogs\consolelogs.py:451
+#: consolelogs/consolelogs.py:469
 #, docstring
 msgid "View the console logs one by one, for all levels/loggers or provided level/logger name."
 msgstr "Просмотр журналов консоли по одному, для всех уровней/логгеров или указанного уровня/имени блоггера."
 
-#: consolelogs\consolelogs.py:462
+#: consolelogs/consolelogs.py:480
 #, docstring
 msgid "Display the stats for the bot logs since the bot start."
 msgstr "Отображение статистики журналов бота с момента его запуска."
 
-#: consolelogs\consolelogs.py:495
+#: consolelogs/consolelogs.py:519
 #, docstring
-msgid "Enable errors logging in a channel.\n\n"
+msgid "Enable errors logging in a channel.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `channel`: The channel where the commands errors will be sent.\n"
 "        - `global_errors`: Log errors for the entire bot, not just the channel server.\n"
@@ -54,7 +60,8 @@ msgid "Enable errors logging in a channel.\n\n"
 "        - `guild_invite`: Add a button \"Guild Invite\" in commands errors logs, only for community servers.\n"
 "        - `ignored_cogs`: Ignore some cogs for `prefixed_commands_errors` and `slash_commands_errors`. You have to use the cog qualified_name like `ConsoleLogs` for this cog.\n"
 "        "
-msgstr "Включение регистрации ошибок в канале.\n\n"
+msgstr "Включение регистрации ошибок в канале.\n"
+"\n"
 "        **Параметры:**\n"
 "        - `канал`: Канал, в который будут отправляться ошибки команд.\n"
 "        - `global_errors`: Вести журнал ошибок для всего бота, а не только для сервера канала.\n"
@@ -66,29 +73,32 @@ msgstr "Включение регистрации ошибок в канале.\
 "        - `ignored_cogs`: Игнорировать некоторые коги для `prefixed_commands_errors` и `lash_commands_errors`. Вы должны использовать квалифицированное имя_кога, например `ConsoleLogs` для этого кога.\n"
 "        "
 
-#: consolelogs\consolelogs.py:516
+#: consolelogs/consolelogs.py:540
 msgid "I don't have the permissions to send embeds in this channel."
 msgstr "У меня нет прав на отправку вложений в этом канале."
 
-#: consolelogs\consolelogs.py:532
+#: consolelogs/consolelogs.py:556
 msgid "Errors logging enabled in {channel.mention}."
 msgstr "Регистрация ошибок включена в {channel.mention}."
 
-#: consolelogs\consolelogs.py:540
+#: consolelogs/consolelogs.py:558
+msgid "⚠️ Everyone can see this channel, and logs may contain sensitive data."
+msgstr ""
+
+#: consolelogs/consolelogs.py:569
 #, docstring
 msgid "Disable errors logging in a channel."
 msgstr "Отключение регистрации ошибок в канале."
 
-#: consolelogs\consolelogs.py:543
+#: consolelogs/consolelogs.py:572
 msgid "Errors logging isn't enabled in this channel."
 msgstr "Регистрация ошибок в этом канале не включена."
 
-#: consolelogs\consolelogs.py:546
+#: consolelogs/consolelogs.py:575
 msgid "Errors logging disabled in {channel.mention}."
 msgstr "Регистрация ошибок отключена в {channel.mention}."
 
-#: consolelogs\consolelogs.py:550
+#: consolelogs/consolelogs.py:579
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Получите вставку для проверки состояния петель."
-

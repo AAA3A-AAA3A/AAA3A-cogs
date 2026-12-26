@@ -17,60 +17,125 @@ msgstr ""
 "X-Crowdin-File-ID: 187\n"
 "Language: pt_BR\n"
 
-#: runcode\runcode.py:44
+#: runcode/runcode.py:63
+msgid "I couldn't fetch the code from this URL: {error}"
+msgstr "Não consegui pegar o código dessa URL: {error}"
+
+#: runcode/runcode.py:66
+msgid "I couldn't fetch the code from this URL."
+msgstr "Não consegui baixar o código desse link."
+
+#: runcode/runcode.py:80
 msgid "The cog is not fully charged."
 msgstr "A engrenagem não está totalmente carregada."
 
-#: runcode\runcode.py:47 runcode\runcode.py:306
+#: runcode/runcode.py:83 runcode/runcode.py:361
 msgid "Incorrect language identifier for your code.\n"
 "To list all the supported languages identifiers, please use `{ctx.prefix}setruncode listidentifiers`."
-msgstr "Identificador de linguagem incorrecto para o seu código.\n"
-"Para listar todos os identificadores de línguas suportados, utilize `{ctx.prefix}setruncode listidentifiers'."
+msgstr "Identificador de linguagem incorreto para o seu código.\n"
+"Para listar todos os identificadores de linguagens suportados, use `{ctx.prefix}setruncode listidentifiers`."
 
-#: runcode\runcode.py:90 runcode\runcode.py:106
+#: runcode/runcode.py:130 runcode/runcode.py:150
 msgid "No flags in argument."
 msgstr "Sem bandeiras em discussão."
 
-#: runcode\runcode.py:112
+#: runcode/runcode.py:156
 #, docstring
 msgid "A cog to compile and run codes in some languages! Use `[p]setruncode listlanguages` to get a list of all the available languages."
 msgstr "Uma engrenagem para compilar e executar códigos em algumas linguagens! Use `[p]setruncode listlanguages` para obter uma lista de todas as linguagens disponíveis."
 
-#: runcode\runcode.py:247
+#: runcode/runcode.py:297
 msgid "File must be smaller than 20 kio."
 msgstr "O ficheiro deve ser inferior a 20 kio."
 
-#: runcode\runcode.py:281
+#: runcode/runcode.py:327
+msgid "This gist has no files."
+msgstr "Este gist não tem arquivos."
+
+#: runcode/runcode.py:338
 msgid "Please provide the code!"
 msgstr "Por favor, forneça o código!"
 
-#: runcode\runcode.py:297
+#: runcode/runcode.py:352
 msgid "Incorrect syntax, please use Markdown's syntax for your code."
 msgstr "Sintaxe incorrecta, por favor use a sintaxe de Markdown para o seu código."
 
-#: runcode\runcode.py:387
+#: runcode/runcode.py:377
+msgid "Specify the language of your code with the `language` parameter."
+msgstr "Especifique o idioma do seu código com o parâmetro `language`."
+
+#: runcode/runcode.py:425
+#, docstring
+msgid "\n"
+"        Run a code in a langage, with Wandbox API.\n"
+"\n"
+"        Arguments:\n"
+"        - `verbose`: Without this mode, only the programme output will be sent, without any additional information. In case of an error, it will be used automatically.\n"
+"        - `language`: If not specified, the command will try to \"guess\" with the file extension or Discord Markdown syntax.\n"
+"        - `parameters`: Optional option to send with the request. `engine:1/cpython-3.10.2`, `input:<input>`, `compiler_options:option1|option2|option3` and `runtime_options:option1|option2|option3`.\n"
+"        - `code`: May be normal code, but also an attached file, or a link from [pastebin](https://pastebin.com), [Github gist](https://gist.github.com) or a raw link from GitHub, GitLab, Bitbucket, Pastebin, Hastebin or paste.rs.\n"
+"                  If you use a link, your command must end with this syntax: `link=<link>` (no space around `=`). You may also not provide it and upload an attachment instead.\n"
+"        "
+msgstr "Execute um código em uma linguagem, usando a API do Wandbox.\n"
+"\n"
+"Argumentos:\n"
+"- `verbose`: Sem esse modo, só a saída do programa será enviada, sem nenhuma informação adicional. Se rolar algum erro, ele vai ser ativado automaticamente.\n"
+"- `language`: Se não for especificado, o comando vai tentar “adivinhar” com base na extensão do arquivo ou na sintaxe do Markdown do Discord.\n"
+"- `parameters`: Opção opcional para enviar junto com a solicitação. `engine:1/cpython-3.10.2`, `input:<input>`, `compiler_options:option1|option2|option3` e `runtime_options:option1|option2|option3`.\n"
+"- `code`: Pode ser código normal, mas também um arquivo anexado ou um link do [pastebin](https://pastebin.com), [Github gist](https://gist.github.com) ou um link direto do GitHub, GitLab, Bitbucket, Pastebin, Hastebin ou paste.rs.\n"
+"          Se você usar um link, seu comando precisa terminar com essa sintaxe: `link=<link>` (sem espaço antes ou depois do `=`). Você também pode deixar de fornecê-lo e enviar um anexo no lugar."
+
+#: runcode/runcode.py:453
 msgid "The language of your code could not be found. Specify it with the `language` parameter."
 msgstr "A língua do seu código não pôde ser encontrada. Especifique-o com o parâmetro `linguagem`."
 
-#: runcode\runcode.py:416
+#: runcode/runcode.py:482
 msgid "`{engine}` is not a correct engine for {code_language}\n"
 "To list all the available engine for it, please use `{ctx.prefix}setruncode listengines {code_language}`."
-msgstr "{engine}` não é um motor correcto para {code_language}\n"
-"Para listar todo o motor disponível para o mesmo, por favor utilize `{ctx.prefix}setruncode listengines {code_language}`."
+msgstr "`{engine}` não é um motor válido para {code_language}\n"
+"Para listar todos os motores disponíveis para essa linguagem, use `{ctx.prefix}setruncode listengines {code_language}`."
 
-#: runcode\runcode.py:429
+#: runcode/runcode.py:493
 msgid "There is no options available for compilation using `{engine}`.\n"
 "Ignoring this option."
 msgstr "Não há opções disponíveis para a compilação utilizando `{engine}`.\n"
 "Ignorando esta opção."
 
-#: runcode\runcode.py:442
+#: runcode/runcode.py:506
 msgid "There is no options available for runtime execution `{engine}`.\n"
 "Ignoring this option."
 msgstr "Não há opções disponíveis para execução em tempo de execução `{engine}`.\n"
 "Ignorando esta opção."
 
-#: runcode\runcode.py:578
+#: runcode/runcode.py:539
+#, docstring
+msgid "\n"
+"        Run a code in a langage, with Tio API.\n"
+"\n"
+"        Arguments:\n"
+"        - `verbose`: Without this mode, only the programme output will be sent, without any additional information. In case of an error, it will be used automatically.\n"
+"        - `language`: If not specified, the command will try to \"guess\" with the file extension or Discord Markdown syntax.\n"
+"        - `parameters`: Optional option to send with the request. `inputs:input1|input2|input3`, `compiler_flags:flag1|flag2|flag3`, `command_line_options:option1|option2|option3` and `args:arg1|arg2|arg3`.\n"
+"        - `code`: May be normal code, but also an attached file, or a link from [pastebin](https://pastebin.com), [Github gist](https://gist.github.com) or a raw link from GitHub, GitLab, Bitbucket, Pastebin, Hastebin or paste.rs.\n"
+"                  If you use a link, your command must end with this syntax: `link=<link>` (no space around `=`). You may also not provide it and upload an attachment instead.\n"
+"        "
+msgstr "Execute um código em uma linguagem, usando a API do Tio.\n"
+"\n"
+"Argumentos:\n"
+"- `verbose`: Sem esse modo, só a saída do programa será enviada, sem nenhuma informação adicional. Se rolar algum erro, ele vai ser ativado automaticamente.\n"
+"- `language`: Se não for especificado, o comando vai tentar “adivinhar” com base na extensão do arquivo ou na sintaxe do Markdown do Discord.\n"
+"- `parameters`: Opção opcional para enviar junto com a solicitação. `inputs:input1|input2|input3`, `compiler_flags:flag1|flag2|flag3`, `command_line_options:option1|option2|option3` e `args:arg1|arg2|arg3`.\n"
+"- `code`: Pode ser código normal, mas também um arquivo anexado ou um link do [pastebin](https://pastebin.com), [Github gist](https://gist.github.com) ou um link direto do GitHub, GitLab, Bitbucket, Pastebin, Hastebin ou paste.rs.\n"
+"          Se você usar um link, seu comando precisa terminar com essa sintaxe: `link=<link>` (sem espaço antes ou depois do `=`). Você também pode deixar de fornecê-lo e enviar um anexo no lugar."
+
+#: runcode/runcode.py:640
+#, docstring
+msgid "\n"
+"        View RunCode options.\n"
+"        "
+msgstr "Veja as opções do RunCode."
+
+#: runcode/runcode.py:650
 #, docstring
 msgid "\n"
 "        Shows a list of all the available languages, or Wandbox or Tio API.\n"
@@ -79,20 +144,30 @@ msgstr "\n"
 "        Mostra uma lista de todas as línguas disponíveis, ou Wandbox ou Tio API.\n"
 "        "
 
-#: runcode\runcode.py:599
+#: runcode/runcode.py:663
+msgid "RunCode — {api} API Languages"
+msgstr "RunCode — Idiomas da API {api}"
+
+#: runcode/runcode.py:672
 #, docstring
 msgid "\n"
-"        Shows a list of all the available engines for a specified language, only for Wandbox API.\n\n"
+"        Shows a list of all the available engines for a specified language, only for Wandbox API.\n"
+"\n"
 "        Arguments:\n"
 "        - `language`: The language name.\n"
 "        "
 msgstr "\n"
-"        Mostra uma lista de todos os motores disponíveis para uma língua especificada, apenas para Wandbox API.\n\n"
+"        Mostra uma lista de todos os motores disponíveis para uma língua especificada, apenas para Wandbox API.\n"
+"\n"
 "        Argumentos:\n"
 "        - `língua`: O nome da língua.\n"
 "        "
 
-#: runcode\runcode.py:627
+#: runcode/runcode.py:692
+msgid "RunCode — Wandbox API Engines"
+msgstr "RunCode — Motores da API do Wandbox"
+
+#: runcode/runcode.py:704
 #, docstring
 msgid "\n"
 "        Lists all the languages identifiers recognized by the bot, only for Wandbox API.\n"
@@ -101,7 +176,11 @@ msgstr "\n"
 "        Lista todos os identificadores linguísticos reconhecidos pelo bot, apenas para Wandbox API.\n"
 "        "
 
-#: runcode\runcode.py:644
+#: runcode/runcode.py:714
+msgid "RunCode — Wandbox API Identifiers"
+msgstr "RunCode — Identificadores da API do Wandbox"
+
+#: runcode/runcode.py:722
 #, docstring
 msgid "\n"
 "        Lists all the languages extensions.\n"
@@ -110,3 +189,42 @@ msgstr "\n"
 "        Lista de todas as extensões linguísticas.\n"
 "        "
 
+#: runcode/runcode.py:732
+msgid "Languages extensions"
+msgstr "Extensões de idiomas"
+
+#: runcode/types.py:70
+msgid "RunCode Request (with Wandbox API)"
+msgstr "Solicitação do RunCode (com a API do Wandbox)"
+
+#: runcode/types.py:168
+msgid "View on Wandbox"
+msgstr "Ver no Wandbox"
+
+#: runcode/types.py:176
+msgid "RunCode Response (with Wandbox API)"
+msgstr "Resposta do RunCode (com a API do Wandbox)"
+
+#: runcode/types.py:197
+msgid "Engine used:"
+msgstr "Motor usado:"
+
+#: runcode/types.py:202
+msgid "Command used:"
+msgstr "Comando usado:"
+
+#: runcode/types.py:213
+msgid "Exit status:"
+msgstr "Status de saída:"
+
+#: runcode/types.py:276
+msgid "RunCode Request (with Tio API)"
+msgstr "Solicitação RunCode (com a API do Tio)"
+
+#: runcode/types.py:340
+msgid "RunCode Response (with Tio API)"
+msgstr "Resposta do RunCode (com a API do Tio)"
+
+#: runcode/types.py:355
+msgid "Debug:"
+msgstr "Depuração:"

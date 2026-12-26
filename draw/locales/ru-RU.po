@@ -17,20 +17,29 @@ msgstr ""
 "X-Crowdin-File-ID: 231\n"
 "Language: ru_RU\n"
 
-#: draw\draw.py:40
+#: draw/draw.py:39
 #, docstring
 msgid "A cog to make pixel arts on Discord!"
 msgstr "Ког для создания пиксель-артов на Discord!"
 
-#: draw\draw.py:165
+#: draw/draw.py:164
+#, docstring
+msgid "Make a pixel art on Discord."
+msgstr ""
+
+#: draw/draw.py:169
 msgid "This message isn't in the cache."
 msgstr "Этого сообщения нет в кэше."
 
-#: draw\start_view.py:94 draw\start_view.py:103
+#: draw/start_view.py:60 draw/view.py:535
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: draw/start_view.py:95 draw/start_view.py:104
 msgid "Create a new Draw Board with `height = {height}`, `width = {width}` and `background = {background}`."
 msgstr "Создайте новую Доску рисования с `высотой = {height}`, `шириной = {width}` и `фоном = {background}`."
 
-#: draw\view.py:332
+#: draw/view.py:336
 msgid "Please type all the colors you want to add. They can be either or all of:\n"
 "• The hex codes (e.g. `ff64c4` or `ff64c4ff` to include alpha) **separated by space**,\n"
 "• The RGB(A) values separated by space or comma or both (e.g. `(255 100 196)` or `(255, 100, 196, 125)`) of each color **surrounded by brackets**\n"
@@ -42,17 +51,16 @@ msgstr "Пожалуйста, введите все цвета, которые �
 "- Любой эмодзи, чей основной цвет вы хотите извлечь (например, 🐸 даст 77b255)\n"
 "- Любой файл изображения (первые 5 обильных цветов будут извлечены)."
 
-#: draw\view.py:402
+#: draw/view.py:408
 msgid "Please send a message containing the emojis you want to add to your palette. E.g. `😎 I like turtles 🐢`."
 msgstr "Пожалуйста, отправьте сообщение с эмодзи, которые вы хотите добавить в свою палитру. Например, `😎 Я люблю черепах 🐢`."
 
-#: draw\view.py:810
+#: draw/view.py:824
 msgid "Please type the cell you want to move the cursor to. e.g. `A1`, `a1`, `A10`, `A`, `10`, etc."
 msgstr "Введите ячейку, в которую вы хотите переместить курсор. Например, `A1`, `a1`, `A10`, `A`, `10` и т.д."
 
-#: draw\view.py:939
+#: draw/view.py:964
 msgid "Please type the cells with the main colors names. One color for each line, separated from the cell by a \":\". Example: `A1:red\n"
 "B7-C9:green`."
 msgstr "Пожалуйста, введите ячейки с названиями основных цветов. Один цвет для каждой строки, отделенный от ячейки знаком \":\". Пример: `A1:красный\n"
 "B7-C9:зеленый`."
-

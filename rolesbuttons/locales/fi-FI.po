@@ -17,74 +17,80 @@ msgstr ""
 "X-Crowdin-File-ID: 96\n"
 "Language: fi_FI\n"
 
-#: rolesbuttons\converters.py:68
+#: rolesbuttons/converters.py:71
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "{role.mention} -rooli on botin integrointirooli, eikä sitä voi määrittää tai poistaa."
 
-#: rolesbuttons\converters.py:74
+#: rolesbuttons/converters.py:77
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "{role.mention} -rooli on integrointirooli, eikä sitä voi määrittää tai poistaa."
 
-#: rolesbuttons\converters.py:80
+#: rolesbuttons/converters.py:83
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "{role.mention} -rooli on premium-tilaajarooli, ja se voidaan määrittää tai poistaa vain Nitro boosting-palvelimen avulla."
 
-#: rolesbuttons\converters.py:86
+#: rolesbuttons/converters.py:89
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "{role.mention} -rooli on korkeampi kuin korkein roolini discord-hierarkiassa."
 
-#: rolesbuttons\converters.py:92
+#: rolesbuttons/converters.py:95
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "{role.mention} -rooli on korkeampi kuin korkein roolisi discord-hierarkiassa."
 
-#: rolesbuttons\converters.py:108
+#: rolesbuttons/converters.py:113
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Rooli on oltava emoji, jota seuraa rooli erotettuna joko `;`, `,`, `|` tai `-`."
 
-#: rolesbuttons\rolesbuttons.py:29
+#: rolesbuttons/rolesbuttons.py:29
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Minun on oltava viestin kirjoittaja. Voit käyttää AAA3A:n EmbedUtils-ohjelmaa sellaisen lähettämiseen."
 
-#: rolesbuttons\rolesbuttons.py:38
+#: rolesbuttons/rolesbuttons.py:38
 #, docstring
 msgid "A cog to have roles-buttons!"
 msgstr "Hammaspyörä on roolit-nappulat!"
 
-#: rolesbuttons\rolesbuttons.py:120
+#: rolesbuttons/rolesbuttons.py:123
 msgid "This message is not in Config."
 msgstr "Tämä viesti ei ole Configissa."
 
-#: rolesbuttons\rolesbuttons.py:123
+#: rolesbuttons/rolesbuttons.py:126
 msgid "This button is not in Config."
 msgstr "Tämä painike ei ole Configissa."
 
-#: rolesbuttons\rolesbuttons.py:131
+#: rolesbuttons/rolesbuttons.py:134
 msgid "The role ({role_id}) I have to give you no longer exists. Please notify an administrator of this server."
 msgstr "Roolia ({role_id}), joka minun on annettava sinulle, ei enää ole olemassa. Ilmoita asiasta tämän palvelimen ylläpitäjälle."
 
-#: rolesbuttons\rolesbuttons.py:150
+#: rolesbuttons/rolesbuttons.py:154
 msgid "Role-button of {interaction.message.id} in {interaction.channel.id}."
 msgstr "Rooli-painike {interaction.message.id} osoitteessa {interaction.channel.id}."
 
-#: rolesbuttons\rolesbuttons.py:156
+#: rolesbuttons/rolesbuttons.py:160
 msgid "I could not add the {role.mention} ({role.id}) role to you. Please notify an administrator of this server."
 msgstr "En voinut lisätä sinulle {role.mention} ({role.id}) roolia. Ilmoita asiasta tämän palvelimen ylläpitäjälle."
 
-#: rolesbuttons\rolesbuttons.py:164
+#: rolesbuttons/rolesbuttons.py:168
 msgid "You now have the {role.mention} ({role.id}) role."
 msgstr "Sinulla on nyt rooli {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:175
+#: rolesbuttons/rolesbuttons.py:179
 msgid "I could not remove the role {role.mention} ({role.id}) role from you. Please notify an administrator of this server."
 msgstr "En pystynyt poistamaan sinulta roolia {role.mention} ({role.id}). Ilmoita asiasta tämän palvelimen ylläpitäjälle."
 
-#: rolesbuttons\rolesbuttons.py:183
+#: rolesbuttons/rolesbuttons.py:187
 msgid "You no longer have the role {role.mention} ({role.id})."
 msgstr "Sinulla ei ole enää roolia {role.mention} ({role.id})."
 
-#: rolesbuttons\rolesbuttons.py:233
+#: rolesbuttons/rolesbuttons.py:223
 #, docstring
-msgid "Add a role-button for a message.\n\n"
+msgid "Group of commands to use RolesButtons."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:236
+#, docstring
+msgid "Add a role-button for a message.\n"
+"\n"
 "        (Use the number for the color.)\n"
 "        • `primary`: 1\n"
 "        • `secondary`: 2\n"
@@ -97,7 +103,8 @@ msgid "Add a role-button for a message.\n\n"
 "        • `green`: 3\n"
 "        • `red`: 4\n"
 "        "
-msgstr "Lisää viestin rooli-painike.\n\n"
+msgstr "Lisää viestin rooli-painike.\n"
+"\n"
 "        (Käytä värin numeroa.)\n"
 "        - `primary`: 1\n"
 "        - `sekundaarinen`: 2\n"
@@ -111,130 +118,143 @@ msgstr "Lisää viestin rooli-painike.\n\n"
 "        - `punainen`: 4\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:254 rolesbuttons\rolesbuttons.py:317
+#: rolesbuttons/rolesbuttons.py:257 rolesbuttons/rolesbuttons.py:321
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Minulla ei ole riittäviä oikeuksia kanavaan, jossa määrittämäsi viesti sijaitsee.\n"
 "Tarvitsen oikeudet nähdäkseni kyseisen kanavan viestit."
 
-#: rolesbuttons\rolesbuttons.py:260
+#: rolesbuttons/rolesbuttons.py:263
 msgid "You have to specify at least an emoji or a label."
 msgstr "Sinun on määritettävä ainakin hymiö tai nimilappu."
 
-#: rolesbuttons\rolesbuttons.py:267
+#: rolesbuttons/rolesbuttons.py:270
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: rolesbuttons\rolesbuttons.py:274 rolesbuttons\rolesbuttons.py:336
+#: rolesbuttons/rolesbuttons.py:277 rolesbuttons/rolesbuttons.py:340
 msgid "This message already has components."
 msgstr "Tässä viestissä on jo komponentteja."
 
-#: rolesbuttons\rolesbuttons.py:278 rolesbuttons\rolesbuttons.py:340
+#: rolesbuttons/rolesbuttons.py:281 rolesbuttons/rolesbuttons.py:344
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "En voi tehdä enempää kuin 25 roolipainiketta yhtä viestiä varten."
 
-#: rolesbuttons\rolesbuttons.py:302
+#: rolesbuttons/rolesbuttons.py:306
 #, docstring
-msgid "Add roles-buttons for a message.\n\n"
+msgid "Add roles-buttons for a message.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
-msgstr "Lisää roolit-painikkeet viestiin.\n\n"
+msgstr "Lisää roolit-painikkeet viestiin.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:308
+#: rolesbuttons/rolesbuttons.py:312 rolesbuttons/rolesbuttons.py:390
 msgid "You have not specified any valid role-button."
 msgstr "Et ole määritellyt kelvollista roolipainiketta."
 
-#: rolesbuttons\rolesbuttons.py:329
+#: rolesbuttons/rolesbuttons.py:333
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: rolesbuttons\rolesbuttons.py:365
+#: rolesbuttons/rolesbuttons.py:373
 #, docstring
-msgid "Choose a mode for the roles-buttons of a message.\n\n"
-"        Type `add_or_remove`:\n"
-"        - Users get the role if they do not already have it, or lose it.\n"
-"        Type `add_only`:\n"
-"        - Users can only get the role, but only manual action will remove it.\n"
-"        Type `remove_only`:\n"
-"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
-"        Type `replace`:\n"
-"        - Same as add_or_remove, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+msgid "Create a message with a nice embed and roles-buttons.\n"
+"\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 Important Roles:`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 #ff0000 Important Roles:`\n"
 "        "
-msgstr "Valitse tila viestin roolipainikkeille.\n\n"
-"        Tyyppi `add_or_remove`:\n"
-"        - Käyttäjät saavat roolin, jos heillä ei vielä ole sitä, tai menettävät sen.\n"
-"        Tyyppi `add_only`:\n"
-"        - Käyttäjät voivat vain saada roolin, mutta vain manuaalinen toiminta poistaa sen.\n"
-"        Tyyppi `remove_only`:\n"
-"        - Käyttäjät voivat vain menettää roolin, eivätkä voi saada sitä uudelleen ilman manuaalisia toimenpiteitä.\n"
-"        Tyyppi `replace`:\n"
-"        - Sama kuin add_or_remove, mutta tämän viestin roolit sulkevat toisensa pois, ja yhden saaminen poistaa edellisen.\n"
-"        "
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:379
+#: rolesbuttons/rolesbuttons.py:382
+msgid "I don't have the permission to send messages in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:386
+msgid "I don't have the permission to add reactions in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:407
+#, docstring
+msgid "Choose a mode for the roles-buttons of a message.\n"
+"\n"
+"        Mode `add_or_remove`:\n"
+"        - Users get the role if they do not already have it, or lose it.\n"
+"        Mode `add_only`:\n"
+"        - Users can only get the role, but only manual action will remove it.\n"
+"        Mode `remove_only`:\n"
+"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
+"        Mode `replace`:\n"
+"        - Same as `add_or_remove`, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+"        "
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:421
 msgid "No role-button is configured for this message. e"
 msgstr "Tälle viestille ei ole määritetty rooli-painiketta. e"
 
-#: rolesbuttons\rolesbuttons.py:384
+#: rolesbuttons/rolesbuttons.py:427
 msgid "Mode set for the roles-buttons of this message."
 msgstr "Tämän viestin roolipainikkeille asetettu tila."
 
-#: rolesbuttons\rolesbuttons.py:390
+#: rolesbuttons/rolesbuttons.py:436
 #, docstring
-msgid "Remove a role-button for a message.\n\n"
+msgid "Remove a role-button for a message.\n"
+"\n"
 "        Use `[p]rolesbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Poista viestin rooli-painike.\n\n"
+msgstr "Poista viestin rooli-painike.\n"
+"\n"
 "        Käytä `[p]rolesbuttons list <message>` löytääksesi konfiguraatiotunnisteen.\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:397 rolesbuttons\rolesbuttons.py:426
-#: rolesbuttons\rolesbuttons.py:448
+#: rolesbuttons/rolesbuttons.py:443 rolesbuttons/rolesbuttons.py:470
+#: rolesbuttons/rolesbuttons.py:492
 msgid "No role-button is configured for this message."
 msgstr "Tälle viestille ei ole määritetty rooli-painiketta."
 
-#: rolesbuttons\rolesbuttons.py:401
+#: rolesbuttons/rolesbuttons.py:447
 msgid "I wasn't watching for this button on this message."
 msgstr "En katsonut tätä painiketta tässä viestissä."
 
-#: rolesbuttons\rolesbuttons.py:418 rolesbuttons\rolesbuttons.py:435
+#: rolesbuttons/rolesbuttons.py:462 rolesbuttons/rolesbuttons.py:479
 msgid "Roles-buttons cleared for this message."
 msgstr "Roolit-painikkeet tyhjennetty tätä viestiä varten."
 
-#: rolesbuttons\rolesbuttons.py:422
+#: rolesbuttons/rolesbuttons.py:466
 #, docstring
 msgid "Clear all roles-buttons for a message."
 msgstr "Tyhjennä kaikki viestin roolit-painikkeet."
 
-#: rolesbuttons\rolesbuttons.py:440
+#: rolesbuttons/rolesbuttons.py:484
 #, docstring
 msgid "List all roles-buttons of this server or display the settings for a specific one."
 msgstr "Luetteloi kaikki tämän palvelimen roolipainikkeet tai näytä tietyn roolin asetukset."
 
-#: rolesbuttons\rolesbuttons.py:454
+#: rolesbuttons/rolesbuttons.py:498
 msgid "No roles-buttons in this server."
 msgstr "Tällä palvelimella ei ole roolipainikkeita."
 
-#: rolesbuttons\rolesbuttons.py:456
+#: rolesbuttons/rolesbuttons.py:500
 msgid "Roles Buttons"
 msgstr "Roolit-painikkeet"
 
-#: rolesbuttons\rolesbuttons.py:457
+#: rolesbuttons/rolesbuttons.py:501
 msgid "There is {len_roles_buttons} roles buttons in this server."
 msgstr "Tällä palvelimella on {len_roles_buttons} roolipainikkeet."
 
-#: rolesbuttons\rolesbuttons.py:467
+#: rolesbuttons/rolesbuttons.py:511
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Viestin hyppylinkki: {message_jump_link}\n"
 
-#: rolesbuttons\rolesbuttons.py:488
+#: rolesbuttons/rolesbuttons.py:532
 #, docstring
 msgid "Clear all roles-buttons for a guild."
 msgstr "Tyhjennä killan kaikki roolit-nappulat."
 
-#: rolesbuttons\rolesbuttons.py:490
+#: rolesbuttons/rolesbuttons.py:534
 msgid "All roles-buttons purged."
 msgstr "Kaikki roolit-painikkeet puhdistettu."
-

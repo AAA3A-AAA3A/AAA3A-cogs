@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: ctrlz/converters.py:16
+msgid "Invalid action."
+msgstr "Acción no válida."
+
+#: ctrlz/converters.py:28
+msgid "Invalid datetime format. Expected format is ISO (`YYYY-MM-DDTHH:MM:SS`)."
+msgstr "Formato de fecha y hora no válido. El formato esperado es ISO (`YYYY-MM-DDTHH:MM:SS`)."
+
+#: ctrlz/converters.py:35
+msgid "The date must be within the last 7 days."
+msgstr "La fecha tiene que ser de los últimos 7 días."
+
+#: ctrlz/ctrlz.py:27 ctrlz/ctrlz.py:33 ctrlz/ctrlz.py:48 ctrlz/ctrlz.py:54
+#: ctrlz/ctrlz.py:60 ctrlz/ctrlz.py:73
+msgid "The target of the audit log was not found."
+msgstr "No se ha encontrado el objetivo del registro de auditoría."
+
+#: ctrlz/ctrlz.py:205
+#, docstring
+msgid "Revert some actions in servers, from the audit logs!"
+msgstr "¡Deshaz algunas acciones en los servidores a partir de los registros de auditoría!"
+
+#: ctrlz/ctrlz.py:259
+msgid "Channel Create"
+msgstr "Crear canal"
+
+#: ctrlz/ctrlz.py:260
+msgid "Overwrite Create"
+msgstr "Sobrescribir Crear"
+
+#: ctrlz/ctrlz.py:261
+msgid "Ban"
+msgstr "Bloquear"
+
+#: ctrlz/ctrlz.py:262
+msgid "Bot Add"
+msgstr "Añadir bot"
+
+#: ctrlz/ctrlz.py:263
+msgid "Role Create"
+msgstr "Crear rol"
+
+#: ctrlz/ctrlz.py:264
+msgid "Invite Create"
+msgstr "Invitar Crear"
+
+#: ctrlz/ctrlz.py:265
+msgid "Webhook Create"
+msgstr "Crear un webhook"
+
+#: ctrlz/ctrlz.py:266
+msgid "Emoji Create"
+msgstr "Crear emojis"
+
+#: ctrlz/ctrlz.py:267
+msgid "Message Pin"
+msgstr "Fijar mensaje"
+
+#: ctrlz/ctrlz.py:268
+msgid "Integration Create"
+msgstr "Integración Crear"
+
+#: ctrlz/ctrlz.py:269
+msgid "Stage Instance Create"
+msgstr "Crear una instancia de Stage"
+
+#: ctrlz/ctrlz.py:270
+msgid "Sticker Create"
+msgstr "Crear pegatinas"
+
+#: ctrlz/ctrlz.py:271
+msgid "Scheduled Event Create"
+msgstr "Crear evento programado"
+
+#: ctrlz/ctrlz.py:272
+msgid "Thread Create"
+msgstr "Crear hilo"
+
+#: ctrlz/ctrlz.py:273
+msgid "Automod Rule Create"
+msgstr "Creación automática de reglas"
+
+#: ctrlz/ctrlz.py:276
+msgid "Guild Update"
+msgstr "Actualización del clan"
+
+#: ctrlz/ctrlz.py:277
+msgid "Channel Update"
+msgstr "Actualización del canal"
+
+#: ctrlz/ctrlz.py:278
+msgid "Overwrite Update"
+msgstr "Actualización de sobrescritura"
+
+#: ctrlz/ctrlz.py:279
+msgid "Member Update"
+msgstr "Actualización para los miembros"
+
+#: ctrlz/ctrlz.py:280
+msgid "Member Role Update"
+msgstr "Actualización de los roles de los miembros"
+
+#: ctrlz/ctrlz.py:281
+msgid "Role Update"
+msgstr "Actualización de roles"
+
+#: ctrlz/ctrlz.py:282
+msgid "Webhook Update"
+msgstr "Actualización de Webhook"
+
+#: ctrlz/ctrlz.py:283
+msgid "Emoji Update"
+msgstr "Actualización de emojis"
+
+#: ctrlz/ctrlz.py:284
+msgid "Stage Instance Update"
+msgstr "Actualización de la instancia de Stage"
+
+#: ctrlz/ctrlz.py:285
+msgid "Sticker Update"
+msgstr "Actualización de pegatinas"
+
+#: ctrlz/ctrlz.py:286
+msgid "Scheduled Event Update"
+msgstr "Actualización de eventos programados"
+
+#: ctrlz/ctrlz.py:287
+msgid "Thread Update"
+msgstr "Actualización del hilo"
+
+#: ctrlz/ctrlz.py:288
+msgid "Automod Rule Update"
+msgstr "Actualización de las reglas de Automod"
+
+#: ctrlz/ctrlz.py:291
+msgid "Channel Delete"
+msgstr "Eliminar canal"
+
+#: ctrlz/ctrlz.py:292
+msgid "Overwrite Delete"
+msgstr "Sobrescribir Eliminar"
+
+#: ctrlz/ctrlz.py:293
+msgid "Unban"
+msgstr "Desbloquear"
+
+#: ctrlz/ctrlz.py:294
+msgid "Role Delete"
+msgstr "Eliminar rol"
+
+#: ctrlz/ctrlz.py:295
+msgid "Invite Delete"
+msgstr "Eliminar invitación"
+
+#: ctrlz/ctrlz.py:296
+msgid "Webhook Delete"
+msgstr "Eliminar webhook"
+
+#: ctrlz/ctrlz.py:297
+msgid "Message Unpin"
+msgstr "Desanclar mensaje"
+
+#: ctrlz/ctrlz.py:298
+msgid "Scheduled Event Delete"
+msgstr "Eliminación de un evento programado"
+
+#: ctrlz/ctrlz.py:299
+msgid "Automod Rule Delete"
+msgstr "Regla de eliminación automática"
+
+#: ctrlz/ctrlz.py:321 ctrlz/ctrlz.py:405
+msgid "Unknown audit log action."
+msgstr "Acción desconocida en el registro de auditoría."
+
+#: ctrlz/ctrlz.py:323
+msgid "Audit Log — {label}"
+msgstr "Registro de auditoría — {label}"
+
+#: ctrlz/ctrlz.py:333
+msgid "Target:"
+msgstr "Destinatarios:"
+
+#: ctrlz/ctrlz.py:347
+msgid "Reason:"
+msgstr "Motivo:"
+
+#: ctrlz/ctrlz.py:368
+msgid "Before:"
+msgstr "Antes:"
+
+#: ctrlz/ctrlz.py:384
+msgid "After:"
+msgstr "Después:"
+
+#: ctrlz/ctrlz.py:407
+msgid "The audit log has already been reverted."
+msgstr "El registro de auditoría ya se ha revertido."
+
+#: ctrlz/ctrlz.py:414
+msgid "I don't have the necessary permissions or the target of the audit log is higher than me."
+msgstr "No tengo los permisos necesarios o el destinatario del registro de auditoría tiene un nivel superior al mío."
+
+#: ctrlz/ctrlz.py:420
+msgid "An error occurred while reverting the audit log:\n"
+msgstr "Se ha producido un error al restaurar el registro de auditoría:\n"
+
+#: ctrlz/ctrlz.py:446
+#, docstring
+msgid "Revert some actions in servers, from the audit logs."
+msgstr "Deshacer algunas acciones en los servidores, a partir de los registros de auditoría."
+
+#: ctrlz/ctrlz.py:458
+#, docstring
+msgid "View the audit logs that can be reverted."
+msgstr "Echa un vistazo a los registros de auditoría que se pueden revertir."
+
+#: ctrlz/ctrlz.py:467 ctrlz/ctrlz.py:495
+msgid "No audit logs found."
+msgstr "No se han encontrado registros de auditoría."
+
+#: ctrlz/ctrlz.py:483
+#, docstring
+msgid "Revert all the audit logs that can be reverted.\n"
+"\n"
+"        You can choose the audit logs to ignore.\n"
+"        "
+msgstr "Deshaz todos los registros de auditoría que se puedan deshacer.\n"
+"\n"
+"Puedes elegir qué registros de auditoría quieres ignorar."
+
+#: ctrlz/views.py:21
+msgid "Create Actions"
+msgstr "Crear acciones"
+
+#: ctrlz/views.py:22
+msgid "Update Actions"
+msgstr "Acciones de actualización"
+
+#: ctrlz/views.py:23
+msgid "Delete Actions"
+msgstr "Acciones de eliminación"
+
+#: ctrlz/views.py:24 ctrlz/views.py:271
+msgid "Revert"
+msgstr "Deshacer"
+
+#: ctrlz/views.py:29
+msgid "You are not allowed to use this interaction."
+msgstr "No puedes usar esta interacción."
+
+#: ctrlz/views.py:258
+msgid "✅ This Audit Log has been reverted successfully."
+msgstr "✅ Este registro de auditoría se ha revertido correctamente."
+
+#: ctrlz/views.py:293
+msgid "Already Reverted"
+msgstr "Ya revertido"
+
+#: ctrlz/views.py:307
+msgid "Ignore"
+msgstr "Ignorar"
+
+#: ctrlz/views.py:310
+msgid "Unignore"
+msgstr "Dejar de ignorar"
+
+#: ctrlz/views.py:342
+msgid "Are you sure you want to revert all these audit logs?"
+msgstr "¿Estás seguro de que quieres revertir todos estos registros de auditoría?"
+
+#: ctrlz/views.py:358
+msgid "❌ There are no audit logs to revert."
+msgstr "❌ No hay registros de auditoría que se puedan revertir."
+
+#: ctrlz/views.py:363
+msgid "Reverting Audit Logs..."
+msgstr "Revertido el registro de auditoría..."
+
+#: ctrlz/views.py:364
+msgid "This may take a while."
+msgstr "Esto puede tardar un rato."
+
+#: ctrlz/views.py:368 ctrlz/views.py:408
+msgid "Progression:"
+msgstr "Progreso:"
+
+#: ctrlz/views.py:372 ctrlz/views.py:414
+msgid "Errors:"
+msgstr "Errores:"
+
+#: ctrlz/views.py:373
+msgid "No errors yet."
+msgstr "De momento no hay errores."
+
+#: ctrlz/views.py:423
+msgid "❌ Errors..."
+msgstr "❌ Errores..."
+
+#: ctrlz/views.py:431
+msgid "✅ All Audit Logs have been reverted successfully."
+msgstr "✅ Se han restablecido correctamente todos los registros de auditoría."

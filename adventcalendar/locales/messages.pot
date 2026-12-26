@@ -2,384 +2,394 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: adventcalendar\adventcalendar.py:31
+#: adventcalendar/adventcalendar.py:33
 #, docstring
 msgid ""
 "Set up an Advent Calendar for your members, with custom rewards or messages "
-"each day! Work in december only..."
+"each day! Works in December only..."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:178
+#: adventcalendar/adventcalendar.py:205
 msgid "*Advent0Calendar*"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:310
+#: adventcalendar/adventcalendar.py:342
 msgid "Merry4Christmas!"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:421
+#: adventcalendar/adventcalendar.py:455
 msgid "🎁 You've received a **new role**! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:422
+#: adventcalendar/adventcalendar.py:456
 msgid "You've received the {role} role!"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:447
+#: adventcalendar/adventcalendar.py:480
 msgid "🎁 You've received a **temporary role**! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:448
+#: adventcalendar/adventcalendar.py:481
 msgid "You've received the {role} role **for {duration_string}**!"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:460
+#: adventcalendar/adventcalendar.py:494
 msgid "🎁 You've received **{amount} credits**! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:470
+#: adventcalendar/adventcalendar.py:504
 msgid "🎁 You've received **{amount} XP**! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:485
+#: adventcalendar/adventcalendar.py:520
 msgid "Advent Calendar — {member.display_name} received a **custom reward**"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:493
+#: adventcalendar/adventcalendar.py:528
 msgid "Member:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:494
+#: adventcalendar/adventcalendar.py:529
 msgid "Reward label:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:520
+#: adventcalendar/adventcalendar.py:555
 msgid "🎁 You will receive **{label}**! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:521
+#: adventcalendar/adventcalendar.py:556
 msgid "Please wait for a staff member to give you your reward."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:528
+#: adventcalendar/adventcalendar.py:563
 msgid "🎁 Here's a **message** for you! 🎁"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:551
+#: adventcalendar/adventcalendar.py:582
+#, docstring
+msgid "Open your Advent Calendar box for the day!"
+msgstr ""
+
+#: adventcalendar/adventcalendar.py:587
 msgid ""
 "The Advent Calendar is only available in December. **Come back in "
 "{interval_string}!** 🎄"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:560
+#: adventcalendar/adventcalendar.py:596
 msgid "The Advent Calendar is not enabled in this server."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:566
+#: adventcalendar/adventcalendar.py:602
 msgid "You don't have the required roles to access the Advent Calendar."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:570
+#: adventcalendar/adventcalendar.py:606
 msgid "You're not allowed to access the Advent Calendar."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:580
+#: adventcalendar/adventcalendar.py:616
 msgid ""
 "🎄 Here's your surprise for **day {today_day}** of the Advent Calendar! 🎄"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:588
+#: adventcalendar/adventcalendar.py:624
 msgid "🎄 You didn't get anything today, **come back tomorrow!** 🎄"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:592
+#: adventcalendar/adventcalendar.py:628
 msgid ""
-"You've already opened your box for the day, **come back <t:{timestamp}:R>!**"
-" 😉 Here's your current Advent Calendar!"
+"You've already opened your box for the day, **come back {timestamp}!** 😉 "
+"Here's your current Advent Calendar!"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:609
+#: adventcalendar/adventcalendar.py:647
 msgid "🎄 You've opened all the boxes! 🎄"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:612
+#: adventcalendar/adventcalendar.py:650
 msgid " Here's your **final surprise**!"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:654
+#: adventcalendar/adventcalendar.py:686
+#, docstring
+msgid "Set up the Advent Calendar for your server."
+msgstr ""
+
+#: adventcalendar/adventcalendar.py:691
 #, docstring
 msgid "Set up the rewards for each day of the Advent Calendar."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:662
+#: adventcalendar/adventcalendar.py:702
 #, docstring
 msgid "Get the Advent Calendar for a member."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:666 adventcalendar\adventcalendar.py:698
-#: adventcalendar\adventcalendar.py:734 adventcalendar\adventcalendar.py:828
+#: adventcalendar/adventcalendar.py:706 adventcalendar/adventcalendar.py:742
+#: adventcalendar/adventcalendar.py:778 adventcalendar/adventcalendar.py:872
 msgid "The Advent Calendar is only available in December."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:670
+#: adventcalendar/adventcalendar.py:710
 msgid "Advent Calendar"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:694
+#: adventcalendar/adventcalendar.py:738
 #, docstring
 msgid "Get the stats of the Advent Calendar for a member."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:702 adventcalendar\adventcalendar.py:744
+#: adventcalendar/adventcalendar.py:746 adventcalendar/adventcalendar.py:788
 msgid "Advent Calendar Stats"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:715
+#: adventcalendar/adventcalendar.py:759
 msgid "Opened Days:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:730
+#: adventcalendar/adventcalendar.py:774
 #, docstring
 msgid "Get the stats of the Advent Calendar for the server."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:753
+#: adventcalendar/adventcalendar.py:797
 msgid "Total Boxes Opened:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:754
+#: adventcalendar/adventcalendar.py:798
 msgid "{total_boxes_opened} Boxe{s}"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:761
+#: adventcalendar/adventcalendar.py:805
 msgid "Members with All Boxes Opened:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:762
+#: adventcalendar/adventcalendar.py:806
 msgid "{members_all_boxes_opened} Member{s}"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:770
+#: adventcalendar/adventcalendar.py:814
 msgid "Today Boxes Opened:"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:771
+#: adventcalendar/adventcalendar.py:815
 msgid "{today_boxes_opened} Boxe{s}"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:799
+#: adventcalendar/adventcalendar.py:843
 msgid "Opened Boxes"
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:824
+#: adventcalendar/adventcalendar.py:868
 #, docstring
 msgid ""
 "Ping all members who have opened all boxes until yesterday and have not "
 "opened today's box."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:839
+#: adventcalendar/adventcalendar.py:883
 msgid "No member to ping."
 msgstr ""
 
-#: adventcalendar\adventcalendar.py:840
+#: adventcalendar/adventcalendar.py:884
 msgid ""
 "**You haven't opened your box of the 🎄 Advent Calendar 🎄 for today yet! ^^**\n"
 "\n"
 msgstr ""
 
-#: adventcalendar\view.py:20
+#: adventcalendar/view.py:20
 msgid "Role"
 msgstr ""
 
-#: adventcalendar\view.py:21
+#: adventcalendar/view.py:21
 msgid "Temp Role"
 msgstr ""
 
-#: adventcalendar\view.py:22
+#: adventcalendar/view.py:22
 msgid "Bank Credits"
 msgstr ""
 
-#: adventcalendar\view.py:23
+#: adventcalendar/view.py:23
 msgid "LevelUp XP"
 msgstr ""
 
-#: adventcalendar\view.py:24 adventcalendar\view.py:670
+#: adventcalendar/view.py:24 adventcalendar/view.py:689
 msgid "Custom Reward"
 msgstr ""
 
-#: adventcalendar\view.py:25 adventcalendar\view.py:712
+#: adventcalendar/view.py:25 adventcalendar/view.py:732
 msgid "Message"
 msgstr ""
 
-#: adventcalendar\view.py:26 adventcalendar\view.py:754
+#: adventcalendar/view.py:26 adventcalendar/view.py:775
 msgid "Nothing"
 msgstr ""
 
-#: adventcalendar\view.py:27
+#: adventcalendar/view.py:27
 msgid "Clear"
 msgstr ""
 
-#: adventcalendar\view.py:28
+#: adventcalendar/view.py:28
 msgid "Clear All"
 msgstr ""
 
-#: adventcalendar\view.py:44
+#: adventcalendar/view.py:44
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: adventcalendar\view.py:64
+#: adventcalendar/view.py:65
 msgid "🎄 Final (24 boxes opened) 🎄"
 msgstr ""
 
-#: adventcalendar\view.py:66
+#: adventcalendar/view.py:67
 msgid "🎄 Rewards for Day {day} 🎄"
 msgstr ""
 
-#: adventcalendar\view.py:94
+#: adventcalendar/view.py:95
 msgid "• Role Reward ({priority} ; {percent}{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:115
+#: adventcalendar/view.py:117
 msgid ""
 "• Temp Role Reward ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:133
+#: adventcalendar/view.py:136
 msgid ""
 "• Bank Credits Reward ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:151
+#: adventcalendar/view.py:155
 msgid ""
 "• LevelUp XP Reward ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:169
+#: adventcalendar/view.py:174
 msgid "• Custom Reward ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:187
+#: adventcalendar/view.py:193
 msgid "• Message ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:205
+#: adventcalendar/view.py:212
 msgid "• Nothing ({priority} ; {percent}%{multiplied_priority_percent})"
 msgstr ""
 
-#: adventcalendar\view.py:375
+#: adventcalendar/view.py:383
 msgid "Are you sure you want to clear all rewards for day {day}?"
 msgstr ""
 
-#: adventcalendar\view.py:379
+#: adventcalendar/view.py:387
 msgid "Are you sure you want to clear all final rewards?"
 msgstr ""
 
-#: adventcalendar\view.py:408
+#: adventcalendar/view.py:416
 msgid "Are you sure you want to clear all rewards?"
 msgstr ""
 
-#: adventcalendar\view.py:427
+#: adventcalendar/view.py:440
 msgid "Priority:"
 msgstr ""
 
-#: adventcalendar\view.py:428
+#: adventcalendar/view.py:441
 msgid "Enter the priority of the reward..."
 msgstr ""
 
-#: adventcalendar\view.py:436
+#: adventcalendar/view.py:449
 msgid "Priority Multiplier (for configured roles):"
 msgstr ""
 
-#: adventcalendar\view.py:437
+#: adventcalendar/view.py:450
 msgid "Keep empty if you don't want this feature..."
 msgstr ""
 
-#: adventcalendar\view.py:449
+#: adventcalendar/view.py:462
 msgid "I can't assign this role."
 msgstr ""
 
-#: adventcalendar\view.py:451
+#: adventcalendar/view.py:464
 msgid "This role is higher than your top role."
 msgstr ""
 
-#: adventcalendar\view.py:457
+#: adventcalendar/view.py:470
 msgid "Role Reward"
 msgstr ""
 
-#: adventcalendar\view.py:461
+#: adventcalendar/view.py:474
 msgid "Role:"
 msgstr ""
 
-#: adventcalendar\view.py:462
+#: adventcalendar/view.py:475
 msgid "Enter the role name/ID..."
 msgstr ""
 
-#: adventcalendar\view.py:505
+#: adventcalendar/view.py:519
 msgid "Temp Role Reward"
 msgstr ""
 
-#: adventcalendar\view.py:508
+#: adventcalendar/view.py:522
 msgid "Duration:"
 msgstr ""
 
-#: adventcalendar\view.py:509
+#: adventcalendar/view.py:523
 msgid "Enter the duration..."
 msgstr ""
 
-#: adventcalendar\view.py:568
+#: adventcalendar/view.py:583
 msgid "Bank Credits Reward"
 msgstr ""
 
-#: adventcalendar\view.py:571
+#: adventcalendar/view.py:586
 msgid "Bank Credits Amount:"
 msgstr ""
 
-#: adventcalendar\view.py:572
+#: adventcalendar/view.py:587
 msgid "Enter the bank credits amount to give..."
 msgstr ""
 
-#: adventcalendar\view.py:596
+#: adventcalendar/view.py:611
 msgid "The bank credits amount must be a positive number."
 msgstr ""
 
-#: adventcalendar\view.py:619
+#: adventcalendar/view.py:636
 msgid "LevelUp XP Reward"
 msgstr ""
 
-#: adventcalendar\view.py:622
+#: adventcalendar/view.py:639
 msgid "LevelUp XP amount:"
 msgstr ""
 
-#: adventcalendar\view.py:623
+#: adventcalendar/view.py:640
 msgid "Enter the XP amount..."
 msgstr ""
 
-#: adventcalendar\view.py:647
+#: adventcalendar/view.py:664
 msgid "The XP amount must be a positive number."
 msgstr ""
 
-#: adventcalendar\view.py:673
+#: adventcalendar/view.py:692
 msgid "Label:"
 msgstr ""
 
-#: adventcalendar\view.py:674
+#: adventcalendar/view.py:693
 msgid "Enter the label..."
 msgstr ""
 
-#: adventcalendar\view.py:715
+#: adventcalendar/view.py:735
 msgid "Message:"
 msgstr ""
 
-#: adventcalendar\view.py:716
+#: adventcalendar/view.py:736
 msgid "Enter the message..."
 msgstr ""

@@ -17,42 +17,71 @@ msgstr ""
 "X-Crowdin-File-ID: 138\n"
 "Language: fr_FR\n"
 
-#: discordsearch\discordsearch.py:34
+#: discordsearch/discordsearch.py:34
 #, docstring
 msgid "A cog to edit roles!"
 msgstr "Un cog pour modifier les rôles !"
 
-#: discordsearch\discordsearch.py:98
+#: discordsearch/discordsearch.py:52
+#, docstring
+msgid "Search for a message on Discord in a channel.\n"
+"\n"
+"        Warning: The bot uses the api for each search.\n"
+"        Arguments:\n"
+"        `--author @user1 --author user2#1234 --author 0123456789`\n"
+"        `--mention @user1 --mention user2#1234 --mention 0123456789`\n"
+"        `--before now`\n"
+"        `--after \"25/12/2000 00h00\"`\n"
+"        `--pinned true`\n"
+"        `--content \"AAA3A-cogs\"`\n"
+"        `--regex \"\\[p\\]\"`\n"
+"        `--contain link --contain embed --contain file`\n"
+"        `--limit 100` (It's the limit of the number of messages taken into account in the search, not the number of results.)\n"
+"        "
+msgstr "Rechercher un message dans un salon Discord.\n"
+"\n"
+"Attention : le bot utilise l'API à chaque recherche.\n"
+"Arguments :\n"
+"`--author @user1 --author user2#1234 --author 0123456789`\n"
+"`--mention @user1 --mention user2#1234 --mention 0123456789`\n"
+"`--before now`\n"
+"`--after \"25/12/2000 00h00\"`\n"
+"`--pinned true`\n"
+"`--content \"AAA3A-cogs\"`\n"
+"`--regex \"\\[p\\]\"`\n"
+"`--contain link --contain embed --contain file`\n"
+"`--limit 100` (C'est la limite du nombre de messages pris en compte dans la recherche, pas du nombre de résultats.)"
+
+#: discordsearch/discordsearch.py:98
 msgid "You must provide at least one parameter."
 msgstr "Vous devez fournir au moins un paramètre."
 
-#: discordsearch\discordsearch.py:159
+#: discordsearch/discordsearch.py:160
 msgid "Your regex process took too long. Removing from memory."
 msgstr "Votre processus de regex a pris trop de temps. Suppression de la mémoire."
 
-#: discordsearch\discordsearch.py:165
+#: discordsearch/discordsearch.py:166
 msgid "There is an error in your regex.\n"
 "{e}"
 msgstr "Il y a une erreur dans votre regex.\n"
 "{e}"
 
-#: discordsearch\discordsearch.py:203
+#: discordsearch/discordsearch.py:207
 msgid "Look at the original message."
-msgstr "Regardez le message original."
+msgstr "Voir le message d'origine."
 
-#: discordsearch\discordsearch.py:219
+#: discordsearch/discordsearch.py:222
 msgid "Search in #{channel.name} ({channel.id})"
 msgstr "Recherche dans #{channel.name} ({channel.id})"
 
-#: discordsearch\discordsearch.py:220
+#: discordsearch/discordsearch.py:223
 msgid "Sorry, I could not find any results."
 msgstr "Désolé, je n'ai trouvé aucun résultat."
 
-#: discordsearch\discordsearch.py:233
+#: discordsearch/discordsearch.py:236
 msgid "Search in #{channel.name} ({channel.id}) in {total}s"
-msgstr "Recherche dans #{channel.name} ({channel.id}) dans {total}s"
+msgstr "Recherche dans #{channel.name} ({channel.id}) en {total}s"
 
-#: discordsearch\discordsearch.py:245
+#: discordsearch/discordsearch.py:249
 msgid "Unrecognized date/time."
 msgstr "Date/heure non reconnue."
-

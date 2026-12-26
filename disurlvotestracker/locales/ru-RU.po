@@ -17,160 +17,179 @@ msgstr ""
 "X-Crowdin-File-ID: 330\n"
 "Language: ru_RU\n"
 
-#: disurlvotestracker\converter.py:21
+#: disurlvotestracker/converter.py:22
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "Роль {role.mention} является ролью интеграции бота, ее нельзя назначить или удалить."
 
-#: disurlvotestracker\converter.py:27
+#: disurlvotestracker/converter.py:28
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "Роль {role.mention} является интеграционной ролью и не может быть назначена или удалена."
 
-#: disurlvotestracker\converter.py:33
+#: disurlvotestracker/converter.py:34
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "Роль {role.mention} является ролью премиум-подписчика и может быть назначена или удалена только при Nitro boosting на сервере."
 
-#: disurlvotestracker\converter.py:39
+#: disurlvotestracker/converter.py:40
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "Роль {role.mention} выше, чем моя самая высокая роль в иерархии Раздора."
 
-#: disurlvotestracker\converter.py:45
+#: disurlvotestracker/converter.py:46
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "Роль {role.mention} выше, чем ваша высшая роль в иерархии Раздора."
 
-#: disurlvotestracker\dashboard_integration.py:38
-#: disurlvotestracker\dashboard_integration.py:72
-#: disurlvotestracker\disurlvotestracker.py:320
-#: disurlvotestracker\disurlvotestracker.py:352
+#: disurlvotestracker/dashboard_integration.py:50
+#: disurlvotestracker/dashboard_integration.py:107
+#: disurlvotestracker/disurlvotestracker.py:435
+#: disurlvotestracker/disurlvotestracker.py:489
+#: disurlvotestracker/disurlvotestracker.py:590
 msgid "DisurlVotesTracker is not enabled in this server."
 msgstr "Функция DisurlVotesTracker не включена на этом сервере."
 
-#: disurlvotestracker\dashboard_integration.py:46
+#: disurlvotestracker/dashboard_integration.py:64
 msgid "No votes found in this server."
 msgstr "На этом сервере не найдено ни одного голоса."
 
-#: disurlvotestracker\dashboard_integration.py:62
-#: disurlvotestracker\dashboard_integration.py:106
+#: disurlvotestracker/dashboard_integration.py:84
+#: disurlvotestracker/dashboard_integration.py:149
 msgid "Total: {total} vote{s}"
 msgstr "Итого: {total} голосовать{s}"
 
-#: disurlvotestracker\dashboard_integration.py:90
+#: disurlvotestracker/dashboard_integration.py:129
 msgid "No monthly votes found in this server."
 msgstr "На этом сервере не найдено ни одного ежемесячного голосования."
 
-#: disurlvotestracker\disurlvotestracker.py:27
+#: disurlvotestracker/disurlvotestracker.py:41
 #, docstring
 msgid "Track votes on Disurl, assign roles to voters and remind them to vote!"
 msgstr "Отслеживайте голоса на Disurl, назначайте роли избирателям и напоминайте им о необходимости проголосовать!"
 
-#: disurlvotestracker\disurlvotestracker.py:181
+#: disurlvotestracker/disurlvotestracker.py:198
 msgid "Voted on Disurl! (12 hours)"
 msgstr "Проголосовал на Disurl! (12 часов)"
 
-#: disurlvotestracker\disurlvotestracker.py:196
+#: disurlvotestracker/disurlvotestracker.py:240
 msgid "New vote for {guild.name}!"
 msgstr "Новый голос за {guild.name}!"
 
-#: disurlvotestracker\disurlvotestracker.py:199
+#: disurlvotestracker/disurlvotestracker.py:249
 msgid "{member.mention} voted on Disurl!\n"
-"`{number_member_votes} vote{s_1} this month & {number_member_monthly_votes} lifetime vote{s_2}`"
-msgstr "{member.mention} проголосовали на Disurl!\n"
-"`{number_member_votes} проголосовать{s_1} в этом месяце & {number_member_monthly_votes} пожизненное голосование{s_2}`"
+"`{number_member_monthly_votes} vote{s_2} this month & {number_member_votes} lifetime vote{s_1}`"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:208
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:260
+msgid "\n"
+"\n"
 "{member.display_name} received the role {voters_role.mention} for the next 12 hours."
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "{member.display_name} получил роль {voters_role.mention} на следующие 12 часов."
 
-#: disurlvotestracker\disurlvotestracker.py:209
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:263
+msgid "\n"
+"\n"
 "You could vote on [Disurl](https://disurl.me/server/{guild.id}/vote) here again in 12 hours!"
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "Вы можете проголосовать за [Disurl](https://disurl.me/server/{guild.id}/vote) здесь снова через 12 часов!"
 
-#: disurlvotestracker\disurlvotestracker.py:210
-msgid "Thanks for supporting the server! | User ID: {member.id}"
-msgstr "Спасибо за поддержку сервера! | ID пользователя: {member.id}"
+#: disurlvotestracker/disurlvotestracker.py:267
+msgid "Thanks for supporting this server! | User ID: {member.id}"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:266
+#: disurlvotestracker/disurlvotestracker.py:344
 msgid "Voters role expired! (12 hours)"
 msgstr "Роль избирателя истекла! (12 часов)"
 
-#: disurlvotestracker\disurlvotestracker.py:275
+#: disurlvotestracker/disurlvotestracker.py:361
 msgid "Vote on Disurl!"
 msgstr "Голосуйте за Дисурла!"
 
-#: disurlvotestracker\disurlvotestracker.py:277
-msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting the server!**"
-msgstr "{member.mention}, не забудьте проголосовать на **[Disurl](https://disurl.me/server/{guild.id}/vote)**! Вы можете проголосовать еще раз через 12 часов после этого голосования. **Спасибо за поддержку сервера!**"
+#: disurlvotestracker/disurlvotestracker.py:366
+msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting this server!**"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:318
+#: disurlvotestracker/disurlvotestracker.py:428
+#, docstring
+msgid "Commands to interact with DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:432
 #, docstring
 msgid "Show the lifetime leaderboard of voters."
 msgstr "Покажите таблицу результатов голосования за все время."
 
-#: disurlvotestracker\disurlvotestracker.py:328
-#: disurlvotestracker\disurlvotestracker.py:370
+#: disurlvotestracker/disurlvotestracker.py:446
+#: disurlvotestracker/disurlvotestracker.py:514
 msgid "No voters found."
 msgstr "Избирателей не найдено."
 
-#: disurlvotestracker\disurlvotestracker.py:330
+#: disurlvotestracker/disurlvotestracker.py:448
 msgid "Leaderboard"
 msgstr "Таблица лидеров"
 
-#: disurlvotestracker\disurlvotestracker.py:333
+#: disurlvotestracker/disurlvotestracker.py:452
 msgid "{ctx.guild.name} | {total} Lifetime Vote{s}"
 msgstr "{ctx.guild.name} | {total} Пожизненное голосование{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:336
+#: disurlvotestracker/disurlvotestracker.py:462
 msgid "You are at position {author_index} with {number_member_lifetime_votes} vote{s}."
 msgstr "Вы находитесь на позиции {author_index} с голосованием {number_member_lifetime_votes}{s}."
 
-#: disurlvotestracker\disurlvotestracker.py:350
+#: disurlvotestracker/disurlvotestracker.py:486
 #, docstring
 msgid "Show the monthly leaderboard of voters."
 msgstr "Покажите ежемесячную таблицу лидеров голосования."
 
-#: disurlvotestracker\disurlvotestracker.py:372
+#: disurlvotestracker/disurlvotestracker.py:516
 msgid "Monthly Leaderboard"
 msgstr "Ежемесячная таблица лидеров"
 
-#: disurlvotestracker\disurlvotestracker.py:375
+#: disurlvotestracker/disurlvotestracker.py:520
 msgid "{ctx.guild.name} | {total} Monthly Vote{s}"
 msgstr "{ctx.guild.name} | {total} Ежемесячное голосование{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:378
+#: disurlvotestracker/disurlvotestracker.py:530
 msgid "You are at position {author_index} with {number_member_monthly_votes} vote{s}."
 msgstr "Вы находитесь на позиции {author_index} с голосованием {number_member_monthly_votes}{s}."
 
-#: disurlvotestracker\disurlvotestracker.py:400
+#: disurlvotestracker/disurlvotestracker.py:556
+#, docstring
+msgid "Commands to configure DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:561
 #, docstring
 msgid "Instructions on how to set up DisurlVotesTracker."
 msgstr "Инструкции по настройке DisurlVotesTracker."
 
-#: disurlvotestracker\disurlvotestracker.py:403
+#: disurlvotestracker/disurlvotestracker.py:564
 msgid "Red-Web-Dashboard is not installed. Check <https://red-web-dashboard.readthedocs.io>."
 msgstr "Red-Web-Dashboard не установлен. Проверьте <https://red-web-dashboard.readthedocs.io>."
 
-#: disurlvotestracker\disurlvotestracker.py:408
+#: disurlvotestracker/disurlvotestracker.py:569
 msgid "You can't access the Dashboard."
 msgstr "Вы не можете получить доступ к панели управления."
 
-#: disurlvotestracker\disurlvotestracker.py:410
+#: disurlvotestracker/disurlvotestracker.py:571
 msgid "DisurlVotesTracker Instructions"
 msgstr "Инструкции DisurlVotesTracker"
 
-#: disurlvotestracker\disurlvotestracker.py:412
-msgid "1. Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
-"2. Set the Disurl API authorization key with the key which you provided on Disurl.\n"
-"3. Set the votes channel where vote notifications will be sent.\n"
-"4. Set the optional the voters role that will be assigned to voters.\n"
-"5. Optionally, toggle the vote reminder.\n"
-"6. Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.7. Enable the cog."
-msgstr "1. Перейдите в [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) и установите URL веб-крюка на `{webhook_url}`.\n"
-"2. Установите ключ авторизации Disurl API на тот ключ, который вы указали в Disurl.\n"
-"3. Установите канал голосов, на который будут отправляться уведомления о голосовании.\n"
-"4. Установите необязательную роль избирателя, которая будет назначаться избирателям.\n"
-"5. По желанию включите напоминание о голосовании.\n"
-"6. Опционально задайте `custom_vote_message` и `custom_vote_reminder_message`.7. Включите шестеренку."
+#: disurlvotestracker/disurlvotestracker.py:573
+msgid "**1.** Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
+"**2.** Set the Disurl API authorization key with the key which you provided on Disurl.\n"
+"**3.** Set the votes channel where vote notifications will be sent.\n"
+"**4.** Set the optional the voters role that will be assigned to voters.\n"
+"**5.** Optionally, toggle the vote reminder.\n"
+"**6.** Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.\n"
+"**7.** Enable the cog."
+msgstr ""
 
+#: disurlvotestracker/disurlvotestracker.py:587
+#, docstring
+msgid "Reset the leaderboards."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:600
+#, docstring
+msgid "Get an embed for check loop status."
+msgstr ""

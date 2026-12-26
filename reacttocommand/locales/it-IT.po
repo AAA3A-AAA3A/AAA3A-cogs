@@ -17,74 +17,80 @@ msgstr ""
 "X-Crowdin-File-ID: 94\n"
 "Language: it_IT\n"
 
-#: reacttocommand\reacttocommand.py:66
+#: reacttocommand/reacttocommand.py:67
 #, docstring
 msgid "A cog to allow a user to execute a command by clicking on a reaction!"
 msgstr "Un ingranaggio per consentire all'utente di eseguire un comando facendo clic su una reazione!"
 
-#: reacttocommand\reacttocommand.py:249
+#: reacttocommand/reacttocommand.py:247
 #, docstring
-msgid "Add a reaction-command for a message.\n\n"
+msgid "Group of commands to use ReactToCommand."
+msgstr ""
+
+#: reacttocommand/reacttocommand.py:258
+#, docstring
+msgid "Add a reaction-command for a message.\n"
+"\n"
 "        There should be no prefix in the command.\n"
 "        The command will be invoked with the permissions of the user who clicked on the reaction.\n"
 "        This user must be able to see writing in the channel.\n"
 "        "
-msgstr "Aggiungere un comando di reazione per un messaggio.\n\n"
+msgstr "Aggiungere un comando di reazione per un messaggio.\n"
+"\n"
 "        Il comando non deve contenere alcun prefisso.\n"
 "        Il comando sarà invocato con i permessi dell'utente che ha cliccato sulla reazione.\n"
 "        Questo utente deve essere in grado di vedere la scrittura nel canale.\n"
 "        "
 
-#: reacttocommand\reacttocommand.py:263
+#: reacttocommand/reacttocommand.py:272
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to add reactions and to see the messages in that channel."
 msgstr "Non ho i permessi sufficienti sul canale in cui si trova il messaggio che hai specificato.\n"
 "Ho bisogno dei permessi per aggiungere reazioni e per vedere i messaggi in quel canale."
 
-#: reacttocommand\reacttocommand.py:273
+#: reacttocommand/reacttocommand.py:282
 msgid "You have not specified a correct command."
 msgstr "Non è stato specificato un comando corretto."
 
-#: reacttocommand\reacttocommand.py:279
+#: reacttocommand/reacttocommand.py:288
 msgid "An error has occurred. It is possible that the emoji you provided is invalid."
 msgstr "Si è verificato un errore. È possibile che l'emoji fornita non sia valida."
 
-#: reacttocommand\reacttocommand.py:286
+#: reacttocommand/reacttocommand.py:295
 msgid "Reaction-command added to this message."
 msgstr "Comando di reazione aggiunto a questo messaggio."
 
-#: reacttocommand\reacttocommand.py:290
+#: reacttocommand/reacttocommand.py:299
 #, docstring
 msgid "Remove a reaction-command for a message."
 msgstr "Rimuovere un comando di reazione per un messaggio."
 
-#: reacttocommand\reacttocommand.py:294 reacttocommand\reacttocommand.py:316
+#: reacttocommand/reacttocommand.py:303 reacttocommand/reacttocommand.py:325
 msgid "No reaction-command is configured for this message."
 msgstr "Per questo messaggio non è configurato alcun comando di reazione."
 
-#: reacttocommand\reacttocommand.py:298
+#: reacttocommand/reacttocommand.py:307
 msgid "I wasn't watching for this reaction on this message."
 msgstr "Non mi aspettavo questa reazione su questo messaggio."
 
-#: reacttocommand\reacttocommand.py:308
+#: reacttocommand/reacttocommand.py:317
 msgid "Reaction-command removed from this message."
 msgstr "Comando di reazione rimosso da questo messaggio."
 
-#: reacttocommand\reacttocommand.py:312
+#: reacttocommand/reacttocommand.py:321
 #, docstring
 msgid "Clear all reactions-commands for a message."
 msgstr "Cancella tutte le reazioni-comandi per un messaggio."
 
-#: reacttocommand\reacttocommand.py:325
+#: reacttocommand/reacttocommand.py:334
 msgid "Reactions-commands cleared for this message."
 msgstr "Reazioni-comandi annullati per questo messaggio."
 
-#: reacttocommand\reacttocommand.py:329
+#: reacttocommand/reacttocommand.py:338
 #, docstring
 msgid "Clear all reactions-commands for a guild."
 msgstr "Cancella tutti i comandi di reazione di una gilda."
 
-#: reacttocommand\reacttocommand.py:331
+#: reacttocommand/reacttocommand.py:340
 msgid "All reactions-commands purged."
 msgstr "Tutte le reazioni-comandi sono stati eliminati."
-

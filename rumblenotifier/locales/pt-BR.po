@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: rumblenotifier/rumblenotifier.py:23
+msgid "You can't set a role higher than your own."
+msgstr "Você não pode definir uma função de nível superior à sua."
+
+#: rumblenotifier/rumblenotifier.py:29
+#, docstring
+msgid "Ping a role when a rumble starts, and let members subscribe or unsubscribe from the notifications!"
+msgstr "Manda um ping para uma função quando começar uma confusão e deixa os membros se inscreverem ou cancelarem a inscrição nas notificações!"
+
+#: rumblenotifier/rumblenotifier.py:124
+msgid "⚔️ New Rumble battle! ⚔️"
+msgstr "⚔️ Nova batalha no Rumble! ⚔️"
+
+#: rumblenotifier/rumblenotifier.py:125
+msgid "I've notified the {length} member{s} of the {role} role."
+msgstr "Eu avisei os {length} membros {s} da função {role}."
+
+#: rumblenotifier/rumblenotifier.py:135
+msgid "Want to be notified in the future? Use the buttons below!"
+msgstr "Quer receber notificações no futuro? Usa os botões abaixo!"
+
+#: rumblenotifier/rumblenotifier.py:150
+#, docstring
+msgid "Settings for the RumbleNotifier cog."
+msgstr "Configurações da encog RumbleNotifier."
+
+#: rumblenotifier/views.py:15
+msgid "Unsubscribe"
+msgstr "Cancelar inscrição"
+
+#: rumblenotifier/views.py:16
+msgid "Subscribe"
+msgstr "Inscreva-se"
+
+#: rumblenotifier/views.py:33
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: rumblenotifier/views.py:43
+msgid "I don't have the required permissions to assign the role. Please contact an administrator."
+msgstr "Não tenho as permissões necessárias para atribuir a função. Fala com um administrador."
+
+#: rumblenotifier/views.py:66
+msgid "You are already unsubscribed from the Rumble notifications."
+msgstr "Você já cancelou a inscrição nas notificações do Rumble."
+
+#: rumblenotifier/views.py:74
+msgid "An error occurred while trying to remove the role. Please contact an administrator.\n"
+msgstr "Ocorreu um erro ao tentar remover a função. Fala com um administrador.\n"
+
+#: rumblenotifier/views.py:80
+msgid "You have been removed from the Rumble notifications."
+msgstr "Você foi removido das notificações do Rumble."
+
+#: rumblenotifier/views.py:96
+msgid "You are already subscribed to the Rumble notifications."
+msgstr "Você já está inscrito para receber as notificações do Rumble."
+
+#: rumblenotifier/views.py:104
+msgid "An error occurred while trying to add the role. Please contact an administrator.\n"
+msgstr "Ocorreu um erro ao tentar adicionar a função. Fala com um administrador.\n"
+
+#: rumblenotifier/views.py:110
+msgid "You have been added to the Rumble notifications."
+msgstr "Você foi adicionado às notificações do Rumble."

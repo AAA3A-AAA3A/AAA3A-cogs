@@ -2,150 +2,193 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-20 15:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: tickets\converters.py:21 tickets\tickets.py:735
+#: tickets/converters.py:20 tickets/tickets.py:1022
 msgid "This profile doesn't exist."
 msgstr ""
 
-#: tickets\converters.py:40
+#: tickets/converters.py:40
 msgid "You must set the forum channel before setting a forum tag."
 msgstr ""
 
-#: tickets\converters.py:55
+#: tickets/converters.py:55
 msgid ""
 "The forum tag ID provided doesn't exist. The available tags are: "
 "{available_tags}."
 msgstr ""
 
-#: tickets\converters.py:106
+#: tickets/converters.py:108
 msgid ""
 "I have to be the author of the message. You can use EmbedUtils by AAA3A to "
 "send one."
 msgstr ""
 
-#: tickets\converters.py:121
+#: tickets/converters.py:125
 msgid ""
 "Error parsing YAML. Please make sure the format is valid (a YAML validator "
 "may help)"
 msgstr ""
 
-#: tickets\converters.py:135
+#: tickets/converters.py:139
 msgid "You can only have 5 text inputs."
 msgstr ""
 
-#: tickets\converters.py:141
+#: tickets/converters.py:145
 msgid "The argument `/{count}/{arg}` is required in the YAML."
 msgstr ""
 
-#: tickets\converters.py:148
+#: tickets/converters.py:153
 msgid ""
 "The argument `/{count}/{arg}` is invalid in the YAML. Check the spelling."
 msgstr ""
 
-#: tickets\converters.py:154
+#: tickets/converters.py:159
 msgid ""
 "The argument `/modal/{count}/label` must be less than 45 characters long."
 msgstr ""
 
-#: tickets\converters.py:164 tickets\converters.py:170
+#: tickets/converters.py:169 tickets/converters.py:175
 msgid "The argument `/{count}/style` must be a number between 1 and 2."
 msgstr ""
 
-#: tickets\converters.py:193
+#: tickets/converters.py:197
 msgid "The argument `/{count}/required` must be a boolean (True or False)."
 msgstr ""
 
-#: tickets\converters.py:203
+#: tickets/converters.py:207
 msgid ""
 "The argument `/modal/{count}/default` must be less than 4000 characters "
 "long."
 msgstr ""
 
-#: tickets\converters.py:211
+#: tickets/converters.py:215
 msgid ""
 "The argument `/modal/{count}/placeholder` must be less than 100 characters "
 "long."
 msgstr ""
 
-#: tickets\converters.py:219
+#: tickets/converters.py:223
 msgid "The argument `/modal/{count}/min_length` must be between 0 and 1000."
 msgstr ""
 
-#: tickets\converters.py:227
+#: tickets/converters.py:231
 msgid "The argument `/modal/{count}/max_length` must be between 0 and 1000."
 msgstr ""
 
-#: tickets\tickets.py:45
-msgid "Event not found."
+#: tickets/tickets.py:55
+msgid "Ticket not found."
 msgstr ""
 
-#: tickets\tickets.py:51
+#: tickets/tickets.py:64
 msgid "You don't have permission to view the channel of this ticket."
 msgstr ""
 
-#: tickets\tickets.py:58
+#: tickets/tickets.py:71
 #, docstring
 msgid "Configure and manage a tickets system for your server!"
 msgstr ""
 
-#: tickets\tickets.py:547
+#: tickets/tickets.py:539
+msgid "The category {category.mention} is full (50 channels)."
+msgstr ""
+
+#: tickets/tickets.py:544
+msgid "This server has reached the limit of 500 channels."
+msgstr ""
+
+#: tickets/tickets.py:547
+msgid ""
+"The category {category.mention} is full (50 channels), and I don't have the "
+"permission to create a new one."
+msgstr ""
+
+#: tickets/tickets.py:554
+msgid "The tickets category {category.name} is full."
+msgstr ""
+
+#: tickets/tickets.py:561
+msgid ""
+"I couldn't create a new category.\n"
+"{error}"
+msgstr ""
+
+#: tickets/tickets.py:592
+msgid "Empty tickets category."
+msgstr ""
+
+#: tickets/tickets.py:825
 msgid "Jump to Ticket"
 msgstr ""
 
-#: tickets\tickets.py:596
+#: tickets/tickets.py:853
+msgid "This profile doesn't exist anymore."
+msgstr ""
+
+#: tickets/tickets.py:877
 msgid "Create a Ticket"
 msgstr ""
 
-#: tickets\tickets.py:619
+#: tickets/tickets.py:901
 msgid "Only the ticket owner can fill the answers."
 msgstr ""
 
-#: tickets\tickets.py:636
+#: tickets/tickets.py:918
 msgid "Fill Answers"
 msgstr ""
 
-#: tickets\tickets.py:684
+#: tickets/tickets.py:967
+msgid ""
+"I couldn't create the ticket.\n"
+"{error}"
+msgstr ""
+
+#: tickets/tickets.py:972
 msgid ""
 "❓ Your ticket has been created! Please wait for a staff member to assist you"
 " in {channel.mention}."
 msgstr ""
 
-#: tickets\tickets.py:704
+#: tickets/tickets.py:981
+#, docstring
+msgid "Create, manage and list tickets."
+msgstr ""
+
+#: tickets/tickets.py:991
 #, docstring
 msgid "Create a ticket."
 msgstr ""
 
-#: tickets\tickets.py:717
+#: tickets/tickets.py:1004
 #, docstring
 msgid "Create a ticket for a member."
 msgstr ""
 
-#: tickets\tickets.py:724
+#: tickets/tickets.py:1011
 #, docstring
 msgid "Show Tickets settings."
 msgstr ""
 
-#: tickets\tickets.py:728
+#: tickets/tickets.py:1015
 msgid "Tickets — Settings — Profiles"
 msgstr ""
 
-#: tickets\tickets.py:739
+#: tickets/tickets.py:1026
 msgid "Tickets — Settings — Profile `{profile}`"
 msgstr ""
 
-#: tickets\tickets.py:750
+#: tickets/tickets.py:1037
 msgid "Settings:"
 msgstr ""
 
-#: tickets\tickets.py:751
+#: tickets/tickets.py:1038
 msgid ""
 "- Enabled: {enabled}\n"
 "- Max Open Tickets By Member: {max_open_tickets_by_member}\n"
@@ -170,6 +213,7 @@ msgid ""
 "- Forum Tags: {forum_tags}\n"
 "- Category Open: {category_open}\n"
 "- Category Closed: {category_closed}\n"
+"- Auto Create Categories: {auto_create_categories}\n"
 "- Logs Channel: {logs_channel}\n"
 "\n"
 "- Owner Close Confirmation: {owner_close_confirmation}\n"
@@ -190,95 +234,178 @@ msgid ""
 "- Emoji Delete: {emoji_delete}"
 msgstr ""
 
-#: tickets\tickets.py:792
+#: tickets/tickets.py:1080
 msgid "Set."
 msgstr ""
 
-#: tickets\tickets.py:907
+#: tickets/tickets.py:1198
 #, docstring
 msgid "Show a ticket."
 msgstr ""
 
-#: tickets\tickets.py:917 tickets\tickets.py:935 tickets\tickets.py:1002
-#: tickets\tickets.py:1023 tickets\tickets.py:1044 tickets\tickets.py:1065
-#: tickets\tickets.py:1085 tickets\tickets.py:1106 tickets\tickets.py:1127
-#: tickets\tickets.py:1152 tickets\tickets.py:1177 tickets\tickets.py:1198
-#: tickets\tickets.py:1228
+#: tickets/tickets.py:1203 tickets/tickets.py:1226 tickets/tickets.py:1296
+#: tickets/tickets.py:1314 tickets/tickets.py:1332 tickets/tickets.py:1350
+#: tickets/tickets.py:1368 tickets/tickets.py:1386 tickets/tickets.py:1404
+#: tickets/tickets.py:1424 tickets/tickets.py:1444 tickets/tickets.py:1462
+#: tickets/tickets.py:1493
 msgid "No ticket found."
 msgstr ""
 
-#: tickets\tickets.py:933
+#: tickets/tickets.py:1224
 #, docstring
 msgid "List tickets."
 msgstr ""
 
-#: tickets\tickets.py:964
+#: tickets/tickets.py:1261
 msgid "{len_tickets} Ticket{s}"
 msgstr ""
 
-#: tickets\tickets.py:992
+#: tickets/tickets.py:1291
 #, docstring
 msgid "Close a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1013
+#: tickets/tickets.py:1309
 #, docstring
 msgid "Reopen a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1034
+#: tickets/tickets.py:1327
 #, docstring
 msgid "Claim a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1055
+#: tickets/tickets.py:1345
 #, docstring
 msgid "Unclaim a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1096
+#: tickets/tickets.py:1363
+#, docstring
+msgid "Lock a ticket."
+msgstr ""
+
+#: tickets/tickets.py:1381
 #, docstring
 msgid "Unlock a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1117
+#: tickets/tickets.py:1399
 #, docstring
 msgid "Approve an appeal."
 msgstr ""
 
-#: tickets\tickets.py:1142
+#: tickets/tickets.py:1419
 #, docstring
 msgid "Add a member to a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1167
+#: tickets/tickets.py:1439
 #, docstring
 msgid "Remove a member from a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1188
+#: tickets/tickets.py:1457
 #, docstring
 msgid "Export a ticket."
 msgstr ""
 
-#: tickets\tickets.py:1201 tickets\views.py:629
+#: tickets/tickets.py:1468 tickets/views.py:652
 msgid "📜 Here is the transcript of this ticket!"
 msgstr ""
 
-#: tickets\tickets.py:1207 tickets\views.py:637
+#: tickets/tickets.py:1474 tickets/views.py:660
 msgid "View Transcript"
 msgstr ""
 
-#: tickets\tickets.py:1241
+#: tickets/tickets.py:1488
+#, docstring
+msgid "Delete a ticket."
+msgstr ""
+
+#: tickets/tickets.py:1507
+#, docstring
+msgid "Recover a ticket from a channel."
+msgstr ""
+
+#: tickets/tickets.py:1510
+msgid "This channel is already linked to a ticket."
+msgstr ""
+
+#: tickets/tickets.py:1518
+msgid "No messages found in this channel."
+msgstr ""
+
+#: tickets/tickets.py:1521
+msgid "The first message in this channel must be sent by me."
+msgstr ""
+
+#: tickets/tickets.py:1525
+msgid "The first message in this channel must contain an embed."
+msgstr ""
+
+#: tickets/tickets.py:1530
+msgid ""
+"The embed of the first message in this channel must have the author set to "
+"the ticket owner."
+msgstr ""
+
+#: tickets/tickets.py:1537
+msgid "The embed of the first message in this channel must be a ticket embed."
+msgstr ""
+
+#: tickets/tickets.py:1543
+msgid ""
+"The profile `{profile}` doesn't exist anymore, so the ticket has been "
+"recovered with the `main` profile."
+msgstr ""
+
+#: tickets/tickets.py:1550
+msgid ""
+"The id `#{old_id}` is already used by another ticket, so the id "
+"`#{ticket_id}` has been used."
+msgstr ""
+
+#: tickets/tickets.py:1556 tickets/types.py:635 tickets/types.py:1638
+#: tickets/views.py:400 tickets/views.py:466
+msgid "Reason:"
+msgstr ""
+
+#: tickets/tickets.py:1609
+msgid "I couldn't edit the ticket message: {error}"
+msgstr ""
+
+#: tickets/tickets.py:1614
+msgid "Reverting channel name for ticket recovery."
+msgstr ""
+
+#: tickets/tickets.py:1620
+msgid "Reverting channel name and overwrites for ticket recovery."
+msgstr ""
+
+#: tickets/tickets.py:1623
+msgid "I couldn't edit the channel: {error}"
+msgstr ""
+
+#: tickets/tickets.py:1627
+msgid "✅ The ticket #{ticket.id} has been recovered in {channel.mention}."
+msgstr ""
+
+#: tickets/tickets.py:1640
+#, docstring
+msgid "Commands to configure Tickets."
+msgstr ""
+
+#: tickets/tickets.py:1645
 #, docstring
 msgid "Help to setup Tickets."
 msgstr ""
 
-#: tickets\tickets.py:1245
+#: tickets/tickets.py:1649
 msgid "Getting Started (Required Steps):"
 msgstr ""
 
-#: tickets\tickets.py:1246
+#: tickets/tickets.py:1650
 msgid ""
 "**1.** Enable the profile system with `{ctx.prefix}settickets enabled <profile> True`.\n"
 "**2.** Set the support roles with `{ctx.prefix}settickets supportroles <profile> <roles...>`.\n"
@@ -292,24 +419,24 @@ msgid ""
 "**9.** Eventually, set a creating modal with `{ctx.prefix}settickets creatingmodal <profile> <modal>`."
 msgstr ""
 
-#: tickets\tickets.py:1263
+#: tickets/tickets.py:1667
 msgid ""
 "Look at all the different settings with `{ctx.prefix}tickets settings`."
 msgstr ""
 
-#: tickets\tickets.py:1271
+#: tickets/tickets.py:1675
 msgid "Buttons & Dropdowns:"
 msgstr ""
 
-#: tickets\tickets.py:1272
+#: tickets/tickets.py:1676
 msgid ""
 "You can add buttons and dropdowns to messages to create tickets.\n"
-"- Use `{ctx.clean_prefix}tickets addbutton <message> [profile=main] [emoji] [style=secondary] <label>` to add a button to a message.\n"
-"- Use `{ctx.clean_prefix}tickets adddropdownoption <message> [profile=main] [emoji] <label> [description]` to add an option to a dropdown.\n"
-"- Use `{ctx.clean_prefix}tickets clearmessage <message>` to remove them."
+"- Use `{ctx.clean_prefix}settickets addbutton <message> [profile=main] [emoji] [style=secondary] <label>` to add a button to a message.\n"
+"- Use `{ctx.clean_prefix}settickets adddropdownoption <message> [profile=main] [emoji] <label> [description]` to add an option to a dropdown.\n"
+"- Use `{ctx.clean_prefix}settickets clearmessage <message>` to remove them."
 msgstr ""
 
-#: tickets\tickets.py:1294
+#: tickets/tickets.py:1698
 #, docstring
 msgid ""
 "Add a button to a message.\n"
@@ -328,322 +455,351 @@ msgid ""
 "        "
 msgstr ""
 
-#: tickets\tickets.py:1311
+#: tickets/tickets.py:1715
 msgid "You have to specify at least an emoji or a label."
 msgstr ""
 
-#: tickets\tickets.py:1316 tickets\tickets.py:1359
+#: tickets/tickets.py:1720 tickets/tickets.py:1763
 msgid "This message already has components."
 msgstr ""
 
-#: tickets\tickets.py:1325
+#: tickets/tickets.py:1729
 msgid "You can't add more than 20 buttons for one message."
 msgstr ""
 
-#: tickets\tickets.py:1354
+#: tickets/tickets.py:1758
 #, docstring
 msgid "Add an option to the dropdown of a message."
 msgstr ""
 
-#: tickets\tickets.py:1368
+#: tickets/tickets.py:1772
 msgid "I can't add more than 25 options for one dropdown."
 msgstr ""
 
-#: tickets\tickets.py:1391
+#: tickets/tickets.py:1796
 #, docstring
 msgid "Clear the components of a message."
 msgstr ""
 
-#: tickets\tickets.py:1395
+#: tickets/tickets.py:1800
 msgid "This message doesn't have components added with Tickets."
 msgstr ""
 
-#: tickets\tickets.py:1420
+#: tickets/tickets.py:1821
 #, docstring
 msgid "Configure the appeal feature."
 msgstr ""
 
-#: tickets\tickets.py:1424
+#: tickets/tickets.py:1825
 msgid "This guild doesn't exist or the bot isn't in it."
 msgstr ""
 
-#: tickets\tickets.py:1428
+#: tickets/tickets.py:1829
 msgid "You can't configure appeal tickets for the same guild."
 msgstr ""
 
-#: tickets\tickets.py:1432
+#: tickets/tickets.py:1833
 msgid "You must be in the guild to configure the appeal feature."
 msgstr ""
 
-#: tickets\tickets.py:1436
+#: tickets/tickets.py:1837
 msgid ""
 "You must have the `Manage Server` and `Ban Members` permissions in the guild"
 " to configure the appeal feature."
 msgstr ""
 
-#: tickets\tickets.py:1442
+#: tickets/tickets.py:1843
 msgid "I need the `Ban Members` permission in the guild to unban users."
 msgstr ""
 
-#: tickets\tickets.py:1449
+#: tickets/tickets.py:1850
 msgid "This invite doesn't exist."
 msgstr ""
 
-#: tickets\tickets.py:1451
+#: tickets/tickets.py:1852
 msgid "This invite doesn't belong to the guild."
 msgstr ""
 
-#: tickets\tickets.py:1507
+#: tickets/tickets.py:1908
 msgid "Appeal Ticket"
 msgstr ""
 
-#: tickets\tickets.py:1508
+#: tickets/tickets.py:1909
 msgid ""
 "Click the button below to create an appeal ticket. If our team accepts your "
 "appeal, you will be unbanned from the server."
 msgstr ""
 
-#: tickets\tickets.py:1521
+#: tickets/tickets.py:1922
 msgid "Appeal"
 msgstr ""
 
-#: tickets\tickets.py:1528
+#: tickets/tickets.py:1929
 #, docstring
 msgid "Get an embed for check loop status."
 msgstr ""
 
-#: tickets\types.py:351
+#: tickets/types.py:182
+msgid "I can't find the channel of this ticket."
+msgstr ""
+
+#: tickets/types.py:199
+msgid ""
+"I couldn't edit the channel of this ticket.\n"
+"{error}"
+msgstr ""
+
+#: tickets/types.py:223
+msgid ""
+"I couldn't edit the permissions of this ticket.\n"
+"{error}"
+msgstr ""
+
+#: tickets/types.py:516
 msgid "Ticket #{self.id} [{self.profile}]"
 msgstr ""
 
-#: tickets\types.py:379
+#: tickets/types.py:544
 msgid ""
 "Claimed by: {claimed_by.mention}\n"
-"Claimed at: <t:{claimed_at}:F> (<t:{claimed_at}:R>)"
+"Claimed at: {claimed_at}"
 msgstr ""
 
-#: tickets\types.py:398
+#: tickets/types.py:556 tickets/types.py:578 tickets/types.py:601
+#: tickets/types.py:623
+msgid "Automatic"
+msgstr ""
+
+#: tickets/types.py:563
 msgid "Not claimed."
 msgstr ""
 
-#: tickets\types.py:401
+#: tickets/types.py:566
 msgid ""
 "\n"
 "Closed by: {closed_by.mention}\n"
-"Closed at: <t:{closed_at}:F> (<t:{closed_at}:R>)"
+"Closed at: {closed_at}"
 msgstr ""
 
-#: tickets\types.py:423
+#: tickets/types.py:588
 msgid ""
 "\n"
 "Appeal approved by: {appeal_approved_by.mention}\n"
-"Appeal approved at: <t:{appeal_approved_at}:F> (<t:{appeal_approved_at}:R>)"
+"Appeal approved at: {appeal_approved_at}"
 msgstr ""
 
-#: tickets\types.py:447 tickets\types.py:1387 tickets\views.py:382
-#: tickets\views.py:448
-msgid "Reason:"
+#: tickets/types.py:611
+msgid ""
+"\n"
+"Deleted by: {deleted_by.mention}\n"
+"Deleted at: {deleted_at}"
 msgstr ""
 
-#: tickets\types.py:452
+#: tickets/types.py:640
 msgid "Opened at:"
 msgstr ""
 
-#: tickets\types.py:541
+#: tickets/types.py:727
 msgid "The creation of tickets is disabled for this profile."
 msgstr ""
 
-#: tickets\types.py:553
+#: tickets/types.py:739
 msgid "No forum channel or category open configured for this profile."
 msgstr ""
 
-#: tickets\types.py:567
+#: tickets/types.py:753
 msgid "You are not allowed to create a ticket with this profile."
 msgstr ""
 
-#: tickets\types.py:579
+#: tickets/types.py:765
 msgid "You have reached the maximum number of open tickets for this profile."
 msgstr ""
 
-#: tickets\types.py:590
+#: tickets/types.py:776
 msgid "You are not banned from the server, so you can't create a ticket."
 msgstr ""
 
-#: tickets\types.py:595
-msgid ""
-"Ticket creation for {ticket.owner.display_name} ({ticket.owner.id}) (profile"
-" `{ticket.profile}`)."
-msgstr ""
-
-#: tickets\types.py:617
-msgid ""
-"I don't have the required permissions to create private threads in the "
-"forum/text channel configured."
-msgstr ""
-
-#: tickets\types.py:647
+#: tickets/types.py:790
 msgid ""
 "I don't have the required permissions to create text channels in the "
 "category configured."
 msgstr ""
 
-#: tickets\types.py:763
+#: tickets/types.py:797
+msgid ""
+"Ticket creation for {ticket.owner.display_name} ({ticket.owner.id}) (profile"
+" `{ticket.profile}`)."
+msgstr ""
+
+#: tickets/types.py:819
+msgid ""
+"I don't have the required permissions to create private threads in the "
+"forum/text channel configured."
+msgstr ""
+
+#: tickets/types.py:965
 msgid "This ticket is already closed."
 msgstr ""
 
-#: tickets\types.py:778
+#: tickets/types.py:981
 msgid "You aren't allowed to close this ticket!"
 msgstr ""
 
-#: tickets\types.py:788
-msgid "❌ Ticket Closed"
-msgstr ""
-
-#: tickets\types.py:793
+#: tickets/types.py:999
 msgid "Ticket closed (profile `{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:795
+#: tickets/types.py:1001
 msgid ""
 "Ticket closed by {closer.display_name} ({closer.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:846 tickets\views.py:670
+#: tickets/types.py:1020
+msgid "❌ Ticket Closed"
+msgstr ""
+
+#: tickets/types.py:1062 tickets/views.py:690
 msgid "🗑️ This ticket will be deleted in a few seconds..."
 msgstr ""
 
-#: tickets\types.py:859
+#: tickets/types.py:1076
 msgid "This ticket is not closed."
 msgstr ""
 
-#: tickets\types.py:874
+#: tickets/types.py:1092
 msgid "You aren't allowed to reopen this ticket!"
 msgstr ""
 
-#: tickets\types.py:883
+#: tickets/types.py:1110
 msgid "Ticket reopened (profile `{self.profile}.`)"
 msgstr ""
 
-#: tickets\types.py:885
+#: tickets/types.py:1112
 msgid ""
 "Ticket reopened by {reopener.display_name} ({reopener.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:918
+#: tickets/types.py:1144
 msgid "👐 Ticket Reopened"
 msgstr ""
 
-#: tickets\types.py:937
+#: tickets/types.py:1164
 msgid "This ticket is already claimed."
 msgstr ""
 
-#: tickets\types.py:943
+#: tickets/types.py:1171
 msgid ""
 "Ticket claimed by {claimer.display_name} ({claimer.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:960
+#: tickets/types.py:1191
 msgid "👥 Ticket Claimed"
 msgstr ""
 
-#: tickets\types.py:977
+#: tickets/types.py:1209
 msgid "This ticket is not claimed."
 msgstr ""
 
-#: tickets\types.py:983
+#: tickets/types.py:1217
 msgid "Ticket unclaimed (profile `{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:998
+#: tickets/types.py:1219
+msgid ""
+"Ticket unclaimed by {unclaimer.display_name} ({unclaimer.id}) (profile "
+"`{self.profile}`)."
+msgstr ""
+
+#: tickets/types.py:1239
 msgid "👤 Ticket Unclaimed"
 msgstr ""
 
-#: tickets\types.py:1014
+#: tickets/types.py:1257
 msgid "This ticket is already locked."
 msgstr ""
 
-#: tickets\types.py:1029
+#: tickets/types.py:1273
 msgid "You aren't allowed to lock this ticket!"
 msgstr ""
 
-#: tickets\types.py:1036
+#: tickets/types.py:1280
 msgid "Ticket locked (profile `{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1038
+#: tickets/types.py:1282
 msgid ""
 "Ticket locked by {locker.display_name} ({locker.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1067
+#: tickets/types.py:1300
 msgid "🔒 Ticket Locked"
 msgstr ""
 
-#: tickets\types.py:1083
+#: tickets/types.py:1317
 msgid "This ticket is not locked."
 msgstr ""
 
-#: tickets\types.py:1098
+#: tickets/types.py:1333
 msgid "You aren't allowed to unlock this ticket!"
 msgstr ""
 
-#: tickets\types.py:1107
+#: tickets/types.py:1342
 msgid "Ticket unlocked (profile `{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1109
+#: tickets/types.py:1344
 msgid ""
 "Ticket unlocked by {unlocker.display_name} ({unlocker.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1138
+#: tickets/types.py:1362
 msgid "🔓 Ticket Unlocked"
 msgstr ""
 
-#: tickets\types.py:1154
+#: tickets/types.py:1379
 msgid "This ticket appeal is already approved."
 msgstr ""
 
-#: tickets\types.py:1157
+#: tickets/types.py:1383
 msgid "Appeals are not enabled for this profile."
 msgstr ""
 
-#: tickets\types.py:1159
+#: tickets/types.py:1385
 msgid "The server is not available."
 msgstr ""
 
-#: tickets\types.py:1162
+#: tickets/types.py:1388
 msgid "I don't have the required permissions to unban users in the server."
 msgstr ""
 
-#: tickets\types.py:1170
+#: tickets/types.py:1396
 msgid "Ticket appeal approved."
 msgstr ""
 
-#: tickets\types.py:1172
+#: tickets/types.py:1398
 msgid "Ticket appeal approved by {approver.display_name} ({approver.id})."
 msgstr ""
 
-#: tickets\types.py:1184
+#: tickets/types.py:1410
 msgid "❌ The user has already been unbanned."
 msgstr ""
 
-#: tickets\types.py:1190
+#: tickets/types.py:1417
 msgid ""
 "I couldn't unban the user.\n"
 "{error}"
 msgstr ""
 
-#: tickets\types.py:1193
+#: tickets/types.py:1422
 msgid "🛡️ Ticket Appeal Approved"
 msgstr ""
 
-#: tickets\types.py:1197
+#: tickets/types.py:1426
 msgid ""
 "## 🛡️ **Congratulations!** Your appeal request got approved by our staff!\n"
 "\n"
@@ -654,217 +810,243 @@ msgid ""
 "Then, please close this ticket. Thank you!"
 msgstr ""
 
-#: tickets\types.py:1254
+#: tickets/types.py:1483
 msgid "You aren't allowed to add members to this ticket!"
 msgstr ""
 
-#: tickets\types.py:1256
+#: tickets/types.py:1485
 msgid "This member is already in the ticket."
 msgstr ""
 
-#: tickets\types.py:1267
+#: tickets/types.py:1497
 msgid ""
 "This member has a role that allows them to access the ticket without being "
 "added manually."
 msgstr ""
 
-#: tickets\types.py:1275
+#: tickets/types.py:1505
 msgid "Member added to the ticket: {member.display_name} ({member.id})."
 msgstr ""
 
-#: tickets\types.py:1279
+#: tickets/types.py:1509
 msgid ""
 "Member added to the ticket by {author.display_name} ({author.id}): "
 "{member.display_name} ({member.id})."
 msgstr ""
 
-#: tickets\types.py:1292
+#: tickets/types.py:1518
+msgid ""
+"I couldn't add the member to the thread.\n"
+"{error}"
+msgstr ""
+
+#: tickets/types.py:1532
 msgid "➕ Member Added"
 msgstr ""
 
-#: tickets\types.py:1324
+#: tickets/types.py:1567
 msgid "You aren't allowed to remove members from this ticket!"
 msgstr ""
 
-#: tickets\types.py:1326
+#: tickets/types.py:1569
 msgid "This member is not in the ticket."
 msgstr ""
 
-#: tickets\types.py:1331
+#: tickets/types.py:1575
 msgid "Member removed from the ticket: {member.display_name} ({member.id})."
 msgstr ""
 
-#: tickets\types.py:1335
+#: tickets/types.py:1579
 msgid ""
 "Member removed from the ticket by {author.display_name} ({author.id}): "
 "{member.display_name} ({member.id})."
 msgstr ""
 
-#: tickets\types.py:1350
+#: tickets/types.py:1588
+msgid ""
+"I couldn't remove the member from the thread.\n"
+"{error}"
+msgstr ""
+
+#: tickets/types.py:1600
 msgid "➖ Member Removed"
 msgstr ""
 
-#: tickets\types.py:1374
-msgid "{action} by {author.mention}"
+#: tickets/types.py:1625
+msgid " by {author.mention}"
 msgstr ""
 
-#: tickets\types.py:1381
+#: tickets/types.py:1632
 msgid "Target:"
 msgstr ""
 
-#: tickets\types.py:1450
+#: tickets/types.py:1707
 msgid "Ticket deleted (profile `{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1452
+#: tickets/types.py:1709
 msgid ""
 "Ticket deleted by {deleter.display_name} ({deleter.id}) (profile "
 "`{self.profile}`)."
 msgstr ""
 
-#: tickets\types.py:1465
+#: tickets/types.py:1730
 msgid "🗑 Ticket Deleted"
 msgstr ""
 
-#: tickets\types.py:1466
+#: tickets/types.py:1731
 msgid "<@{self.owner_id}>'s ticket has been deleted."
 msgstr ""
 
-#: tickets\views.py:26 tickets\views.py:494 tickets\views.py:611
+#: tickets/types.py:1754
+msgid ""
+"I couldn't delete the channel of this ticket.\n"
+"{error}"
+msgstr ""
+
+#: tickets/views.py:30 tickets/views.py:514 tickets/views.py:633
 msgid "⛔ You aren't allowed to interact with this ticket!"
 msgstr ""
 
-#: tickets\views.py:36
+#: tickets/views.py:40
 msgid "⛔ You aren't allowed to claim or unclaim this ticket!"
 msgstr ""
 
-#: tickets\views.py:59
+#: tickets/views.py:61
 msgid "Lock"
 msgstr ""
 
-#: tickets\views.py:73
+#: tickets/views.py:75
 msgid "Unlock"
 msgstr ""
 
-#: tickets\views.py:88
+#: tickets/views.py:90
 msgid "Claim"
 msgstr ""
 
-#: tickets\views.py:102
+#: tickets/views.py:104
 msgid "Unclaim"
 msgstr ""
 
-#: tickets\views.py:119 tickets\views.py:430
+#: tickets/views.py:121 tickets/views.py:448
 msgid "Close"
 msgstr ""
 
-#: tickets\views.py:135 tickets\views.py:542
+#: tickets/views.py:137 tickets/views.py:560
 msgid "Reopen"
 msgstr ""
 
-#: tickets\views.py:151
+#: tickets/views.py:153
 msgid "Approve Appeal"
 msgstr ""
 
-#: tickets\views.py:179
+#: tickets/views.py:181
 msgid "🔒 This ticket has been locked!"
 msgstr ""
 
-#: tickets\views.py:184
+#: tickets/views.py:187
 msgid "🔓 This ticket has been unlocked!"
 msgstr ""
 
-#: tickets\views.py:199
+#: tickets/views.py:203
 msgid "👥 You have claimed this ticket!"
 msgstr ""
 
-#: tickets\views.py:204
+#: tickets/views.py:209
 msgid "👤 You have unclaimed this ticket!"
 msgstr ""
 
-#: tickets\views.py:259
+#: tickets/views.py:235
+msgid "⛔ You aren't allowed to close this ticket!"
+msgstr ""
+
+#: tickets/views.py:253
+msgid "⛔ You aren't allowed to reopen this ticket!"
+msgstr ""
+
+#: tickets/views.py:273
 msgid "✅ This ticket's appeal has been approved!"
 msgstr ""
 
-#: tickets\views.py:288
+#: tickets/views.py:304
 msgid "{total} Member{s}"
 msgstr ""
 
-#: tickets\views.py:296
+#: tickets/views.py:312
 msgid "**{i}.** {member.mention} ({member.id})"
 msgstr ""
 
-#: tickets\views.py:305
+#: tickets/views.py:321
 msgid "Select the member(s) to add to the ticket."
 msgstr ""
 
-#: tickets\views.py:306
+#: tickets/views.py:322
 msgid "Select the member(s) to remove from the ticket."
 msgstr ""
 
-#: tickets\views.py:340
+#: tickets/views.py:356
 msgid "➕ Members have been added to the ticket!"
 msgstr ""
 
-#: tickets\views.py:369
+#: tickets/views.py:385
 msgid "➖ Members have been removed from the ticket!"
 msgstr ""
 
-#: tickets\views.py:378 tickets\views.py:440
+#: tickets/views.py:396 tickets/views.py:458
 msgid "Close Ticket"
 msgstr ""
 
-#: tickets\views.py:378
+#: tickets/views.py:396
 msgid "Reopen Ticket"
 msgstr ""
 
-#: tickets\views.py:384
+#: tickets/views.py:402
 msgid "Optional reason..."
 msgstr ""
 
-#: tickets\views.py:407 tickets\views.py:528
+#: tickets/views.py:424 tickets/views.py:545
 msgid "❌ This ticket has been closed!"
 msgstr ""
 
-#: tickets\views.py:413 tickets\views.py:654
+#: tickets/views.py:431 tickets/views.py:678
 msgid "👐 This ticket has been reopened!"
 msgstr ""
 
-#: tickets\views.py:428
+#: tickets/views.py:446
 msgid "Cancel"
 msgstr ""
 
-#: tickets\views.py:441
+#: tickets/views.py:459
 msgid ""
 "If you would like to close this ticket, then just press the `Close` button. "
 "If you would like to keep this ticket open to get further assistance, you "
 "can click on the `Cancel` button."
 msgstr ""
 
-#: tickets\views.py:453
+#: tickets/views.py:471
 msgid "Note that if there is no response from you the ticket will be closed."
 msgstr ""
 
-#: tickets\views.py:470
+#: tickets/views.py:488
 msgid "{owner.mention}, is there anything else we can help you with?"
 msgstr ""
 
-#: tickets\views.py:487 tickets\views.py:602
+#: tickets/views.py:503 tickets/views.py:620
 msgid "⛔ This channel is not in the Config!"
 msgstr ""
 
-#: tickets\views.py:507
+#: tickets/views.py:527
 msgid "👍 This ticket has not been closed!"
 msgstr ""
 
-#: tickets\views.py:541
+#: tickets/views.py:559
 msgid "Transcript"
 msgstr ""
 
-#: tickets\views.py:543
+#: tickets/views.py:561
 msgid "Delete"
 msgstr ""
 
-#: tickets\views.py:586
+#: tickets/views.py:606
 msgid "Closed Ticket Controls"
 msgstr ""

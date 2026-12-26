@@ -17,209 +17,304 @@ msgstr ""
 "X-Crowdin-File-ID: 247\n"
 "Language: es_ES\n"
 
-#: temproles\temproles.py:39
+#: temproles/temproles.py:41
 #, docstring
-msgid "A cog to assign temporary roles to users, expiring after a set time!"
-msgstr "Un engranaje para asignar funciones temporales a los usuarios, que expiran al cabo de un tiempo determinado."
+msgid "A cog to assign temporary roles to users, expiring after a set duration!"
+msgstr "¡Un cog para asignar roles temporales a los usuarios, que caducan tras un tiempo determinado!"
 
-#: temproles\temproles.py:158 temproles\temproles.py:244
-#: temproles\temproles.py:302 temproles\temproles.py:347
-#: temproles\temproles.py:431
+#: temproles/temproles.py:164 temproles/temproles.py:355
+#: temproles/temproles.py:418 temproles/temproles.py:471
+#: temproles/temproles.py:496
 msgid "Temp Roles"
 msgstr "Funciones temporales"
 
-#: temproles\temproles.py:159
+#: temproles/temproles.py:165
 msgid "Temp Role {temp_role.mention} ({temp_role.id}) has been automatically unassigned from {member.mention} ({member.id})."
 msgstr "La función temporal {temp_role.mention} ({temp_role.id}) se ha desasignado automáticamente de {member.mention} ({member.id})."
 
-#: temproles\temproles.py:189
+#: temproles/temproles.py:223 temproles/temproles.py:765
+msgid "Joining Temp Roles"
+msgstr "Unirte a roles temporales"
+
+#: temproles/temproles.py:224
+msgid "Joining Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr "Se ha asignado el rol temporal {role.mention} ({role.id}) a {member.mention} ({member.id}). Caduca en {duration_string}."
+
+#: temproles/temproles.py:268 temproles/temproles.py:827
+msgid "Auto Temp Roles"
+msgstr "Roles temporales automáticos"
+
+#: temproles/temproles.py:269
+msgid "Auto Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr "Se ha asignado automáticamente el rol {role.mention} ({role.id}) a {member.mention} ({member.id}). Caduca en {duration_string}."
+
+#: temproles/temproles.py:280
+#, docstring
+msgid "Assign TempRoles roles to users, expiring after a set time."
+msgstr "Asigna roles «TempRoles» a los usuarios, que caducan tras un tiempo determinado."
+
+#: temproles/temproles.py:288
+msgid "You can't assign this role to this member, due to the Discord role hierarchy."
+msgstr "No puedes asignar este rol a este miembro, debido a la jerarquía de roles de Discord."
+
+#: temproles/temproles.py:292
+msgid "You can't manage a role higher than or equal to your top role."
+msgstr "No puedes gestionar un rol de nivel igual o superior a tu rol más alto."
+
+#: temproles/temproles.py:305
 #, docstring
 msgid "Assign/Add a TempRole to a member, for a specified duration."
 msgstr "Asignar/Agregar un TempRole a un miembro, por una duración especificada."
 
-#: temproles\temproles.py:198
+#: temproles/temproles.py:314
 msgid "This role is already a TempRole of this member. Do you want to edit the duration?\n"
 "Currently, this Temp Role expires {timestamp}."
 msgstr "Este rol ya es un TempRole de este miembro. ¿Desea editar la duración?\n"
 "Actualmente, este rol temporal expira en {timestamp}."
 
-#: temproles\temproles.py:206
+#: temproles/temproles.py:328
 msgid "This member already has {role.mention} ({role.id})."
 msgstr "Este miembro ya tiene {role.mention} ({role.id})."
 
-#: temproles\temproles.py:212
-msgid "This role cannot be assigned due to the Discord role hierarchy."
-msgstr "Este rol no puede ser asignado debido a la jerarquía de roles de Discordia."
+#: temproles/temproles.py:331
+msgid "This role can't be assigned."
+msgstr "Este rol no se puede asignar."
 
-#: temproles\temproles.py:220
-msgid "You can't assign this role to this member, due to the Discord role hierarchy."
-msgstr "No puedes asignar este rol a este miembro, debido a la jerarquía de roles de Discord."
-
-#: temproles\temproles.py:226 temproles\temproles.py:285
+#: temproles/temproles.py:337 temproles/temproles.py:401
 msgid "The time set is way too high, consider setting something reasonable."
 msgstr "El tiempo establecido es demasiado alto, considera establecer algo razonable."
 
-#: temproles\temproles.py:245 temproles\temproles.py:253
+#: temproles/temproles.py:356 temproles/temproles.py:369
 msgid "Self "
 msgstr "Auto "
 
-#: temproles\temproles.py:246
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Temp Role {role.mention} ({role.id}) ha sido asignado a {member.mention} ({member.id}) por {author.mention} ({author.id}). Expira en {time_string}."
+#: temproles/temproles.py:357
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr "El rol temporal {role.mention} ({role.id}) ha sido asignado a {member.mention} ({member.id}) por {author.mention} ({author.id}). Caduca en {duration_string}."
 
-#: temproles\temproles.py:254
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "El rol temporal {role.mention} ({role.id}) ha sido asignado a {member.mention} ({member.id}). Expira **en {time_string}** ({timestamp})."
+#: temproles/temproles.py:370
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr "Se le ha asignado el rol temporal {role.mention} ({role.id}) a {member.mention} ({member.id}). Caduca ** en {duration_string} ** ({timestamp})."
 
-#: temproles\temproles.py:275
+#: temproles/temproles.py:392
 #, docstring
 msgid "Edit a TempRole for a member, for a specified duration."
 msgstr "Editar un TempRole para un miembro, para una duración especificada."
 
-#: temproles\temproles.py:279
+#: temproles/temproles.py:395
 msgid "This role isn't a TempRole of this member."
 msgstr "Este rol no es un TempRole de este miembro."
 
-#: temproles\temproles.py:303
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Temp Role {role.mention} ({role.id}) ha sido editado para {member.mention} ({member.id}) por {author.mention} ({author.id}). Expira en {time_string}."
+#: temproles/temproles.py:419
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr "El rol temporal {role.mention} ({role.id}) de {member.mention} ({member.id}) ha sido modificado por {author.mention} ({author.id}). Caduca en {duration_string}."
 
-#: temproles\temproles.py:310
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Temp Role {role.mention} ({role.id}) ha sido editado para {member.mention} ({member.id}). Expira **en {time_string}** ({timestamp})."
+#: temproles/temproles.py:431
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr "El rol temporal {role.mention} ({role.id}) ha sido editado para {member.mention} ({member.id}). Caduca ** en {duration_string} ** ({timestamp})."
 
-#: temproles\temproles.py:326
+#: temproles/temproles.py:450
 #, docstring
 msgid "Unassign/Remove a TempRole from a member."
 msgstr "Desasignar/Eliminar un TempRole de un miembro."
 
-#: temproles\temproles.py:330
+#: temproles/temproles.py:453
 msgid "This role isn't a temprole of this member."
 msgstr "Este papel no es temporal de este miembro."
 
-#: temproles\temproles.py:348
+#: temproles/temproles.py:472
 msgid "TempRole {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id}) by {author.mention} ({author.id})."
 msgstr "TempRole {role.mention} ({role.id}) ha sido desasignado de {member.mention} ({member.id}) por {author.mention} ({author.id})."
 
-#: temproles\temproles.py:355
+#: temproles/temproles.py:479
 msgid "Temp Role {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id})."
 msgstr "El rol temporal {role.mention} ({role.id}) ha sido desasignado de {member.mention} ({member.id})."
 
-#: temproles\temproles.py:370
+#: temproles/temproles.py:494
 #, docstring
 msgid "List active Temp Roles on this server, for optional specified member and/or role."
 msgstr "Lista los roles temporales activos en este servidor, para el miembro y/o rol opcional especificado."
 
-#: temproles\temproles.py:373
+#: temproles/temproles.py:502
 msgid "This member has this Temp Role."
 msgstr "Este miembro tiene este rol temporal."
 
-#: temproles\temproles.py:375
+#: temproles/temproles.py:504
 msgid "This member hasn't this Temp Role."
 msgstr "Este miembro no tiene este rol temporal."
 
-#: temproles\temproles.py:378
+#: temproles/temproles.py:511
 msgid "This member hasn't any Temp Roles."
 msgstr "Este miembro no tiene ningún rol temporal."
 
-#: temproles\temproles.py:380
-msgid "This member has these Temp Roles: {temp_roles}."
-msgstr "Este miembro tiene estas funciones temporales: {temp_roles}."
-
-#: temproles\temproles.py:399
+#: temproles/temproles.py:531
 msgid "No members have this Temp Role."
 msgstr "Ningún miembro tiene este rol temporal."
 
-#: temproles\temproles.py:401
-msgid "These members have this Temp Role: {temp_roles_members}."
-msgstr "Estos miembros tienen esta función temporal: {temp_roles_members}."
-
-#: temproles\temproles.py:426
+#: temproles/temproles.py:556
 msgid "No active Temp Roles on this server."
 msgstr "No hay funciones temporales activas en este servidor."
 
-#: temproles\temproles.py:442
+#: temproles/temproles.py:568
+#, docstring
+msgid "List active Temp Roles for yourself."
+msgstr "Muestra los roles temporales activos que tienes."
+
+#: temproles/temproles.py:578
 #, docstring
 msgid "Set the logs channel for Temp Roles."
 msgstr "Establezca el canal de registros para los roles temporales."
 
-#: temproles\temproles.py:445
+#: temproles/temproles.py:581
 msgid "Logs channel unset."
 msgstr "Registra el canal desajustado."
 
-#: temproles\temproles.py:449
+#: temproles/temproles.py:585
 msgid "I need of the `embed_links` permission in the logs channel."
 msgstr "Necesito del permiso `embed_links` en el canal de logs."
 
-#: temproles\temproles.py:452
+#: temproles/temproles.py:588
 msgid "Logs channel set."
 msgstr "Registra el conjunto de canales."
 
-#: temproles\temproles.py:463
+#: temproles/temproles.py:599
 #, docstring
-msgid "Add an allowed self Temp Role.\n\n"
+msgid "Add an allowed self Temp Role.\n"
+"\n"
 "        **Parameters:**\n"
-"        - `min_time`: The minimum time for the self temp role. `none` to disable. Defaults is 1 day.\n"
-"        - `max_time`: The minimum time for the self temp role. `none` to disable. Defaults is 365 days.\n"
+"        - `min_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 1 day.\n"
+"        - `max_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 365 days.\n"
 "        "
-msgstr "Añadir un auto permitido Temp Role.\n\n"
-"        **Parámetros:**\n"
-"        - `min_time`: El tiempo minimo para el rol self temp. `none` para desactivar. Por defecto es 1 día.\n"
-"        - `max_time`: El tiempo minimo para el rol self temp. `none` para desactivar. Por defecto es 365 días.\n"
-"        "
+msgstr "Añade un rol temporal propio permitido.\n"
+"\n"
+"**Parámetros:**\n"
+"- `min_duration`: La duración mínima del rol temporal automático. Pon `none` para desactivarlo. Por defecto es de 1 día.\n"
+"- `max_duration`: La duración mínima del rol temporal automático. Pon `none` para desactivarlo. El valor por defecto es de 365 días."
 
-#: temproles\temproles.py:473
+#: temproles/temproles.py:607 temproles/temproles.py:726
+#: temproles/temproles.py:788
 msgid "The role {role.mention} ({role.id}) cannot be assigned due to the Discord role hierarchy."
 msgstr "El rol {role.mention} ({role.id}) no puede ser asignado debido a la jerarquía de roles de Discord."
 
-#: temproles\temproles.py:480
+#: temproles/temproles.py:614
 msgid "This role is already an allowed self temp role."
 msgstr "Este rol ya es un rol auto temporal permitido."
 
-#: temproles\temproles.py:487
+#: temproles/temproles.py:621
 msgid "Allowed self Temp Role added."
 msgstr "Permitido auto rol temporal añadido."
 
-#: temproles\temproles.py:492
+#: temproles/temproles.py:626
 #, docstring
 msgid "Remove an allowed self Temp Role."
 msgstr "Elimina un rol auto temporal permitido."
 
-#: temproles\temproles.py:496
+#: temproles/temproles.py:629
 msgid "This role isn't an allowed self temp role."
 msgstr "Este rol no es un rol auto temporal permitido."
 
-#: temproles\temproles.py:500
+#: temproles/temproles.py:632
 msgid "Allowed self Temp Role removed."
 msgstr "Permitido auto Temp Role eliminado."
 
-#: temproles\temproles.py:506
+#: temproles/temproles.py:642
 #, docstring
 msgid "Assign/Add an allowed self Temp Role to yourself, for a specified duration."
 msgstr "Asignarse a sí mismo un rol temporal permitido, por una duración especificada."
 
-#: temproles\temproles.py:511
+#: temproles/temproles.py:647
 msgid "This role isn't an allowed self Temp Role on this server."
 msgstr "Este rol no está permitido en este servidor."
 
-#: temproles\temproles.py:519
-msgid "The time for this role must be greater than {min_time_string}."
-msgstr "El tiempo para este papel debe ser superior a {min_time_string}."
+#: temproles/temproles.py:655
+msgid "The duration for this role must be greater than {min_duration_string}."
+msgstr "La duración de este rol debe ser superior a {min_duration_string}."
 
-#: temproles\temproles.py:529
-msgid "The time for this role must be less than {max_time_string}."
-msgstr "El tiempo para este papel debe ser inferior a {max_time_string}."
+#: temproles/temproles.py:665
+msgid "The duration for this role must be less than {max_duration_string}."
+msgstr "La duración de este rol debe ser inferior a {max_duration_string}."
 
-#: temproles\temproles.py:537 temproles\temproles.py:544
+#: temproles/temproles.py:673 temproles/temproles.py:680
 #, docstring
 msgid "Unassign/Remove an allowed self Temp Role from yourself."
 msgstr "Desasignar/Eliminar un Rol Temp propio permitido."
 
-#: temproles\temproles.py:539
+#: temproles/temproles.py:675
 msgid "You can't remove this role from yourself."
 msgstr "No puedes quitarte este papel de encima."
 
-#: temproles\temproles.py:567
+#: temproles/temproles.py:703
 msgid "Self Temp Roles"
 msgstr "Funciones de Self Temp"
 
+#: temproles/temproles.py:718
+#, docstring
+msgid "Add a joining Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr "Añade un rol temporal al unirte.\n"
+"\n"
+"**Parámetros:**\n"
+"- `role`: El rol que se asignará a los nuevos miembros.\n"
+"- `duration`: La duración del rol."
+
+#: temproles/temproles.py:732
+msgid "This role is already a joining Temp Role."
+msgstr "Este rol ya es un rol temporal al unirte."
+
+#: temproles/temproles.py:739
+#, docstring
+msgid "Remove a joining Temp Role."
+msgstr "Eliminar un rol temporal de incorporación."
+
+#: temproles/temproles.py:742
+msgid "This role isn't a joining Temp Role."
+msgstr "Este rol no es un rol temporal al que te puedas unir."
+
+#: temproles/temproles.py:749
+#, docstring
+msgid "List the joining Temp Roles."
+msgstr "Muestra la lista de los roles temporales al unirte."
+
+#: temproles/temproles.py:752
+msgid "No joining Temp Roles."
+msgstr "No te unas a roles temporales."
+
+#: temproles/temproles.py:780
+#, docstring
+msgid "Add an auto Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr "Añade un rol temporal automático.\n"
+"\n"
+"**Parámetros:**\n"
+"- `role`: El rol que se asignará a los nuevos miembros.\n"
+"- `duration`: La duración del rol."
+
+#: temproles/temproles.py:794
+msgid "This role is already an auto Temp Role."
+msgstr "Este rol ya es un rol temporal automático."
+
+#: temproles/temproles.py:801
+#, docstring
+msgid "Remove an auto Temp Role."
+msgstr "Eliminar un rol temporal automático."
+
+#: temproles/temproles.py:804
+msgid "This role isn't an auto Temp Role."
+msgstr "Este rol no es un rol temporal automático."
+
+#: temproles/temproles.py:811
+#, docstring
+msgid "List the auto Temp Roles."
+msgstr "Muestra la lista de roles temporales automáticos."
+
+#: temproles/temproles.py:814
+msgid "No auto Temp Roles."
+msgstr "No hay roles temporales automáticos."

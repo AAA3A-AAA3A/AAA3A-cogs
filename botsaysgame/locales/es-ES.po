@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: botsaysgame/botsaysgame.py:24
+#, docstring
+msgid "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated!"
+msgstr "¡Juega al juego «Bot Says...», en el que el bot te dice algo fácil de hacer y tienes que hacerlo para no quedar eliminado!"
+
+#: botsaysgame/botsaysgame.py:36
+#, docstring
+msgid "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated."
+msgstr "Juega al juego «Bot Says...», en el que el bot te dice algo fácil de hacer y tienes que hacerlo para no quedar eliminado."
+
+#: botsaysgame/botsaysgame.py:49
+msgid "Round {round}"
+msgstr "Ronda {round}"
+
+#: botsaysgame/botsaysgame.py:57
+msgid "-# Remaining players...\n"
+"{players}\n"
+"\n"
+"{bot.display_name} says...\n"
+"> # {request}\n"
+"\n"
+"-# Time ends {timestamp}"
+msgstr "-# Jugadores restantes...\n"
+"{players}\n"
+"\n"
+"{bot.display_name} dice...\n"
+"> # {request}\n"
+"\n"
+"-# El tiempo se acaba {timestamp}"
+
+#: botsaysgame/botsaysgame.py:87
+msgid "All players would be eliminated this round! I let you continue..."
+msgstr "¡Todos los jugadores quedarían eliminados en esta ronda! Te dejo seguir..."
+
+#: botsaysgame/botsaysgame.py:97
+msgid "No one was eliminated this round!"
+msgstr "¡Nadie ha sido eliminado en esta ronda!"
+
+#: botsaysgame/botsaysgame.py:105
+msgid "Eliminated players this round..."
+msgstr "Jugadores eliminados en esta ronda..."
+
+#: botsaysgame/botsaysgame.py:113
+msgid "Congratulations **{winner.display_name}**! You won the game!"
+msgstr "¡Enhorabuena **{winner.display_name}**! ¡Has ganado la partida!"
+
+#: botsaysgame/tests.py:107
+msgid "You are not a player in this game, or you were already eliminated in a previous round!"
+msgstr "¡No eres jugador en este juego, o ya te han eliminado en una ronda anterior!"
+
+#: botsaysgame/tests.py:115
+msgid "You already succeeded in this round!"
+msgstr "¡Ya has superado esta ronda!"
+
+#: botsaysgame/tests.py:121
+msgid "You are already eliminated!"
+msgstr "¡Ya estás eliminado!"
+
+#: botsaysgame/tests.py:145
+msgid "Your answer"
+msgstr "Tu respuesta"
+
+#: botsaysgame/tests.py:196
+msgid "Press the {color} {type} button."
+msgstr "Pulsa el botón {color} {type}."
+
+#: botsaysgame/tests.py:210
+msgid "Make a selection!"
+msgstr "¡Elige una opción!"
+
+#: botsaysgame/tests.py:221
+msgid "Select {word} from the menu below."
+msgstr "Selecciona {word} en el menú de abajo."
+
+#: botsaysgame/tests.py:231
+msgid "Write {word} here."
+msgstr "Escribe {word} aquí."
+
+#: botsaysgame/tests.py:242
+msgid "Ping __{player.name}__ here."
+msgstr "Manda un ping a {player.name} aquí."
+
+#: botsaysgame/tests.py:254 botsaysgame/tests.py:296
+msgid "Submit!"
+msgstr "¡Envía!"
+
+#: botsaysgame/tests.py:263
+msgid "Quick Math! {a} - {b} = ??"
+msgstr "¡Cálculo rápido! {a} - {b} = ??"
+
+#: botsaysgame/tests.py:279
+msgid "React to this message with {emoji}."
+msgstr "Responde a este mensaje con {emoji}."
+
+#: botsaysgame/tests.py:306
+msgid "Click the button then provide one ENGLISH word between five and ten letters in the box provided. You can only use each word once."
+msgstr "Haz clic en el botón y escribe una palabra en INGLÉS de entre cinco y diez letras en el cuadro que aparece. Solo puedes usar cada palabra una vez."
+
+#: botsaysgame/view.py:21
+msgid "Join Game"
+msgstr "Unirte al juego"
+
+#: botsaysgame/view.py:22
+msgid "Leave"
+msgstr "Salir"
+
+#: botsaysgame/view.py:23
+msgid "View Players (1)"
+msgstr "Ver jugadores (1)"
+
+#: botsaysgame/view.py:24
+msgid "Start Game!"
+msgstr "¡Empieza el juego!"
+
+#: botsaysgame/view.py:31
+msgid "🤖 {bot.display_name} says... Game 📜"
+msgstr "🤖 {bot.display_name} dice... Juego 📜"
+
+#: botsaysgame/view.py:32
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **30**."
+msgstr "¡Haz clic en el botón de abajo para **unirte a la fiesta**! Ten en cuenta que el número máximo de jugadores es **30**."
+
+#: botsaysgame/view.py:39
+msgid "Rules:"
+msgstr "Normas:"
+
+#: botsaysgame/view.py:40
+msgid "- Each time the bot says something, you have to do it.\n"
+"- If you don't do it, you will be eliminated.\n"
+"- If you do it, you will be safe.\n"
+"- The last player remaining wins.\n"
+msgstr "- Cada vez que el bot diga algo, tienes que hacerlo.\n"
+"- Si no lo haces, te eliminarán.\n"
+"- Si lo haces, estarás a salvo.\n"
+"- Gana el último jugador que quede.\n"
+
+#: botsaysgame/view.py:48 botsaysgame/view.py:127
+msgid "Hosted by {host.display_name}"
+msgstr "Presentado por {host.display_name}"
+
+#: botsaysgame/view.py:72
+msgid "You have already joined the game!"
+msgstr "¡Ya te has unido al juego!"
+
+#: botsaysgame/view.py:78
+msgid "The game is full, you can't join!"
+msgstr "¡El juego está lleno, no puedes unirte!"
+
+#: botsaysgame/view.py:83 botsaysgame/view.py:101
+msgid "View Players ({len_players})"
+msgstr "Ver jugadores ({len_players})"
+
+#: botsaysgame/view.py:90
+msgid "You have joined the game!"
+msgstr "¡Ya te has unido al juego!"
+
+#: botsaysgame/view.py:96
+msgid "You have not joined the game!"
+msgstr "¡Aún no te has unido al juego!"
+
+#: botsaysgame/view.py:108
+msgid "You have left the game!"
+msgstr "¡Te has salido del juego!"
+
+#: botsaysgame/view.py:118
+msgid "No one has joined the game yet!"
+msgstr "¡Todavía no se ha unido nadie al juego!"
+
+#: botsaysgame/view.py:123
+msgid "{bot} Says... Game — Players"
+msgstr "{bot} dice... Juego — Jugadores"
+
+#: botsaysgame/view.py:148
+msgid "You can't start the game!"
+msgstr "¡No puedes iniciar el juego!"
+
+#: botsaysgame/view.py:152
+msgid "You need at least 2 players to start the game!"
+msgstr "¡Necesitas al menos 2 jugadores para empezar la partida!"
+
+#: botsaysgame/view.py:169
+msgid "You can't cancel the game!"
+msgstr "¡No puedes cancelar la partida!"

@@ -17,72 +17,108 @@ msgstr ""
 "X-Crowdin-File-ID: 225\n"
 "Language: tr_TR\n"
 
-#: acronymgame\acronymgame.py:21
+#: acronymgame/acronymgame.py:20
 #, docstring
-msgid "A cog to play a random match of Acrononym game, with Modals!"
-msgstr "Modallerle rastgele bir Akronim oyunu oynamak için bir cog!"
+msgid "Play a random match of Acronym game, with Modals!"
+msgstr ""
 
-#: acronymgame\view.py:39
+#: acronymgame/acronymgame.py:30
+#, docstring
+msgid "Play a random match of Acronym game."
+msgstr ""
+
+#: acronymgame/view.py:20
+msgid "Join Acronym Game"
+msgstr ""
+
+#: acronymgame/view.py:23
+msgid "Answer for {acronym} acronym"
+msgstr ""
+
+#: acronymgame/view.py:24
+msgid "Your full name for {acronym} acronym"
+msgstr ""
+
+#: acronymgame/view.py:41
 msgid "You have already joined this game, with `{answer}` answer."
 msgstr "Bu oyuna zaten `{answer}` cevabı ile katıldınız."
 
-#: acronymgame\view.py:47
+#: acronymgame/view.py:48
 msgid "Sorry, maximum 20 players."
 msgstr "Üzgünüm, en fazla 20 oyuncu."
 
-#: acronymgame\view.py:52
+#: acronymgame/view.py:52
 msgid "Sorry, the vote has already started."
 msgstr "Üzgünüm, oylama zaten başladı."
 
-#: acronymgame\view.py:58
+#: acronymgame/view.py:59
 msgid "Sorry, the number of words in your answer must be {len_words}."
 msgstr "Üzgünüm, cevabınızdaki kelime sayısı {len_words} olmalıdır."
 
-#: acronymgame\view.py:67
+#: acronymgame/view.py:68
 msgid "Sorry, the initial of each word in your answer must be each letter of the acronym ({acronym})."
 msgstr "Üzgünüm, cevabınızdaki her kelimenin baş harfi kısaltmanın ({acronym}) her harfi olmalıdır."
 
-#: acronymgame\view.py:79
+#: acronymgame/view.py:80
 msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players.\n"
 msgstr "Aşağıdaki düğmeye tıklayarak ve kısaltmanızı girerek oyuna katılın. En fazla 20 oyuncu.\n"
 
-#: acronymgame\view.py:84
+#: acronymgame/view.py:85
 msgid "Game joined with `{answer}` answer."
 msgstr "`{answer}` cevabı ile oyuna katıldınız."
 
-#: acronymgame\view.py:131
-msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players."
-msgstr "Aşağıdaki düğmeye tıklayarak ve kısaltmanızı girerek oyuna katılın. En fazla 20 oyuncu."
+#: acronymgame/view.py:132 acronymgame/view.py:163
+msgid "Acronym Game"
+msgstr ""
 
-#: acronymgame\view.py:146
-msgid "At least three players are needed to play."
-msgstr "Oynamak için en az üç oyuncu gereklidir."
+#: acronymgame/view.py:133
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **20**."
+msgstr ""
 
-#: acronymgame\view.py:155
+#: acronymgame/view.py:138
+msgid "Random Acronym:"
+msgstr ""
+
+#: acronymgame/view.py:141
+msgid "End time for joining:"
+msgstr ""
+
+#: acronymgame/view.py:145
+msgid "Hosted by {host.display_name}"
+msgstr ""
+
+#: acronymgame/view.py:157
+msgid "At least three players are needed to play!"
+msgstr ""
+
+#: acronymgame/view.py:166
 msgid "Use the dropdown below to vote for the best answer for the random acronym. All guild members can vote.\n"
 msgstr "Aşağıdaki açılır menüyü kullanarak rastgele kısaltma için en iyi cevaba oy verin. Tüm sunucu üyeleri oy kullanabilir.\n"
 
-#: acronymgame\view.py:168
+#: acronymgame/view.py:172
+msgid "End time for voting:"
+msgstr ""
+
+#: acronymgame/view.py:182
 msgid "No vote given."
 msgstr "Hiç oy verilmedi."
 
-#: acronymgame\view.py:198
+#: acronymgame/view.py:213
 msgid "Here is the leaderboard for this game:"
 msgstr "Bu oyunun liderlik tablosu burada:"
 
-#: acronymgame\view.py:204
+#: acronymgame/view.py:217
 msgid "Winner{s}: {winners}!"
-msgstr "Kazanan{lar}: {winners}!"
+msgstr ""
 
-#: acronymgame\view.py:241
+#: acronymgame/view.py:259
 msgid "You have already voted in this game."
 msgstr "Bu oyunda zaten oy kullandınız."
 
-#: acronymgame\view.py:247
+#: acronymgame/view.py:266
 msgid "You can't vote for yourself."
 msgstr "Kendinize oy veremezsiniz."
 
-#: acronymgame\view.py:253
+#: acronymgame/view.py:273
 msgid "Vote given for answer {num}."
 msgstr "{num} numaralı cevap için oy verildi."
-

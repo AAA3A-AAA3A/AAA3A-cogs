@@ -17,20 +17,29 @@ msgstr ""
 "X-Crowdin-File-ID: 231\n"
 "Language: ja_JP\n"
 
-#: draw\draw.py:40
+#: draw/draw.py:39
 #, docstring
 msgid "A cog to make pixel arts on Discord!"
 msgstr "Discordでピクセルアートを作るための歯車です！"
 
-#: draw\draw.py:165
+#: draw/draw.py:164
+#, docstring
+msgid "Make a pixel art on Discord."
+msgstr ""
+
+#: draw/draw.py:169
 msgid "This message isn't in the cache."
 msgstr "このメッセージはキャッシュにない。"
 
-#: draw\start_view.py:94 draw\start_view.py:103
+#: draw/start_view.py:60 draw/view.py:535
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: draw/start_view.py:95 draw/start_view.py:104
 msgid "Create a new Draw Board with `height = {height}`, `width = {width}` and `background = {background}`."
 msgstr "高さ = {height}`、幅 = {width}`、背景 = {background}`の新しいドローボードを作成します。"
 
-#: draw\view.py:332
+#: draw/view.py:336
 msgid "Please type all the colors you want to add. They can be either or all of:\n"
 "• The hex codes (e.g. `ff64c4` or `ff64c4ff` to include alpha) **separated by space**,\n"
 "• The RGB(A) values separated by space or comma or both (e.g. `(255 100 196)` or `(255, 100, 196, 125)`) of each color **surrounded by brackets**\n"
@@ -42,17 +51,16 @@ msgstr "追加したい色をすべて入力してください。以下のいず
 "- メインカラーを抽出したい絵文字（例：🐸は77b255）\n"
 "- 任意の画像ファイル（最初の5色が抽出される）."
 
-#: draw\view.py:402
+#: draw/view.py:408
 msgid "Please send a message containing the emojis you want to add to your palette. E.g. `😎 I like turtles 🐢`."
 msgstr "パレットに追加したい絵文字を含むメッセージを送信してください。例：`👠亀が好きです🐢」。"
 
-#: draw\view.py:810
+#: draw/view.py:824
 msgid "Please type the cell you want to move the cursor to. e.g. `A1`, `a1`, `A10`, `A`, `10`, etc."
 msgstr "カーソルを移動させたいセルを入力してください。例：`A1`, `a1`, `A10`, `A`, `10`, etc."
 
-#: draw\view.py:939
+#: draw/view.py:964
 msgid "Please type the cells with the main colors names. One color for each line, separated from the cell by a \":\". Example: `A1:red\n"
 "B7-C9:green`."
 msgstr "主要な色の名前を持つセルを入力してください。1行に1色、セルとは「:」で区切ってください。例：`A1:red\n"
 "B7-C9:green`."
-

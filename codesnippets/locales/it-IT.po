@@ -17,30 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 227\n"
 "Language: it_IT\n"
 
-#: codesnippets\codesnippets.py:67
+#: codesnippets/codesnippets.py:85
 #, docstring
 msgid "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL!"
 msgstr "Un ingranaggio per inviare il contenuto del codice da un URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin!"
 
-#: codesnippets\codesnippets.py:486
+#: codesnippets/codesnippets.py:518
+#, docstring
+msgid "Send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL."
+msgstr ""
+
+#: codesnippets/codesnippets.py:522
 msgid "No GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL found."
 msgstr "Nessun URL GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin trovato."
 
-#: codesnippets\codesnippets.py:524
+#: codesnippets/codesnippets.py:555
+#, docstring
+msgid "Configure CodeSnippets."
+msgstr ""
+
+#: codesnippets/codesnippets.py:563
 #, docstring
 msgid "Add a channel where the cog have to send automatically code snippets from URLs."
 msgstr "Aggiungere un canale in cui il cog deve inviare automaticamente gli snippet di codice dagli URL."
 
-#: codesnippets\codesnippets.py:528
+#: codesnippets/codesnippets.py:566
 msgid "The cog is already enabled in this channel"
 msgstr "L'ingranaggio è già abilitato in questo canale"
 
-#: codesnippets\codesnippets.py:539
+#: codesnippets/codesnippets.py:576
 #, docstring
 msgid "Remove a channel where the cog have to send automatically code snippets from URLs."
 msgstr "Rimuovere un canale in cui il cog deve inviare automaticamente gli snippet di codice dagli URL."
 
-#: codesnippets\codesnippets.py:543
+#: codesnippets/codesnippets.py:580
 msgid "The cog is already disabled in this channel"
 msgstr "L'ingranaggio è già disabilitato in questo canale"
-

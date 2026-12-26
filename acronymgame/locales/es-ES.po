@@ -17,72 +17,108 @@ msgstr ""
 "X-Crowdin-File-ID: 225\n"
 "Language: es_ES\n"
 
-#: acronymgame\acronymgame.py:21
+#: acronymgame/acronymgame.py:20
 #, docstring
-msgid "A cog to play a random match of Acrononym game, with Modals!"
-msgstr "Un engranaje para jugar una partida aleatoria de Acrónimo, ¡con Modales!"
+msgid "Play a random match of Acronym game, with Modals!"
+msgstr "¡Juega una partida aleatoria al juego de acrónimos, con modales!"
 
-#: acronymgame\view.py:39
+#: acronymgame/acronymgame.py:30
+#, docstring
+msgid "Play a random match of Acronym game."
+msgstr "Juega una partida aleatoria del juego «Acronym»."
+
+#: acronymgame/view.py:20
+msgid "Join Acronym Game"
+msgstr "Únete a Acronym Game"
+
+#: acronymgame/view.py:23
+msgid "Answer for {acronym} acronym"
+msgstr "Respuesta para el acrónimo {acronym}"
+
+#: acronymgame/view.py:24
+msgid "Your full name for {acronym} acronym"
+msgstr "Tu nombre completo para el acrónimo {acronym}"
+
+#: acronymgame/view.py:41
 msgid "You have already joined this game, with `{answer}` answer."
 msgstr "Ya te has unido a este juego, con `{answer}` respuesta."
 
-#: acronymgame\view.py:47
+#: acronymgame/view.py:48
 msgid "Sorry, maximum 20 players."
 msgstr "Lo sentimos, máximo 20 jugadores."
 
-#: acronymgame\view.py:52
+#: acronymgame/view.py:52
 msgid "Sorry, the vote has already started."
 msgstr "Lo siento, la votación ya ha comenzado."
 
-#: acronymgame\view.py:58
+#: acronymgame/view.py:59
 msgid "Sorry, the number of words in your answer must be {len_words}."
 msgstr "Lo sentimos, el número de palabras de su respuesta debe ser {len_words}."
 
-#: acronymgame\view.py:67
+#: acronymgame/view.py:68
 msgid "Sorry, the initial of each word in your answer must be each letter of the acronym ({acronym})."
 msgstr "Lo sentimos, la inicial de cada palabra en su respuesta debe ser cada letra del acrónimo ({acronym})."
 
-#: acronymgame\view.py:79
+#: acronymgame/view.py:80
 msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players.\n"
 msgstr "Únete al juego haciendo clic en el botón de abajo e introduciendo tus siglas. Máximo 20 jugadores.\n"
 
-#: acronymgame\view.py:84
+#: acronymgame/view.py:85
 msgid "Game joined with `{answer}` answer."
 msgstr "Juego unido con `{answer}` respuesta."
 
-#: acronymgame\view.py:131
-msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players."
-msgstr "Únete al juego haciendo clic en el botón de abajo e introduciendo tus siglas. Máximo 20 jugadores."
+#: acronymgame/view.py:132 acronymgame/view.py:163
+msgid "Acronym Game"
+msgstr "Juego de acrónimos"
 
-#: acronymgame\view.py:146
-msgid "At least three players are needed to play."
-msgstr "Se necesitan al menos tres jugadores para jugar."
+#: acronymgame/view.py:133
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **20**."
+msgstr "¡Haz clic en el botón de abajo para **unirte a la fiesta**! Ten en cuenta que el número máximo de jugadores es **20**."
 
-#: acronymgame\view.py:155
+#: acronymgame/view.py:138
+msgid "Random Acronym:"
+msgstr "Acrónimo aleatorio:"
+
+#: acronymgame/view.py:141
+msgid "End time for joining:"
+msgstr "Hora límite para unirte:"
+
+#: acronymgame/view.py:145
+msgid "Hosted by {host.display_name}"
+msgstr "Presentado por {host.display_name}"
+
+#: acronymgame/view.py:157
+msgid "At least three players are needed to play!"
+msgstr "¡Se necesitan al menos tres jugadores para jugar!"
+
+#: acronymgame/view.py:166
 msgid "Use the dropdown below to vote for the best answer for the random acronym. All guild members can vote.\n"
 msgstr "Usa el desplegable de abajo para votar por la mejor respuesta para el acrónimo aleatorio. Todos los miembros del gremio pueden votar.\n"
 
-#: acronymgame\view.py:168
+#: acronymgame/view.py:172
+msgid "End time for voting:"
+msgstr "Hora de cierre de la votación:"
+
+#: acronymgame/view.py:182
 msgid "No vote given."
 msgstr "No se ha votado."
 
-#: acronymgame\view.py:198
+#: acronymgame/view.py:213
 msgid "Here is the leaderboard for this game:"
 msgstr "Aquí está la clasificación de este juego:"
 
-#: acronymgame\view.py:204
+#: acronymgame/view.py:217
 msgid "Winner{s}: {winners}!"
 msgstr "¡Ganador{s}: {winners}!"
 
-#: acronymgame\view.py:241
+#: acronymgame/view.py:259
 msgid "You have already voted in this game."
 msgstr "Ya has votado en este partido."
 
-#: acronymgame\view.py:247
+#: acronymgame/view.py:266
 msgid "You can't vote for yourself."
 msgstr "No puedes votarte a ti mismo."
 
-#: acronymgame\view.py:253
+#: acronymgame/view.py:273
 msgid "Vote given for answer {num}."
 msgstr "Voto emitido para la respuesta {num}."
-

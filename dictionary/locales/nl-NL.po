@@ -17,16 +17,24 @@ msgstr ""
 "X-Crowdin-File-ID: 229\n"
 "Language: nl_NL\n"
 
-#: dictionary\dictionary.py:23
+#: dictionary/dictionary.py:24
 #, docstring
 msgid "A cog to search an english term/word in the dictionary! Synonyms, antonyms, phonetics (with audio)..."
 msgstr "Een radertje om een Engelse term/woord te zoeken in het woordenboek! Synoniemen, antoniemen, fonetiek (met audio)..."
 
-#: dictionary\dictionary.py:86
+#: dictionary/dictionary.py:86
+#, docstring
+msgid "Search a word in the english dictionnary."
+msgstr ""
+
+#: dictionary/dictionary.py:89
 msgid "Word not found in English dictionary."
 msgstr "Woord niet gevonden in Engels woordenboek."
 
-#: dictionary\view.py:33
+#: dictionary/view.py:33
 msgid "View the source"
 msgstr "Bekijk de bron"
 
+#: dictionary/view.py:46
+msgid "You are not allowed to use this interaction."
+msgstr ""

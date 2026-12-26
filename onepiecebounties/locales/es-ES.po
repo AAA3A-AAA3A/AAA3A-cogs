@@ -1,0 +1,237 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: onepiecebounties/onepiecebounties.py:38
+msgid "The bounty must be a number or a number with a suffix (`k`, `m`, `b`)."
+msgstr "La recompensa tiene que ser un número o un número con un sufijo (`k`, `m`, `b`)."
+
+#: onepiecebounties/onepiecebounties.py:44
+msgid "The bounty can't be higher than 100 billion."
+msgstr "La recompensa no puede superar los 100 000 millones."
+
+#: onepiecebounties/onepiecebounties.py:59
+msgid "LabelChannel must be a label followed by a channel separated by either `;`, `,`, `|`, or `-`."
+msgstr "«LabelChannel» debe ser una etiqueta seguida de un canal, separados por `;`, `,`, `|` o `-`."
+
+#: onepiecebounties/onepiecebounties.py:64
+msgid "The label must be between 1 and 50 characters long."
+msgstr "La etiqueta debe tener entre 1 y 50 caracteres."
+
+#: onepiecebounties/onepiecebounties.py:66
+msgid "The link must start with `https://`."
+msgstr "El enlace tiene que empezar por `https://`."
+
+#: onepiecebounties/onepiecebounties.py:72
+#, docstring
+msgid "Give One Piece's bounties to your members, based on their time in the server, their level and their roles, then generate their wanted posters, and also welcome them when they join!"
+msgstr "¡Otorga a tus miembros las recompensas de One Piece según el tiempo que lleven en el servidor, su nivel y sus roles, genera sus carteles de «Se busca» y, además, dales la bienvenida cuando se unan!"
+
+#: onepiecebounties/onepiecebounties.py:322
+msgid "Pirate King"
+msgstr "Pirate King"
+
+#: onepiecebounties/onepiecebounties.py:323
+msgid "Emperor"
+msgstr "Emperor"
+
+#: onepiecebounties/onepiecebounties.py:324
+msgid "Yonko Commander"
+msgstr "Yonko Commander"
+
+#: onepiecebounties/onepiecebounties.py:325
+msgid "Supernova"
+msgstr "Supernova"
+
+#: onepiecebounties/onepiecebounties.py:326
+msgid "Grand Line"
+msgstr "Grand Line"
+
+#: onepiecebounties/onepiecebounties.py:327
+msgid "East Blue"
+msgstr "East Blue"
+
+#: onepiecebounties/onepiecebounties.py:328
+msgid "Sailing Rookie"
+msgstr "Novato en la navegación"
+
+#: onepiecebounties/onepiecebounties.py:329
+msgid "Sailor"
+msgstr "Sailor"
+
+#: onepiecebounties/onepiecebounties.py:342
+msgid "Marine HQ has issued a bounty of **{bounty:,}** {berries} for **{member.display_name}**, worthy of a **{bounty_tier} Level Threat**!"
+msgstr "¡El Cuartel General de la Marina ha puesto una recompensa de **{bounty:,}** {berries} por **{member.display_name}**, digna de una **amenaza de nivel {bounty_tier}**!"
+
+#: onepiecebounties/onepiecebounties.py:347
+#: onepiecebounties/onepiecebounties.py:400
+#: onepiecebounties/onepiecebounties.py:469
+#: onepiecebounties/onepiecebounties.py:601
+msgid "berries"
+msgstr "berries"
+
+#: onepiecebounties/onepiecebounties.py:347
+#: onepiecebounties/onepiecebounties.py:400
+#: onepiecebounties/onepiecebounties.py:469
+#: onepiecebounties/onepiecebounties.py:601
+msgid "berry"
+msgstr "berry"
+
+#: onepiecebounties/onepiecebounties.py:375
+#, docstring
+msgid "🏴‍☠️ Get the bounty of a member."
+msgstr "🏴‍☠️ Consigue la recompensa de un miembro."
+
+#: onepiecebounties/onepiecebounties.py:377
+#: onepiecebounties/onepiecebounties.py:555
+#: onepiecebounties/onepiecebounties.py:571
+#: onepiecebounties/onepiecebounties.py:586
+msgid "Bots don't have a bounty!"
+msgstr "¡Los bots no tienen recompensa!"
+
+#: onepiecebounties/onepiecebounties.py:385
+#, docstring
+msgid "🏴‍☠️ Get the bounty leaderboard."
+msgstr "🏴‍☠️ Consulta la tabla de clasificación de recompensas."
+
+#: onepiecebounties/onepiecebounties.py:387
+msgid "🏴‍☠️ Bounty Leaderboard 🏴‍☠️"
+msgstr "🏴‍☠️ Clasificación de recompensas 🏴‍☠️"
+
+#: onepiecebounties/onepiecebounties.py:396
+msgid "**{i}.** {member.display_name}: **{bounty:,}** {berries}"
+msgstr "**{i}.** {member.display_name}: **{bounty:,}** {berries}"
+
+#: onepiecebounties/onepiecebounties.py:417
+msgid "There are no bounties."
+msgstr "No hay recompensas."
+
+#: onepiecebounties/onepiecebounties.py:428
+#, docstring
+msgid "Configure One Piece Bounties."
+msgstr "Configura las recompensas de One Piece."
+
+#: onepiecebounties/onepiecebounties.py:438
+#, docstring
+msgid "Add a bonus role to the bounty calculation."
+msgstr "Añade un rol extra al cálculo de la recompensa."
+
+#: onepiecebounties/onepiecebounties.py:441
+msgid "The minimum bounty can't be higher than the maximum bounty!"
+msgstr "¡La recompensa mínima no puede ser mayor que la máxima!"
+
+#: onepiecebounties/onepiecebounties.py:448
+#, docstring
+msgid "Remove a bonus role from the bounty calculation."
+msgstr "Quitar un rol extra del cálculo de la recompensa."
+
+#: onepiecebounties/onepiecebounties.py:454
+msgid "This role is not in the list of bonus roles."
+msgstr "Este rol no está en la lista de roles extra."
+
+#: onepiecebounties/onepiecebounties.py:459
+#, docstring
+msgid "List all bonus roles."
+msgstr "Muestra todos los roles extra."
+
+#: onepiecebounties/onepiecebounties.py:462
+msgid "There are no bonus roles."
+msgstr "No hay roles extra."
+
+#: onepiecebounties/onepiecebounties.py:465
+msgid "{role.mention}: {min_bounty:,} - {max_bounty:,} {berries}"
+msgstr "{role.mention}: {min_bounty:,} - {max_bounty:,} {berries}"
+
+#: onepiecebounties/onepiecebounties.py:476
+msgid "Bonus Roles"
+msgstr "Roles extra"
+
+#: onepiecebounties/onepiecebounties.py:477
+msgid "The following roles give a bonus to the bounty calculation:"
+msgstr "Los siguientes roles te dan una bonificación a la hora de calcular la recompensa:"
+
+#: onepiecebounties/onepiecebounties.py:498
+#, docstring
+msgid "Add a role to the only roles list."
+msgstr "Añade un rol a la lista de roles únicos."
+
+#: onepiecebounties/onepiecebounties.py:502
+msgid "This role is already in the list of only roles."
+msgstr "Este rol ya está en la lista de «solo roles»."
+
+#: onepiecebounties/onepiecebounties.py:508
+#, docstring
+msgid "Remove a role from the only roles list."
+msgstr "Quitar un rol de la lista de roles únicos."
+
+#: onepiecebounties/onepiecebounties.py:514
+msgid "This role is not in the list of only roles."
+msgstr "Este rol no aparece en la lista de roles exclusivos."
+
+#: onepiecebounties/onepiecebounties.py:519
+#, docstring
+msgid "List all only roles."
+msgstr "Mostrar solo los roles."
+
+#: onepiecebounties/onepiecebounties.py:522
+msgid "There are no only roles."
+msgstr "No solo hay roles."
+
+#: onepiecebounties/onepiecebounties.py:525
+msgid "{role.mention}: ONLY {only}"
+msgstr "{role.mention}: SOLO {only}"
+
+#: onepiecebounties/onepiecebounties.py:531
+msgid "Only Roles"
+msgstr "Solo roles"
+
+#: onepiecebounties/onepiecebounties.py:552
+#, docstring
+msgid "Add a bonus to a member's bounty."
+msgstr "Añadir una bonificación a la recompensa de un miembro."
+
+#: onepiecebounties/onepiecebounties.py:568
+#, docstring
+msgid "Remove a bonus from a member's bounty."
+msgstr "Quitar una bonificación de la recompensa de un miembro."
+
+#: onepiecebounties/onepiecebounties.py:583
+#, docstring
+msgid "Clear a member's bonus."
+msgstr "Borrar la bonificación de un miembro."
+
+#: onepiecebounties/onepiecebounties.py:592
+#, docstring
+msgid "List all bonuses."
+msgstr "Muestra todas las bonificaciones."
+
+#: onepiecebounties/onepiecebounties.py:595
+msgid "There are no bonuses."
+msgstr "No hay bonificaciones."
+
+#: onepiecebounties/onepiecebounties.py:598
+msgid "{member.mention}: {bonus:,} {berries}"
+msgstr "{member.mention}: {bonus:,} {berries}"
+
+#: onepiecebounties/onepiecebounties.py:608
+msgid "Bonuses"
+msgstr "Extras"
+
+#: onepiecebounties/onepiecebounties.py:609
+msgid "The following members have a bonus to their bounty:"
+msgstr "Los siguientes miembros tienen una bonificación en su recompensa:"
+
+#: onepiecebounties/onepiecebounties.py:630
+#, docstring
+msgid "Set the accurate joined at date of a member in the format `YYYY-MM-DD`."
+msgstr "Establece la fecha exacta en la que se unió un miembro en el formato `YYYY-MM-DD`."
+
+#: onepiecebounties/onepiecebounties.py:637
+msgid "Please provide a date in the format `YYYY-MM-DD`."
+msgstr "Por favor, introduce una fecha en el formato `YYYY-MM-DD`."

@@ -17,158 +17,228 @@ msgstr ""
 "X-Crowdin-File-ID: 96\n"
 "Language: cs_CZ\n"
 
-#: rolesbuttons\converters.py:41
+#: rolesbuttons/converters.py:71
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "Role {role.mention} je role integrace bota a nemůže být přiřazena nebo odstraněna."
 
-#: rolesbuttons\converters.py:47
+#: rolesbuttons/converters.py:77
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "Role {role.mention} je role integrace bota a nemůže být přiřazena nebo odstraněna."
 
-#: rolesbuttons\converters.py:53
+#: rolesbuttons/converters.py:83
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "Role {role.mention} je prémiová role předplatitele a může být přiřazena nebo odstraněna pouze pomocí Nitro zvýšení serveru."
 
-#: rolesbuttons\converters.py:59
+#: rolesbuttons/converters.py:89
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "{role.mention} role je vyšší než má nejvyšší role v Discord hierarchii."
 
-#: rolesbuttons\converters.py:65
+#: rolesbuttons/converters.py:95
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "{role.mention} role je vyšší než má nejvyšší role v Discord hierarchii."
 
-#: rolesbuttons\converters.py:81
+#: rolesbuttons/converters.py:113
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Role musí být emoji, po níž následuje role oddělená buď `;`, `,`, `|`, nebo `-`."
 
-#: rolesbuttons\rolesbuttons.py:42
+#: rolesbuttons/rolesbuttons.py:29
+msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:38
 #, docstring
 msgid "A cog to have roles-buttons!"
 msgstr "Cog pro přidávání rolí skrz tlačítka!"
 
-#: rolesbuttons\rolesbuttons.py:111 rolesbuttons\rolesbuttons.py:198
+#: rolesbuttons/rolesbuttons.py:123
 msgid "This message is not in Config."
 msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:123 rolesbuttons\rolesbuttons.py:207
-msgid "This emoji is not in Config."
+#: rolesbuttons/rolesbuttons.py:126
+msgid "This button is not in Config."
 msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:130 rolesbuttons\rolesbuttons.py:216
-msgid "The role I have to put you in no longer exists. Please notify an administrator of this server."
-msgstr "Role kterou vás musím dát již neexistuje. Upozorněte prosím správce tohoto serveru."
+#: rolesbuttons/rolesbuttons.py:134
+msgid "The role ({role_id}) I have to give you no longer exists. Please notify an administrator of this server."
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:140
+#: rolesbuttons/rolesbuttons.py:154
 msgid "Role-button of {interaction.message.id} in {interaction.channel.id}."
 msgstr "Role tlačítko {interaction.message.id} v {interaction.channel.id}."
 
-#: rolesbuttons\rolesbuttons.py:146 rolesbuttons\rolesbuttons.py:232
+#: rolesbuttons/rolesbuttons.py:160
 msgid "I could not add the {role.mention} ({role.id}) role to you. Please notify an administrator of this server."
 msgstr "Nemohu Vám přiřadit roli {role.mention} ({role.id}). Upozorněte prosím správce tohoto serveru."
 
-#: rolesbuttons\rolesbuttons.py:154 rolesbuttons\rolesbuttons.py:240
-msgid "You now have the role {role.mention} ({role.id})."
-msgstr "Přiřadil jsem ti roli {role.mention} ({role.id})."
+#: rolesbuttons/rolesbuttons.py:168
+msgid "You now have the {role.mention} ({role.id}) role."
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:165 rolesbuttons\rolesbuttons.py:251
-msgid "I could not remove the {role.mention} ({role.id}) role to you. Please notify an administrator of this server."
-msgstr "Nemohu vám odebrat roli {role.mention} ({role.id}). Upozorněte prosím správce tohoto serveru."
+#: rolesbuttons/rolesbuttons.py:179
+msgid "I could not remove the role {role.mention} ({role.id}) role from you. Please notify an administrator of this server."
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:173
-msgid "I removed the role {role.mention} ({role.id})."
-msgstr "Odebral jsem ti roli {role.mention} ({role.id})."
+#: rolesbuttons/rolesbuttons.py:187
+msgid "You no longer have the role {role.mention} ({role.id})."
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:226
-msgid "Role-button of {inter.message.id} in {channel.id}."
-msgstr "Role tlačítko {inter.message.id} v {channel.id}."
-
-#: rolesbuttons\rolesbuttons.py:259
-msgid "I did remove the role {role.mention} ({role.id})."
-msgstr "Odebral jsem ti roli {role.mention} ({role.id})."
-
-#: rolesbuttons\rolesbuttons.py:293
+#: rolesbuttons/rolesbuttons.py:223
 #, docstring
-msgid "Add a role-button for a message.\n\n"
-"        `primary`: 1\n"
-"        `secondary`: 2\n"
-"        `success`: 3\n"
-"        `danger`: 4\n"
+msgid "Group of commands to use RolesButtons."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:236
+#, docstring
+msgid "Add a role-button for a message.\n"
+"\n"
+"        (Use the number for the color.)\n"
+"        • `primary`: 1\n"
+"        • `secondary`: 2\n"
+"        • `success`: 3\n"
+"        • `danger`: 4\n"
 "        # Aliases\n"
-"        `blurple`: 1\n"
-"        `grey`: 2\n"
-"        `gray`: 2\n"
-"        `green`: 3\n"
-"        `red`: 4\n"
+"        • `blurple`: 1\n"
+"        • `grey`: 2\n"
+"        • `gray`: 2\n"
+"        • `green`: 3\n"
+"        • `red`: 4\n"
 "        "
-msgstr "Přidat tlačítko role ke zprávě.\n\n"
-"        `primary`: 1\n"
-"        `secondary`: 2\n"
-"        `success`: 3\n"
-"        `danger`: 4\n"
-"        # Aliasy\n"
-"        `blurple`: 1\n"
-"        `grey`: 2\n"
-"        `gray`: 2\n"
-"        `green`: 3\n"
-"        `red`: 4\n"
-"        "
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:308 rolesbuttons\rolesbuttons.py:375
-#: rolesbuttons\rolesbuttons.py:439 rolesbuttons\rolesbuttons.py:479
-msgid "I have to be the author of the message for the role-button to work."
-msgstr "Musím být autorem zprávy pro přidání tlačítka role."
-
-#: rolesbuttons\rolesbuttons.py:321 rolesbuttons\rolesbuttons.py:391
+#: rolesbuttons/rolesbuttons.py:257 rolesbuttons/rolesbuttons.py:321
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Nemám dostatečná oprávnění na kanálu, kde se nachází zpráva, kterou jste zadali.\n"
 "Potřebuji oprávnění k zobrazení zpráv v tomto kanálu."
 
-#: rolesbuttons\rolesbuttons.py:331
+#: rolesbuttons/rolesbuttons.py:263
+msgid "You have to specify at least an emoji or a label."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:270
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:341 rolesbuttons\rolesbuttons.py:412
+#: rolesbuttons/rolesbuttons.py:277 rolesbuttons/rolesbuttons.py:340
+msgid "This message already has components."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:281 rolesbuttons/rolesbuttons.py:344
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "Nemohu přiřadit více než 25 rolí tlačítek pro jednu zprávu."
 
-#: rolesbuttons\rolesbuttons.py:369
+#: rolesbuttons/rolesbuttons.py:306
 #, docstring
-msgid "Add roles-buttons for a message.\n\n"
+msgid "Add roles-buttons for a message.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <message> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
-msgstr "Přidejte do zprávy tlačítka rolí.\n\n"
+msgstr "Přidejte do zprávy tlačítka rolí.\n"
+"\n"
 "        ```[p]rolesbuttons bulk <zpráva> :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3```\n"
 "        "
 
-#: rolesbuttons\rolesbuttons.py:381
+#: rolesbuttons/rolesbuttons.py:312 rolesbuttons/rolesbuttons.py:390
 msgid "You have not specified any valid role-button."
 msgstr "Nezadali jste žádné platné tlačítko rolí."
 
-#: rolesbuttons\rolesbuttons.py:402
+#: rolesbuttons/rolesbuttons.py:333
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:436
+#: rolesbuttons/rolesbuttons.py:373
 #, docstring
-msgid "Remove a role-button for a message."
-msgstr "Odebrat tlačítko rolí ze zprávy."
+msgid "Create a message with a nice embed and roles-buttons.\n"
+"\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 :reaction3:|@role3`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 Important Roles:`\n"
+"        `[p]rolesbuttons create #channel :reaction1:|@role1 :reaction2:|@role2 #ff0000 Important Roles:`\n"
+"        "
+msgstr ""
 
-#: rolesbuttons\rolesbuttons.py:446 rolesbuttons\rolesbuttons.py:486
+#: rolesbuttons/rolesbuttons.py:382
+msgid "I don't have the permission to send messages in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:386
+msgid "I don't have the permission to add reactions in this channel."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:407
+#, docstring
+msgid "Choose a mode for the roles-buttons of a message.\n"
+"\n"
+"        Mode `add_or_remove`:\n"
+"        - Users get the role if they do not already have it, or lose it.\n"
+"        Mode `add_only`:\n"
+"        - Users can only get the role, but only manual action will remove it.\n"
+"        Mode `remove_only`:\n"
+"        - Users can only lose a role, and will not be able to get it again without a manual action.\n"
+"        Mode `replace`:\n"
+"        - Same as `add_or_remove`, but the roles from this message will be mutually exclusive, and getting one will remove the previous.\n"
+"        "
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:421
+msgid "No role-button is configured for this message. e"
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:427
+msgid "Mode set for the roles-buttons of this message."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:436
+#, docstring
+msgid "Remove a role-button for a message.\n"
+"\n"
+"        Use `[p]rolesbuttons list <message>` to find the config identifier.\n"
+"        "
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:443 rolesbuttons/rolesbuttons.py:470
+#: rolesbuttons/rolesbuttons.py:492
 msgid "No role-button is configured for this message."
 msgstr "Pro tuto zprávu není nakonfigurováno žádné tlačítko rolí."
 
-#: rolesbuttons\rolesbuttons.py:450
+#: rolesbuttons/rolesbuttons.py:447
 msgid "I wasn't watching for this button on this message."
 msgstr "Nesledoval jsem toto tlačítko v této zprávě."
 
-#: rolesbuttons\rolesbuttons.py:476
+#: rolesbuttons/rolesbuttons.py:462 rolesbuttons/rolesbuttons.py:479
+msgid "Roles-buttons cleared for this message."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:466
 #, docstring
 msgid "Clear all roles-buttons for a message."
 msgstr "Vymazat všechna tlačítka rolí ze zprávy."
 
-#: rolesbuttons\rolesbuttons.py:500
+#: rolesbuttons/rolesbuttons.py:484
+#, docstring
+msgid "List all roles-buttons of this server or display the settings for a specific one."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:498
+msgid "No roles-buttons in this server."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:500
+msgid "Roles Buttons"
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:501
+msgid "There is {len_roles_buttons} roles buttons in this server."
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:511
+msgid "Message Jump Link: {message_jump_link}\n"
+msgstr ""
+
+#: rolesbuttons/rolesbuttons.py:532
 #, docstring
 msgid "Clear all roles-buttons for a guild."
 msgstr "Vymazat všechna tlačítka rolí do **klanu**."
 
+#: rolesbuttons/rolesbuttons.py:534
+msgid "All roles-buttons purged."
+msgstr ""

@@ -17,33 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 261\n"
 "Language: ro_RO\n"
 
-#: consolelogs\consolelogs.py:102
+#: consolelogs/consolelogs.py:106
 #, docstring
 msgid "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!"
 msgstr "O rotiță pentru a afișa jurnalele consolei, cu butoane și opțiuni de filtrare, și pentru a trimite erori de comandă în canalele configurate!"
 
-#: consolelogs\consolelogs.py:264
+#: consolelogs/consolelogs.py:284
 msgid "No logs to display."
 msgstr "Nu există jurnale de afișat."
 
-#: consolelogs\consolelogs.py:415
+#: consolelogs/consolelogs.py:392
+#, docstring
+msgid "View a console log, for a provided level/logger name."
+msgstr ""
+
+#: consolelogs/consolelogs.py:434
 #, docstring
 msgid "Scroll the console logs, for all levels/loggers or provided level/logger name."
 msgstr "Derulează jurnalele consolei, pentru toate nivelurile/loggerii sau pentru numele nivelului/loggerului furnizat."
 
-#: consolelogs\consolelogs.py:451
+#: consolelogs/consolelogs.py:469
 #, docstring
 msgid "View the console logs one by one, for all levels/loggers or provided level/logger name."
 msgstr "Vizualizați jurnalele de consolă unul câte unul, pentru toate nivelurile/loggerii sau pentru numele nivelului/loggerului furnizat."
 
-#: consolelogs\consolelogs.py:462
+#: consolelogs/consolelogs.py:480
 #, docstring
 msgid "Display the stats for the bot logs since the bot start."
 msgstr "Afișează statisticile pentru jurnalele robotului de la pornirea robotului."
 
-#: consolelogs\consolelogs.py:495
+#: consolelogs/consolelogs.py:519
 #, docstring
-msgid "Enable errors logging in a channel.\n\n"
+msgid "Enable errors logging in a channel.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `channel`: The channel where the commands errors will be sent.\n"
 "        - `global_errors`: Log errors for the entire bot, not just the channel server.\n"
@@ -54,7 +60,8 @@ msgid "Enable errors logging in a channel.\n\n"
 "        - `guild_invite`: Add a button \"Guild Invite\" in commands errors logs, only for community servers.\n"
 "        - `ignored_cogs`: Ignore some cogs for `prefixed_commands_errors` and `slash_commands_errors`. You have to use the cog qualified_name like `ConsoleLogs` for this cog.\n"
 "        "
-msgstr "Activați înregistrarea erorilor într-un canal.\n\n"
+msgstr "Activați înregistrarea erorilor într-un canal.\n"
+"\n"
 "        **Parametri:**\n"
 "        - `channel`: Canalul unde vor fi trimise erorile de comandă.\n"
 "        - `global_errors`: Jurnalizează erorile pentru întregul bot, nu doar pentru serverul canalului.\n"
@@ -66,29 +73,32 @@ msgstr "Activați înregistrarea erorilor într-un canal.\n\n"
 "        - `ignored_cogs`: Ignoră unele cogs pentru `prefixed_commands_errors` și `slash_commands_errors`. Trebuie să folosiți numele calificat al cog-ului, cum ar fi `ConsoleLogs` pentru acest cog.\n"
 "        "
 
-#: consolelogs\consolelogs.py:516
+#: consolelogs/consolelogs.py:540
 msgid "I don't have the permissions to send embeds in this channel."
 msgstr "Nu am permisiunile necesare pentru a trimite imagini în acest canal."
 
-#: consolelogs\consolelogs.py:532
+#: consolelogs/consolelogs.py:556
 msgid "Errors logging enabled in {channel.mention}."
 msgstr "Înregistrarea erorilor este activată în {channel.mention}."
 
-#: consolelogs\consolelogs.py:540
+#: consolelogs/consolelogs.py:558
+msgid "⚠️ Everyone can see this channel, and logs may contain sensitive data."
+msgstr ""
+
+#: consolelogs/consolelogs.py:569
 #, docstring
 msgid "Disable errors logging in a channel."
 msgstr "Dezactivați înregistrarea erorilor într-un canal."
 
-#: consolelogs\consolelogs.py:543
+#: consolelogs/consolelogs.py:572
 msgid "Errors logging isn't enabled in this channel."
 msgstr "Înregistrarea erorilor nu este activată în acest canal."
 
-#: consolelogs\consolelogs.py:546
+#: consolelogs/consolelogs.py:575
 msgid "Errors logging disabled in {channel.mention}."
 msgstr "Înregistrarea erorilor este dezactivată în {channel.mention}."
 
-#: consolelogs\consolelogs.py:550
+#: consolelogs/consolelogs.py:579
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Obțineți o inserție pentru a verifica starea buclelor."
-

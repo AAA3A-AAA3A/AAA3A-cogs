@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: passwordsgenerator/passwordsgenerator.py:32
+#, docstring
+msgid "Generate random and possibly easier to remember passwords with specific requirements!"
+msgstr "¡Genera contraseñas aleatorias y, quizá, más fáciles de recordar con requisitos específicos!"
+
+#: passwordsgenerator/passwordsgenerator.py:72
+msgid "No word matches these lengths."
+msgstr "No hay ninguna palabra que coincida con estas longitudes."
+
+#: passwordsgenerator/passwordsgenerator.py:89
+msgid "Generated Password"
+msgstr "Contraseña generada"
+
+#: passwordsgenerator/passwordsgenerator.py:98
+msgid "Length:"
+msgstr "Duración:"
+
+#: passwordsgenerator/passwordsgenerator.py:102
+msgid "Strength:"
+msgstr "Puntos fuertes:"
+
+#: passwordsgenerator/passwordsgenerator.py:118
+#, docstring
+msgid "Generate a random password."
+msgstr "Genera una contraseña aleatoria."
+
+#: passwordsgenerator/view.py:47
+msgid "Ephemeral"
+msgstr "Efémero"
+
+#: passwordsgenerator/view.py:48 passwordsgenerator/view.py:212
+msgid "Lengths"
+msgstr "Longitudes"
+
+#: passwordsgenerator/view.py:49
+msgid "Include Characters"
+msgstr "Incluir caracteres"
+
+#: passwordsgenerator/view.py:50
+msgid "Hashes"
+msgstr "Hashes"
+
+#: passwordsgenerator/view.py:79
+msgid "Easy to Remember"
+msgstr "Fácil de recordar"
+
+#: passwordsgenerator/view.py:82
+msgid "Upper Characters"
+msgstr "Caracteres mayúsculos"
+
+#: passwordsgenerator/view.py:87
+msgid "Lower Characters"
+msgstr "Caracteres inferiores"
+
+#: passwordsgenerator/view.py:92
+msgid "Digits"
+msgstr "Digits"
+
+#: passwordsgenerator/view.py:97
+msgid "Special Characters"
+msgstr "Caracteres especiales"
+
+#: passwordsgenerator/view.py:114
+msgid "Random"
+msgstr "Aleatorio"
+
+#: passwordsgenerator/view.py:127
+msgid "You are not allowed to use this interaction."
+msgstr "No puedes usar esta interacción."
+
+#: passwordsgenerator/view.py:196
+msgid "Password Hashes:"
+msgstr "Hash de contraseñas:"
+
+#: passwordsgenerator/view.py:250
+msgid "You must enter a valid number."
+msgstr "Tienes que introducir un número válido."
+
+#: passwordsgenerator/view.py:256
+msgid "The value must be positive."
+msgstr "El valor tiene que ser positivo."
+
+#: passwordsgenerator/view.py:262
+msgid "The value must be less than 100."
+msgstr "El valor tiene que ser menor que 100."

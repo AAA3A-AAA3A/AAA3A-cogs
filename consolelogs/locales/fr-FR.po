@@ -17,33 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 261\n"
 "Language: fr_FR\n"
 
-#: consolelogs\consolelogs.py:102
+#: consolelogs/consolelogs.py:106
 #, docstring
 msgid "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!"
-msgstr "Un mécanisme pour afficher les journaux de la console, avec des boutons et des options de filtrage, et pour envoyer des commandes d'erreurs dans les canaux configurés !"
+msgstr "Un cog pour afficher les journaux de la console, avec des boutons et des options de filtrage, et pour envoyer les erreurs de commandes dans les salons configurés !"
 
-#: consolelogs\consolelogs.py:264
+#: consolelogs/consolelogs.py:284
 msgid "No logs to display."
 msgstr "Aucun journal à afficher."
 
-#: consolelogs\consolelogs.py:415
+#: consolelogs/consolelogs.py:392
+#, docstring
+msgid "View a console log, for a provided level/logger name."
+msgstr "Voir un journal de la console, pour un niveau ou un nom de logger donné."
+
+#: consolelogs/consolelogs.py:434
 #, docstring
 msgid "Scroll the console logs, for all levels/loggers or provided level/logger name."
-msgstr "Fait défiler les journaux de la console, pour tous les niveaux/enregistreurs ou pour un niveau/enregistreur donné."
+msgstr "Faire défiler les journaux de la console, pour tous les niveaux et loggers ou pour un niveau ou un logger donné."
 
-#: consolelogs\consolelogs.py:451
+#: consolelogs/consolelogs.py:469
 #, docstring
 msgid "View the console logs one by one, for all levels/loggers or provided level/logger name."
-msgstr "Visualiser les journaux de la console un par un, pour tous les niveaux/déclencheurs ou pour un niveau/déclencheur donné."
+msgstr "Voir les journaux de la console un par un, pour tous les niveaux et loggers ou pour un niveau ou un logger donné."
 
-#: consolelogs\consolelogs.py:462
+#: consolelogs/consolelogs.py:480
 #, docstring
 msgid "Display the stats for the bot logs since the bot start."
 msgstr "Affiche les statistiques des logs du bot depuis son démarrage."
 
-#: consolelogs\consolelogs.py:495
+#: consolelogs/consolelogs.py:519
 #, docstring
-msgid "Enable errors logging in a channel.\n\n"
+msgid "Enable errors logging in a channel.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `channel`: The channel where the commands errors will be sent.\n"
 "        - `global_errors`: Log errors for the entire bot, not just the channel server.\n"
@@ -54,41 +60,44 @@ msgid "Enable errors logging in a channel.\n\n"
 "        - `guild_invite`: Add a button \"Guild Invite\" in commands errors logs, only for community servers.\n"
 "        - `ignored_cogs`: Ignore some cogs for `prefixed_commands_errors` and `slash_commands_errors`. You have to use the cog qualified_name like `ConsoleLogs` for this cog.\n"
 "        "
-msgstr "Active la journalisation des erreurs dans un canal.\n\n"
-"        **Paramètres:**\n"
-"        - `canal` : Le canal où les erreurs de commandes seront envoyées.\n"
-"        - `global_errors` : Enregistre les erreurs pour l'ensemble du bot, et pas seulement pour le serveur du canal.\n"
-"        - `prefixed_commands_errors` : Enregistre les erreurs de commandes préfixées.\n"
-"        - `slash_commands_errors` : Journalise les erreurs des commandes slash.\n"
-"        - `dpy_ignored_exceptions` : Enregistre les exceptions ignorées par dpy (erreurs des auditeurs d'événements et des vues).\n"
-"        - `full_console` : Enregistre tous les logs de la console.\n"
-"        - `guild_invite` : Ajoute un bouton \"Guild Invite\" dans les logs d'erreurs des commandes, seulement pour les serveurs communautaires.\n"
-"        - `ignored_cogs` : Ignore certains cogs pour `prefixed_commands_errors` et `slash_commands_errors`. Vous devez utiliser le nom qualifié du cog comme `ConsoleLogs` pour ce cog.\n"
-"        "
+msgstr "Activer la journalisation des erreurs dans un salon.\n"
+"\n"
+"**Paramètres :**\n"
+"- `channel` : le salon où les erreurs de commandes seront envoyées.\n"
+"- `global_errors` : journaliser les erreurs de tout le bot, et pas seulement du serveur du salon.\n"
+"- `prefixed_commands_errors` : journaliser les erreurs des commandes préfixées.\n"
+"- `slash_commands_errors` : journaliser les erreurs des commandes slash.\n"
+"- `dpy_ignored_exceptions` : journaliser les exceptions ignorées par dpy (erreurs des écouteurs d'évènements et des vues).\n"
+"- `full_console` : journaliser toute la console.\n"
+"- `guild_invite` : ajouter un bouton « Guild Invite » aux journaux d'erreurs de commandes, uniquement pour les serveurs communautaires.\n"
+"- `ignored_cogs` : ignorer certains cogs pour `prefixed_commands_errors` et `slash_commands_errors`. Vous devez utiliser le qualified_name du cog, comme `ConsoleLogs` pour celui-ci."
 
-#: consolelogs\consolelogs.py:516
+#: consolelogs/consolelogs.py:540
 msgid "I don't have the permissions to send embeds in this channel."
-msgstr "Je n'ai pas les autorisations nécessaires pour envoyer des liens dans ce canal."
+msgstr "Je n'ai pas la permission d'envoyer des embeds dans ce salon."
 
-#: consolelogs\consolelogs.py:532
+#: consolelogs/consolelogs.py:556
 msgid "Errors logging enabled in {channel.mention}."
 msgstr "La journalisation des erreurs est activée sur {channel.mention}."
 
-#: consolelogs\consolelogs.py:540
+#: consolelogs/consolelogs.py:558
+msgid "⚠️ Everyone can see this channel, and logs may contain sensitive data."
+msgstr "⚠️ Tout le monde peut voir ce salon, et les journaux peuvent contenir des données sensibles."
+
+#: consolelogs/consolelogs.py:569
 #, docstring
 msgid "Disable errors logging in a channel."
-msgstr "Désactive l'enregistrement des erreurs dans un canal."
+msgstr "Désactiver la journalisation des erreurs dans un salon."
 
-#: consolelogs\consolelogs.py:543
+#: consolelogs/consolelogs.py:572
 msgid "Errors logging isn't enabled in this channel."
-msgstr "La journalisation des erreurs n'est pas activée dans ce canal."
+msgstr "La journalisation des erreurs n'est pas activée dans ce salon."
 
-#: consolelogs\consolelogs.py:546
+#: consolelogs/consolelogs.py:575
 msgid "Errors logging disabled in {channel.mention}."
-msgstr "La journalisation des erreurs est désactivée sur le site {channel.mention}."
+msgstr "La journalisation des erreurs est désactivée dans {channel.mention}."
 
-#: consolelogs\consolelogs.py:550
+#: consolelogs/consolelogs.py:579
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Obtenir un embed pour vérifier l'état des boucles."
-

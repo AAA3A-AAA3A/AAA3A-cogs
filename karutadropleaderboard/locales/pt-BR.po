@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: karutadropleaderboard/karutadropleaderboard.py:25
+#, docstring
+msgid "Get a leaderboard of Karuta drops in your server!"
+msgstr "Veja a tabela de classificação dos drops de Karuta no seu servidor!"
+
+#: karutadropleaderboard/karutadropleaderboard.py:143
+#, docstring
+msgid "Show leaderboard of Karuta drops."
+msgstr "Mostra a tabela de classificação dos itens do Karuta."
+
+#: karutadropleaderboard/karutadropleaderboard.py:151
+msgid "No one has dropped cards yet."
+msgstr "Ninguém jogou cartas ainda."
+
+#: karutadropleaderboard/karutadropleaderboard.py:162
+msgid "Leaderboard of Karuta drops"
+msgstr "Ranking de drops de Karuta"
+
+#: karutadropleaderboard/karutadropleaderboard.py:171
+msgid "drops"
+msgstr "drops"
+
+#: karutadropleaderboard/karutadropleaderboard.py:171
+msgid "drop"
+msgstr "drop"
+
+#: karutadropleaderboard/karutadropleaderboard.py:189
+#, docstring
+msgid "Check Karuta drop requirement for a member."
+msgstr "Verifica se um membro cumpre os requisitos para receber um Karuta."
+
+#: karutadropleaderboard/karutadropleaderboard.py:191
+msgid "Karuta Drop Requirement"
+msgstr "Requisitos para o Karuta Drop"
+
+#: karutadropleaderboard/karutadropleaderboard.py:211
+msgid "✅ Requirement met!"
+msgstr "✅ Requisito cumprido!"
+
+#: karutadropleaderboard/karutadropleaderboard.py:211
+msgid "❌ Requirement not met!"
+msgstr "❌ Requisito não atendido!"
+
+#: karutadropleaderboard/karutadropleaderboard.py:212
+msgid "{within_last_12_hours} drop{s}/{drop_requirement} in the last 12 hours..."
+msgstr "{within_last_12_hours} drop{s}/{drop_requirement} nas últimas 12 horas..."
+
+#: karutadropleaderboard/karutadropleaderboard.py:227
+#, docstring
+msgid "Group of commands to set up Karuta Drop Leaderboard."
+msgstr "Conjunto de comandos para configurar o Karuta Drop Leaderboard."
+
+#: karutadropleaderboard/karutadropleaderboard.py:231
+#, docstring
+msgid "Reset leaderboard in the guild."
+msgstr "Zerar a tabela de classificação no servidor."

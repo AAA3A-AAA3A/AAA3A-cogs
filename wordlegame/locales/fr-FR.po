@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: wordlegame/view.py:65
+msgid "Explanation"
+msgstr "Explication"
+
+#: wordlegame/view.py:66
+msgid "Cancel"
+msgstr "Annuler"
+
+#: wordlegame/view.py:73
+msgid "There are no words in this language with {length} letters."
+msgstr "Il n'y a aucun mot de {length} lettres dans cette langue."
+
+#: wordlegame/view.py:105
+msgid "You have cancelled the game. The word was: **{word}**."
+msgstr "Vous avez annulé la partie. Le mot était : **{word}**."
+
+#: wordlegame/view.py:122
+msgid "This word is not a valid word in the dictionary."
+msgstr "Ce mot n'est pas dans le dictionnaire."
+
+#: wordlegame/view.py:150
+msgid "You took too long to guess the word. The word was: **{word}**."
+msgstr "Vous avez mis trop de temps à deviner le mot. Le mot était : **{word}**."
+
+#: wordlegame/view.py:169
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: wordlegame/view.py:200
+msgid "Wordle Game - Explanation"
+msgstr "Jeu Wordle - Explication"
+
+#: wordlegame/view.py:201
+msgid "The game is simple, you have to guess a word in some attempts. A word is chosen randomly from a dictionary of words in a language and with a specific length. The game ends when you guess the word or when you reach the maximum number of attempts.\n"
+"• If the letter is **🟩 Green**, it is in the correct position.\n"
+"• If the letter is **🟨 Yellow**, it is in the word but not in the correct position.\n"
+"• If the letter is **⬛ Grey**, it is not in the word.\n"
+"You can cancel the game at any time by clicking on the button or typing `cancel`.\n"
+"\n"
+"**Launch a new game by executing `{prefix}wordle`!**\n"
+"Available languages: `en`, `fr`, `de`, `es`, `it`, `pt`, `nl`, `cs`, `el`, `id`, `ie`, `ph`, `pl`, `ua`, `ru`, `sv` and `tr`."
+msgstr "Le jeu est simple : vous devez deviner un mot en un nombre limité d'essais. Un mot est choisi au hasard dans le dictionnaire d'une langue, avec une longueur précise. La partie se termine quand vous trouvez le mot ou atteignez le nombre maximal d'essais.\n"
+"• Si la lettre est **🟩 verte**, elle est à la bonne place.\n"
+"• Si la lettre est **🟨 jaune**, elle est dans le mot, mais à une autre place.\n"
+"• Si la lettre est **⬛ grise**, elle n'est pas dans le mot.\n"
+"Vous pouvez annuler la partie à tout moment en cliquant sur le bouton ou en écrivant `cancel`.\n"
+"\n"
+"**Lancez une nouvelle partie avec `{prefix}wordle` !**\n"
+"Langues disponibles : `en`, `fr`, `de`, `es`, `it`, `pt`, `nl`, `cs`, `el`, `id`, `ie`, `ph`, `pl`, `ua`, `ru`, `sv` et `tr`."
+
+#: wordlegame/wordlegame.py:24
+#, docstring
+msgid "Play a match of Wordle game, in multiple languages and lengths!"
+msgstr "Jouez une partie de Wordle, en plusieurs langues et longueurs !"
+
+#: wordlegame/wordlegame.py:175
+msgid "{flag} Wordle Game - {attempts}/{max_attempts} attempts"
+msgstr "{flag} Jeu Wordle - {attempts}/{max_attempts} essais"
+
+#: wordlegame/wordlegame.py:190
+msgid "You won!"
+msgstr "Vous avez gagné !"
+
+#: wordlegame/wordlegame.py:190
+msgid "You lost!"
+msgstr "Vous avez perdu !"
+
+#: wordlegame/wordlegame.py:191
+msgid "The word was: **{word}**."
+msgstr "Le mot était : **{word}**."
+
+#: wordlegame/wordlegame.py:216
+#, docstring
+msgid "Play a match of Wordle game.\n"
+"\n"
+"        You can find the rules of the game by clicking on the button after starting the game.\n"
+"        Available languages: `en`, `fr`, `de`, `es`, `it`, `pt`, `nl`, `cs`, `el`, `id`, `ie`, `ph`, `pl`, `ua`, `ru`, `sv` and `tr`.\n"
+"        "
+msgstr "Jouer une partie de Wordle.\n"
+"\n"
+"Vous trouverez les règles en cliquant sur le bouton après avoir lancé la partie.\n"
+"Langues disponibles : `en`, `fr`, `de`, `es`, `it`, `pt`, `nl`, `cs`, `el`, `id`, `ie`, `ph`, `pl`, `ua`, `ru`, `sv` et `tr`."
+
+#: wordlegame/wordlegame.py:243
+#, docstring
+msgid "Show the stats for the Wordle game."
+msgstr "Afficher vos statistiques Wordle."
+
+#: wordlegame/wordlegame.py:246
+msgid "Wordle Game Stats"
+msgstr "Statistiques Wordle"
+
+#: wordlegame/wordlegame.py:247
+msgid ">>> **Games played**: {games}\n"
+"**Wins**: {wins}\n"
+"**Win rate:** {win_rate:.2%}"
+msgstr ">>> **Parties jouées** : {games}\n"
+"**Victoires** : {wins}\n"
+"**Taux de victoire :** {win_rate:.2%}"
+
+#: wordlegame/wordlegame.py:264
+msgid "Guess distribution:"
+msgstr "Répartition des essais :"
+
+#: wordlegame/wordlegame.py:267
+msgid "- **{count}** guess{es} with {i} attempts"
+msgstr "- Essai{es} à {i} coups : **{count}**"

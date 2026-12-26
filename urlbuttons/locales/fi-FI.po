@@ -17,128 +17,136 @@ msgstr ""
 "X-Crowdin-File-ID: 152\n"
 "Language: fi_FI\n"
 
-#: urlbuttons\converters.py:25
+#: urlbuttons/converters.py:24
 msgid "It's not a valid public URL."
 msgstr "Se ei ole kelvollinen julkinen URL-osoite."
 
-#: urlbuttons\converters.py:77
+#: urlbuttons/converters.py:80
 msgid "Emoji Url must be an emoji followed by a url separated by either `;`, `,`, `|`, or `-`."
 msgstr "Emoji Url on oltava emoji, jota seuraa url-osoite erotettuna joko `;`, `,`, `|` tai `-`."
 
-#: urlbuttons\urlbuttons.py:24
+#: urlbuttons/urlbuttons.py:23
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Minun on oltava viestin kirjoittaja. Voit käyttää AAA3A:n EmbedUtils-ohjelmaa sellaisen lähettämiseen."
 
-#: urlbuttons\urlbuttons.py:33
+#: urlbuttons/urlbuttons.py:32
 #, docstring
 msgid "A cog to have url-buttons!"
 msgstr "Pyörä on url-painikkeet!"
 
-#: urlbuttons\urlbuttons.py:108
+#: urlbuttons/urlbuttons.py:95
+#, docstring
+msgid "Group of commands to use UrlButtons."
+msgstr ""
+
+#: urlbuttons/urlbuttons.py:107
 #, docstring
 msgid "Add a url-button for a message."
 msgstr "Lisää viestin url-painike."
 
-#: urlbuttons\urlbuttons.py:116
+#: urlbuttons/urlbuttons.py:115
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Minulla ei ole riittäviä oikeuksia kanavaan, jossa määrittämäsi viesti sijaitsee.\n"
 "Tarvitsen oikeudet nähdäkseni kyseisen kanavan viestit."
 
-#: urlbuttons\urlbuttons.py:121
+#: urlbuttons/urlbuttons.py:120
 msgid "Url must start with `https` or `http`."
 msgstr "Url:n on alettava sanalla `https` tai `http`."
 
-#: urlbuttons\urlbuttons.py:124
+#: urlbuttons/urlbuttons.py:123
 msgid "You have to specify at least an emoji or a label."
 msgstr "Sinun on määritettävä ainakin hymiö tai nimilappu."
 
-#: urlbuttons\urlbuttons.py:131
+#: urlbuttons/urlbuttons.py:130
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: urlbuttons\urlbuttons.py:138 urlbuttons\urlbuttons.py:187
+#: urlbuttons/urlbuttons.py:137 urlbuttons/urlbuttons.py:187
 msgid "This message already has components."
 msgstr "Tässä viestissä on jo komponentteja."
 
-#: urlbuttons\urlbuttons.py:142 urlbuttons\urlbuttons.py:191
+#: urlbuttons/urlbuttons.py:141 urlbuttons/urlbuttons.py:191
 msgid "I can't do more than 25 url-buttons for one message."
 msgstr "En voi tehdä yli 25 url-painiketta yhteen viestiin."
 
-#: urlbuttons\urlbuttons.py:164
+#: urlbuttons/urlbuttons.py:164
 #, docstring
-msgid "Add a url-button for a message.\n\n"
+msgid "Add a url-button for a message.\n"
+"\n"
 "        ```[p]urlbuttons bulk <message> :red_circle:|<https://github.com/Cog-Creators/Red-DiscordBot> :smiley:|<https://github.com/Cog-Creators/Red-SmileyBot> :green_circle:|<https://github.com/Cog-Creators/Green-DiscordBot>```\n"
 "        "
-msgstr "Lisää viestin url-painike.\n\n"
+msgstr "Lisää viestin url-painike.\n"
+"\n"
 "        ```[p]urlbuttons bulk <message> :red_circle:|<https://github.com/Cog-Creators/Red-DiscordBot> :smiley:|<https://github.com/Cog-Creators/Red-SmileyBot> :green_circle:|<https://github.com/Cog-Creators/Green-DiscordBot>```\n"
 "        "
 
-#: urlbuttons\urlbuttons.py:170
+#: urlbuttons/urlbuttons.py:170
 msgid "You have not specified any valid url-button."
 msgstr "Et ole määritellyt kelvollista url-painiketta."
 
-#: urlbuttons\urlbuttons.py:180
+#: urlbuttons/urlbuttons.py:180
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: urlbuttons\urlbuttons.py:211
+#: urlbuttons/urlbuttons.py:215
 #, docstring
-msgid "Remove a url-button for a message.\n\n"
+msgid "Remove a url-button for a message.\n"
+"\n"
 "        Use `[p]urlbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Poista viestin url-painike.\n\n"
+msgstr "Poista viestin url-painike.\n"
+"\n"
 "        Käytä `[p]urlbuttons list <message>` löytääksesi konfiguraatiotunnisteen.\n"
 "        "
 
-#: urlbuttons\urlbuttons.py:218 urlbuttons\urlbuttons.py:264
+#: urlbuttons/urlbuttons.py:222 urlbuttons/urlbuttons.py:268
 msgid "No url-button is configured for this message."
 msgstr "Tälle viestille ei ole määritetty url-painiketta."
 
-#: urlbuttons\urlbuttons.py:222
+#: urlbuttons/urlbuttons.py:226
 msgid "I wasn't watching for this button on this message."
 msgstr "En katsonut tätä painiketta tässä viestissä."
 
-#: urlbuttons\urlbuttons.py:235 urlbuttons\urlbuttons.py:251
+#: urlbuttons/urlbuttons.py:239 urlbuttons/urlbuttons.py:255
 msgid "Url-buttons cleared for this message."
 msgstr "Url-painikkeet poistettu tätä viestiä varten."
 
-#: urlbuttons\urlbuttons.py:239
+#: urlbuttons/urlbuttons.py:243
 #, docstring
 msgid "Clear all url-buttons for a message."
 msgstr "Tyhjentää kaikki viestin url-painikkeet."
 
-#: urlbuttons\urlbuttons.py:243
+#: urlbuttons/urlbuttons.py:247
 msgid "No role-button is configured for this message."
 msgstr "Tälle viestille ei ole määritetty rooli-painiketta."
 
-#: urlbuttons\urlbuttons.py:256
+#: urlbuttons/urlbuttons.py:260
 #, docstring
 msgid "List all url-buttons of this server or display the settings for a specific one."
 msgstr "Luetteloi kaikki tämän palvelimen url-painikkeet tai näytä tietyn painikkeen asetukset."
 
-#: urlbuttons\urlbuttons.py:270
+#: urlbuttons/urlbuttons.py:274
 msgid "No url-buttons in this server."
 msgstr "Tällä palvelimella ei ole url-painikkeita."
 
-#: urlbuttons\urlbuttons.py:272
+#: urlbuttons/urlbuttons.py:276
 msgid "URL Buttons"
 msgstr "URL-painikkeet"
 
-#: urlbuttons\urlbuttons.py:273
+#: urlbuttons/urlbuttons.py:277
 msgid "There is {len_url_buttons} url buttons in this server."
 msgstr "Tällä palvelimella on {len_url_buttons} url-painikkeet."
 
-#: urlbuttons\urlbuttons.py:283
+#: urlbuttons/urlbuttons.py:287
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Viestin hyppylinkki: {message_jump_link}\n"
 
-#: urlbuttons\urlbuttons.py:304
+#: urlbuttons/urlbuttons.py:308
 #, docstring
 msgid "Clear all url-buttons for a guild."
 msgstr "Tyhjennä kaikki killan url-painikkeet."
 
-#: urlbuttons\urlbuttons.py:306
+#: urlbuttons/urlbuttons.py:310
 msgid "All url-buttons purged."
 msgstr "Kaikki url-painikkeet poistettu."
-

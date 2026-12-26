@@ -1,0 +1,380 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: adventcalendar/adventcalendar.py:33
+#, docstring
+msgid "Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only..."
+msgstr "Crie um Calendário do Advento pros seus membros, com recompensas ou mensagens personalizadas a cada dia! Funciona só em dezembro..."
+
+#: adventcalendar/adventcalendar.py:205
+msgid "*Advent0Calendar*"
+msgstr "*Advent0Calendar*"
+
+#: adventcalendar/adventcalendar.py:342
+msgid "Merry4Christmas!"
+msgstr "Feliz Natal!"
+
+#: adventcalendar/adventcalendar.py:455
+msgid "🎁 You've received a **new role**! 🎁"
+msgstr "🎁 Você recebeu um **novo papel**! 🎁"
+
+#: adventcalendar/adventcalendar.py:456
+msgid "You've received the {role} role!"
+msgstr "Você recebeu a função {role}!"
+
+#: adventcalendar/adventcalendar.py:480
+msgid "🎁 You've received a **temporary role**! 🎁"
+msgstr "🎁 Você recebeu um **papel temporário**! 🎁"
+
+#: adventcalendar/adventcalendar.py:481
+msgid "You've received the {role} role **for {duration_string}**!"
+msgstr "Você recebeu a função {role} ** por {duration_string} **!"
+
+#: adventcalendar/adventcalendar.py:494
+msgid "🎁 You've received **{amount} credits**! 🎁"
+msgstr "🎁 Você recebeu **{amount} créditos**! 🎁"
+
+#: adventcalendar/adventcalendar.py:504
+msgid "🎁 You've received **{amount} XP**! 🎁"
+msgstr "🎁 Você ganhou **{amount} XP**! 🎁"
+
+#: adventcalendar/adventcalendar.py:520
+msgid "Advent Calendar — {member.display_name} received a **custom reward**"
+msgstr "Calendário do Advento — {member.display_name} recebeu uma **recompensa personalizada**"
+
+#: adventcalendar/adventcalendar.py:528
+msgid "Member:"
+msgstr "Membro:"
+
+#: adventcalendar/adventcalendar.py:529
+msgid "Reward label:"
+msgstr "Rótulo de recompensa:"
+
+#: adventcalendar/adventcalendar.py:555
+msgid "🎁 You will receive **{label}**! 🎁"
+msgstr "🎁 Você vai receber **{label}**! 🎁"
+
+#: adventcalendar/adventcalendar.py:556
+msgid "Please wait for a staff member to give you your reward."
+msgstr "Por favor, espera até que um membro da equipe te entregue sua recompensa."
+
+#: adventcalendar/adventcalendar.py:563
+msgid "🎁 Here's a **message** for you! 🎁"
+msgstr "🎁 Aqui vai uma **mensagem** pra você! 🎁"
+
+#: adventcalendar/adventcalendar.py:582
+#, docstring
+msgid "Open your Advent Calendar box for the day!"
+msgstr "Abra sua caixinha do Calendário do Advento de hoje!"
+
+#: adventcalendar/adventcalendar.py:587
+msgid "The Advent Calendar is only available in December. **Come back in {interval_string}!** 🎄"
+msgstr "O Calendário do Advento só fica disponível em dezembro. **Volta daqui a {interval_string}! ** 🎄"
+
+#: adventcalendar/adventcalendar.py:596
+msgid "The Advent Calendar is not enabled in this server."
+msgstr "O Calendário do Advento não está ativado neste servidor."
+
+#: adventcalendar/adventcalendar.py:602
+msgid "You don't have the required roles to access the Advent Calendar."
+msgstr "Você não tem as funções necessárias para acessar o Calendário do Advento."
+
+#: adventcalendar/adventcalendar.py:606
+msgid "You're not allowed to access the Advent Calendar."
+msgstr "Você não tem permissão para acessar o Calendário do Advento."
+
+#: adventcalendar/adventcalendar.py:616
+msgid "🎄 Here's your surprise for **day {today_day}** of the Advent Calendar! 🎄"
+msgstr "🎄 Aqui vai a sua surpresa para o ** dia {today_day} ** do Calendário do Advento! 🎄"
+
+#: adventcalendar/adventcalendar.py:624
+msgid "🎄 You didn't get anything today, **come back tomorrow!** 🎄"
+msgstr "🎄 Você não ganhou nada hoje, ** volta amanhã! ** 🎄"
+
+#: adventcalendar/adventcalendar.py:628
+msgid "You've already opened your box for the day, **come back {timestamp}!** 😉 Here's your current Advent Calendar!"
+msgstr "Você já abriu sua caixinha de hoje, ** volta mais tarde {timestamp}! ** 😉 Aqui tá o seu Calendário do Advento atual!"
+
+#: adventcalendar/adventcalendar.py:647
+msgid "🎄 You've opened all the boxes! 🎄"
+msgstr "🎄 Você abriu todas as caixas! 🎄"
+
+#: adventcalendar/adventcalendar.py:650
+msgid " Here's your **final surprise**!"
+msgstr " Aqui está a sua **surpresa final**!"
+
+#: adventcalendar/adventcalendar.py:686
+#, docstring
+msgid "Set up the Advent Calendar for your server."
+msgstr "Configure o Calendário do Advento para o seu servidor."
+
+#: adventcalendar/adventcalendar.py:691
+#, docstring
+msgid "Set up the rewards for each day of the Advent Calendar."
+msgstr "Configure as recompensas para cada dia do Calendário do Advento."
+
+#: adventcalendar/adventcalendar.py:702
+#, docstring
+msgid "Get the Advent Calendar for a member."
+msgstr "Pega o Calendário do Advento de um membro."
+
+#: adventcalendar/adventcalendar.py:706 adventcalendar/adventcalendar.py:742
+#: adventcalendar/adventcalendar.py:778 adventcalendar/adventcalendar.py:872
+msgid "The Advent Calendar is only available in December."
+msgstr "O Calendário do Advento só fica disponível em dezembro."
+
+#: adventcalendar/adventcalendar.py:710
+msgid "Advent Calendar"
+msgstr "Calendário do Advento"
+
+#: adventcalendar/adventcalendar.py:738
+#, docstring
+msgid "Get the stats of the Advent Calendar for a member."
+msgstr "Veja as estatísticas do Calendário do Advento de um membro."
+
+#: adventcalendar/adventcalendar.py:746 adventcalendar/adventcalendar.py:788
+msgid "Advent Calendar Stats"
+msgstr "Estatísticas do Calendário do Advento"
+
+#: adventcalendar/adventcalendar.py:759
+msgid "Opened Days:"
+msgstr "Dias de atendimento:"
+
+#: adventcalendar/adventcalendar.py:774
+#, docstring
+msgid "Get the stats of the Advent Calendar for the server."
+msgstr "Veja as estatísticas do Calendário do Advento do servidor."
+
+#: adventcalendar/adventcalendar.py:797
+msgid "Total Boxes Opened:"
+msgstr "Total de caixas abertas:"
+
+#: adventcalendar/adventcalendar.py:798
+msgid "{total_boxes_opened} Boxe{s}"
+msgstr "{total_boxes_opened} Caixa{s}"
+
+#: adventcalendar/adventcalendar.py:805
+msgid "Members with All Boxes Opened:"
+msgstr "Usuários com todas as caixas abertas:"
+
+#: adventcalendar/adventcalendar.py:806
+msgid "{members_all_boxes_opened} Member{s}"
+msgstr "{members_all_boxes_opened} Membro{s}"
+
+#: adventcalendar/adventcalendar.py:814
+msgid "Today Boxes Opened:"
+msgstr "Caixas abertas hoje:"
+
+#: adventcalendar/adventcalendar.py:815
+msgid "{today_boxes_opened} Boxe{s}"
+msgstr "{today_boxes_opened} Caixa{s}"
+
+#: adventcalendar/adventcalendar.py:843
+msgid "Opened Boxes"
+msgstr "Caixas abertas"
+
+#: adventcalendar/adventcalendar.py:868
+#, docstring
+msgid "Ping all members who have opened all boxes until yesterday and have not opened today's box."
+msgstr "Envie um ping para todos os membros que abriram todas as caixas até ontem e ainda não abriram a caixa de hoje."
+
+#: adventcalendar/adventcalendar.py:883
+msgid "No member to ping."
+msgstr "Não há nenhum membro para enviar um ping."
+
+#: adventcalendar/adventcalendar.py:884
+msgid "**You haven't opened your box of the 🎄 Advent Calendar 🎄 for today yet! ^^**\n"
+"\n"
+msgstr "**Você ainda não abriu a caixinha do 🎄 Calendário do Advento 🎄 de hoje! ^^**\n"
+"\n"
+
+#: adventcalendar/view.py:20
+msgid "Role"
+msgstr "Função"
+
+#: adventcalendar/view.py:21
+msgid "Temp Role"
+msgstr "Função temporária"
+
+#: adventcalendar/view.py:22
+msgid "Bank Credits"
+msgstr "Créditos do banco"
+
+#: adventcalendar/view.py:23
+msgid "LevelUp XP"
+msgstr "LevelUp XP"
+
+#: adventcalendar/view.py:24 adventcalendar/view.py:689
+msgid "Custom Reward"
+msgstr "Recompensa personalizada"
+
+#: adventcalendar/view.py:25 adventcalendar/view.py:732
+msgid "Message"
+msgstr "Mensagem"
+
+#: adventcalendar/view.py:26 adventcalendar/view.py:775
+msgid "Nothing"
+msgstr "Nada"
+
+#: adventcalendar/view.py:27
+msgid "Clear"
+msgstr "Limpar"
+
+#: adventcalendar/view.py:28
+msgid "Clear All"
+msgstr "Limpar tudo"
+
+#: adventcalendar/view.py:44
+msgid "You are not allowed to use this interaction."
+msgstr "Você não tem permissão para usar essa interação."
+
+#: adventcalendar/view.py:65
+msgid "🎄 Final (24 boxes opened) 🎄"
+msgstr "🎄 Final (24 caixas abertas) 🎄"
+
+#: adventcalendar/view.py:67
+msgid "🎄 Rewards for Day {day} 🎄"
+msgstr "🎄 Recompensas do dia {day} 🎄"
+
+#: adventcalendar/view.py:95
+msgid "• Role Reward ({priority} ; {percent}{multiplied_priority_percent})"
+msgstr "• Recompensa de função ({priority}; {percent} {multiplied_priority_percent})"
+
+#: adventcalendar/view.py:117
+msgid "• Temp Role Reward ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Recompensa por função temporária ({priority}; {percent}%{multiplied_priority_percent})"
+
+#: adventcalendar/view.py:136
+msgid "• Bank Credits Reward ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Recompensa de créditos bancários ({priority}; {percent}% {multiplied_priority_percent})"
+
+#: adventcalendar/view.py:155
+msgid "• LevelUp XP Reward ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Recompensa de XP por subir de nível ({priority}; {percent}% {multiplied_priority_percent})"
+
+#: adventcalendar/view.py:174
+msgid "• Custom Reward ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Recompensa personalizada ({priority}; {percent}%{multiplied_priority_percent})"
+
+#: adventcalendar/view.py:193
+msgid "• Message ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Mensagem ({priority}; {percent}%{multiplied_priority_percent})"
+
+#: adventcalendar/view.py:212
+msgid "• Nothing ({priority} ; {percent}%{multiplied_priority_percent})"
+msgstr "• Nada ({priority}; {percent}%{multiplied_priority_percent})"
+
+#: adventcalendar/view.py:383
+msgid "Are you sure you want to clear all rewards for day {day}?"
+msgstr "Tem certeza de que quer apagar todas as recompensas do dia {day}?"
+
+#: adventcalendar/view.py:387
+msgid "Are you sure you want to clear all final rewards?"
+msgstr "Tem certeza de que quer apagar todas as recompensas finais?"
+
+#: adventcalendar/view.py:416
+msgid "Are you sure you want to clear all rewards?"
+msgstr "Tem certeza de que quer apagar todas as recompensas?"
+
+#: adventcalendar/view.py:440
+msgid "Priority:"
+msgstr "Prioridade:"
+
+#: adventcalendar/view.py:441
+msgid "Enter the priority of the reward..."
+msgstr "Digite a prioridade da recompensa..."
+
+#: adventcalendar/view.py:449
+msgid "Priority Multiplier (for configured roles):"
+msgstr "Multiplicador de prioridade (cargos):"
+
+#: adventcalendar/view.py:450
+msgid "Keep empty if you don't want this feature..."
+msgstr "Deixe em branco se não quiser esse recurso..."
+
+#: adventcalendar/view.py:462
+msgid "I can't assign this role."
+msgstr "Não consigo atribuir essa função."
+
+#: adventcalendar/view.py:464
+msgid "This role is higher than your top role."
+msgstr "Essa função é superior à tua função principal."
+
+#: adventcalendar/view.py:470
+msgid "Role Reward"
+msgstr "Recompensa por função"
+
+#: adventcalendar/view.py:474
+msgid "Role:"
+msgstr "Função:"
+
+#: adventcalendar/view.py:475
+msgid "Enter the role name/ID..."
+msgstr "Digite o nome/ID da função..."
+
+#: adventcalendar/view.py:519
+msgid "Temp Role Reward"
+msgstr "Recompensa por função temporária"
+
+#: adventcalendar/view.py:522
+msgid "Duration:"
+msgstr "Duração:"
+
+#: adventcalendar/view.py:523
+msgid "Enter the duration..."
+msgstr "Digite a duração..."
+
+#: adventcalendar/view.py:583
+msgid "Bank Credits Reward"
+msgstr "Recompensa em créditos do banco"
+
+#: adventcalendar/view.py:586
+msgid "Bank Credits Amount:"
+msgstr "Valor dos créditos do banco:"
+
+#: adventcalendar/view.py:587
+msgid "Enter the bank credits amount to give..."
+msgstr "Digite a quantia de créditos do banco que você quer dar..."
+
+#: adventcalendar/view.py:611
+msgid "The bank credits amount must be a positive number."
+msgstr "O valor dos créditos bancários precisa ser um número positivo."
+
+#: adventcalendar/view.py:636
+msgid "LevelUp XP Reward"
+msgstr "Recompensa de XP do LevelUp"
+
+#: adventcalendar/view.py:639
+msgid "LevelUp XP amount:"
+msgstr "Quantidade de XP do LevelUp:"
+
+#: adventcalendar/view.py:640
+msgid "Enter the XP amount..."
+msgstr "Digite a quantidade de XP..."
+
+#: adventcalendar/view.py:664
+msgid "The XP amount must be a positive number."
+msgstr "A quantidade de XP precisa ser um número positivo."
+
+#: adventcalendar/view.py:692
+msgid "Label:"
+msgstr "Etiqueta:"
+
+#: adventcalendar/view.py:693
+msgid "Enter the label..."
+msgstr "Digite o rótulo..."
+
+#: adventcalendar/view.py:735
+msgid "Message:"
+msgstr "Mensagem:"
+
+#: adventcalendar/view.py:736
+msgid "Enter the message..."
+msgstr "Digite a mensagem..."

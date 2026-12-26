@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: botsaysgame/botsaysgame.py:24
+#, docstring
+msgid "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated!"
+msgstr "Jogue o jogo “Bot Says...”, em que o bot diz algo fácil de fazer, e você tem que fazer isso pra não ser eliminado!"
+
+#: botsaysgame/botsaysgame.py:36
+#, docstring
+msgid "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated."
+msgstr "Joga o jogo “Bot Says...”, em que o bot diz algo fácil de fazer, e você tem que fazer isso pra não ser eliminado."
+
+#: botsaysgame/botsaysgame.py:49
+msgid "Round {round}"
+msgstr "Rodada {round}"
+
+#: botsaysgame/botsaysgame.py:57
+msgid "-# Remaining players...\n"
+"{players}\n"
+"\n"
+"{bot.display_name} says...\n"
+"> # {request}\n"
+"\n"
+"-# Time ends {timestamp}"
+msgstr "-# Jogadores restantes...\n"
+"{players}\n"
+"\n"
+"{bot.display_name} diz...\n"
+"> # {request}\n"
+"\n"
+"-# O tempo acaba em {timestamp}"
+
+#: botsaysgame/botsaysgame.py:87
+msgid "All players would be eliminated this round! I let you continue..."
+msgstr "Todos os jogadores seriam eliminados nesta rodada! Eu deixei você continuar..."
+
+#: botsaysgame/botsaysgame.py:97
+msgid "No one was eliminated this round!"
+msgstr "Ninguém foi eliminado nessa rodada!"
+
+#: botsaysgame/botsaysgame.py:105
+msgid "Eliminated players this round..."
+msgstr "Jogadores eliminados nesta rodada..."
+
+#: botsaysgame/botsaysgame.py:113
+msgid "Congratulations **{winner.display_name}**! You won the game!"
+msgstr "Parabéns **{winner.display_name}**! Você ganhou o jogo!"
+
+#: botsaysgame/tests.py:107
+msgid "You are not a player in this game, or you were already eliminated in a previous round!"
+msgstr "Você não é um jogador neste jogo, ou já foi eliminado em uma rodada anterior!"
+
+#: botsaysgame/tests.py:115
+msgid "You already succeeded in this round!"
+msgstr "Você já passou nessa rodada!"
+
+#: botsaysgame/tests.py:121
+msgid "You are already eliminated!"
+msgstr "Você já foi eliminado!"
+
+#: botsaysgame/tests.py:145
+msgid "Your answer"
+msgstr "Sua resposta"
+
+#: botsaysgame/tests.py:196
+msgid "Press the {color} {type} button."
+msgstr "Aperta o botão {color} {type}."
+
+#: botsaysgame/tests.py:210
+msgid "Make a selection!"
+msgstr "Escolhe uma opção!"
+
+#: botsaysgame/tests.py:221
+msgid "Select {word} from the menu below."
+msgstr "Escolha {word} no menu abaixo."
+
+#: botsaysgame/tests.py:231
+msgid "Write {word} here."
+msgstr "Escreva {word} aqui."
+
+#: botsaysgame/tests.py:242
+msgid "Ping __{player.name}__ here."
+msgstr "Manda um ping pro {player.name} aqui."
+
+#: botsaysgame/tests.py:254 botsaysgame/tests.py:296
+msgid "Submit!"
+msgstr "Enviar!"
+
+#: botsaysgame/tests.py:263
+msgid "Quick Math! {a} - {b} = ??"
+msgstr "Matemática rápida! {a} - {b} = ??"
+
+#: botsaysgame/tests.py:279
+msgid "React to this message with {emoji}."
+msgstr "Responde a essa mensagem com {emoji}."
+
+#: botsaysgame/tests.py:306
+msgid "Click the button then provide one ENGLISH word between five and ten letters in the box provided. You can only use each word once."
+msgstr "Clique no botão e digite uma palavra em INGLÊS com entre cinco e dez letras na caixa fornecida. Você só pode usar cada palavra uma vez."
+
+#: botsaysgame/view.py:21
+msgid "Join Game"
+msgstr "Entrar no jogo"
+
+#: botsaysgame/view.py:22
+msgid "Leave"
+msgstr "Sair"
+
+#: botsaysgame/view.py:23
+msgid "View Players (1)"
+msgstr "Ver jogadores (1)"
+
+#: botsaysgame/view.py:24
+msgid "Start Game!"
+msgstr "Começa o jogo!"
+
+#: botsaysgame/view.py:31
+msgid "🤖 {bot.display_name} says... Game 📜"
+msgstr "🤖 {bot.display_name} diz... Jogo 📜"
+
+#: botsaysgame/view.py:32
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **30**."
+msgstr "Clique no botão abaixo para **entrar na festa**! Lembra que o número máximo de jogadores é **30**."
+
+#: botsaysgame/view.py:39
+msgid "Rules:"
+msgstr "Regras:"
+
+#: botsaysgame/view.py:40
+msgid "- Each time the bot says something, you have to do it.\n"
+"- If you don't do it, you will be eliminated.\n"
+"- If you do it, you will be safe.\n"
+"- The last player remaining wins.\n"
+msgstr "- Toda vez que o bot disser alguma coisa, você tem que fazer o que ele mandar.\n"
+"- Se você não fizer isso, vai ser eliminado.\n"
+"- Se você fizer isso, vai ficar seguro.\n"
+"- O último jogador que sobrar ganha.\n"
+
+#: botsaysgame/view.py:48 botsaysgame/view.py:127
+msgid "Hosted by {host.display_name}"
+msgstr "Hospedado por {host.display_name}"
+
+#: botsaysgame/view.py:72
+msgid "You have already joined the game!"
+msgstr "Você já entrou no jogo!"
+
+#: botsaysgame/view.py:78
+msgid "The game is full, you can't join!"
+msgstr "O jogo está lotado, você não pode entrar!"
+
+#: botsaysgame/view.py:83 botsaysgame/view.py:101
+msgid "View Players ({len_players})"
+msgstr "Ver jogadores ({len_players})"
+
+#: botsaysgame/view.py:90
+msgid "You have joined the game!"
+msgstr "Você entrou no jogo!"
+
+#: botsaysgame/view.py:96
+msgid "You have not joined the game!"
+msgstr "Você ainda não entrou no jogo!"
+
+#: botsaysgame/view.py:108
+msgid "You have left the game!"
+msgstr "Você saiu do jogo!"
+
+#: botsaysgame/view.py:118
+msgid "No one has joined the game yet!"
+msgstr "Ninguém entrou no jogo ainda!"
+
+#: botsaysgame/view.py:123
+msgid "{bot} Says... Game — Players"
+msgstr "{bot} diz... Jogo — Jogadores"
+
+#: botsaysgame/view.py:148
+msgid "You can't start the game!"
+msgstr "Você não consegue iniciar o jogo!"
+
+#: botsaysgame/view.py:152
+msgid "You need at least 2 players to start the game!"
+msgstr "Você precisa de pelo menos 2 jogadores para começar o jogo!"
+
+#: botsaysgame/view.py:169
+msgid "You can't cancel the game!"
+msgstr "Não dá pra cancelar o jogo!"

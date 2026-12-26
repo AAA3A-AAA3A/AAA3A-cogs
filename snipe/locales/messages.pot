@@ -2,234 +2,236 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: snipe\snipe.py:99
+#: snipe/snipe.py:102
 msgid "Deleted Message (Sent on {created_timestamp})"
 msgstr ""
 
-#: snipe\snipe.py:103
+#: snipe/snipe.py:106
 msgid "Edited Message (Sent on {created_timestamp})"
 msgstr ""
 
-#: snipe\snipe.py:112
+#: snipe/snipe.py:115
 msgid "Channel:"
 msgstr ""
 
-#: snipe\snipe.py:114
+#: snipe/snipe.py:117
 msgid "Deleted at:"
 msgstr ""
 
-#: snipe\snipe.py:114
+#: snipe/snipe.py:117
 msgid "Edited at:"
 msgstr ""
 
-#: snipe\snipe.py:130
+#: snipe/snipe.py:132
 msgid "Stickers:"
 msgstr ""
 
-#: snipe\snipe.py:138
+#: snipe/snipe.py:142
 msgid "New Content:"
 msgstr ""
 
-#: snipe\snipe.py:139 snipe\snipe.py:147
+#: snipe/snipe.py:143 snipe/snipe.py:151
 msgid "Click to view attachments."
 msgstr ""
 
-#: snipe\snipe.py:146
+#: snipe/snipe.py:150
 msgid "Replying to:"
 msgstr ""
 
-#: snipe\snipe.py:156
+#: snipe/snipe.py:160
 #, docstring
 msgid "Bulk sniping deleted and edited messages, for moderation purpose!"
 msgstr ""
 
-#: snipe\snipe.py:226 snipe\snipe.py:256
+#: snipe/snipe.py:230 snipe/snipe.py:258
 msgid "Deleted Message"
 msgstr ""
 
-#: snipe\snipe.py:226 snipe\snipe.py:256
+#: snipe/snipe.py:230 snipe/snipe.py:258
 msgid "Edited Message"
 msgstr ""
 
-#: snipe\snipe.py:233 snipe\snipe.py:262 snipe\snipe.py:605
+#: snipe/snipe.py:235 snipe/snipe.py:262 snipe/snipe.py:550
 msgid "Deleted Messages"
 msgstr ""
 
-#: snipe\snipe.py:233 snipe\snipe.py:262 snipe\snipe.py:954
+#: snipe/snipe.py:235 snipe/snipe.py:262 snipe/snipe.py:826
 msgid "Edited Messages"
 msgstr ""
 
-#: snipe\snipe.py:291
-#, docstring
-msgid "Snipe a deleted message."
-msgstr ""
-
-#: snipe\snipe.py:300 snipe\snipe.py:338 snipe\snipe.py:374 snipe\snipe.py:413
-#: snipe\snipe.py:452 snipe\snipe.py:491 snipe\snipe.py:530 snipe\snipe.py:571
-#: snipe\snipe.py:649 snipe\snipe.py:687 snipe\snipe.py:723 snipe\snipe.py:762
-#: snipe\snipe.py:801 snipe\snipe.py:840 snipe\snipe.py:879 snipe\snipe.py:920
+#: snipe/snipe.py:283
 msgid "You are not allowed to execute this command in this channel."
 msgstr ""
 
-#: snipe\snipe.py:306 snipe\snipe.py:344 snipe\snipe.py:380 snipe\snipe.py:419
-#: snipe\snipe.py:458 snipe\snipe.py:497 snipe\snipe.py:536 snipe\snipe.py:577
-#: snipe\snipe.py:655 snipe\snipe.py:693 snipe\snipe.py:729 snipe\snipe.py:768
-#: snipe\snipe.py:807 snipe\snipe.py:846 snipe\snipe.py:885 snipe\snipe.py:926
-msgid "This channel is in the ignored list."
-msgstr ""
-
-#: snipe\snipe.py:309 snipe\snipe.py:347 snipe\snipe.py:383 snipe\snipe.py:422
-#: snipe\snipe.py:461 snipe\snipe.py:500 snipe\snipe.py:539 snipe\snipe.py:580
-msgid "No deleted message recorded in this channel."
-msgstr ""
-
-#: snipe\snipe.py:317
-msgid "No deleted message at this index in this channel."
-msgstr ""
-
-#: snipe\snipe.py:329
+#: snipe/snipe.py:296 snipe/snipe.py:335
 #, docstring
 msgid "Bulk snipe deleted messages."
 msgstr ""
 
-#: snipe\snipe.py:365
+#: snipe/snipe.py:306
+#, docstring
+msgid "Snipe a deleted message."
+msgstr ""
+
+#: snipe/snipe.py:314 snipe/snipe.py:343 snipe/snipe.py:370 snipe/snipe.py:400
+#: snipe/snipe.py:430 snipe/snipe.py:460 snipe/snipe.py:490 snipe/snipe.py:522
+#: snipe/snipe.py:590 snipe/snipe.py:619 snipe/snipe.py:646 snipe/snipe.py:676
+#: snipe/snipe.py:706 snipe/snipe.py:736 snipe/snipe.py:766 snipe/snipe.py:798
+msgid "This channel is in the ignored list."
+msgstr ""
+
+#: snipe/snipe.py:317 snipe/snipe.py:346 snipe/snipe.py:373 snipe/snipe.py:403
+#: snipe/snipe.py:433 snipe/snipe.py:463 snipe/snipe.py:493 snipe/snipe.py:525
+msgid "No deleted message recorded in this channel."
+msgstr ""
+
+#: snipe/snipe.py:325
+msgid "No deleted message at this index in this channel."
+msgstr ""
+
+#: snipe/snipe.py:362
 #, docstring
 msgid "Bulk snipe deleted messages for the specified member."
 msgstr ""
 
-#: snipe\snipe.py:392 snipe\snipe.py:602
+#: snipe/snipe.py:382 snipe/snipe.py:547
 msgid "No deleted message recorded for this member in this channel."
 msgstr ""
 
-#: snipe\snipe.py:404
+#: snipe/snipe.py:392
 #, docstring
 msgid "Bulk snipe deleted messages with embeds."
 msgstr ""
 
-#: snipe\snipe.py:431 snipe\snipe.py:780
+#: snipe/snipe.py:412 snipe/snipe.py:688
 msgid "No deleted message with embeds recorded in this channel."
 msgstr ""
 
-#: snipe\snipe.py:443
+#: snipe/snipe.py:422
 #, docstring
 msgid "Bulk snipe deleted messages with roles/users mentions."
 msgstr ""
 
-#: snipe\snipe.py:470 snipe\snipe.py:819
+#: snipe/snipe.py:442 snipe/snipe.py:718
 msgid "No deleted message with mentions recorded in this channel."
 msgstr ""
 
-#: snipe\snipe.py:482
+#: snipe/snipe.py:452
 #, docstring
 msgid "Bulk snipe deleted messages with roles mentions."
 msgstr ""
 
-#: snipe\snipe.py:509 snipe\snipe.py:858
+#: snipe/snipe.py:472 snipe/snipe.py:748
 msgid "No deleted message with roles mentions recorded in this channel."
 msgstr ""
 
-#: snipe\snipe.py:521
+#: snipe/snipe.py:482
 #, docstring
 msgid "Bulk snipe deleted messages with members mentions."
 msgstr ""
 
-#: snipe\snipe.py:548 snipe\snipe.py:897
+#: snipe/snipe.py:502 snipe/snipe.py:778
 msgid "No deleted message with members mentions recorded in this channel."
 msgstr ""
 
-#: snipe\snipe.py:562
+#: snipe/snipe.py:514
 #, docstring
 msgid "List deleted messages."
 msgstr ""
 
-#: snipe\snipe.py:640
-#, docstring
-msgid "Snipe an edited message."
-msgstr ""
-
-#: snipe\snipe.py:658 snipe\snipe.py:696 snipe\snipe.py:732 snipe\snipe.py:771
-#: snipe\snipe.py:810 snipe\snipe.py:849 snipe\snipe.py:888 snipe\snipe.py:929
-msgid "No edited message recorded in this channel."
-msgstr ""
-
-#: snipe\snipe.py:666
-msgid "No edited message at this index in this channel."
-msgstr ""
-
-#: snipe\snipe.py:678
+#: snipe/snipe.py:572 snipe/snipe.py:611
 #, docstring
 msgid "Bulk snipe edited messages."
 msgstr ""
 
-#: snipe\snipe.py:714
+#: snipe/snipe.py:582
+#, docstring
+msgid "Snipe an edited message."
+msgstr ""
+
+#: snipe/snipe.py:593 snipe/snipe.py:622 snipe/snipe.py:649 snipe/snipe.py:679
+#: snipe/snipe.py:709 snipe/snipe.py:739 snipe/snipe.py:769 snipe/snipe.py:801
+msgid "No edited message recorded in this channel."
+msgstr ""
+
+#: snipe/snipe.py:601
+msgid "No edited message at this index in this channel."
+msgstr ""
+
+#: snipe/snipe.py:638
 #, docstring
 msgid "Bulk snipe edited messages for the specified member."
 msgstr ""
 
-#: snipe\snipe.py:741 snipe\snipe.py:951
+#: snipe/snipe.py:658 snipe/snipe.py:823
 msgid "No edited message recorded for this member in this channel."
 msgstr ""
 
-#: snipe\snipe.py:753
+#: snipe/snipe.py:668
 #, docstring
 msgid "Bulk snipe edited messages with embeds."
 msgstr ""
 
-#: snipe\snipe.py:792
+#: snipe/snipe.py:698
 #, docstring
 msgid "Bulk snipe edited messages with roles/users mentions."
 msgstr ""
 
-#: snipe\snipe.py:831
+#: snipe/snipe.py:728
 #, docstring
 msgid "Bulk snipe edited messages with roles mentions."
 msgstr ""
 
-#: snipe\snipe.py:870
+#: snipe/snipe.py:758
 #, docstring
 msgid "Bulk snipe edited messages with members mentions."
 msgstr ""
 
-#: snipe\snipe.py:911
+#: snipe/snipe.py:790
 #, docstring
 msgid "List edited messages."
 msgstr ""
 
-#: snipe\snipe.py:975
+#: snipe/snipe.py:842
+#, docstring
+msgid "Commands to configure Snipe."
+msgstr ""
+
+#: snipe/snipe.py:847
 #, docstring
 msgid "Show stats about Snipe cache."
 msgstr ""
 
-#: snipe\snipe.py:978
+#: snipe/snipe.py:850
 msgid "Snipe Stats"
 msgstr ""
 
-#: snipe\snipe.py:980
+#: snipe/snipe.py:852
 msgid "Deleted Messages Cache Size:"
 msgstr ""
 
-#: snipe\snipe.py:984
+#: snipe/snipe.py:856
 msgid "Edited Messages Cache Size:"
 msgstr ""
 
-#: snipe\snipe.py:989
+#: snipe/snipe.py:861
 msgid "Total Cache Size:"
 msgstr ""
 
-#: snipe\snipe.py:994
+#: snipe/snipe.py:866
 msgid "Cache Entries:"
 msgstr ""
 
-#: snipe\snipe.py:995
+#: snipe/snipe.py:867
 msgid ""
 "**Deleted Messages:** `{len_deleted_messages}`\n"
 "**Edited Messages:** `{len_edited_messages}`"

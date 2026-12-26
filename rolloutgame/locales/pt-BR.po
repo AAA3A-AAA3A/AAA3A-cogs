@@ -1,0 +1,206 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: rolloutgame/rolloutgame.py:24
+#, docstring
+msgid "Play a match of Rollout game, with buttons!"
+msgstr "Jogue uma partida do Rollout usando os botões!"
+
+#: rolloutgame/rolloutgame.py:98
+#, docstring
+msgid "Play a match of Rollout game."
+msgstr "Jogue uma partida do jogo Rollout."
+
+#: rolloutgame/rolloutgame.py:151
+msgid "Congratulations **{winner.display_name}**! You won the game!"
+msgstr "Parabéns **{winner.display_name}**! Você ganhou o jogo!"
+
+#: rolloutgame/rolloutgame.py:162
+msgid "It's a tie! No one won the game."
+msgstr "Empate! Ninguém ganhou o jogo."
+
+#: rolloutgame/rolloutgame.py:171
+#, docstring
+msgid "Show RollOutGame leaderboard."
+msgstr "Mostrar a tabela de classificação do RollOutGame."
+
+#: rolloutgame/rolloutgame.py:179
+msgid "No one has played this game yet."
+msgstr "Ninguém jogou esse jogo ainda."
+
+#: rolloutgame/rolloutgame.py:217
+#, docstring
+msgid "Group of commands to set RollOutGame."
+msgstr "Conjunto de comandos para configurar o RollOutGame."
+
+#: rolloutgame/rolloutgame.py:221
+#, docstring
+msgid "Reset leaderboard in the guild."
+msgstr "Zerar a tabela de classificação no servidor."
+
+#: rolloutgame/views.py:25
+msgid "Join Game"
+msgstr "Entrar no jogo"
+
+#: rolloutgame/views.py:26
+msgid "Leave"
+msgstr "Sair"
+
+#: rolloutgame/views.py:27
+msgid "View Players (1)"
+msgstr "Ver jogadores (1)"
+
+#: rolloutgame/views.py:28
+msgid "Start Game!"
+msgstr "Começa o jogo!"
+
+#: rolloutgame/views.py:35
+msgid "Rollout Game"
+msgstr "Jogo Rollout"
+
+#: rolloutgame/views.py:36
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **50**."
+msgstr "Clique no botão abaixo para **entrar na festa**! Lembra que o número máximo de jogadores é **50**."
+
+#: rolloutgame/views.py:43
+msgid "Rules:"
+msgstr "Regras:"
+
+#: rolloutgame/views.py:44
+msgid "- At each round, select a number between 1 and 25 within 30 seconds.\n"
+"- If the bot rolls the number you selected, you lose.\n"
+"- The last player standing wins the game!"
+msgstr "- A cada rodada, escolhe um número entre 1 e 25 em até 30 segundos.\n"
+"- Se o bot tirar o número que você escolheu, você perde.\n"
+"- O último jogador que restar ganha o jogo!"
+
+#: rolloutgame/views.py:51 rolloutgame/views.py:130
+msgid "Hosted by {host.display_name}"
+msgstr "Hospedado por {host.display_name}"
+
+#: rolloutgame/views.py:75
+msgid "You have already joined the game!"
+msgstr "Você já entrou no jogo!"
+
+#: rolloutgame/views.py:81
+msgid "The game is full, you can't join!"
+msgstr "O jogo está lotado, você não pode entrar!"
+
+#: rolloutgame/views.py:86 rolloutgame/views.py:104
+msgid "View Players ({len_players})"
+msgstr "Ver jogadores ({len_players})"
+
+#: rolloutgame/views.py:93
+msgid "You have joined the game!"
+msgstr "Você entrou no jogo!"
+
+#: rolloutgame/views.py:99
+msgid "You have not joined the game!"
+msgstr "Você ainda não entrou no jogo!"
+
+#: rolloutgame/views.py:111
+msgid "You have left the game!"
+msgstr "Você saiu do jogo!"
+
+#: rolloutgame/views.py:121
+msgid "No one has joined the game yet!"
+msgstr "Ninguém entrou no jogo ainda!"
+
+#: rolloutgame/views.py:126
+msgid "Rollout Game — Players"
+msgstr "Jogo Rollout — Jogadores"
+
+#: rolloutgame/views.py:151
+msgid "You can't start the game!"
+msgstr "Você não consegue iniciar o jogo!"
+
+#: rolloutgame/views.py:155
+msgid "You need at least 2 players to start the game!"
+msgstr "Você precisa de pelo menos 2 jogadores para começar o jogo!"
+
+#: rolloutgame/views.py:172
+msgid "You can't cancel the game!"
+msgstr "Não dá pra cancelar o jogo!"
+
+#: rolloutgame/views.py:210
+msgid "Rollout Game — Round {round}"
+msgstr "Jogo Rollout — Rodada {round}"
+
+#: rolloutgame/views.py:211
+msgid "Select a number between 1 and 25. Choose is limited to 30 seconds."
+msgstr "Escolhe um número entre 1 e 25. Tens 30 segundos para escolher."
+
+#: rolloutgame/views.py:257
+msgid "You are not in this game!"
+msgstr "Você não está nesse jogo!"
+
+#: rolloutgame/views.py:261
+msgid "You have already selected a number!"
+msgstr "Você já escolheu um número!"
+
+#: rolloutgame/views.py:290
+msgid "You have selected the number {number}!"
+msgstr "Você selecionou o número {number}!"
+
+#: rolloutgame/views.py:303
+msgid "Round {round} — Results"
+msgstr "Rodada {round} — Resultados"
+
+#: rolloutgame/views.py:320
+msgid "No one has answered in time. The game ends..."
+msgstr "Ninguém respondeu a tempo. O jogo acaba..."
+
+#: rolloutgame/views.py:326
+msgid "The bot has rolled the number {number}! However, since all remaining players have been eliminated, the round will be restarted."
+msgstr "O bot rolou o número {number}! Mas, como todos os jogadores restantes já foram eliminados, a rodada vai recomeçar."
+
+#: rolloutgame/views.py:333
+msgid "No player left in the game."
+msgstr "Não tem mais nenhum jogador no jogo."
+
+#: rolloutgame/views.py:336
+msgid "The bot has rolled the number {number}!"
+msgstr "O bot rolou o número {number}!"
+
+#: rolloutgame/views.py:338
+msgid "\n"
+"\n"
+"**No one has been eliminated this round.**"
+msgstr "\n"
+"\n"
+"**Ninguém foi eliminado nesta rodada.**"
+
+#: rolloutgame/views.py:341
+msgid "\n"
+"\n"
+"**{number} players have been eliminated this round:**"
+msgstr "\n"
+"\n"
+"**{number} jogadores foram eliminados nesta rodada:**"
+
+#: rolloutgame/views.py:345
+msgid "\n"
+"\n"
+"**1 player has been eliminated this round:**"
+msgstr "\n"
+"\n"
+"**Um jogador foi eliminado nesta rodada:**"
+
+#: rolloutgame/views.py:348
+msgid "\n"
+"- **{eleminated.display_name}** - Selected the number {number}."
+msgstr "\n"
+"- ** {eleminated.display_name} ** - Escolhi o número {number}."
+
+#: rolloutgame/views.py:352
+msgid "\n"
+"- **{eleminated.display_name}** - Did not select a number in time."
+msgstr "\n"
+"- **{eleminated.display_name}** - Não selecionou um número a tempo."

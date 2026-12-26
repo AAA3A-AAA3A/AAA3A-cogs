@@ -14,7 +14,9 @@ from security.views import SettingsView
 
 from .module import Module
 
-_: Translator = Translator("Security", __file__)
+
+def _(untranslated: str) -> str:  # `redgettext` will find these strings.
+    return untranslated
 
 
 LOCKDOWN_MODES: list[
@@ -62,6 +64,8 @@ LOCKDOWN_MODES: list[
         "value": "quarantine_dangerous_permissions",
     },
 ]
+
+_: Translator = Translator("Security", __file__)
 
 
 class LockdownModule(Module):
@@ -152,7 +156,7 @@ class LockdownModule(Module):
                 {
                     "name": f"{mode['emoji']} {mode['name']}",
                     "value": _("{description}\n**Enabled:** {enabled}").format(
-                        description=mode["description"],
+                        description=_(mode["description"]),
                         enabled="✅" if config["modes"][mode["value"]] else "❌",
                     ),
                     "inline": True,
@@ -169,7 +173,7 @@ class LockdownModule(Module):
                     emoji=mode["emoji"],
                     label=mode["name"],
                     value=mode["value"],
-                    description=mode["description"],
+                    description=_(mode["description"]),
                 )
                 for mode in LOCKDOWN_MODES
             ],

@@ -17,24 +17,64 @@ msgstr ""
 "X-Crowdin-File-ID: 183\n"
 "Language: fi_FI\n"
 
-#: getdocs\getdocs.py:226 getdocs\getdocs.py:347 getdocs\getdocs.py:410
+#: getdocs/getdocs.py:227 getdocs/getdocs.py:350 getdocs/getdocs.py:413
 msgid "Please provide a valid documentations source."
 msgstr "Ilmoittakaa pätevä asiakirjojen lähde."
 
-#: getdocs\getdocs.py:237
+#: getdocs/getdocs.py:238
 #, docstring
 msgid "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources."
 msgstr "Pyörä, jolla voit hakea ja näyttää joitain dokumentteja Discordissa! Käytä `[p]listsources` saadaksesi luettelon kaikista saatavilla olevista lähteistä."
 
-#: getdocs\getdocs.py:366 getdocs\getdocs.py:1724
+#: getdocs/getdocs.py:336
+#, docstring
+msgid "\n"
+"        View rich documentation for a specific node/query.\n"
+"\n"
+"        The name must be exact, or else rtfm is invoked instead.\n"
+"\n"
+"        Arguments:\n"
+"        - `source`: The name of the documentation to use. Defaults to the one configured with `[p]setgetdocs defaultsource`.\n"
+"        - `query`: The documentation node/query. (`random` to get a random documentation)\n"
+"        "
+msgstr ""
+
+#: getdocs/getdocs.py:369 getdocs/getdocs.py:1788
 msgid "RTFM caching isn't finished."
 msgstr "RTFM-välimuistitietokanta ei ole valmis."
 
-#: getdocs\getdocs.py:421
+#: getdocs/getdocs.py:399
+#, docstring
+msgid "\n"
+"        Show all items matching your search.\n"
+"\n"
+"        Arguments:\n"
+"        - `source`: The name of the documentation to use. Defaults to the one configured with `[p]setgetdocs defaultsource`.\n"
+"        - `limit`: The limit of objects to be sent.\n"
+"        - `with_std`: Also display links to non-API documentation.\n"
+"        - `query`: Your search. (`events` to get all dpy events, for `discord.py`, `redbot` and `pylav` source only)\n"
+"        "
+msgstr ""
+
+#: getdocs/getdocs.py:424 getdocs/view.py:58 getdocs/view.py:98
 msgid "No results found."
 msgstr "Tuloksia ei löytynyt."
 
-#: getdocs\getdocs.py:573
+#: getdocs/getdocs.py:554
+#, docstring
+msgid "\n"
+"        Shows a list of all sources, those that are available or those that are disabled.\n"
+"        "
+msgstr ""
+
+#: getdocs/getdocs.py:579
+#, docstring
+msgid "\n"
+"        Commands to configure GetDocs.\n"
+"        "
+msgstr ""
+
+#: getdocs/getdocs.py:590
 #, docstring
 msgid "\n"
 "        Enable Documentations source(s).\n"
@@ -43,15 +83,15 @@ msgstr "\n"
 "        Ota dokumentaatiolähde(t) käyttöön.\n"
 "        "
 
-#: getdocs\getdocs.py:580
+#: getdocs/getdocs.py:597
 msgid "The source `{source}` is already enabled."
 msgstr "Lähde `{source}` on jo käytössä."
 
-#: getdocs\getdocs.py:584 getdocs\getdocs.py:614
+#: getdocs/getdocs.py:601 getdocs/getdocs.py:633
 msgid "The source `{source}` doesn't exist."
 msgstr "Lähdettä `{source}` ei ole olemassa."
 
-#: getdocs\getdocs.py:603
+#: getdocs/getdocs.py:622
 #, docstring
 msgid "\n"
 "        Disable Documentations source(s).\n"
@@ -60,11 +100,11 @@ msgstr "\n"
 "        Poista dokumentaatiolähde(t) käytöstä.\n"
 "        "
 
-#: getdocs\getdocs.py:610
+#: getdocs/getdocs.py:629
 msgid "The source `{source}` is already disabled."
 msgstr "Lähde `{source}` on jo poistettu käytöstä."
 
-#: getdocs\getdocs.py:621
+#: getdocs/getdocs.py:640
 #, docstring
 msgid "\n"
 "        Show stats about all documentations sources.\n"
@@ -73,8 +113,15 @@ msgstr "\n"
 "        Näytä tilastot kaikista dokumentaatiolähteistä.\n"
 "        "
 
-#: getdocs\getdocs.py:655
+#: getdocs/getdocs.py:676
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Hanki upotus silmukoiden tilan tarkistamiseksi."
 
+#: getdocs/view.py:22
+msgid "Select an option."
+msgstr "Valitse vaihtoehto."
+
+#: getdocs/view.py:71
+msgid "You are not allowed to use this interaction."
+msgstr ""

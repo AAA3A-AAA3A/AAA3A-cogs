@@ -2,20 +2,20 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: dashboard\rpc\__init__.py:109
+#: dashboard/rpc/__init__.py:108
 msgid "{name} Dashboard"
 msgstr ""
 
-#: dashboard\rpc\__init__.py:117
+#: dashboard/rpc/__init__.py:117
 msgid ""
 "Hello, welcome to the **Red-DiscordBot web Dashboard** for {name}! {name} is"
 " based off the popular bot **Red-DiscordBot**, an open source, "
@@ -24,105 +24,105 @@ msgid ""
 "settings. **So what are you waiting for? Invite it now!**"
 msgstr ""
 
-#: dashboard\rpc\__init__.py:129
+#: dashboard/rpc/__init__.py:130
 msgid "Interactive Dashboard to control and interact with {name}."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:31
+#: dashboard/rpc/cog_management.py:31
 msgid "Successfully"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:31
+#: dashboard/rpc/cog_management.py:31
 msgid "Pinned"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:31
+#: dashboard/rpc/cog_management.py:31
 msgid "Enabled"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:31
+#: dashboard/rpc/cog_management.py:31
 msgid "Disabled"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:32
+#: dashboard/rpc/cog_management.py:32
 msgid "successfully"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:36
+#: dashboard/rpc/cog_management.py:36
 msgid "Failed"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:36
+#: dashboard/rpc/cog_management.py:36
 msgid "Something went wrong"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:37
+#: dashboard/rpc/cog_management.py:37
 msgid "Couldn't"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:38
+#: dashboard/rpc/cog_management.py:38
 msgid "could not be found"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:158
+#: dashboard/rpc/cog_management.py:161
 msgid "Loaded: {packs}."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:168
+#: dashboard/rpc/cog_management.py:171
 msgid "Failed to load: {packs}. Check logs for details."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:184
+#: dashboard/rpc/cog_management.py:187
 msgid ""
 "Failed with reasons:\n"
 "{reasons}"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:198
+#: dashboard/rpc/cog_management.py:201
 msgid "Unloaded: {packs}."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:344 dashboard\rpc\cog_management.py:374
-#: dashboard\rpc\cog_management.py:404 dashboard\rpc\cog_management.py:435
-#: dashboard\rpc\cog_management.py:470 dashboard\rpc\cog_management.py:519
-#: dashboard\rpc\cog_management.py:568
+#: dashboard/rpc/cog_management.py:353 dashboard/rpc/cog_management.py:388
+#: dashboard/rpc/cog_management.py:423 dashboard/rpc/cog_management.py:457
+#: dashboard/rpc/cog_management.py:495 dashboard/rpc/cog_management.py:553
+#: dashboard/rpc/cog_management.py:611
 msgid "The repo name you provided does not exist."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:412
+#: dashboard/rpc/cog_management.py:432
 msgid "Repo {name} successfully removed."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:477 dashboard\rpc\cog_management.py:526
-#: dashboard\rpc\cog_management.py:575
+#: dashboard/rpc/cog_management.py:505 dashboard/rpc/cog_management.py:563
+#: dashboard/rpc/cog_management.py:621
 msgid "The cog name you provided does not exist."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:484 dashboard\rpc\cog_management.py:533
-#: dashboard\rpc\cog_management.py:582
+#: dashboard/rpc/cog_management.py:515 dashboard/rpc/cog_management.py:573
+#: dashboard/rpc/cog_management.py:631
 msgid "The cog you provided isn't installed from the repo you provided."
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:652
+#: dashboard/rpc/cog_management.py:704
 msgid "Failed to sync commands: {error}"
 msgstr ""
 
-#: dashboard\rpc\cog_management.py:659
+#: dashboard/rpc/cog_management.py:714
 msgid "Synced {count} commands."
 msgstr ""
 
-#: dashboard\rpc\default_cogs.py:101
+#: dashboard/rpc/default_cogs.py:106
 msgid ""
 "You attempted to create a new alias with the name {name}, but that name is "
 "already a command on this bot."
 msgstr ""
 
-#: dashboard\rpc\default_cogs.py:108
+#: dashboard/rpc/default_cogs.py:113
 msgid ""
 "You attempted to create a new alias with the name {name}, but the command "
 "{command} does not exist."
 msgstr ""
 
-#: dashboard\rpc\default_cogs.py:182
+#: dashboard/rpc/default_cogs.py:191
 msgid "`{command}`: "
 msgstr ""

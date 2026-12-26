@@ -1,0 +1,1062 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: tickets/converters.py:20 tickets/tickets.py:1022
+msgid "This profile doesn't exist."
+msgstr "Esse perfil não existe."
+
+#: tickets/converters.py:40
+msgid "You must set the forum channel before setting a forum tag."
+msgstr "Você precisa definir o canal do fórum antes de definir uma tag do fórum."
+
+#: tickets/converters.py:55
+msgid "The forum tag ID provided doesn't exist. The available tags are: {available_tags}."
+msgstr "O ID da tag do fórum que você passou não existe. As tags disponíveis são: {available_tags}."
+
+#: tickets/converters.py:108
+msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
+msgstr "Tenho que ser o autor da mensagem. Você pode usar o EmbedUtils, do AAA3A, para enviar uma."
+
+#: tickets/converters.py:125
+msgid "Error parsing YAML. Please make sure the format is valid (a YAML validator may help)"
+msgstr "Erro ao analisar o YAML. Verifica se o formato está correto (um validador de YAML pode ajudar)"
+
+#: tickets/converters.py:139
+msgid "You can only have 5 text inputs."
+msgstr "Você só pode ter 5 campos de texto."
+
+#: tickets/converters.py:145
+msgid "The argument `/{count}/{arg}` is required in the YAML."
+msgstr "O argumento `/{count}/{arg}` é obrigatório no YAML."
+
+#: tickets/converters.py:153
+msgid "The argument `/{count}/{arg}` is invalid in the YAML. Check the spelling."
+msgstr "O argumento `/{count}/{arg}` está inválido no YAML. Verifica se está escrito certo."
+
+#: tickets/converters.py:159
+msgid "The argument `/modal/{count}/label` must be less than 45 characters long."
+msgstr "O argumento `/modal/{count}/label` deve ter menos de 45 caracteres."
+
+#: tickets/converters.py:169 tickets/converters.py:175
+msgid "The argument `/{count}/style` must be a number between 1 and 2."
+msgstr "O argumento `/{count}/style` deve ser um número entre 1 e 2."
+
+#: tickets/converters.py:197
+msgid "The argument `/{count}/required` must be a boolean (True or False)."
+msgstr "O argumento `/{count}/required` deve ser um booleano (True ou False)."
+
+#: tickets/converters.py:207
+msgid "The argument `/modal/{count}/default` must be less than 4000 characters long."
+msgstr "O argumento `/modal/{count}/default` precisa ter menos de 4.000 caracteres."
+
+#: tickets/converters.py:215
+msgid "The argument `/modal/{count}/placeholder` must be less than 100 characters long."
+msgstr "O argumento `/modal/{count}/placeholder` precisa ter menos de 100 caracteres."
+
+#: tickets/converters.py:223
+msgid "The argument `/modal/{count}/min_length` must be between 0 and 1000."
+msgstr "O argumento `/modal/{count}/min_length` deve estar entre 0 e 1000."
+
+#: tickets/converters.py:231
+msgid "The argument `/modal/{count}/max_length` must be between 0 and 1000."
+msgstr "O argumento `/modal/{count}/max_length` deve estar entre 0 e 1000."
+
+#: tickets/tickets.py:55
+msgid "Ticket not found."
+msgstr "Tíquete não encontrado."
+
+#: tickets/tickets.py:64
+msgid "You don't have permission to view the channel of this ticket."
+msgstr "Você não tem permissão para ver o canal desse ticket."
+
+#: tickets/tickets.py:71
+#, docstring
+msgid "Configure and manage a tickets system for your server!"
+msgstr "Configure e gerencie um sistema de tickets para o seu servidor!"
+
+#: tickets/tickets.py:539
+msgid "The category {category.mention} is full (50 channels)."
+msgstr "A categoria {category.mention} está cheia (50 canais)."
+
+#: tickets/tickets.py:544
+msgid "This server has reached the limit of 500 channels."
+msgstr "Este servidor atingiu o limite de 500 canais."
+
+#: tickets/tickets.py:547
+msgid "The category {category.mention} is full (50 channels), and I don't have the permission to create a new one."
+msgstr "A categoria {category.mention} está cheia (50 canais), e eu não tenho permissão para criar uma nova."
+
+#: tickets/tickets.py:554
+msgid "The tickets category {category.name} is full."
+msgstr "A categoria de tickets {category.name} está cheia."
+
+#: tickets/tickets.py:561
+msgid "I couldn't create a new category.\n"
+"{error}"
+msgstr "Não consegui criar uma nova categoria.\n"
+"{error}"
+
+#: tickets/tickets.py:592
+msgid "Empty tickets category."
+msgstr "Categoria de tickets vazia."
+
+#: tickets/tickets.py:825
+msgid "Jump to Ticket"
+msgstr "Ir para o ticket"
+
+#: tickets/tickets.py:853
+msgid "This profile doesn't exist anymore."
+msgstr "Esse perfil não existe mais."
+
+#: tickets/tickets.py:877
+msgid "Create a Ticket"
+msgstr "Criar um ticket"
+
+#: tickets/tickets.py:901
+msgid "Only the ticket owner can fill the answers."
+msgstr "Só o dono do ticket pode preencher as respostas."
+
+#: tickets/tickets.py:918
+msgid "Fill Answers"
+msgstr "Respostas"
+
+#: tickets/tickets.py:967
+msgid "I couldn't create the ticket.\n"
+"{error}"
+msgstr "Não consegui criar o ticket.\n"
+"{error}"
+
+#: tickets/tickets.py:972
+msgid "❓ Your ticket has been created! Please wait for a staff member to assist you in {channel.mention}."
+msgstr "❓ Seu ticket foi criado! Aguarde até que um membro da equipe te ajude no {channel.mention}."
+
+#: tickets/tickets.py:981
+#, docstring
+msgid "Create, manage and list tickets."
+msgstr "Crie, gerencie e visualize tickets."
+
+#: tickets/tickets.py:991
+#, docstring
+msgid "Create a ticket."
+msgstr "Crie um ticket."
+
+#: tickets/tickets.py:1004
+#, docstring
+msgid "Create a ticket for a member."
+msgstr "Criar um ticket para um membro."
+
+#: tickets/tickets.py:1011
+#, docstring
+msgid "Show Tickets settings."
+msgstr "Mostrar configurações de Tickets."
+
+#: tickets/tickets.py:1015
+msgid "Tickets — Settings — Profiles"
+msgstr "Tickets — Configurações — Perfis"
+
+#: tickets/tickets.py:1026
+msgid "Tickets — Settings — Profile `{profile}`"
+msgstr "Tickets — Configurações — Perfil `{profile}`"
+
+#: tickets/tickets.py:1037
+msgid "Settings:"
+msgstr "Configurações:"
+
+#: tickets/tickets.py:1038
+msgid "- Enabled: {enabled}\n"
+"- Max Open Tickets By Member: {max_open_tickets_by_member}\n"
+"- Creating Modal: {creating_modal}\n"
+"- Channel Name: {channel_name}\n"
+"- Welcome Message: {welcome_message}\n"
+"- Custom Message: {custom_message}\n"
+"- Close/Reopen Reason Modal: {close_reopen_reason_modal}\n"
+"- Create Modlog Case: {create_modlog_case}\n"
+"- Transcripts: {transcripts}\n"
+"- Always Include Item Label: {always_include_item_label}\n"
+"- Disable Default Open Modal: {disable_default_open_modal}\n"
+"\n"
+"- Support Roles: {support_roles}\n"
+"- Ping Roles: {ping_roles}\n"
+"- Speak Roles: {speak_roles}\n"
+"- View Roles: {view_roles}\n"
+"- Whitelist Roles: {whitelist_roles}\n"
+"- Blacklist Roles: {blacklist_roles}\n"
+"\n"
+"- Forum Channel: {forum_channel}\n"
+"- Forum Tags: {forum_tags}\n"
+"- Category Open: {category_open}\n"
+"- Category Closed: {category_closed}\n"
+"- Auto Create Categories: {auto_create_categories}\n"
+"- Logs Channel: {logs_channel}\n"
+"\n"
+"- Owner Close Confirmation: {owner_close_confirmation}\n"
+"- Owner Can Close: {owner_can_close}\n"
+"- Owner Can Reopen: {owner_can_reopen}\n"
+"- Owner Can Add Members: {owner_can_add_members}\n"
+"- Owner Can Remove Members: {owner_can_remove_members}\n"
+"- Close On Leave: {close_on_leave}\n"
+"- Auto Delete On Close: {auto_delete_on_close}\n"
+"\n"
+"- Emoji Claim: {emoji_claim}\n"
+"- Emoji Unclaim: {emoji_unclaim}\n"
+"- Emoji Close: {emoji_close}\n"
+"- Emoji Reopen: {emoji_reopen}\n"
+"- Emoji Lock: {emoji_lock}\n"
+"- Emoji Unlock: {emoji_unlock}\n"
+"- Emoji Transcript: {emoji_transcript}\n"
+"- Emoji Delete: {emoji_delete}"
+msgstr "- Ativado: {enabled}\n"
+"- Número máximo de tickets abertos por membro: {max_open_tickets_by_member}\n"
+"- Criando um modal: {creating_modal}\n"
+"- Nome do canal: {channel_name}\n"
+"- Mensagem de boas-vindas: {welcome_message}\n"
+"- Mensagem personalizada: {custom_message}\n"
+"- Janela modal de motivo para fechar/reabrir: {close_reopen_reason_modal}\n"
+"- Criar um caso no Modlog: {create_modlog_case}\n"
+"- Transcrições: {transcripts}\n"
+"- Sempre incluir o nome do item: {always_include_item_label}\n"
+"- Desativar a janela modal de abertura padrão: {disable_default_open_modal}\n"
+"\n"
+"- Funções de suporte: {support_roles}\n"
+"- Funções de ping: {ping_roles}\n"
+"- Anunciar papéis: {speak_roles}\n"
+"- Ver funções: {view_roles}\n"
+"- Funções na lista de permissões: {whitelist_roles}\n"
+"- Funções na lista negra: {blacklist_roles}\n"
+"\n"
+"- Canal do fórum: {forum_channel}\n"
+"- Tags do fórum: {forum_tags}\n"
+"- Categoria aberta: {category_open}\n"
+"- Categoria Fechada: {category_closed}\n"
+"- Criação automática de categorias: {auto_create_categories}\n"
+"- Canal de logs: {logs_channel}\n"
+"\n"
+"- Confirmação de fechamento pelo dono: {owner_close_confirmation}\n"
+"- O dono pode fechar: {owner_can_close}\n"
+"- O dono pode reabrir: {owner_can_reopen}\n"
+"- O dono pode adicionar membros: {owner_can_add_members}\n"
+"- O dono pode remover membros: {owner_can_remove_members}\n"
+"- Fechar ao sair: {close_on_leave}\n"
+"- Exclusão automática ao fechar: {auto_delete_on_close}\n"
+"\n"
+"- Reivindicação de emoji: {emoji_claim}\n"
+"- Desmarcar emoji: {emoji_unclaim}\n"
+"- Fechar com emoji: {emoji_close}\n"
+"- Reabrir emoji: {emoji_reopen}\n"
+"- Bloqueio de emojis: {emoji_lock}\n"
+"- Desbloquear emojis: {emoji_unlock}\n"
+"- Transcrição de emojis: {emoji_transcript}\n"
+"- Excluir emoji: {emoji_delete}"
+
+#: tickets/tickets.py:1080
+msgid "Set."
+msgstr "Pronto."
+
+#: tickets/tickets.py:1198
+#, docstring
+msgid "Show a ticket."
+msgstr "Mostrar um ticket."
+
+#: tickets/tickets.py:1203 tickets/tickets.py:1226 tickets/tickets.py:1296
+#: tickets/tickets.py:1314 tickets/tickets.py:1332 tickets/tickets.py:1350
+#: tickets/tickets.py:1368 tickets/tickets.py:1386 tickets/tickets.py:1404
+#: tickets/tickets.py:1424 tickets/tickets.py:1444 tickets/tickets.py:1462
+#: tickets/tickets.py:1493
+msgid "No ticket found."
+msgstr "Nenhum ticket encontrado."
+
+#: tickets/tickets.py:1224
+#, docstring
+msgid "List tickets."
+msgstr "Listar tickets."
+
+#: tickets/tickets.py:1261
+msgid "{len_tickets} Ticket{s}"
+msgstr "{len_tickets} Ticket{s}"
+
+#: tickets/tickets.py:1291
+#, docstring
+msgid "Close a ticket."
+msgstr "Fechar um ticket."
+
+#: tickets/tickets.py:1309
+#, docstring
+msgid "Reopen a ticket."
+msgstr "Reabrir um ticket."
+
+#: tickets/tickets.py:1327
+#, docstring
+msgid "Claim a ticket."
+msgstr "Solicite um ticket."
+
+#: tickets/tickets.py:1345
+#, docstring
+msgid "Unclaim a ticket."
+msgstr "Desreservar um ticket."
+
+#: tickets/tickets.py:1363
+#, docstring
+msgid "Lock a ticket."
+msgstr "Bloquear um ticket."
+
+#: tickets/tickets.py:1381
+#, docstring
+msgid "Unlock a ticket."
+msgstr "Desbloqueia um ticket."
+
+#: tickets/tickets.py:1399
+#, docstring
+msgid "Approve an appeal."
+msgstr "Aprovar um recurso."
+
+#: tickets/tickets.py:1419
+#, docstring
+msgid "Add a member to a ticket."
+msgstr "Adicionar um membro a um ticket."
+
+#: tickets/tickets.py:1439
+#, docstring
+msgid "Remove a member from a ticket."
+msgstr "Remover um membro de um ticket."
+
+#: tickets/tickets.py:1457
+#, docstring
+msgid "Export a ticket."
+msgstr "Exportar um ticket."
+
+#: tickets/tickets.py:1468 tickets/views.py:652
+msgid "📜 Here is the transcript of this ticket!"
+msgstr "📜 Aqui tá a transcrição desse ticket!"
+
+#: tickets/tickets.py:1474 tickets/views.py:660
+msgid "View Transcript"
+msgstr "Ver transcrição"
+
+#: tickets/tickets.py:1488
+#, docstring
+msgid "Delete a ticket."
+msgstr "Apagar um ticket."
+
+#: tickets/tickets.py:1507
+#, docstring
+msgid "Recover a ticket from a channel."
+msgstr "Recuperar um ticket de um canal."
+
+#: tickets/tickets.py:1510
+msgid "This channel is already linked to a ticket."
+msgstr "Esse canal já está vinculado a um ticket."
+
+#: tickets/tickets.py:1518
+msgid "No messages found in this channel."
+msgstr "Nenhuma mensagem encontrada neste canal."
+
+#: tickets/tickets.py:1521
+msgid "The first message in this channel must be sent by me."
+msgstr "A primeira mensagem neste canal tem que ser enviada por mim."
+
+#: tickets/tickets.py:1525
+msgid "The first message in this channel must contain an embed."
+msgstr "A primeira mensagem neste canal precisa ter um embed."
+
+#: tickets/tickets.py:1530
+msgid "The embed of the first message in this channel must have the author set to the ticket owner."
+msgstr "A primeira mensagem inserida neste canal precisa ter o autor definido como o dono do ticket."
+
+#: tickets/tickets.py:1537
+msgid "The embed of the first message in this channel must be a ticket embed."
+msgstr "A incorporação da primeira mensagem neste canal precisa ser uma incorporação de ticket."
+
+#: tickets/tickets.py:1543
+msgid "The profile `{profile}` doesn't exist anymore, so the ticket has been recovered with the `main` profile."
+msgstr "O perfil `{profile}` não existe mais, então o ticket foi recuperado com o perfil `main`."
+
+#: tickets/tickets.py:1550
+msgid "The id `#{old_id}` is already used by another ticket, so the id `#{ticket_id}` has been used."
+msgstr "O ID `#{old_id}` já está sendo usado por outro ticket, então foi usado o ID `#{ticket_id}`."
+
+#: tickets/tickets.py:1556 tickets/types.py:635 tickets/types.py:1638
+#: tickets/views.py:400 tickets/views.py:466
+msgid "Reason:"
+msgstr "Motivo:"
+
+#: tickets/tickets.py:1609
+msgid "I couldn't edit the ticket message: {error}"
+msgstr "Não consegui editar a mensagem do ticket: {error}"
+
+#: tickets/tickets.py:1614
+msgid "Reverting channel name for ticket recovery."
+msgstr "Revertendo o nome do canal para recuperar o ticket."
+
+#: tickets/tickets.py:1620
+msgid "Reverting channel name and overwrites for ticket recovery."
+msgstr "Revertendo o nome do canal e as substituições para recuperar o ticket."
+
+#: tickets/tickets.py:1623
+msgid "I couldn't edit the channel: {error}"
+msgstr "Não consegui editar o canal: {error}"
+
+#: tickets/tickets.py:1627
+msgid "✅ The ticket #{ticket.id} has been recovered in {channel.mention}."
+msgstr "✅ O ticket nº {ticket.id} foi recuperado no {channel.mention}."
+
+#: tickets/tickets.py:1640
+#, docstring
+msgid "Commands to configure Tickets."
+msgstr "Comandos para configurar o Tickets."
+
+#: tickets/tickets.py:1645
+#, docstring
+msgid "Help to setup Tickets."
+msgstr "Ajuda para configurar o Tickets."
+
+#: tickets/tickets.py:1649
+msgid "Getting Started (Required Steps):"
+msgstr "Primeiros passos (etapas obrigatórias):"
+
+#: tickets/tickets.py:1650
+msgid "**1.** Enable the profile system with `{ctx.prefix}settickets enabled <profile> True`.\n"
+"**2.** Set the support roles with `{ctx.prefix}settickets supportroles <profile> <roles...>`.\n"
+"**3.** Set the forum channel/text channel with `{ctx.prefix}settickets forumchannel <profile> <channel>`.\n"
+"   **Or** set the open and closed (optional) categories with `{ctx.prefix}settickets categoryopen <profile> <category>` and `{ctx.prefix}settickets categoryclosed <profile> <category>`.\n"
+"**4.** Eventually, set the ping roles with `{ctx.prefix}settickets pingroles <profile> <roles...>`.\n"
+"**5.** Eventually, set the logs channel with `{ctx.prefix}settickets logschannel <profile> <channel>`.\n"
+"**6.** Eventually, set the whitelist or blacklist roles with `{ctx.prefix}settickets whitelistroles <profile> <roles...>` and `{ctx.prefix}settickets blacklistroles <profile> <roles...>`.\n"
+"**7.** Eventually, set the forum tags with `{ctx.prefix}settickets forumtags <profile> <tags...>`.\n"
+"**8.** Eventually, set the custom message with `{ctx.prefix}settickets custommessage <profile> <message>`.\n"
+"**9.** Eventually, set a creating modal with `{ctx.prefix}settickets creatingmodal <profile> <modal>`."
+msgstr "**1.** Ative o sistema de perfis com `{ctx.prefix}settickets enabled <profile> True`.\n"
+"**2.** Defina as funções de suporte com `{ctx.prefix}settickets supportroles <profile> <roles...>`.\n"
+"**3.** Defina o canal do fórum/canal de texto com `{ctx.prefix}settickets forumchannel <profile> <channel>`.\n"
+"   **Ou ** define as categorias “aberta” e “fechada” (opcional) com `{ctx.prefix}settickets categoryopen <profile> <category>` e `{ctx.prefix}settickets categoryclosed <profile> <category>`.\n"
+"**4.** Por fim, define as funções de ping com `{ctx.prefix}settickets pingroles <profile> <roles...>`.\n"
+"**5.** Por fim, defina o canal de logs com `{ctx.prefix}settickets logschannel <profile> <channel>`.\n"
+"**6.** Por fim, define as funções da lista de permissões ou da lista de restrições com `{ctx.prefix}settickets whitelistroles <profile> <roles...>` e `{ctx.prefix}settickets blacklistroles <profile> <roles...>`.\n"
+"**7.** Por fim, defina as tags do fórum com `{ctx.prefix}settickets forumtags <profile> <tags...>`.\n"
+"**8.** Por fim, define a mensagem personalizada com `{ctx.prefix}settickets custommessage <profile> <message>`.\n"
+"**9.** Por fim, define um modal de criação com `{ctx.prefix}settickets creatingmodal <profile> <modal>`."
+
+#: tickets/tickets.py:1667
+msgid "Look at all the different settings with `{ctx.prefix}tickets settings`."
+msgstr "Dá uma olhada em todas as configurações diferentes com `{ctx.prefix}tickets settings`."
+
+#: tickets/tickets.py:1675
+msgid "Buttons & Dropdowns:"
+msgstr "Botões e menus suspensos:"
+
+#: tickets/tickets.py:1676
+msgid "You can add buttons and dropdowns to messages to create tickets.\n"
+"- Use `{ctx.clean_prefix}settickets addbutton <message> [profile=main] [emoji] [style=secondary] <label>` to add a button to a message.\n"
+"- Use `{ctx.clean_prefix}settickets adddropdownoption <message> [profile=main] [emoji] <label> [description]` to add an option to a dropdown.\n"
+"- Use `{ctx.clean_prefix}settickets clearmessage <message>` to remove them."
+msgstr "Você pode adicionar botões e menus suspensos às mensagens para criar tickets.\n"
+"- Usa `{ctx.clean_prefix}settickets addbutton <message> [profile=main] [emoji] [style=secondary] <label>` para adicionar um botão a uma mensagem.\n"
+"- Usa `{ctx.clean_prefix}settickets adddropdownoption <message> [profile=main] [emoji] <label> [description]` para adicionar uma opção a um menu suspenso.\n"
+"- Usa `{ctx.clean_prefix}settickets clearmessage <message>` para removê-los."
+
+#: tickets/tickets.py:1698
+#, docstring
+msgid "Add a button to a message.\n"
+"\n"
+"        (Use the number for the color.)\n"
+"        • `primary`: 1\n"
+"        • `secondary`: 2\n"
+"        • `success`: 3\n"
+"        • `danger`: 4\n"
+"        # Aliases\n"
+"        • `blurple`: 1\n"
+"        • `grey`: 2\n"
+"        • `gray`: 2\n"
+"        • `green`: 3\n"
+"        • `red`: 4\n"
+"        "
+msgstr "Adicionar um botão a uma mensagem.\n"
+"\n"
+"(Usa o número para escolher a cor.)\n"
+"• `primary`: 1\n"
+"• `secondary`: 2\n"
+"• `success`: 3\n"
+"• `danger`: 4\n"
+"# Aliases\n"
+"• `blurple`: 1\n"
+"• `grey`: 2\n"
+"• `gray`: 2\n"
+"• `green`: 3\n"
+"• `red`: 4"
+
+#: tickets/tickets.py:1715
+msgid "You have to specify at least an emoji or a label."
+msgstr "Você precisa especificar pelo menos um emoji ou um rótulo."
+
+#: tickets/tickets.py:1720 tickets/tickets.py:1763
+msgid "This message already has components."
+msgstr "Essa mensagem já tem componentes."
+
+#: tickets/tickets.py:1729
+msgid "You can't add more than 20 buttons for one message."
+msgstr "Não dá pra adicionar mais de 20 botões por mensagem."
+
+#: tickets/tickets.py:1758
+#, docstring
+msgid "Add an option to the dropdown of a message."
+msgstr "Adicionar uma opção ao menu suspenso de uma mensagem."
+
+#: tickets/tickets.py:1772
+msgid "I can't add more than 25 options for one dropdown."
+msgstr "Não consigo adicionar mais de 25 opções em um menu suspenso."
+
+#: tickets/tickets.py:1796
+#, docstring
+msgid "Clear the components of a message."
+msgstr "Limpar os componentes de uma mensagem."
+
+#: tickets/tickets.py:1800
+msgid "This message doesn't have components added with Tickets."
+msgstr "Essa mensagem não tem componentes adicionados com Tickets."
+
+#: tickets/tickets.py:1821
+#, docstring
+msgid "Configure the appeal feature."
+msgstr "Configure o recurso de apelação."
+
+#: tickets/tickets.py:1825
+msgid "This guild doesn't exist or the bot isn't in it."
+msgstr "Esse servidor não existe ou o bot não está nele."
+
+#: tickets/tickets.py:1829
+msgid "You can't configure appeal tickets for the same guild."
+msgstr "Não dá pra configurar tickets de recurso para o mesmo servidor."
+
+#: tickets/tickets.py:1833
+msgid "You must be in the guild to configure the appeal feature."
+msgstr "Você precisa estar no servidor para configurar o recurso de apelação."
+
+#: tickets/tickets.py:1837
+msgid "You must have the `Manage Server` and `Ban Members` permissions in the guild to configure the appeal feature."
+msgstr "Você precisa ter as permissões `Manage Server` e `Ban Members` no servidor para configurar o recurso de recurso."
+
+#: tickets/tickets.py:1843
+msgid "I need the `Ban Members` permission in the guild to unban users."
+msgstr "Preciso da permissão `Ban Members` no servidor pra desbanir usuários."
+
+#: tickets/tickets.py:1850
+msgid "This invite doesn't exist."
+msgstr "Esse convite não existe."
+
+#: tickets/tickets.py:1852
+msgid "This invite doesn't belong to the guild."
+msgstr "Esse convite não é do servidor."
+
+#: tickets/tickets.py:1908
+msgid "Appeal Ticket"
+msgstr "Tíquete de recurso"
+
+#: tickets/tickets.py:1909
+msgid "Click the button below to create an appeal ticket. If our team accepts your appeal, you will be unbanned from the server."
+msgstr "Clique no botão abaixo para criar um ticket de recurso. Se nossa equipe aceitar seu recurso, você será desbloqueado do servidor."
+
+#: tickets/tickets.py:1922
+msgid "Appeal"
+msgstr "Recurso"
+
+#: tickets/tickets.py:1929
+#, docstring
+msgid "Get an embed for check loop status."
+msgstr "Pega um código para verificar o status do loop."
+
+#: tickets/types.py:182
+msgid "I can't find the channel of this ticket."
+msgstr "Não consigo encontrar o canal desse ticket."
+
+#: tickets/types.py:199
+msgid "I couldn't edit the channel of this ticket.\n"
+"{error}"
+msgstr "Não consegui editar o canal desse ticket.\n"
+"{error}"
+
+#: tickets/types.py:223
+msgid "I couldn't edit the permissions of this ticket.\n"
+"{error}"
+msgstr "Não consegui editar as permissões desse ticket.\n"
+"{error}"
+
+#: tickets/types.py:516
+msgid "Ticket #{self.id} [{self.profile}]"
+msgstr "Tíquete nº {self.id} [{self.profile}]"
+
+#: tickets/types.py:544
+msgid "Claimed by: {claimed_by.mention}\n"
+"Claimed at: {claimed_at}"
+msgstr "Reivindicado por: {claimed_by.mention}\n"
+"Reivindicado em: {claimed_at}"
+
+#: tickets/types.py:556 tickets/types.py:578 tickets/types.py:601
+#: tickets/types.py:623
+msgid "Automatic"
+msgstr "Automático"
+
+#: tickets/types.py:563
+msgid "Not claimed."
+msgstr "Ainda não foi reivindicado."
+
+#: tickets/types.py:566
+msgid "\n"
+"Closed by: {closed_by.mention}\n"
+"Closed at: {closed_at}"
+msgstr "\n"
+"Fechado por: {closed_by.mention}\n"
+"Fechado em: {closed_at}"
+
+#: tickets/types.py:588
+msgid "\n"
+"Appeal approved by: {appeal_approved_by.mention}\n"
+"Appeal approved at: {appeal_approved_at}"
+msgstr "\n"
+"Recurso aprovado por: {appeal_approved_by.mention}\n"
+"Recurso aprovado em: {appeal_approved_at}"
+
+#: tickets/types.py:611
+msgid "\n"
+"Deleted by: {deleted_by.mention}\n"
+"Deleted at: {deleted_at}"
+msgstr "\n"
+"Excluído por: {deleted_by.mention}\n"
+"Excluído em: {deleted_at}"
+
+#: tickets/types.py:640
+msgid "Opened at:"
+msgstr "Criado em:"
+
+#: tickets/types.py:727
+msgid "The creation of tickets is disabled for this profile."
+msgstr "A criação de tickets está desativada para este perfil."
+
+#: tickets/types.py:739
+msgid "No forum channel or category open configured for this profile."
+msgstr "Não há nenhum canal ou categoria de fórum configurado para esse perfil."
+
+#: tickets/types.py:753
+msgid "You are not allowed to create a ticket with this profile."
+msgstr "Você não tem permissão para criar um ticket com esse perfil."
+
+#: tickets/types.py:765
+msgid "You have reached the maximum number of open tickets for this profile."
+msgstr "Você atingiu o número máximo de tickets abertos para este perfil."
+
+#: tickets/types.py:776
+msgid "You are not banned from the server, so you can't create a ticket."
+msgstr "Você não está banido do servidor, então não pode criar um ticket."
+
+#: tickets/types.py:790
+msgid "I don't have the required permissions to create text channels in the category configured."
+msgstr "Não tenho as permissões necessárias para criar canais de texto na categoria configurada."
+
+#: tickets/types.py:797
+msgid "Ticket creation for {ticket.owner.display_name} ({ticket.owner.id}) (profile `{ticket.profile}`)."
+msgstr "Criação de ticket para {ticket.owner.display_name} ({ticket.owner.id}) (perfil `{ticket.profile}`)."
+
+#: tickets/types.py:819
+msgid "I don't have the required permissions to create private threads in the forum/text channel configured."
+msgstr "Não tenho as permissões necessárias para criar tópicos privados no fórum/canal de texto configurado."
+
+#: tickets/types.py:965
+msgid "This ticket is already closed."
+msgstr "Esse ticket já está encerrado."
+
+#: tickets/types.py:981
+msgid "You aren't allowed to close this ticket!"
+msgstr "Você não pode fechar esse ticket!"
+
+#: tickets/types.py:999
+msgid "Ticket closed (profile `{self.profile}`)."
+msgstr "Tique fechado (perfil `{self.profile}`)."
+
+#: tickets/types.py:1001
+msgid "Ticket closed by {closer.display_name} ({closer.id}) (profile `{self.profile}`)."
+msgstr "Tique fechado por {closer.display_name} ({closer.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1020
+msgid "❌ Ticket Closed"
+msgstr "❌ Ticket encerrado"
+
+#: tickets/types.py:1062 tickets/views.py:690
+msgid "🗑️ This ticket will be deleted in a few seconds..."
+msgstr "🗑️ Esse ticket vai ser apagado daqui a alguns segundos..."
+
+#: tickets/types.py:1076
+msgid "This ticket is not closed."
+msgstr "Esse ticket não está fechado."
+
+#: tickets/types.py:1092
+msgid "You aren't allowed to reopen this ticket!"
+msgstr "Você não tem permissão para reabrir esse ticket!"
+
+#: tickets/types.py:1110
+msgid "Ticket reopened (profile `{self.profile}.`)"
+msgstr "Tique reaberto (perfil `{self.profile}.`)"
+
+#: tickets/types.py:1112
+msgid "Ticket reopened by {reopener.display_name} ({reopener.id}) (profile `{self.profile}`)."
+msgstr "Tique reaberto por {reopener.display_name} ({reopener.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1144
+msgid "👐 Ticket Reopened"
+msgstr "👐 Ticket reaberto"
+
+#: tickets/types.py:1164
+msgid "This ticket is already claimed."
+msgstr "Esse ticket já foi reivindicado."
+
+#: tickets/types.py:1171
+msgid "Ticket claimed by {claimer.display_name} ({claimer.id}) (profile `{self.profile}`)."
+msgstr "Tíquete reivindicado por {claimer.display_name} ({claimer.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1191
+msgid "👥 Ticket Claimed"
+msgstr "👥 Ticket reivindicado"
+
+#: tickets/types.py:1209
+msgid "This ticket is not claimed."
+msgstr "Esse ticket ainda não foi reivindicado."
+
+#: tickets/types.py:1217
+msgid "Ticket unclaimed (profile `{self.profile}`)."
+msgstr "Tíquete não resgatado (perfil `{self.profile}`)."
+
+#: tickets/types.py:1219
+msgid "Ticket unclaimed by {unclaimer.display_name} ({unclaimer.id}) (profile `{self.profile}`)."
+msgstr "Tíquete não resgatado por {unclaimer.display_name} ({unclaimer.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1239
+msgid "👤 Ticket Unclaimed"
+msgstr "👤 Ticket não resgatado"
+
+#: tickets/types.py:1257
+msgid "This ticket is already locked."
+msgstr "Esse ticket já está bloqueado."
+
+#: tickets/types.py:1273
+msgid "You aren't allowed to lock this ticket!"
+msgstr "Não dá pra bloquear esse ticket!"
+
+#: tickets/types.py:1280
+msgid "Ticket locked (profile `{self.profile}`)."
+msgstr "Tique bloqueado (perfil `{self.profile}`)."
+
+#: tickets/types.py:1282
+msgid "Ticket locked by {locker.display_name} ({locker.id}) (profile `{self.profile}`)."
+msgstr "Tique bloqueado por {locker.display_name} ({locker.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1300
+msgid "🔒 Ticket Locked"
+msgstr "🔒 Ticket bloqueado"
+
+#: tickets/types.py:1317
+msgid "This ticket is not locked."
+msgstr "Esse ticket não está bloqueado."
+
+#: tickets/types.py:1333
+msgid "You aren't allowed to unlock this ticket!"
+msgstr "Você não tem permissão para desbloquear esse ticket!"
+
+#: tickets/types.py:1342
+msgid "Ticket unlocked (profile `{self.profile}`)."
+msgstr "Ticket desbloqueado (perfil `{self.profile}`)."
+
+#: tickets/types.py:1344
+msgid "Ticket unlocked by {unlocker.display_name} ({unlocker.id}) (profile `{self.profile}`)."
+msgstr "Ticket desbloqueado por {unlocker.display_name} ({unlocker.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1362
+msgid "🔓 Ticket Unlocked"
+msgstr "🔓 Ticket desbloqueado"
+
+#: tickets/types.py:1379
+msgid "This ticket appeal is already approved."
+msgstr "Esse recurso já foi aprovado."
+
+#: tickets/types.py:1383
+msgid "Appeals are not enabled for this profile."
+msgstr "Os recursos de apelação não estão habilitados para este perfil."
+
+#: tickets/types.py:1385
+msgid "The server is not available."
+msgstr "O servidor não está disponível."
+
+#: tickets/types.py:1388
+msgid "I don't have the required permissions to unban users in the server."
+msgstr "Não tenho as permissões necessárias para desbanir usuários no servidor."
+
+#: tickets/types.py:1396
+msgid "Ticket appeal approved."
+msgstr "Recurso da notificação aprovado."
+
+#: tickets/types.py:1398
+msgid "Ticket appeal approved by {approver.display_name} ({approver.id})."
+msgstr "Recurso do ticket aprovado por {approver.display_name} ({approver.id})."
+
+#: tickets/types.py:1410
+msgid "❌ The user has already been unbanned."
+msgstr "❌ O usuário já teve o banimento revogado."
+
+#: tickets/types.py:1417
+msgid "I couldn't unban the user.\n"
+"{error}"
+msgstr "Não consegui desbanir o usuário.\n"
+"{error}"
+
+#: tickets/types.py:1422
+msgid "🛡️ Ticket Appeal Approved"
+msgstr "🛡️ Recurso de multa aprovado"
+
+#: tickets/types.py:1426
+msgid "## 🛡️ **Congratulations!** Your appeal request got approved by our staff!\n"
+"\n"
+"You can use the invite url below to join the server again:\n"
+"https://discord.gg/{invite_code}\n"
+"*If you still encounter any issues to join the server, try restarting your Discord client.*\n"
+"\n"
+"Then, please close this ticket. Thank you!"
+msgstr "## 🛡️ **Parabéns!** Seu pedido de recurso foi aprovado pela nossa equipe!\n"
+"\n"
+"Você pode usar o link de convite abaixo para entrar no servidor de novo:\n"
+"https://discord.gg/{invite_code}\n"
+"*Se você ainda tiver problemas para entrar no servidor, tente reiniciar o seu cliente do Discord.*\n"
+"\n"
+"Então, por favor, fecha esse ticket. Valeu!"
+
+#: tickets/types.py:1483
+msgid "You aren't allowed to add members to this ticket!"
+msgstr "Não é permitido adicionar participantes a este ticket!"
+
+#: tickets/types.py:1485
+msgid "This member is already in the ticket."
+msgstr "Esse membro já está no ticket."
+
+#: tickets/types.py:1497
+msgid "This member has a role that allows them to access the ticket without being added manually."
+msgstr "Esse membro tem uma função que permite que ele acesse o ticket sem precisar ser adicionado manualmente."
+
+#: tickets/types.py:1505
+msgid "Member added to the ticket: {member.display_name} ({member.id})."
+msgstr "Membro adicionado ao ticket: {member.display_name} ({member.id})."
+
+#: tickets/types.py:1509
+msgid "Member added to the ticket by {author.display_name} ({author.id}): {member.display_name} ({member.id})."
+msgstr "Membro adicionado ao ticket por {author.display_name} ({author.id}): {member.display_name} ({member.id})."
+
+#: tickets/types.py:1518
+msgid "I couldn't add the member to the thread.\n"
+"{error}"
+msgstr "Não consegui adicionar o membro ao tópico.\n"
+"{error}"
+
+#: tickets/types.py:1532
+msgid "➕ Member Added"
+msgstr "➕ Membro adicionado"
+
+#: tickets/types.py:1567
+msgid "You aren't allowed to remove members from this ticket!"
+msgstr "Você não tem permissão para remover membros deste ticket!"
+
+#: tickets/types.py:1569
+msgid "This member is not in the ticket."
+msgstr "Esse membro não está no ticket."
+
+#: tickets/types.py:1575
+msgid "Member removed from the ticket: {member.display_name} ({member.id})."
+msgstr "Membro removido do ticket: {member.display_name} ({member.id})."
+
+#: tickets/types.py:1579
+msgid "Member removed from the ticket by {author.display_name} ({author.id}): {member.display_name} ({member.id})."
+msgstr "Membro removido do ticket por {author.display_name} ({author.id}): {member.display_name} ({member.id})."
+
+#: tickets/types.py:1588
+msgid "I couldn't remove the member from the thread.\n"
+"{error}"
+msgstr "Não consegui remover o membro do tópico.\n"
+"{error}"
+
+#: tickets/types.py:1600
+msgid "➖ Member Removed"
+msgstr "➖ Membro removido"
+
+#: tickets/types.py:1625
+msgid " by {author.mention}"
+msgstr " por {author.mention}"
+
+#: tickets/types.py:1632
+msgid "Target:"
+msgstr "Público-alvo:"
+
+#: tickets/types.py:1707
+msgid "Ticket deleted (profile `{self.profile}`)."
+msgstr "Tique excluído (perfil `{self.profile}`)."
+
+#: tickets/types.py:1709
+msgid "Ticket deleted by {deleter.display_name} ({deleter.id}) (profile `{self.profile}`)."
+msgstr "Tique excluído por {deleter.display_name} ({deleter.id}) (perfil `{self.profile}`)."
+
+#: tickets/types.py:1730
+msgid "🗑 Ticket Deleted"
+msgstr "🗑 Ticket excluído"
+
+#: tickets/types.py:1731
+msgid "<@{self.owner_id}>'s ticket has been deleted."
+msgstr "<@{self.owner_id}>"
+
+#: tickets/types.py:1754
+msgid "I couldn't delete the channel of this ticket.\n"
+"{error}"
+msgstr "Não consegui excluir o canal desse ticket.\n"
+"{error}"
+
+#: tickets/views.py:30 tickets/views.py:514 tickets/views.py:633
+msgid "⛔ You aren't allowed to interact with this ticket!"
+msgstr "⛔ Você não tem permissão para interagir com este ticket!"
+
+#: tickets/views.py:40
+msgid "⛔ You aren't allowed to claim or unclaim this ticket!"
+msgstr "⛔ Você não tem permissão para assumir ou liberar esse ticket!"
+
+#: tickets/views.py:61
+msgid "Lock"
+msgstr "Bloquear"
+
+#: tickets/views.py:75
+msgid "Unlock"
+msgstr "Desbloquear"
+
+#: tickets/views.py:90
+msgid "Claim"
+msgstr "Reivindicar"
+
+#: tickets/views.py:104
+msgid "Unclaim"
+msgstr "Desreivindicar"
+
+#: tickets/views.py:121 tickets/views.py:448
+msgid "Close"
+msgstr "Fechar"
+
+#: tickets/views.py:137 tickets/views.py:560
+msgid "Reopen"
+msgstr "Reabrir"
+
+#: tickets/views.py:153
+msgid "Approve Appeal"
+msgstr "Aprovar recurso"
+
+#: tickets/views.py:181
+msgid "🔒 This ticket has been locked!"
+msgstr "🔒 Esse ticket foi bloqueado!"
+
+#: tickets/views.py:187
+msgid "🔓 This ticket has been unlocked!"
+msgstr "🔓 Esse ticket foi desbloqueado!"
+
+#: tickets/views.py:203
+msgid "👥 You have claimed this ticket!"
+msgstr "👥 Você assumiu esse ticket!"
+
+#: tickets/views.py:209
+msgid "👤 You have unclaimed this ticket!"
+msgstr "👤 Você cancelou a reivindicação desse ticket!"
+
+#: tickets/views.py:235
+msgid "⛔ You aren't allowed to close this ticket!"
+msgstr "⛔ Você não pode fechar esse ticket!"
+
+#: tickets/views.py:253
+msgid "⛔ You aren't allowed to reopen this ticket!"
+msgstr "⛔ Você não tem permissão para reabrir esse ticket!"
+
+#: tickets/views.py:273
+msgid "✅ This ticket's appeal has been approved!"
+msgstr "✅ O recurso desse ticket foi aprovado!"
+
+#: tickets/views.py:304
+msgid "{total} Member{s}"
+msgstr "{total} Membro{s}"
+
+#: tickets/views.py:312
+msgid "**{i}.** {member.mention} ({member.id})"
+msgstr "**{i}.** {member.mention} ({member.id})"
+
+#: tickets/views.py:321
+msgid "Select the member(s) to add to the ticket."
+msgstr "Escolha o(s) membro(s) que você quer adicionar ao ticket."
+
+#: tickets/views.py:322
+msgid "Select the member(s) to remove from the ticket."
+msgstr "Escolha o(s) membro(s) que você quer remover do ticket."
+
+#: tickets/views.py:356
+msgid "➕ Members have been added to the ticket!"
+msgstr "➕ Adicionamos membros ao ticket!"
+
+#: tickets/views.py:385
+msgid "➖ Members have been removed from the ticket!"
+msgstr "➖ Os membros foram removidos do ticket!"
+
+#: tickets/views.py:396 tickets/views.py:458
+msgid "Close Ticket"
+msgstr "Fechar ticket"
+
+#: tickets/views.py:396
+msgid "Reopen Ticket"
+msgstr "Reabrir ticket"
+
+#: tickets/views.py:402
+msgid "Optional reason..."
+msgstr "Motivo opcional..."
+
+#: tickets/views.py:424 tickets/views.py:545
+msgid "❌ This ticket has been closed!"
+msgstr "❌ Esse ticket foi encerrado!"
+
+#: tickets/views.py:431 tickets/views.py:678
+msgid "👐 This ticket has been reopened!"
+msgstr "👐 Esse ticket foi reaberto!"
+
+#: tickets/views.py:446
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: tickets/views.py:459
+msgid "If you would like to close this ticket, then just press the `Close` button. If you would like to keep this ticket open to get further assistance, you can click on the `Cancel` button."
+msgstr "Se quiser fechar esse ticket, é só clicar no botão `Close`. Se quiser deixar esse ticket aberto para receber mais ajuda, pode clicar no botão `Cancel`."
+
+#: tickets/views.py:471
+msgid "Note that if there is no response from you the ticket will be closed."
+msgstr "Lembra que, se você não responder, o ticket vai ser encerrado."
+
+#: tickets/views.py:488
+msgid "{owner.mention}, is there anything else we can help you with?"
+msgstr "{owner.mention} e aí, tem mais alguma coisa em que a gente possa te ajudar?"
+
+#: tickets/views.py:503 tickets/views.py:620
+msgid "⛔ This channel is not in the Config!"
+msgstr "⛔ Esse canal não tá na configuração!"
+
+#: tickets/views.py:527
+msgid "👍 This ticket has not been closed!"
+msgstr "👍 Esse ticket ainda não foi fechado!"
+
+#: tickets/views.py:559
+msgid "Transcript"
+msgstr "Transcrição"
+
+#: tickets/views.py:561
+msgid "Delete"
+msgstr "Excluir"
+
+#: tickets/views.py:606
+msgid "Closed Ticket Controls"
+msgstr "Controles de tickets fechados"

@@ -17,33 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 261\n"
 "Language: uk_UA\n"
 
-#: consolelogs\consolelogs.py:102
+#: consolelogs/consolelogs.py:106
 #, docstring
 msgid "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!"
 msgstr "Гвинтик для відображення логів консолі, з кнопками та опціями фільтрації, а також для надсилання команд про помилки в налаштованих каналах!"
 
-#: consolelogs\consolelogs.py:264
+#: consolelogs/consolelogs.py:284
 msgid "No logs to display."
 msgstr "Немає журналів для відображення."
 
-#: consolelogs\consolelogs.py:415
+#: consolelogs/consolelogs.py:392
+#, docstring
+msgid "View a console log, for a provided level/logger name."
+msgstr ""
+
+#: consolelogs/consolelogs.py:434
 #, docstring
 msgid "Scroll the console logs, for all levels/loggers or provided level/logger name."
 msgstr "Прокрутіть журнали консолі для всіх рівнів/логгерів або для вказаного рівня/логгера."
 
-#: consolelogs\consolelogs.py:451
+#: consolelogs/consolelogs.py:469
 #, docstring
 msgid "View the console logs one by one, for all levels/loggers or provided level/logger name."
 msgstr "Переглядайте журнали консолі по черзі, для всіх рівнів/логгерів або вказаного рівня/логгера."
 
-#: consolelogs\consolelogs.py:462
+#: consolelogs/consolelogs.py:480
 #, docstring
 msgid "Display the stats for the bot logs since the bot start."
 msgstr "Відображати статистику логів бота з моменту запуску бота."
 
-#: consolelogs\consolelogs.py:495
+#: consolelogs/consolelogs.py:519
 #, docstring
-msgid "Enable errors logging in a channel.\n\n"
+msgid "Enable errors logging in a channel.\n"
+"\n"
 "        **Parameters:**\n"
 "        - `channel`: The channel where the commands errors will be sent.\n"
 "        - `global_errors`: Log errors for the entire bot, not just the channel server.\n"
@@ -54,7 +60,8 @@ msgid "Enable errors logging in a channel.\n\n"
 "        - `guild_invite`: Add a button \"Guild Invite\" in commands errors logs, only for community servers.\n"
 "        - `ignored_cogs`: Ignore some cogs for `prefixed_commands_errors` and `slash_commands_errors`. You have to use the cog qualified_name like `ConsoleLogs` for this cog.\n"
 "        "
-msgstr "Увімкнути логування помилок у каналі.\n\n"
+msgstr "Увімкнути логування помилок у каналі.\n"
+"\n"
 "        **Параметри:**\n"
 "        - `channel`: Канал, куди будуть надсилатися помилки команд.\n"
 "        - `global_errors`: Писати помилки для всього бота, а не тільки для сервера каналу.\n"
@@ -66,29 +73,32 @@ msgstr "Увімкнути логування помилок у каналі.\n\
 "        - `ignored_cogs`: Ігнорувати деякі гвинтики для `prefixed_commands_errors` та `slash_commands_errors`. Ви повинні використовувати кваліфіковане ім'я гвинтика на кшталт `ConsoleLogs` для цього гвинтика.\n"
 "        "
 
-#: consolelogs\consolelogs.py:516
+#: consolelogs/consolelogs.py:540
 msgid "I don't have the permissions to send embeds in this channel."
 msgstr "Я не маю дозволу надсилати вставки в цьому каналі."
 
-#: consolelogs\consolelogs.py:532
+#: consolelogs/consolelogs.py:556
 msgid "Errors logging enabled in {channel.mention}."
 msgstr "Логування помилок увімкнено в {channel.mention}."
 
-#: consolelogs\consolelogs.py:540
+#: consolelogs/consolelogs.py:558
+msgid "⚠️ Everyone can see this channel, and logs may contain sensitive data."
+msgstr ""
+
+#: consolelogs/consolelogs.py:569
 #, docstring
 msgid "Disable errors logging in a channel."
 msgstr "Вимкнути реєстрацію помилок у каналі."
 
-#: consolelogs\consolelogs.py:543
+#: consolelogs/consolelogs.py:572
 msgid "Errors logging isn't enabled in this channel."
 msgstr "Логування помилок у цьому каналі не ввімкнено."
 
-#: consolelogs\consolelogs.py:546
+#: consolelogs/consolelogs.py:575
 msgid "Errors logging disabled in {channel.mention}."
 msgstr "Логування помилок вимкнено в {channel.mention}."
 
-#: consolelogs\consolelogs.py:550
+#: consolelogs/consolelogs.py:579
 #, docstring
 msgid "Get an embed to check loop status."
 msgstr "Отримайте вбудовування для перевірки стану циклів."
-

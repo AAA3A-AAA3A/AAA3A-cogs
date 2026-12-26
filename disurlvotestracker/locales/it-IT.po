@@ -17,160 +17,179 @@ msgstr ""
 "X-Crowdin-File-ID: 330\n"
 "Language: it_IT\n"
 
-#: disurlvotestracker\converter.py:21
+#: disurlvotestracker/converter.py:22
 msgid "The {role.mention} role is a bot integration role and cannot be assigned or removed."
 msgstr "Il ruolo {role.mention} è un ruolo di integrazione del bot e non può essere assegnato o rimosso."
 
-#: disurlvotestracker\converter.py:27
+#: disurlvotestracker/converter.py:28
 msgid "The {role.mention} role is an integration role and cannot be assigned or removed."
 msgstr "Il ruolo {role.mention} è un ruolo di integrazione e non può essere assegnato o rimosso."
 
-#: disurlvotestracker\converter.py:33
+#: disurlvotestracker/converter.py:34
 msgid "The {role.mention} role is a premium subscriber role and can only be assigned or removed by Nitro boosting the server."
 msgstr "Il ruolo {role.mention} è un ruolo di abbonato premium e può essere assegnato o rimosso solo da Nitro che potenzia il server."
 
-#: disurlvotestracker\converter.py:39
+#: disurlvotestracker/converter.py:40
 msgid "The {role.mention} role is higher than my highest role in the discord hierarchy."
 msgstr "Il ruolo {role.mention} è superiore al mio ruolo più alto nella gerarchia della discordia."
 
-#: disurlvotestracker\converter.py:45
+#: disurlvotestracker/converter.py:46
 msgid "The {role.mention} role is higher than your highest role in the discord hierarchy."
 msgstr "Il ruolo {role.mention} è superiore al ruolo più alto nella gerarchia della discordia."
 
-#: disurlvotestracker\dashboard_integration.py:38
-#: disurlvotestracker\dashboard_integration.py:72
-#: disurlvotestracker\disurlvotestracker.py:320
-#: disurlvotestracker\disurlvotestracker.py:352
+#: disurlvotestracker/dashboard_integration.py:50
+#: disurlvotestracker/dashboard_integration.py:107
+#: disurlvotestracker/disurlvotestracker.py:435
+#: disurlvotestracker/disurlvotestracker.py:489
+#: disurlvotestracker/disurlvotestracker.py:590
 msgid "DisurlVotesTracker is not enabled in this server."
 msgstr "DisurlVotesTracker non è abilitato in questo server."
 
-#: disurlvotestracker\dashboard_integration.py:46
+#: disurlvotestracker/dashboard_integration.py:64
 msgid "No votes found in this server."
 msgstr "Nessun voto trovato in questo server."
 
-#: disurlvotestracker\dashboard_integration.py:62
-#: disurlvotestracker\dashboard_integration.py:106
+#: disurlvotestracker/dashboard_integration.py:84
+#: disurlvotestracker/dashboard_integration.py:149
 msgid "Total: {total} vote{s}"
 msgstr "Totale: {total} voto{s}"
 
-#: disurlvotestracker\dashboard_integration.py:90
+#: disurlvotestracker/dashboard_integration.py:129
 msgid "No monthly votes found in this server."
 msgstr "Non sono stati trovati voti mensili in questo server."
 
-#: disurlvotestracker\disurlvotestracker.py:27
+#: disurlvotestracker/disurlvotestracker.py:41
 #, docstring
 msgid "Track votes on Disurl, assign roles to voters and remind them to vote!"
 msgstr "Tenete traccia dei voti su Disurl, assegnate ruoli ai votanti e ricordate loro di votare!"
 
-#: disurlvotestracker\disurlvotestracker.py:181
+#: disurlvotestracker/disurlvotestracker.py:198
 msgid "Voted on Disurl! (12 hours)"
 msgstr "Votato su Disurl! (12 ore)"
 
-#: disurlvotestracker\disurlvotestracker.py:196
+#: disurlvotestracker/disurlvotestracker.py:240
 msgid "New vote for {guild.name}!"
 msgstr "Nuovo voto per {guild.name}!"
 
-#: disurlvotestracker\disurlvotestracker.py:199
+#: disurlvotestracker/disurlvotestracker.py:249
 msgid "{member.mention} voted on Disurl!\n"
-"`{number_member_votes} vote{s_1} this month & {number_member_monthly_votes} lifetime vote{s_2}`"
-msgstr "{member.mention} votato su Disurl!\n"
-"`{number_member_votes} vota{s_1} questo mese & {number_member_monthly_votes} vota a vita{s_2}`"
+"`{number_member_monthly_votes} vote{s_2} this month & {number_member_votes} lifetime vote{s_1}`"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:208
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:260
+msgid "\n"
+"\n"
 "{member.display_name} received the role {voters_role.mention} for the next 12 hours."
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "{member.display_name} ha ricevuto il ruolo {voters_role.mention} per le successive 12 ore."
 
-#: disurlvotestracker\disurlvotestracker.py:209
-msgid "\n\n"
+#: disurlvotestracker/disurlvotestracker.py:263
+msgid "\n"
+"\n"
 "You could vote on [Disurl](https://disurl.me/server/{guild.id}/vote) here again in 12 hours!"
-msgstr "\n\n"
+msgstr "\n"
+"\n"
 "Potresti votare di nuovo su [Disurl](https://disurl.me/server/{guild.id}/vote) qui tra 12 ore!"
 
-#: disurlvotestracker\disurlvotestracker.py:210
-msgid "Thanks for supporting the server! | User ID: {member.id}"
-msgstr "Grazie per il supporto al server! | ID utente: {member.id}"
+#: disurlvotestracker/disurlvotestracker.py:267
+msgid "Thanks for supporting this server! | User ID: {member.id}"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:266
+#: disurlvotestracker/disurlvotestracker.py:344
 msgid "Voters role expired! (12 hours)"
 msgstr "Ruolo degli elettori scaduto! (12 ore)"
 
-#: disurlvotestracker\disurlvotestracker.py:275
+#: disurlvotestracker/disurlvotestracker.py:361
 msgid "Vote on Disurl!"
 msgstr "Votate su Disurl!"
 
-#: disurlvotestracker\disurlvotestracker.py:277
-msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting the server!**"
-msgstr "{member.mention}, non dimenticate di votare su **[Disurl](https://disurl.me/server/{guild.id}/vote)**! Potrai votare di nuovo 12 ore dopo questo voto. **Grazie per il supporto al server!**"
+#: disurlvotestracker/disurlvotestracker.py:366
+msgid "{member.mention}, don't forget to vote on **[Disurl](https://disurl.me/server/{guild.id}/vote)**! You could vote again 12 hours after this vote. **Thanks for supporting this server!**"
+msgstr ""
 
-#: disurlvotestracker\disurlvotestracker.py:318
+#: disurlvotestracker/disurlvotestracker.py:428
+#, docstring
+msgid "Commands to interact with DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:432
 #, docstring
 msgid "Show the lifetime leaderboard of voters."
 msgstr "Mostra la classifica dei votanti nell'arco della vita."
 
-#: disurlvotestracker\disurlvotestracker.py:328
-#: disurlvotestracker\disurlvotestracker.py:370
+#: disurlvotestracker/disurlvotestracker.py:446
+#: disurlvotestracker/disurlvotestracker.py:514
 msgid "No voters found."
 msgstr "Nessun elettore trovato."
 
-#: disurlvotestracker\disurlvotestracker.py:330
+#: disurlvotestracker/disurlvotestracker.py:448
 msgid "Leaderboard"
 msgstr "Classifica"
 
-#: disurlvotestracker\disurlvotestracker.py:333
+#: disurlvotestracker/disurlvotestracker.py:452
 msgid "{ctx.guild.name} | {total} Lifetime Vote{s}"
 msgstr "{ctx.guild.name} | {total} Voto a vita{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:336
+#: disurlvotestracker/disurlvotestracker.py:462
 msgid "You are at position {author_index} with {number_member_lifetime_votes} vote{s}."
 msgstr "Siete nella posizione {author_index} con {number_member_lifetime_votes} voto{s}."
 
-#: disurlvotestracker\disurlvotestracker.py:350
+#: disurlvotestracker/disurlvotestracker.py:486
 #, docstring
 msgid "Show the monthly leaderboard of voters."
 msgstr "Mostra la classifica mensile dei votanti."
 
-#: disurlvotestracker\disurlvotestracker.py:372
+#: disurlvotestracker/disurlvotestracker.py:516
 msgid "Monthly Leaderboard"
 msgstr "Classifica mensile"
 
-#: disurlvotestracker\disurlvotestracker.py:375
+#: disurlvotestracker/disurlvotestracker.py:520
 msgid "{ctx.guild.name} | {total} Monthly Vote{s}"
 msgstr "{ctx.guild.name} | {total} Voto mensile{s}"
 
-#: disurlvotestracker\disurlvotestracker.py:378
+#: disurlvotestracker/disurlvotestracker.py:530
 msgid "You are at position {author_index} with {number_member_monthly_votes} vote{s}."
 msgstr "Siete nella posizione {author_index} con {number_member_monthly_votes} voto{s}."
 
-#: disurlvotestracker\disurlvotestracker.py:400
+#: disurlvotestracker/disurlvotestracker.py:556
+#, docstring
+msgid "Commands to configure DisurlVotesTracker."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:561
 #, docstring
 msgid "Instructions on how to set up DisurlVotesTracker."
 msgstr "Istruzioni su come impostare DisurlVotesTracker."
 
-#: disurlvotestracker\disurlvotestracker.py:403
+#: disurlvotestracker/disurlvotestracker.py:564
 msgid "Red-Web-Dashboard is not installed. Check <https://red-web-dashboard.readthedocs.io>."
 msgstr "Red-Web-Dashboard non è installato. Controllare <https://red-web-dashboard.readthedocs.io>."
 
-#: disurlvotestracker\disurlvotestracker.py:408
+#: disurlvotestracker/disurlvotestracker.py:569
 msgid "You can't access the Dashboard."
 msgstr "Non è possibile accedere al Dashboard."
 
-#: disurlvotestracker\disurlvotestracker.py:410
+#: disurlvotestracker/disurlvotestracker.py:571
 msgid "DisurlVotesTracker Instructions"
 msgstr "Istruzioni per DisurlVotesTracker"
 
-#: disurlvotestracker\disurlvotestracker.py:412
-msgid "1. Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
-"2. Set the Disurl API authorization key with the key which you provided on Disurl.\n"
-"3. Set the votes channel where vote notifications will be sent.\n"
-"4. Set the optional the voters role that will be assigned to voters.\n"
-"5. Optionally, toggle the vote reminder.\n"
-"6. Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.7. Enable the cog."
-msgstr "1. Andare a [Disurl Dashboard] (https://disurl.me/dashboard/server/{guild_id}/webhooks) e impostare l'URL del webhook su `{webhook_url}`.\n"
-"2. Impostare la chiave di autorizzazione API di Disurl con la chiave fornita su Disurl.\n"
-"3. Impostare il canale dei voti dove verranno inviate le notifiche di voto.\n"
-"4. Impostare il ruolo opzionale dei votanti che sarà assegnato ai votanti.\n"
-"5. Attivare facoltativamente il promemoria di voto.\n"
-"6. Impostare facoltativamente il `messaggio_di_voto_personalizzato` e il `messaggio_di_ricordo_di_voto_personalizzato`.7. Abilitare la ruota dentata."
+#: disurlvotestracker/disurlvotestracker.py:573
+msgid "**1.** Go to [Disurl Dashboard](https://disurl.me/dashboard/server/{guild_id}/webhooks) and set the webhook URL to `{webhook_url}`.\n"
+"**2.** Set the Disurl API authorization key with the key which you provided on Disurl.\n"
+"**3.** Set the votes channel where vote notifications will be sent.\n"
+"**4.** Set the optional the voters role that will be assigned to voters.\n"
+"**5.** Optionally, toggle the vote reminder.\n"
+"**6.** Optionally, set the `custom_vote_message` and `custom_vote_reminder_message`.\n"
+"**7.** Enable the cog."
+msgstr ""
 
+#: disurlvotestracker/disurlvotestracker.py:587
+#, docstring
+msgid "Reset the leaderboards."
+msgstr ""
+
+#: disurlvotestracker/disurlvotestracker.py:600
+#, docstring
+msgid "Get an embed for check loop status."
+msgstr ""

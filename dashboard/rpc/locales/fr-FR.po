@@ -17,27 +17,109 @@ msgstr ""
 "X-Crowdin-File-ID: 310\n"
 "Language: fr_FR\n"
 
-#: dashboard\rpc\__init__.py:105
+#: dashboard/rpc/__init__.py:108
 msgid "{name} Dashboard"
-msgstr "{name} Tableau de bord"
+msgstr "Tableau de bord de {name}"
 
-#: dashboard\rpc\__init__.py:113
-msgid "Hello, welcome to the **Red-DiscordBot Dashboard** for {name}! {name} is based off the popular bot **Red-DiscordBot**, an open source, multifunctional bot. It has *tons of features* including moderation, audio, economy, fun and more! Here, you can control and interact with {name}'s settings. **So what are you waiting for? Invite it now!**"
-msgstr "Bonjour, bienvenue sur le **Red-DiscordBot Dashboard** pour {name}! {name} est basé sur le populaire bot **Red-DiscordBot**, un bot open source et multifonctionnel. Il possède *des tonnes de fonctionnalités*, dont la modération, l'audio, l'économie, l'amusement et bien plus encore ! Ici, vous pouvez contrôler et interagir avec les paramètres de {name}. **Alors, qu'attendez-vous ? Invitez-le maintenant!**"
+#: dashboard/rpc/__init__.py:117
+msgid "Hello, welcome to the **Red-DiscordBot web Dashboard** for {name}! {name} is based off the popular bot **Red-DiscordBot**, an open source, multifunctional bot. It has *tons of features* including moderation, audio, economy, fun and more! Here, you can control and interact with {name}'s settings. **So what are you waiting for? Invite it now!**"
+msgstr "Bonjour, bienvenue sur le **tableau de bord web Red-DiscordBot** de {name} ! {name} repose sur le célèbre bot **Red-DiscordBot**, un bot open source et multifonction. Il propose *des tonnes de fonctionnalités*, dont la modération, l'audio, l'économie, des jeux et bien plus ! Ici, vous pouvez contrôler les paramètres de {name} et interagir avec eux. **Alors, qu'attendez-vous ? Invitez-le dès maintenant !**"
 
-#: dashboard\rpc\__init__.py:125
+#: dashboard/rpc/__init__.py:130
 msgid "Interactive Dashboard to control and interact with {name}."
 msgstr "Tableau de bord interactif pour contrôler et interagir avec {name}."
 
-#: dashboard\rpc\default_cogs.py:101
+#: dashboard/rpc/cog_management.py:31
+msgid "Successfully"
+msgstr "Réussi :"
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Pinned"
+msgstr "Épinglé"
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Enabled"
+msgstr "Activé"
+
+#: dashboard/rpc/cog_management.py:31
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: dashboard/rpc/cog_management.py:32
+msgid "successfully"
+msgstr "avec succès"
+
+#: dashboard/rpc/cog_management.py:36
+msgid "Failed"
+msgstr "Échec"
+
+#: dashboard/rpc/cog_management.py:36
+msgid "Something went wrong"
+msgstr "Un problème est survenu"
+
+#: dashboard/rpc/cog_management.py:37
+msgid "Couldn't"
+msgstr "Impossible de"
+
+#: dashboard/rpc/cog_management.py:38
+msgid "could not be found"
+msgstr "est introuvable"
+
+#: dashboard/rpc/cog_management.py:161
+msgid "Loaded: {packs}."
+msgstr "Chargé(s) : {packs}."
+
+#: dashboard/rpc/cog_management.py:171
+msgid "Failed to load: {packs}. Check logs for details."
+msgstr "Échec du chargement : {packs}. Consultez les journaux pour plus de détails."
+
+#: dashboard/rpc/cog_management.py:187
+msgid "Failed with reasons:\n"
+"{reasons}"
+msgstr "Échec pour les raisons suivantes :\n"
+"{reasons}"
+
+#: dashboard/rpc/cog_management.py:201
+msgid "Unloaded: {packs}."
+msgstr "Déchargé(s) : {packs}."
+
+#: dashboard/rpc/cog_management.py:353 dashboard/rpc/cog_management.py:388
+#: dashboard/rpc/cog_management.py:423 dashboard/rpc/cog_management.py:457
+#: dashboard/rpc/cog_management.py:495 dashboard/rpc/cog_management.py:553
+#: dashboard/rpc/cog_management.py:611
+msgid "The repo name you provided does not exist."
+msgstr "Le nom de dépôt fourni n'existe pas."
+
+#: dashboard/rpc/cog_management.py:432
+msgid "Repo {name} successfully removed."
+msgstr "Le dépôt {name} a été retiré."
+
+#: dashboard/rpc/cog_management.py:505 dashboard/rpc/cog_management.py:563
+#: dashboard/rpc/cog_management.py:621
+msgid "The cog name you provided does not exist."
+msgstr "Le nom de cog fourni n'existe pas."
+
+#: dashboard/rpc/cog_management.py:515 dashboard/rpc/cog_management.py:573
+#: dashboard/rpc/cog_management.py:631
+msgid "The cog you provided isn't installed from the repo you provided."
+msgstr "Le cog fourni n'est pas installé depuis le dépôt indiqué."
+
+#: dashboard/rpc/cog_management.py:704
+msgid "Failed to sync commands: {error}"
+msgstr "Échec de la synchronisation des commandes : {error}"
+
+#: dashboard/rpc/cog_management.py:714
+msgid "Synced {count} commands."
+msgstr "{count} commandes synchronisées."
+
+#: dashboard/rpc/default_cogs.py:106
 msgid "You attempted to create a new alias with the name {name}, but that name is already a command on this bot."
 msgstr "Vous avez tenté de créer un nouvel alias avec le nom {name}, mais ce nom est déjà une commande sur ce bot."
 
-#: dashboard\rpc\default_cogs.py:108
+#: dashboard/rpc/default_cogs.py:113
 msgid "You attempted to create a new alias with the name {name}, but the command {command} does not exist."
 msgstr "Vous avez tenté de créer un nouvel alias avec le nom {name}, mais la commande {command} n'existe pas."
 
-#: dashboard\rpc\default_cogs.py:182
+#: dashboard/rpc/default_cogs.py:191
 msgid "`{command}`: "
 msgstr "`{command}` : "
-

@@ -17,7 +17,7 @@ msgstr ""
 "X-Crowdin-File-ID: 146\n"
 "Language: pt_BR\n"
 
-#: exportchannel\exportchannel.py:22
+#: exportchannel/exportchannel.py:21
 msgid "Here is the transcript's {mode} file of the messages in the channel {channel.mention} ({channel.id}).\n"
 "Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "There are {count_messages} exported messages.\n"
@@ -27,122 +27,156 @@ msgstr "Aqui está o arquivo {mode} da transcrição das mensagens no canal {cha
 "Há {count_messages} mensagens exportadas.\n"
 "Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço."
 
-#: exportchannel\exportchannel.py:25
+#: exportchannel/exportchannel.py:24
 msgid "[Click here to view the transcript.]({url})"
 msgstr "[Clique aqui para ver a transcrição]({url})"
 
-#: exportchannel\exportchannel.py:45
+#: exportchannel/exportchannel.py:46
 #, docstring
 msgid "A cog to export all or a part of the messages of a channel in an html file!"
 msgstr "Uma engrenagem para exportar todas ou parte das mensagens de um canal em um arquivo html!"
 
-#: exportchannel\exportchannel.py:57
+#: exportchannel/exportchannel.py:58
 msgid "Sorry, I can't read the content of the messages in {channel.mention} ({channel.id})."
 msgstr "Desculpe, não consigo ler o conteúdo das mensagens em {channel.mention} ({channel.id})."
 
-#: exportchannel\exportchannel.py:103
+#: exportchannel/exportchannel.py:106
 msgid "Sorry. I could not find any messages."
 msgstr "Desculpe-me. Não consegui encontrar nenhuma mensagem."
 
-#: exportchannel\exportchannel.py:192
+#: exportchannel/exportchannel.py:184
 #, docstring
-msgid "Export all of a channel's messages to an html file.\n\n"
+msgid "Export all or a part of the messages of a channel in an html file."
+msgstr "Exporta todas ou parte das mensagens de um canal para um arquivo HTML."
+
+#: exportchannel/exportchannel.py:194
+#, docstring
+msgid "Export all of a channel's messages to an html file.\n"
+"\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exportar todas as mensagens de um canal para um ficheiro html.\n\n"
+msgstr "Exportar todas as mensagens de um canal para um ficheiro html.\n"
+"\n"
 "        Atenção: todos os anexos e avatares de utilizadores são guardados com a ligação Discord neste ficheiro.\n"
 "        Lembre-se de que a exportação de mensagens de outros utilizadores do Discord não respeita o TOS.\n"
 "        "
 
-#: exportchannel\exportchannel.py:232
+#: exportchannel/exportchannel.py:217 exportchannel/exportchannel.py:264
+#: exportchannel/exportchannel.py:314 exportchannel/exportchannel.py:364
+#: exportchannel/exportchannel.py:414 exportchannel/exportchannel.py:466
+#: exportchannel/exportchannel.py:514 exportchannel/exportchannel.py:566
+msgid "Transcript Link"
+msgstr "Link para a transcrição"
+
+#: exportchannel/exportchannel.py:225 exportchannel/exportchannel.py:272
+#: exportchannel/exportchannel.py:322 exportchannel/exportchannel.py:372
+#: exportchannel/exportchannel.py:422 exportchannel/exportchannel.py:474
+#: exportchannel/exportchannel.py:522 exportchannel/exportchannel.py:574
+msgid "View transcript"
+msgstr "Ver transcrição"
+
+#: exportchannel/exportchannel.py:240
 #, docstring
-msgid "Export a specific message in an html file.\n\n"
+msgid "Export a specific message in an html file.\n"
+"\n"
 "        Specify the message to export, with its ID or its link.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exporte uma mensagem específica em um arquivo html.\n\n"
+msgstr "Exporte uma mensagem específica em um arquivo html.\n"
+"\n"
 "        Especifique a mensagem a ser exportada, com seu ID ou seu link.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:275
+#: exportchannel/exportchannel.py:289
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the number of messages since the end of the channel.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique o número de mensagens desde o final do canal.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:321
+#: exportchannel/exportchannel.py:339
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the before message (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique a mensagem anterior (id ou link) ou um floco de neve válido.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:367
+#: exportchannel/exportchannel.py:389
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the after message (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique a mensagem posterior (id ou link) ou um floco de neve válido.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:414
+#: exportchannel/exportchannel.py:440
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the before and after messages (id or link) or a valid snowflake.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exporte uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique as mensagens anteriores e posteriores (id ou link) ou um floco de neve válido.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:461
+#: exportchannel/exportchannel.py:491
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the user/member (id, name or mention).\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique o usuário/membro (id, nome ou menção).\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
 
-#: exportchannel\exportchannel.py:508
+#: exportchannel/exportchannel.py:540
 #, docstring
-msgid "Export a part of the messages of a channel in an html file.\n\n"
+msgid "Export a part of the messages of a channel in an html file.\n"
+"\n"
 "        Specify the bool option.\n"
 "        Please note: all attachments and user avatars are saved with the Discord link in this file.\n"
 "        Remember that exporting other users' messages from Discord does not respect the TOS.\n"
 "        "
-msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n\n"
+msgstr "Exportar uma parte das mensagens de um canal em um arquivo html.\n"
+"\n"
 "        Especifique a opção bool.\n"
 "        Observação: todos os anexos e avatares de usuários são salvos com o link do Discord nesse arquivo.\n"
 "        Lembre-se de que exportar as mensagens de outros usuários do Discord não respeita os Termos de Serviço.\n"
 "        "
-

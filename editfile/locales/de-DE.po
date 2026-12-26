@@ -17,16 +17,23 @@ msgstr ""
 "X-Crowdin-File-ID: 86\n"
 "Language: de_DE\n"
 
-#: editfile\editfile.py:29
+#: editfile/editfile.py:26
 #, docstring
-msgid "A cog to get a file and replace it from its path from Discord!\n\n"
+msgid "A cog to get a file and replace it from its path from Discord!\n"
+"\n"
 "    ⚠️ This cog can be very dangerous, since it allows direct read/write/delete of files on the bot’s machine, considering the fact that reading the wrong file can expose sensitive information like tokens and deleting the wrong file can corrupt the bot or the system entirely.\n"
 "    "
-msgstr "Ein Cog zum Abrufen und Ersetzen einer Datei aus ihrem Pfad von Discord!\n\n"
+msgstr "Ein Cog zum Abrufen und Ersetzen einer Datei aus ihrem Pfad von Discord!\n"
+"\n"
 "    ⚠️ Dieses Cog kann sehr gefährlich sein, da es das direkte Lesen/Schreiben/Löschen von Dateien auf dem Rechner des Bots ermöglicht. Das Lesen einer falschen Datei kann sensible Informationen wie Token preisgeben und das Löschen einer falschen Datei kann den Bot oder das gesamte System beschädigen.\n"
 "    "
 
-#: editfile\editfile.py:49
+#: editfile/editfile.py:34
+#, docstring
+msgid "Commands group to get a file and replace it from its path."
+msgstr ""
+
+#: editfile/editfile.py:45
 #, docstring
 msgid "Get a file on the bot's host machine from its path.\n"
 "        `#L10` or `#L10-L30` is supported.\n"
@@ -35,37 +42,37 @@ msgstr "Holt eine Datei auf dem Host-Rechner des Bots aus dessen Pfad.\n"
 "        `#L10` oder `#L10-L30` wird unterstützt.\n"
 "        "
 
-#: editfile\editfile.py:54 editfile\editfile.py:130
+#: editfile/editfile.py:50 editfile/editfile.py:128
 msgid "Couldn't parse this input."
 msgstr "Diese Eingabe konnte nicht geparst werden."
 
-#: editfile\editfile.py:66
+#: editfile/editfile.py:62
 msgid "Cowardly refusing to read a file with no size stat. (it may be empty, endless or inaccessible)."
 msgstr "Feige Weigerung, eine Datei ohne Größenangabe zu lesen. (sie kann leer, endlos oder unzugänglich sein)."
 
-#: editfile\editfile.py:72
+#: editfile/editfile.py:68
 msgid "Cowardly refusing to read a file >128MB."
 msgstr "Feige Weigerung, eine Datei >128MB zu lesen."
 
-#: editfile\editfile.py:90 editfile\editfile.py:282 editfile\editfile.py:292
-#: editfile\editfile.py:305 editfile\editfile.py:316
+#: editfile/editfile.py:86 editfile/editfile.py:278 editfile/editfile.py:288
+#: editfile/editfile.py:301 editfile/editfile.py:312
 msgid "This file cannot be found on the host machine."
 msgstr "Diese Datei kann auf dem Host-Rechner nicht gefunden werden."
 
-#: editfile\editfile.py:94 editfile\editfile.py:157 editfile\editfile.py:286
-#: editfile\editfile.py:296 editfile\editfile.py:309 editfile\editfile.py:320
+#: editfile/editfile.py:90 editfile/editfile.py:155 editfile/editfile.py:282
+#: editfile/editfile.py:292 editfile/editfile.py:305 editfile/editfile.py:316
 msgid "The path you specified refers to a directory, not a file."
 msgstr "Der von Ihnen angegebene Pfad bezieht sich auf ein Verzeichnis, nicht auf eine Datei."
 
-#: editfile\editfile.py:114 editfile\editfile.py:148
+#: editfile/editfile.py:111 editfile/editfile.py:146
 msgid "There are only {len_lines} lines in this file."
 msgstr "Es gibt nur {len_lines} Zeilen in dieser Datei."
 
-#: editfile\editfile.py:119
+#: editfile/editfile.py:116
 msgid "Here are the contents of the file `{path}`."
 msgstr "Hier ist der Inhalt der Datei \"{path}\"."
 
-#: editfile\editfile.py:124
+#: editfile/editfile.py:122
 #, docstring
 msgid "Replace a file on the bot's host machine from its path.\n"
 "        `#L10` or `#L10-L30` is supported.\n"
@@ -74,64 +81,63 @@ msgstr "Ersetzen Sie eine Datei auf dem Host-Rechner des Bots durch ihren Pfad.\
 "        `#L10` oder `#L10-L30` wird unterstützt.\n"
 "        "
 
-#: editfile\editfile.py:153
+#: editfile/editfile.py:151
 msgid "This original file cannot be found on the host machine."
 msgstr "Diese Originaldatei kann auf dem Hostcomputer nicht gefunden werden."
 
-#: editfile\editfile.py:161
+#: editfile/editfile.py:159
 msgid "You must send the command with an attachment that will be used to replace the original file."
 msgstr "Sie müssen den Befehl mit einem Anhang senden, der als Ersatz für die Originaldatei verwendet wird."
 
-#: editfile\editfile.py:186
+#: editfile/editfile.py:184
 msgid "This is the original/old file available at path `{path}`. Normally, this file has been replaced correctly."
 msgstr "Dies ist die ursprüngliche/alte Datei, die unter dem Pfad `{path}` verfügbar ist. Normalerweise ist diese Datei korrekt ersetzt worden."
 
-#: editfile\editfile.py:194
+#: editfile/editfile.py:192
 #, docstring
 msgid "Get a cog directory on the bot's host machine from its name."
 msgstr "Ermitteln Sie das Verzeichnis cog auf dem Host-Rechner des Bots anhand seines Namens."
 
-#: editfile\editfile.py:197
+#: editfile/editfile.py:195
 msgid "Could not find a cog with this name."
 msgstr "Ein Zahnrad mit diesem Namen konnte nicht gefunden werden."
 
-#: editfile\editfile.py:203
+#: editfile/editfile.py:201
 msgid "This cog has not yet stored any persistent data in its data folder."
 msgstr "Dieses Zahnrad hat noch keine dauerhaften Daten in seinem Datenordner gespeichert."
 
-#: editfile\editfile.py:223
+#: editfile/editfile.py:219
 #, docstring
 msgid "List all files/directories of a directory from its path."
 msgstr "Alle Dateien/Verzeichnisse eines Verzeichnisses aus dessen Pfad auflisten."
 
-#: editfile\editfile.py:227 editfile\editfile.py:251
+#: editfile/editfile.py:223 editfile/editfile.py:247
 msgid "This directory cannot be found on the host machine."
 msgstr "Dieses Verzeichnis kann auf dem Host-Rechner nicht gefunden werden."
 
-#: editfile\editfile.py:231 editfile\editfile.py:255
+#: editfile/editfile.py:227 editfile/editfile.py:251
 msgid "The path you specified refers to a file, not a directory."
 msgstr "Der von Ihnen angegebene Pfad bezieht sich auf eine Datei, nicht auf ein Verzeichnis."
 
-#: editfile\editfile.py:247
+#: editfile/editfile.py:243
 #, docstring
 msgid "Make a tree with all files/directories of a directory from its path."
 msgstr "Erstellt einen Baum mit allen Dateien/Verzeichnissen eines Verzeichnisses aus dessen Pfad."
 
-#: editfile\editfile.py:278
+#: editfile/editfile.py:274
 #, docstring
 msgid "Rename a file."
 msgstr "Umbenennen einer Datei."
 
-#: editfile\editfile.py:298
+#: editfile/editfile.py:294
 msgid "The `{path}` file has been renamed."
 msgstr "Die Datei \"{path}\" wurde umbenannt."
 
-#: editfile\editfile.py:302
+#: editfile/editfile.py:298
 #, docstring
 msgid "Delete a file."
 msgstr "Löschen Sie eine Datei."
 
-#: editfile\editfile.py:322
+#: editfile/editfile.py:318
 msgid "The `{path}` file has been deleted."
 msgstr "Die Datei \"{path}\" wurde gelöscht."
-

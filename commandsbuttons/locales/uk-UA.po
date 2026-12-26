@@ -17,34 +17,44 @@ msgstr ""
 "X-Crowdin-File-ID: 181\n"
 "Language: uk_UA\n"
 
-#: commandsbuttons\commandsbuttons.py:30
+#: commandsbuttons/commandsbuttons.py:29
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Я маю бути автором повідомлення. Ви можете скористатися EmbedUtils від AAA3A, щоб надіслати його."
 
-#: commandsbuttons\commandsbuttons.py:39
+#: commandsbuttons/commandsbuttons.py:38
 #, docstring
 msgid "A cog to allow a user to execute a command by clicking on a button!"
 msgstr "Гвинтик, який дозволяє користувачеві виконати команду, натиснувши на кнопку!"
 
-#: commandsbuttons\commandsbuttons.py:119
+#: commandsbuttons/commandsbuttons.py:121
 msgid "This message is not in Config."
 msgstr "Цього повідомлення немає у конфігурації."
 
-#: commandsbuttons\commandsbuttons.py:124
+#: commandsbuttons/commandsbuttons.py:127
 msgid "This button is not in Config."
 msgstr "Цієї кнопки немає в конфігурації."
 
-#: commandsbuttons\commandsbuttons.py:173
+#: commandsbuttons/commandsbuttons.py:144
+msgid "Invoke Command"
+msgstr ""
+
+#: commandsbuttons/commandsbuttons.py:179
 msgid "This command doesn't exist."
 msgstr "Такої команди не існує."
 
-#: commandsbuttons\commandsbuttons.py:178
+#: commandsbuttons/commandsbuttons.py:184
 msgid "You are not allowed to execute this command."
 msgstr "Ви не маєте права виконувати цю команду."
 
-#: commandsbuttons\commandsbuttons.py:234
+#: commandsbuttons/commandsbuttons.py:230
 #, docstring
-msgid "Add a command-button for a message.\n\n"
+msgid "Group of commands to use CommandsButtons."
+msgstr ""
+
+#: commandsbuttons/commandsbuttons.py:243
+#, docstring
+msgid "Add a command-button for a message.\n"
+"\n"
 "        (Use the number for the color.)\n"
 "        • `primary`: 1\n"
 "        • `secondary`: 2\n"
@@ -57,7 +67,8 @@ msgid "Add a command-button for a message.\n\n"
 "        • `green`: 3\n"
 "        • `red`: 4\n"
 "        "
-msgstr "Додайте командну кнопку для повідомлення.\n\n"
+msgstr "Додайте командну кнопку для повідомлення.\n"
+"\n"
 "        (Використовуйте номер для кольору.)\n"
 "        - `primary`: 1\n"
 "        - `вторинний`: 2\n"
@@ -71,123 +82,126 @@ msgstr "Додайте командну кнопку для повідомлен
 "        - `червоний`: 4\n"
 "        "
 
-#: commandsbuttons\commandsbuttons.py:255
-#: commandsbuttons\commandsbuttons.py:332
+#: commandsbuttons/commandsbuttons.py:264
+#: commandsbuttons/commandsbuttons.py:342
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Я не маю достатніх дозволів на каналі, де знаходиться вказане вами повідомлення.\n"
 "Мені потрібні дозволи для перегляду повідомлень у цьому каналі."
 
-#: commandsbuttons\commandsbuttons.py:270
+#: commandsbuttons/commandsbuttons.py:279
 msgid "You have not specified a correct command."
 msgstr "Ви вказали неправильну команду."
 
-#: commandsbuttons\commandsbuttons.py:272
+#: commandsbuttons/commandsbuttons.py:281
 msgid "You can't execute yourself this command."
 msgstr "Ви не можете виконати собі цю команду."
 
-#: commandsbuttons\commandsbuttons.py:275
+#: commandsbuttons/commandsbuttons.py:284
 msgid "You have to specify at least an emoji or a label."
 msgstr "Ви повинні вказати принаймні емодзі або мітку."
 
-#: commandsbuttons\commandsbuttons.py:282
+#: commandsbuttons/commandsbuttons.py:291
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Вибраний вами смайлик здається недійсним. Перевірте, чи це смайлик. Якщо у вас Nitro, можливо, ви використовували кастомний смайлик з іншого сервера."
 
-#: commandsbuttons\commandsbuttons.py:289
-#: commandsbuttons\commandsbuttons.py:359
+#: commandsbuttons/commandsbuttons.py:298
+#: commandsbuttons/commandsbuttons.py:369
 msgid "This message already has components."
 msgstr "Це повідомлення вже містить компоненти."
 
-#: commandsbuttons\commandsbuttons.py:293
+#: commandsbuttons/commandsbuttons.py:302
 msgid "I can't do more than 25 commands-buttons for one message."
 msgstr "Я не можу зробити більше 25 команд-кнопок для одного повідомлення."
 
-#: commandsbuttons\commandsbuttons.py:317
+#: commandsbuttons/commandsbuttons.py:327
 #, docstring
-msgid "Add commands-buttons for a message.\n\n"
+msgid "Add commands-buttons for a message.\n"
+"\n"
 "        ```[p]commandsbuttons bulk <message> \":reaction1:|ping\" \":reaction2:|ping\" :reaction3:|ping\"```\n"
 "        "
-msgstr "Додавання команд-кнопок для повідомлення.\n\n"
+msgstr "Додавання команд-кнопок для повідомлення.\n"
+"\n"
 "        ```[p]командних кнопок багато <message> \":reaction1:|ping\" \":reaction2:|ping\" :reaction3:|ping\"```\n"
 "        "
 
-#: commandsbuttons\commandsbuttons.py:323
+#: commandsbuttons/commandsbuttons.py:333
 msgid "You have not specified any valid command-button."
 msgstr "Ви не вказали жодної правильної кнопки."
 
-#: commandsbuttons\commandsbuttons.py:345
+#: commandsbuttons/commandsbuttons.py:355
 msgid "At least one of these commands is invalid."
 msgstr "Принаймні одна з цих команд є неправильною."
 
-#: commandsbuttons\commandsbuttons.py:352
+#: commandsbuttons/commandsbuttons.py:362
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Вибраний вами смайлик здається недійсним. Перевірте, чи це смайлик. Якщо у вас Nitro, можливо, ви використовували кастомний смайлик з іншого сервера."
 
-#: commandsbuttons\commandsbuttons.py:363
+#: commandsbuttons/commandsbuttons.py:373
 msgid "I can't do more than 25 roles-buttons for one message."
 msgstr "Я не можу зробити більше 25 ролей-кнопок для одного повідомлення."
 
-#: commandsbuttons\commandsbuttons.py:385
+#: commandsbuttons/commandsbuttons.py:399
 #, docstring
-msgid "Remove a command-button for a message.\n\n"
+msgid "Remove a command-button for a message.\n"
+"\n"
 "        Use `[p]commandsbuttons list <message>` to find the config identifier.\n"
 "        "
-msgstr "Видалити командну кнопку для повідомлення.\n\n"
+msgstr "Видалити командну кнопку для повідомлення.\n"
+"\n"
 "        Використовуйте `[p]список командних кнопок <message>`, щоб знайти ідентифікатор конфігурації.\n"
 "        "
 
-#: commandsbuttons\commandsbuttons.py:392
-#: commandsbuttons\commandsbuttons.py:418
-#: commandsbuttons\commandsbuttons.py:439
+#: commandsbuttons/commandsbuttons.py:406
+#: commandsbuttons/commandsbuttons.py:432
+#: commandsbuttons/commandsbuttons.py:453
 msgid "No command-button is configured for this message."
 msgstr "Для цього повідомлення не налаштовано жодної командної кнопки."
 
-#: commandsbuttons\commandsbuttons.py:396
+#: commandsbuttons/commandsbuttons.py:410
 msgid "I wasn't watching for this button on this message."
 msgstr "Я не бачив цієї кнопки в цьому повідомленні."
 
-#: commandsbuttons\commandsbuttons.py:410
-#: commandsbuttons\commandsbuttons.py:426
+#: commandsbuttons/commandsbuttons.py:424
+#: commandsbuttons/commandsbuttons.py:440
 msgid "Commands-buttons cleared for this message."
 msgstr "Команди-кнопки очищено для цього повідомлення."
 
-#: commandsbuttons\commandsbuttons.py:414
+#: commandsbuttons/commandsbuttons.py:428
 #, docstring
 msgid "Clear all commands-buttons for a message."
 msgstr "Очистити всі команди-кнопки для повідомлення."
 
-#: commandsbuttons\commandsbuttons.py:431
+#: commandsbuttons/commandsbuttons.py:445
 #, docstring
 msgid "List all commands-buttons of this server or display the settings for a specific one."
 msgstr "Перерахувати всі команди-кнопки цього сервера або відобразити налаштування для конкретної."
 
-#: commandsbuttons\commandsbuttons.py:445
+#: commandsbuttons/commandsbuttons.py:459
 msgid "No commands-buttons in this server."
 msgstr "На цьому сервері немає команд-кнопок."
 
-#: commandsbuttons\commandsbuttons.py:447
+#: commandsbuttons/commandsbuttons.py:461
 msgid "Commands Buttons"
 msgstr "Команди Кнопки"
 
-#: commandsbuttons\commandsbuttons.py:448
+#: commandsbuttons/commandsbuttons.py:462
 msgid "There is {len_commands_buttons} commands buttons in this server."
 msgstr "На цьому сервері є кнопки команд {len_commands_buttons}."
 
-#: commandsbuttons\commandsbuttons.py:458
+#: commandsbuttons/commandsbuttons.py:472
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Перехід за посиланням: {message_jump_link}\n"
 
-#: commandsbuttons\commandsbuttons.py:479
+#: commandsbuttons/commandsbuttons.py:493
 #, docstring
 msgid "Clear all commands-buttons for a guild."
 msgstr "Очистити всі команди-кнопки для гільдії."
 
-#: commandsbuttons\commandsbuttons.py:481
+#: commandsbuttons/commandsbuttons.py:495
 msgid "All commands-buttons purged."
 msgstr "Всі команди-кнопки очищені."
 
-#: commandsbuttons\converters.py:64
+#: commandsbuttons/converters.py:68
 msgid "Emoji Role must be an emoji followed by a role separated by either `;`, `,`, `|`, or `-`."
 msgstr "Роль емодзі повинна бути емодзі, за яким слідує роль, відокремлена символами `;`, `,`, `|` або `-`."
-

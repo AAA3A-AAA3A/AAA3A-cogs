@@ -17,74 +17,79 @@ msgstr ""
 "X-Crowdin-File-ID: 94\n"
 "Language: fr_FR\n"
 
-#: reacttocommand\reacttocommand.py:66
+#: reacttocommand/reacttocommand.py:67
 #, docstring
 msgid "A cog to allow a user to execute a command by clicking on a reaction!"
 msgstr "Un cog pour permettre à un utilisateur d'exécuter une commande en cliquant sur une réaction !"
 
-#: reacttocommand\reacttocommand.py:249
+#: reacttocommand/reacttocommand.py:247
 #, docstring
-msgid "Add a reaction-command for a message.\n\n"
+msgid "Group of commands to use ReactToCommand."
+msgstr "Groupe de commandes pour utiliser ReactToCommand."
+
+#: reacttocommand/reacttocommand.py:258
+#, docstring
+msgid "Add a reaction-command for a message.\n"
+"\n"
 "        There should be no prefix in the command.\n"
 "        The command will be invoked with the permissions of the user who clicked on the reaction.\n"
 "        This user must be able to see writing in the channel.\n"
 "        "
-msgstr "Ajouter une commande de réaction pour un message.\n\n"
-"        La commande ne doit pas comporter de préfixe.\n"
-"        La commande sera invoquée avec les autorisations de l'utilisateur qui a cliqué sur la réaction.\n"
-"        Cet utilisateur doit être en mesure de voir les écrits dans le canal.\n"
-"        "
+msgstr "Ajouter une commande par réaction à un message.\n"
+"\n"
+"La commande ne doit pas avoir de préfixe.\n"
+"Elle sera exécutée avec les permissions de l'utilisateur qui a cliqué sur la réaction.\n"
+"Cet utilisateur doit pouvoir voir les messages du salon."
 
-#: reacttocommand\reacttocommand.py:263
+#: reacttocommand/reacttocommand.py:272
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to add reactions and to see the messages in that channel."
-msgstr "Je n'ai pas les permissions suffisantes sur le canal où se trouve le message que vous avez indiqué.\n"
-"J'ai besoin d'autorisations pour ajouter des réactions et pour voir les messages dans ce canal."
+msgstr "Je n'ai pas les permissions suffisantes dans le salon où se trouve le message indiqué.\n"
+"J'ai besoin des permissions d'ajouter des réactions et de voir les messages de ce salon."
 
-#: reacttocommand\reacttocommand.py:273
+#: reacttocommand/reacttocommand.py:282
 msgid "You have not specified a correct command."
 msgstr "Vous n'avez pas spécifié une commande correcte."
 
-#: reacttocommand\reacttocommand.py:279
+#: reacttocommand/reacttocommand.py:288
 msgid "An error has occurred. It is possible that the emoji you provided is invalid."
 msgstr "Une erreur s'est produite. Il est possible que l'emoji que vous avez fourni ne soit pas valide."
 
-#: reacttocommand\reacttocommand.py:286
+#: reacttocommand/reacttocommand.py:295
 msgid "Reaction-command added to this message."
 msgstr "Commande de réaction ajoutée à ce message."
 
-#: reacttocommand\reacttocommand.py:290
+#: reacttocommand/reacttocommand.py:299
 #, docstring
 msgid "Remove a reaction-command for a message."
 msgstr "Supprimer une commande de réaction pour un message."
 
-#: reacttocommand\reacttocommand.py:294 reacttocommand\reacttocommand.py:316
+#: reacttocommand/reacttocommand.py:303 reacttocommand/reacttocommand.py:325
 msgid "No reaction-command is configured for this message."
 msgstr "Aucune commande de réaction n'est configurée pour ce message."
 
-#: reacttocommand\reacttocommand.py:298
+#: reacttocommand/reacttocommand.py:307
 msgid "I wasn't watching for this reaction on this message."
-msgstr "Je ne m'attendais pas à cette réaction sur ce message."
+msgstr "Je ne surveillais pas cette réaction sur ce message."
 
-#: reacttocommand\reacttocommand.py:308
+#: reacttocommand/reacttocommand.py:317
 msgid "Reaction-command removed from this message."
 msgstr "La commande de réaction a été supprimée de ce message."
 
-#: reacttocommand\reacttocommand.py:312
+#: reacttocommand/reacttocommand.py:321
 #, docstring
 msgid "Clear all reactions-commands for a message."
-msgstr "Effacer toutes les réactions-commandes pour un message."
+msgstr "Effacer toutes les commandes par réaction d'un message."
 
-#: reacttocommand\reacttocommand.py:325
+#: reacttocommand/reacttocommand.py:334
 msgid "Reactions-commands cleared for this message."
-msgstr "Réactions-commandes autorisées pour ce message."
+msgstr "Les commandes par réaction de ce message ont été effacées."
 
-#: reacttocommand\reacttocommand.py:329
+#: reacttocommand/reacttocommand.py:338
 #, docstring
 msgid "Clear all reactions-commands for a guild."
 msgstr "Effacer toutes les commandes de réaction d'une guilde."
 
-#: reacttocommand\reacttocommand.py:331
+#: reacttocommand/reacttocommand.py:340
 msgid "All reactions-commands purged."
-msgstr "Toutes les réactions-commandes sont purgées."
-
+msgstr "Toutes les commandes par réaction ont été supprimées."

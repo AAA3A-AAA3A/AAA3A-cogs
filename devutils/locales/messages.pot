@@ -2,29 +2,34 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-20 15:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: devutils\devutils.py:50
+#: devutils/devutils.py:49
 msgid "No valid log level provided."
 msgstr ""
 
-#: devutils\devutils.py:79
+#: devutils/devutils.py:79
 msgid "No valid discord object provided."
 msgstr ""
 
-#: devutils\devutils.py:84
+#: devutils/devutils.py:84
 #, docstring
 msgid "Various development utilities!"
 msgstr ""
 
-#: devutils\devutils.py:134
+#: devutils/devutils.py:128
+#, docstring
+msgid "Various development utilities."
+msgstr ""
+
+#: devutils/devutils.py:139
 #, docstring
 msgid ""
 "\n"
@@ -34,42 +39,42 @@ msgid ""
 "        "
 msgstr ""
 
-#: devutils\devutils.py:155 devutils\devutils.py:235 devutils\devutils.py:251
+#: devutils/devutils.py:160 devutils/devutils.py:240 devutils/devutils.py:256
 msgid "You have not specified a correct command."
 msgstr ""
 
-#: devutils\devutils.py:157 devutils\devutils.py:253
+#: devutils/devutils.py:162 devutils/devutils.py:258
 msgid "You can't execute yourself this command."
 msgstr ""
 
-#: devutils\devutils.py:174
+#: devutils/devutils.py:179
 #, docstring
 msgid "Execute multiple commands at once. Split them using |."
 msgstr ""
 
-#: devutils\devutils.py:189 devutils\devutils.py:211
+#: devutils/devutils.py:194 devutils/devutils.py:216
 msgid "`{command}` isn't a valid command."
 msgstr ""
 
-#: devutils\devutils.py:195 devutils\devutils.py:217
+#: devutils/devutils.py:200 devutils/devutils.py:222
 msgid "You can't execute yourself `{command}`."
 msgstr ""
 
-#: devutils\devutils.py:224
+#: devutils/devutils.py:229
 #, docstring
 msgid "Bypass a command's checks and cooldowns."
 msgstr ""
 
-#: devutils\devutils.py:240
+#: devutils/devutils.py:245
 #, docstring
 msgid "Run a command timing execution and catching exceptions."
 msgstr ""
 
-#: devutils\devutils.py:259
+#: devutils/devutils.py:264
 msgid "Command `{command}` finished in `{timing}`s."
 msgstr ""
 
-#: devutils\devutils.py:266
+#: devutils/devutils.py:272
 #, docstring
 msgid ""
 "Reinvoke a command message.\n"
@@ -79,15 +84,15 @@ msgid ""
 "        "
 msgstr ""
 
-#: devutils\devutils.py:290
+#: devutils/devutils.py:295
 msgid "The command isn't valid."
 msgstr ""
 
-#: devutils\devutils.py:292
+#: devutils/devutils.py:297
 msgid "This command can't be executed."
 msgstr ""
 
-#: devutils\devutils.py:298
+#: devutils/devutils.py:306
 #, docstring
 msgid ""
 "Change the logging level for a logger. If no name is provided, the root logger (`red`) is used.\n"
@@ -103,16 +108,16 @@ msgid ""
 "        "
 msgstr ""
 
-#: devutils\devutils.py:312
+#: devutils/devutils.py:320
 msgid "Logger `{logger_name}` level set to `{level}`."
 msgstr ""
 
-#: devutils\devutils.py:319
+#: devutils/devutils.py:328
 #, docstring
 msgid "Stop all bot typing tasks."
 msgstr ""
 
-#: devutils\devutils.py:335
+#: devutils/devutils.py:346
 #, docstring
 msgid ""
 "Force reload a module (to use code changes without restarting your bot).\n"
@@ -121,19 +126,19 @@ msgid ""
 "        "
 msgstr ""
 
-#: devutils\devutils.py:351
+#: devutils/devutils.py:361
 msgid "I couldn't find any module with this name."
 msgstr ""
 
-#: devutils\devutils.py:355
+#: devutils/devutils.py:364
 msgid "Module(s) {modules} reloaded."
 msgstr ""
 
-#: devutils\devutils.py:361
+#: devutils/devutils.py:370
 msgid "Modules [...] reloaded."
 msgstr ""
 
-#: devutils\devutils.py:365
+#: devutils/devutils.py:374
 #, docstring
 msgid "Display the JSON of a Discord object with a raw request."
 msgstr ""

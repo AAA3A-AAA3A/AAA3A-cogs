@@ -17,30 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 227\n"
 "Language: tr_TR\n"
 
-#: codesnippets\codesnippets.py:67
+#: codesnippets/codesnippets.py:85
 #, docstring
 msgid "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL!"
 msgstr "GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL'sinden kod içeriği göndermek için bir cog!"
 
-#: codesnippets\codesnippets.py:486
+#: codesnippets/codesnippets.py:518
+#, docstring
+msgid "Send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL."
+msgstr ""
+
+#: codesnippets/codesnippets.py:522
 msgid "No GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL found."
 msgstr "GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL'si bulunamadı."
 
-#: codesnippets\codesnippets.py:524
+#: codesnippets/codesnippets.py:555
+#, docstring
+msgid "Configure CodeSnippets."
+msgstr ""
+
+#: codesnippets/codesnippets.py:563
 #, docstring
 msgid "Add a channel where the cog have to send automatically code snippets from URLs."
 msgstr "Cog'un URL'lerden otomatik olarak kod parçacıkları göndermesi gereken bir kanal ekleyin."
 
-#: codesnippets\codesnippets.py:528
+#: codesnippets/codesnippets.py:566
 msgid "The cog is already enabled in this channel"
 msgstr "Cog bu kanalda zaten etkinleştirilmiş."
 
-#: codesnippets\codesnippets.py:539
+#: codesnippets/codesnippets.py:576
 #, docstring
 msgid "Remove a channel where the cog have to send automatically code snippets from URLs."
 msgstr "Cog'un URL'lerden otomatik olarak kod parçacıkları göndermesi gereken bir kanalı kaldırın."
 
-#: codesnippets\codesnippets.py:543
+#: codesnippets/codesnippets.py:580
 msgid "The cog is already disabled in this channel"
 msgstr "Cog bu kanalda zaten devre dışı."
-

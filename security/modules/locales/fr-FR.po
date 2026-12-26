@@ -1,0 +1,2358 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: security/modules/anti_impersonation.py:44 security/modules/anti_nuke.py:666
+#: security/modules/anti_raid.py:125 security/modules/auto_mod.py:590
+#: security/modules/dank_pool_protection.py:290
+#: security/modules/image_checking.py:107 security/modules/join_gate.py:143
+#: security/modules/logging.py:508 security/modules/message_analysis.py:198
+#: security/modules/protected_roles.py:40 security/modules/reports.py:65
+#: security/modules/sentinel_relay.py:50
+#: security/modules/unauthorized_text_channel_deletions.py:54
+#: security/modules/verification.py:52
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: security/modules/anti_impersonation.py:44
+msgid "Anti Impersonation is currently disabled."
+msgstr "Anti Impersonation est désactivé."
+
+#: security/modules/anti_impersonation.py:48 security/modules/anti_nuke.py:678
+#: security/modules/anti_nuke.py:684
+#: security/modules/dank_pool_protection.py:312
+#: security/modules/dank_pool_protection.py:318
+#: security/modules/logging.py:539
+msgid "Missing Permission"
+msgstr "Permission manquante"
+
+#: security/modules/anti_impersonation.py:49 security/modules/anti_nuke.py:685
+#: security/modules/dank_pool_protection.py:319
+msgid "I need the `Manage Roles` permission to quarantine members."
+msgstr "J'ai besoin de la permission `Manage Roles` pour mettre des membres en quarantaine."
+
+#: security/modules/anti_impersonation.py:51 security/modules/anti_nuke.py:687
+#: security/modules/anti_raid.py:141 security/modules/auto_mod.py:636
+#: security/modules/dank_pool_protection.py:321
+#: security/modules/image_checking.py:125 security/modules/join_gate.py:171
+#: security/modules/lockdown.py:134 security/modules/logging.py:542
+#: security/modules/message_analysis.py:228
+#: security/modules/protected_roles.py:55 security/modules/reports.py:68
+#: security/modules/sentinel_relay.py:59
+#: security/modules/unauthorized_text_channel_deletions.py:57
+#: security/modules/verification.py:116
+msgid "Enabled"
+msgstr "Activé"
+
+#: security/modules/anti_impersonation.py:51
+msgid "Anti Impersonation is enabled and configured correctly."
+msgstr "Anti Impersonation est activé et bien configuré."
+
+#: security/modules/anti_impersonation.py:55 security/modules/anti_nuke.py:695
+#: security/modules/anti_raid.py:148 security/modules/auto_mod.py:643
+#: security/modules/dank_pool_protection.py:325
+#: security/modules/image_checking.py:132 security/modules/join_gate.py:178
+#: security/modules/lockdown.py:141 security/modules/logging.py:550
+#: security/modules/message_analysis.py:235 security/modules/reports.py:76
+#: security/modules/sentinel_relay.py:63
+#: security/modules/unauthorized_text_channel_deletions.py:67
+#: security/modules/verification.py:123
+msgid "Security — {emoji} {name} {status}"
+msgstr "Security — {emoji} {name} {status}"
+
+#: security/modules/anti_impersonation.py:60
+msgid "Protect your server from impersonation attacks by checking new members and member updates to ensure their display name, their name and their global name, along with their avatar and guild avatar, aren't similar to members with dangerous permissions.\n"
+msgstr "Protégez votre serveur contre l'usurpation d'identité en vérifiant les nouveaux membres et les modifications de membres : leur nom d'affichage, leur nom, leur nom global, leur avatar et leur avatar de serveur ne doivent pas ressembler à ceux de membres ayant des permissions dangereuses.\n"
+
+#: security/modules/anti_impersonation.py:66
+msgid "\n"
+"**Similarity Ratio:** {ratio}\n"
+"A similarity ratio of {ratio} means that names that are {percent}% similar will be flagged as potential impersonation attempts. You can adjust this ratio.\n"
+"**Quarantine Members:** {quarantine}"
+msgstr "\n"
+"**Taux de similarité :** {ratio}\n"
+"Un taux de similarité de {ratio} signifie que les noms similaires à {percent} % seront signalés comme de possibles usurpations. Vous pouvez ajuster ce taux.\n"
+"**Mettre en quarantaine :** {quarantine}"
+
+#: security/modules/anti_impersonation.py:76 security/modules/anti_nuke.py:736
+#: security/modules/dank_pool_protection.py:445
+msgid "Quarantine Automatically"
+msgstr "Mettre en quarantaine automatiquement"
+
+#: security/modules/anti_impersonation.py:93
+msgid "Configure Similarity Ratio"
+msgstr "Configurer le taux de similarité"
+
+#: security/modules/anti_impersonation.py:130
+msgid "{member.mention} (`{member.name}`) has a similar display name and a similar avatar to {other_member.mention} (`{other_member.name}`) which possesses dangerous permissions: `{member.display_name}` vs `{other_member.display_name}`."
+msgstr "{member.mention} (`{member.name}`) a un nom d'affichage et un avatar similaires à ceux de {other_member.mention} (`{other_member.name}`), qui possède des permissions dangereuses : `{member.display_name}` contre `{other_member.display_name}`."
+
+#: security/modules/anti_impersonation.py:138
+msgid "{member.mention} (`{member.name}`) has a similar name and a similar avatar to {other_member.mention} (`{other_member.name}`) which possesses dangerous permissions: `{member.name}` vs `{other_member.name}`."
+msgstr "{member.mention} (`{member.name}`) a un nom et un avatar similaires à ceux de {other_member.mention} (`{other_member.name}`), qui possède des permissions dangereuses : `{member.name}` contre `{other_member.name}`."
+
+#: security/modules/anti_impersonation.py:150
+msgid "{member.mention} (`{member.name}`) has a similar global name and a similar avatar to {other_member.mention} (`{other_member.name}`) which possesses dangerous permissions: `{member.global_name}` vs `{other_member.global_name}`."
+msgstr "{member.mention} (`{member.name}`) a un nom global et un avatar similaires à ceux de {other_member.mention} (`{other_member.name}`), qui possède des permissions dangereuses : `{member.global_name}` contre `{other_member.global_name}`."
+
+#: security/modules/anti_impersonation.py:170
+msgid "**Anti Impersonation** - Potential impersonation detected."
+msgstr "**Anti Impersonation** - Possible usurpation d'identité détectée."
+
+#: security/modules/anti_impersonation.py:226
+msgid "Anti Impersonation"
+msgstr "Anti Impersonation"
+
+#: security/modules/anti_impersonation.py:229
+msgid "Similarity Ratio (0.2 - 1.0):"
+msgstr "Taux de similarité (0.2 - 1.0) :"
+
+#: security/modules/anti_impersonation.py:241
+msgid "Similarity ratio must be between 0.2 and 1.0."
+msgstr "Le taux de similarité doit être compris entre 0.2 et 1.0."
+
+#: security/modules/anti_impersonation.py:244
+#: security/modules/anti_raid.py:500 security/modules/anti_raid.py:539
+#: security/modules/auto_mod.py:1008
+#: security/modules/dank_pool_protection.py:807
+#: security/modules/image_checking.py:551
+#: security/modules/message_analysis.py:488
+#: security/modules/message_analysis.py:528 security/modules/reports.py:338
+#: security/modules/verification.py:660 security/modules/verification.py:709
+msgid "Invalid value: {error}"
+msgstr "Valeur non valide : {error}"
+
+#: security/modules/anti_nuke.py:98
+msgid "{member.mention} (`{member}`) **changed** the vanity URL from `{before_vanity_url_code}` to `{after_vanity_url_code}` {timestamp}."
+msgstr "{member.mention} (`{member}`) a **changé** l'URL personnalisée de `{before_vanity_url_code}` à `{after_vanity_url_code}` {timestamp}."
+
+#: security/modules/anti_nuke.py:106
+msgid "**Anti Nuke** - Attempted to change the vanity URL."
+msgstr "**Anti Nuke** - Tentative de changement de l'URL personnalisée."
+
+#: security/modules/anti_nuke.py:119
+msgid "{member.mention} (`{member}`) **pruned** {members_removed} members ({delete_member_days} days) {timestamp}."
+msgstr "{member.mention} (`{member}`) a **purgé** {members_removed} membres ({delete_member_days} jours) {timestamp}."
+
+#: security/modules/anti_nuke.py:127
+msgid "**Anti Nuke** - Pruned members without proper authorization."
+msgstr "**Anti Nuke** - Purge de membres sans autorisation."
+
+#: security/modules/anti_nuke.py:150
+msgid "{member.mention} (`{member}`) **added** {roles} to {target.mention} (`{target}`) that grant dangerous permissions {timestamp}."
+msgstr "{member.mention} (`{member}`) a **ajouté** à {target.mention} (`{target}`) des rôles donnant des permissions dangereuses : {roles} {timestamp}."
+
+#: security/modules/anti_nuke.py:192
+msgid "**Anti Nuke** - Added roles with dangerous permissions to a member without them having those permissions already."
+msgstr "**Anti Nuke** - Ajout de rôles aux permissions dangereuses à un membre qui n'avait pas déjà ces permissions."
+
+#: security/modules/anti_nuke.py:195
+msgid "**Anti Nuke** - Was given roles that grant dangerous permissions without having them already."
+msgstr "**Anti Nuke** - A reçu des rôles donnant des permissions dangereuses sans les avoir auparavant."
+
+#: security/modules/anti_nuke.py:236 security/modules/anti_nuke.py:404
+msgid "{member.mention} (`{member}`) **updated** the permissions of {target.mention} (`{target}`) to include dangerous permissions {timestamp}."
+msgstr "{member.mention} (`{member}`) a **modifié** les permissions de {target.mention} (`{target}`) pour y inclure des permissions dangereuses {timestamp}."
+
+#: security/modules/anti_nuke.py:256
+msgid "**Anti Nuke** - Updated @everyone or main roles to have dangerous permissions."
+msgstr "**Anti Nuke** - Ajout de permissions dangereuses à @everyone ou aux rôles principaux."
+
+#: security/modules/anti_nuke.py:287
+msgid "{member.mention} (`{member}`) **updated** the permissions of {extra.mention} (`{extra}`) in {target.mention} (`{target}`) to include dangerous permissions {timestamp}."
+msgstr "{member.mention} (`{member}`) a **modifié** les permissions de {extra.mention} (`{extra}`) dans {target.mention} (`{target}`) pour y inclure des permissions dangereuses {timestamp}."
+
+#: security/modules/anti_nuke.py:308
+msgid "**Anti Nuke** - Updated @everyone or main roles to have dangerous permissions in a channel."
+msgstr "**Anti Nuke** - Ajout de permissions dangereuses à @everyone ou aux rôles principaux dans un salon."
+
+#: security/modules/anti_nuke.py:340
+msgid "{member.mention} (`{member}`) **added** the role{s} {roles} with dangerous permissions to Discord's onboarding {timestamp}."
+msgstr "{member.mention} (`{member}`) a **ajouté** à l'accueil (onboarding) de Discord des permissions dangereuses, via : rôle{s} {roles} {timestamp}."
+
+#: security/modules/anti_nuke.py:382
+msgid "**Anti Nuke** - Added roles with dangerous permissions to Discord's onboarding."
+msgstr "**Anti Nuke** - Ajout de rôles aux permissions dangereuses à l'accueil (onboarding) de Discord."
+
+#: security/modules/anti_nuke.py:424
+msgid "**Anti Nuke** - Updated a role to have dangerous permissions."
+msgstr "**Anti Nuke** - Ajout de permissions dangereuses à un rôle."
+
+#: security/modules/anti_nuke.py:464
+msgid "{member.mention} (`{member}`) **{action}** `{target}` {timestamp}."
+msgstr "{member.mention} (`{member}`) a **{action}** `{target}` {timestamp}."
+
+#: security/modules/anti_nuke.py:468
+msgid "kicked"
+msgstr "expulsé"
+
+#: security/modules/anti_nuke.py:468
+msgid "banned"
+msgstr "banni"
+
+#: security/modules/anti_nuke.py:474
+msgid "**Anti Nuke** - Kicked/Banned too many members in a short time."
+msgstr "**Anti Nuke** - Trop de membres expulsés ou bannis en peu de temps."
+
+#: security/modules/anti_nuke.py:485 security/modules/anti_nuke.py:521
+msgid "{member.mention} (`{member}`) **created** {target.mention} (`{target.name}`) {timestamp}."
+msgstr "{member.mention} (`{member}`) a **créé** {target.mention} (`{target.name}`) {timestamp}."
+
+#: security/modules/anti_nuke.py:492
+msgid "**Anti Nuke** - Created too many roles in a short time."
+msgstr "**Anti Nuke** - Trop de rôles créés en peu de temps."
+
+#: security/modules/anti_nuke.py:503 security/modules/anti_nuke.py:539
+#: security/modules/anti_nuke.py:611
+msgid "{member.mention} (`{member}`) **deleted** `{target_name}` {timestamp}."
+msgstr "{member.mention} (`{member}`) a **supprimé** `{target_name}` {timestamp}."
+
+#: security/modules/anti_nuke.py:510
+msgid "**Anti Nuke** - Deleted too many roles in a short time."
+msgstr "**Anti Nuke** - Trop de rôles supprimés en peu de temps."
+
+#: security/modules/anti_nuke.py:528
+msgid "**Anti Nuke** - Created too many channels in a short time."
+msgstr "**Anti Nuke** - Trop de salons créés en peu de temps."
+
+#: security/modules/anti_nuke.py:546
+msgid "**Anti Nuke** - Deleted too many channels in a short time."
+msgstr "**Anti Nuke** - Trop de salons supprimés en peu de temps."
+
+#: security/modules/anti_nuke.py:557
+msgid "{member.mention} (`{member}`) **created** `{target_id}` {timestamp}."
+msgstr "{member.mention} (`{member}`) a **créé** `{target_id}` {timestamp}."
+
+#: security/modules/anti_nuke.py:564
+msgid "**Anti Nuke** - Created too many webhooks in a short time."
+msgstr "**Anti Nuke** - Trop de webhooks créés en peu de temps."
+
+#: security/modules/anti_nuke.py:575
+msgid "{member.mention} (`{member}`) **deleted** `{target_id}` {timestamp}."
+msgstr "{member.mention} (`{member}`) a **supprimé** `{target_id}` {timestamp}."
+
+#: security/modules/anti_nuke.py:582
+msgid "**Anti Nuke** - Deleted too many webhooks in a short time."
+msgstr "**Anti Nuke** - Trop de webhooks supprimés en peu de temps."
+
+#: security/modules/anti_nuke.py:593
+msgid "{member.mention} (`{member}`) **created** {target} (`{target.name}`) {timestamp}."
+msgstr "{member.mention} (`{member}`) a **créé** {target} (`{target.name}`) {timestamp}."
+
+#: security/modules/anti_nuke.py:600
+msgid "**Anti Nuke** - Created too many emojis in a short time."
+msgstr "**Anti Nuke** - Trop d'emojis créés en peu de temps."
+
+#: security/modules/anti_nuke.py:618
+msgid "**Anti Nuke** - Deleted too many emojis in a short time."
+msgstr "**Anti Nuke** - Trop d'emojis supprimés en peu de temps."
+
+#: security/modules/anti_nuke.py:666
+msgid "Anti Nuke is currently disabled."
+msgstr "Anti Nuke est désactivé."
+
+#: security/modules/anti_nuke.py:672
+msgid "No Enabled Options/Filters"
+msgstr "Aucune option ou aucun filtre activé"
+
+#: security/modules/anti_nuke.py:673
+msgid "There are no Anti Nuke option/filter enabled."
+msgstr "Aucune option ni aucun filtre d'Anti Nuke n'est activé."
+
+#: security/modules/anti_nuke.py:679
+msgid "I need the `View Audit Log` permission to function properly."
+msgstr "J'ai besoin de la permission `View Audit Log` pour fonctionner correctement."
+
+#: security/modules/anti_nuke.py:687
+msgid "Anti Nuke is enabled and configured correctly."
+msgstr "Anti Nuke est activé et bien configuré."
+
+#: security/modules/anti_nuke.py:700
+msgid "This module allows you to protect your server from malicious actions by members or bots.\n"
+msgstr "Ce module protège votre serveur contre les actions malveillantes de membres ou de bots.\n"
+
+#: security/modules/anti_nuke.py:707
+msgid "\n"
+"**Quarantine Automatically:** {quarantine}\n"
+"**Revert Option Actions:** {revert_option_actions}\n"
+msgstr "\n"
+"**Mettre en quarantaine automatiquement :** {quarantine}\n"
+"**Annuler les actions des options :** {revert_option_actions}\n"
+
+#: security/modules/anti_nuke.py:721
+msgid "{description}\n"
+"**Enabled:** {enabled}\n"
+"**Minute Limit:** {minute_limit}\n"
+"**Hour Limit:** {hour_limit}"
+msgstr "{description}\n"
+"**Activé :** {enabled}\n"
+"**Limite par minute :** {minute_limit}\n"
+"**Limite par heure :** {hour_limit}"
+
+#: security/modules/anti_nuke.py:752
+msgid "Revert Option Actions"
+msgstr "Annuler les actions des options"
+
+#: security/modules/anti_nuke.py:770
+msgid "Select Anti Nuke Options"
+msgstr "Choisissez les options d'Anti Nuke"
+
+#: security/modules/anti_nuke.py:796
+msgid "Configure Anti Nuke Filters"
+msgstr "Configurez les filtres d'Anti Nuke"
+
+#: security/modules/anti_nuke.py:845
+msgid "I **failed** to revert the action due to missing permissions."
+msgstr "Je **n'ai pas pu** annuler l'action, faute de permissions."
+
+#: security/modules/anti_nuke.py:851
+msgid "I **failed** to revert the action due to an error: `{error}`."
+msgstr "Je **n'ai pas pu** annuler l'action à cause d'une erreur : `{error}`."
+
+#: security/modules/anti_nuke.py:857
+msgid "I **successfully** reverted the action."
+msgstr "J'ai **annulé** l'action."
+
+#: security/modules/anti_nuke.py:980
+msgid "Anti Nuke - {filter}"
+msgstr "Anti Nuke - {filter}"
+
+#: security/modules/anti_nuke.py:985 security/modules/auto_mod.py:1282
+#: security/modules/join_gate.py:430
+msgid "Enabled:"
+msgstr "Activé :"
+
+#: security/modules/anti_nuke.py:992
+msgid "Minute Limit:"
+msgstr "Limite par minute :"
+
+#: security/modules/anti_nuke.py:999
+msgid "Hour Limit:"
+msgstr "Limite par heure :"
+
+#: security/modules/anti_nuke.py:1014
+msgid "Invalid limit value: {error}"
+msgstr "Valeur de limite non valide : {error}"
+
+#: security/modules/anti_raid.py:43
+msgid "Name Similarity"
+msgstr "Similarité des noms"
+
+#: security/modules/anti_raid.py:53
+msgid "No Avatar"
+msgstr "Sans avatar"
+
+#: security/modules/anti_raid.py:59
+msgid "Avatar Similarity"
+msgstr "Similarité des avatars"
+
+#: security/modules/anti_raid.py:69
+msgid "Account Age"
+msgstr "Ancienneté du compte"
+
+#: security/modules/anti_raid.py:80
+msgid "Account Age Similarity"
+msgstr "Similarité de l'ancienneté des comptes"
+
+#: security/modules/anti_raid.py:125
+msgid "Anti Raid is currently disabled."
+msgstr "Anti Raid est désactivé."
+
+#: security/modules/anti_raid.py:133 security/modules/auto_mod.py:628
+#: security/modules/image_checking.py:117 security/modules/join_gate.py:163
+#: security/modules/lockdown.py:126 security/modules/message_analysis.py:220
+#: security/modules/protected_roles.py:46
+#: security/modules/protected_roles.py:52 security/modules/verification.py:108
+msgid "Missing Permissions"
+msgstr "Permissions manquantes"
+
+#: security/modules/anti_raid.py:134 security/modules/auto_mod.py:629
+#: security/modules/image_checking.py:118 security/modules/join_gate.py:164
+#: security/modules/lockdown.py:127 security/modules/message_analysis.py:221
+#: security/modules/verification.py:109
+msgid "I need the {permissions} permission{s} to function properly."
+msgstr "J'ai besoin de la ou des permissions {permissions} pour fonctionner correctement (permission{s})."
+
+#: security/modules/anti_raid.py:141
+msgid "Anti Raid is enabled and configured correctly."
+msgstr "Anti Raid est activé et bien configuré."
+
+#: security/modules/anti_raid.py:153
+msgid "A sudden influx of new members can be a sign of a raid. This module tracks new member activity and takes action if it detects a raid.\n"
+"It will trigger if more than a certain number of members who trigger flags within a specified time frame, and will automatically ban them to protect your server, along with alerting you."
+msgstr "Un afflux soudain de nouveaux membres peut signaler un raid. Ce module suit l'activité des nouveaux membres et agit s'il détecte un raid.\n"
+"Il se déclenche quand plus d'un certain nombre de membres signalés par les critères arrivent dans un délai donné, les bannit automatiquement pour protéger votre serveur et vous alerte."
+
+#: security/modules/anti_raid.py:165 security/modules/anti_raid.py:469
+msgid "Minimum Trigger:"
+msgstr "Seuil de déclenchement :"
+
+#: security/modules/anti_raid.py:170 security/modules/anti_raid.py:475
+msgid "Join Window:"
+msgstr "Fenêtre d'arrivée :"
+
+#: security/modules/anti_raid.py:175 security/modules/anti_raid.py:481
+msgid "Trigger Duration:"
+msgstr "Durée du déclenchement :"
+
+#: security/modules/anti_raid.py:180
+msgid "Flags (only accounts that meet these criteria will be affected):"
+msgstr "Critères (seuls les comptes qui y répondent sont concernés) :"
+
+#: security/modules/anti_raid.py:190 security/modules/image_checking.py:157
+msgid "Action:"
+msgstr "Action :"
+
+#: security/modules/anti_raid.py:195 security/modules/anti_raid.py:525
+#: security/modules/image_checking.py:162
+#: security/modules/image_checking.py:537 security/modules/join_gate.py:254
+#: security/modules/message_analysis.py:258
+#: security/modules/message_analysis.py:474
+msgid "Duration:"
+msgstr "Durée :"
+
+#: security/modules/anti_raid.py:204 security/modules/anti_raid.py:467
+msgid "Configure Settings"
+msgstr "Configurer les paramètres"
+
+#: security/modules/anti_raid.py:217
+msgid "Configure Flags"
+msgstr "Configurer les critères"
+
+#: security/modules/anti_raid.py:243 security/modules/image_checking.py:335
+msgid "Select action"
+msgstr "Choisir une action"
+
+#: security/modules/anti_raid.py:259 security/modules/image_checking.py:351
+msgid "I do not have the required permission to perform this action."
+msgstr "Je n'ai pas la permission requise pour accomplir cette action."
+
+#: security/modules/anti_raid.py:272 security/modules/image_checking.py:363
+msgid "Action Duration (for timeout/mute)"
+msgstr "Durée de l'action (exclusion/sourdine)"
+
+#: security/modules/anti_raid.py:348
+msgid "**Anti Raid** - Detected {count} flagged accounts joining within {formatted_join_window}."
+msgstr "**Anti Raid** - {count} comptes signalés ont rejoint en moins de {formatted_join_window}."
+
+#: security/modules/anti_raid.py:355 security/modules/join_gate.py:362
+#: security/modules/verification.py:522 security/modules/verification.py:567
+msgid "{member.mention} (`{member}`) joined the server."
+msgstr "{member.mention} (`{member}`) a rejoint le serveur."
+
+#: security/modules/anti_raid.py:358
+msgid "Security's Anti Raid: {count} flagged accounts joined within {formatted_join_window}."
+msgstr "Anti Raid de Security : {count} comptes signalés ont rejoint en moins de {formatted_join_window}."
+
+#: security/modules/anti_raid.py:425
+msgid "{emoji} Anti Raid Triggered!"
+msgstr "{emoji} Anti Raid déclenché !"
+
+#: security/modules/anti_raid.py:426
+msgid "Detected {count} flagged accounts joining within {formatted_join_window}. Taking action on all flagged accounts."
+msgstr "{count} comptes signalés ont rejoint en moins de {formatted_join_window}. Une action est appliquée à tous les comptes signalés."
+
+#: security/modules/anti_raid.py:436
+msgid "Flagged Accounts:"
+msgstr "Comptes signalés :"
+
+#: security/modules/anti_raid.py:523 security/modules/image_checking.py:535
+#: security/modules/message_analysis.py:472
+msgid "Configure Duration"
+msgstr "Configurer la durée"
+
+#: security/modules/auto_mod.py:128 security/modules/auto_mod.py:209
+msgid "**Auto Mod** - Spam of messages detected."
+msgstr "**Auto Mod** - Spam de messages détecté."
+
+#: security/modules/auto_mod.py:146
+msgid "**Auto Mod** - Spam of similar messages detected."
+msgstr "**Auto Mod** - Spam de messages similaires détecté."
+
+#: security/modules/auto_mod.py:156
+msgid "**Auto Mod** - Spam of emojis detected."
+msgstr "**Auto Mod** - Spam d'emojis détecté."
+
+#: security/modules/auto_mod.py:166
+msgid "**Auto Mod** - Spam of new lines detected."
+msgstr "**Auto Mod** - Spam de sauts de ligne détecté."
+
+#: security/modules/auto_mod.py:177
+msgid "**Auto Mod** - Spam of blank lines detected."
+msgstr "**Auto Mod** - Spam de lignes vides détecté."
+
+#: security/modules/auto_mod.py:193
+msgid "**Auto Mod** - Spam of Zalgo characters detected."
+msgstr "**Auto Mod** - Spam de caractères Zalgo détecté."
+
+#: security/modules/auto_mod.py:219
+msgid "**Auto Mod** - Spam of embeds detected."
+msgstr "**Auto Mod** - Spam d'embeds détecté."
+
+#: security/modules/auto_mod.py:235
+msgid "**Auto Mod** - Spam of images/videos detected."
+msgstr "**Auto Mod** - Spam d'images ou de vidéos détecté."
+
+#: security/modules/auto_mod.py:251
+msgid "**Auto Mod** - Spam of files detected."
+msgstr "**Auto Mod** - Spam de fichiers détecté."
+
+#: security/modules/auto_mod.py:261
+msgid "**Auto Mod** - Spam of links detected."
+msgstr "**Auto Mod** - Spam de liens détecté."
+
+#: security/modules/auto_mod.py:271
+msgid "**Auto Mod** - Spam of stickers detected."
+msgstr "**Auto Mod** - Spam d'autocollants détecté."
+
+#: security/modules/auto_mod.py:286
+msgid "**Auto Mod** - Advertising of Discord invites detected."
+msgstr "**Auto Mod** - Publicité d'invitations Discord détectée."
+
+#: security/modules/auto_mod.py:310
+msgid "**Auto Mod** - Spam of member mentions detected."
+msgstr "**Auto Mod** - Spam de mentions de membres détecté."
+
+#: security/modules/auto_mod.py:323
+msgid "**Auto Mod** - Spam of role mentions detected."
+msgstr "**Auto Mod** - Spam de mentions de rôles détecté."
+
+#: security/modules/auto_mod.py:341
+msgid "**Auto Mod** - Spam of main role mentions detected."
+msgstr "**Auto Mod** - Spam de mentions de rôles principaux détecté."
+
+#: security/modules/auto_mod.py:351
+msgid "**Auto Mod** - Spam of @everyone or @here mentions detected."
+msgstr "**Auto Mod** - Spam de mentions @everyone ou @here détecté."
+
+#: security/modules/auto_mod.py:390
+msgid "**Auto Mod** - Steam scam links detected."
+msgstr "**Auto Mod** - Liens d'arnaque Steam détectés."
+
+#: security/modules/auto_mod.py:409
+msgid "**Auto Mod** - NSFW links detected."
+msgstr "**Auto Mod** - Liens NSFW détectés."
+
+#: security/modules/auto_mod.py:425
+msgid "**Auto Mod** - Disguised links detected."
+msgstr "**Auto Mod** - Liens déguisés détectés."
+
+#: security/modules/auto_mod.py:448
+msgid "**Auto Mod** - Blacklisted links detected."
+msgstr "**Auto Mod** - Liens sur liste noire détectés."
+
+#: security/modules/auto_mod.py:465
+msgid "**Auto Mod** - Bad words detected."
+msgstr "**Auto Mod** - Grossièretés détectées."
+
+#: security/modules/auto_mod.py:489
+msgid "**Auto Mod** - Blacklisted word detected."
+msgstr "**Auto Mod** - Mot sur liste noire détecté."
+
+#: security/modules/auto_mod.py:590
+msgid "Auto Mod is currently disabled."
+msgstr "Auto Mod est désactivé."
+
+#: security/modules/auto_mod.py:598
+msgid "No Enabled Filters"
+msgstr "Aucun filtre activé"
+
+#: security/modules/auto_mod.py:599
+msgid "There are no Auto Mod filter category enabled."
+msgstr "Aucune catégorie de filtres d'Auto Mod n'est activée."
+
+#: security/modules/auto_mod.py:636
+msgid "Auto Mod is enabled and configured correctly."
+msgstr "Auto Mod est activé et bien configuré."
+
+#: security/modules/auto_mod.py:648
+msgid "This module helps to detect and prevent spam, advertising, and other unwanted behavior in your server.\n"
+msgstr "Ce module aide à détecter et à empêcher le spam, la publicité et les autres comportements indésirables sur votre serveur.\n"
+
+#: security/modules/auto_mod.py:656
+msgid "\n"
+"**Heat:**\n"
+"- Maximum heat: **{max_heat}%**\n"
+"- Degradation: **{degradation}%** per second\n"
+"- Reset after punishment: {reset_after_punishment}\n"
+"**Strike timeout durations:**\n"
+"- Regular: `{regular}`\n"
+"- Severe: `{severe}`\n"
+"- Auto multiplier: `{auto_multiplier}x`\n"
+"- Individual timeout/mute duration: `{specific_duration}`\n"
+"*When the total heat reaches the maximum, the last trigger message will be deleted and the most triggered filter configuration will be used to punish the member.*"
+msgstr "\n"
+"**Chaleur :**\n"
+"- Chaleur maximale : **{max_heat}%**\n"
+"- Dissipation : **{degradation}%** par seconde\n"
+"- Réinitialisation après sanction : {reset_after_punishment}\n"
+"**Durées d'exclusion par avertissement :**\n"
+"- Normal : `{regular}`\n"
+"- Grave : `{severe}`\n"
+"- Multiplicateur automatique : `{auto_multiplier}x`\n"
+"- Durée d'exclusion ou de sourdine individuelle : `{specific_duration}`\n"
+"*Quand la chaleur totale atteint le maximum, le dernier message déclencheur est supprimé et la configuration du filtre le plus déclenché sert à sanctionner le membre.*"
+
+#: security/modules/auto_mod.py:688
+msgid "\n"
+"**Enabled:** {state}"
+msgstr "\n"
+"**Activé :** {state}"
+
+#: security/modules/auto_mod.py:692
+msgid "\n"
+"**Enabled:** 🔀 (Different States)"
+msgstr "\n"
+"**Activé :** 🔀 (états différents)"
+
+#: security/modules/auto_mod.py:696
+msgid "Heat"
+msgstr "Chaleur"
+
+#: security/modules/auto_mod.py:708
+msgid "Strike Durations"
+msgstr "Durées des avertissements"
+
+#: security/modules/auto_mod.py:721
+msgid "Configure Filter Category"
+msgstr "Configurer une catégorie de filtres"
+
+#: security/modules/auto_mod.py:973
+msgid "Configure Heat Settings"
+msgstr "Configurer la chaleur"
+
+#: security/modules/auto_mod.py:975
+msgid "Maximum Heat:"
+msgstr "Chaleur maximale :"
+
+#: security/modules/auto_mod.py:982
+msgid "Degradation per second:"
+msgstr "Dissipation par seconde :"
+
+#: security/modules/auto_mod.py:989
+msgid "Reset After Punishment (True/False):"
+msgstr "Réinitialiser après sanction (True/False) :"
+
+#: security/modules/auto_mod.py:1031
+msgid "Configure Strike Durations"
+msgstr "Configurer les durées d'avertissement"
+
+#: security/modules/auto_mod.py:1033
+msgid "Regular Strike Duration:"
+msgstr "Durée d'un avertissement normal :"
+
+#: security/modules/auto_mod.py:1040
+msgid "Severe Strike Duration (3 strikes +):"
+msgstr "Durée d'un avertissement grave (3 et +) :"
+
+#: security/modules/auto_mod.py:1047
+msgid "Auto Multiplier (1 severe strike +):"
+msgstr "Multiplicateur auto (1 grave et +) :"
+
+#: security/modules/auto_mod.py:1054
+msgid "Individual Timeout/Mute Duration (e.g., 1h):"
+msgstr "Durée d'exclusion/sourdine (ex. : 1h) :"
+
+#: security/modules/auto_mod.py:1072
+msgid "Invalid duration: {error}."
+msgstr "Durée non valide : {error}."
+
+#: security/modules/auto_mod.py:1080
+msgid "Invalid auto multiplier: {error}."
+msgstr "Multiplicateur automatique non valide : {error}."
+
+#: security/modules/auto_mod.py:1109
+msgid "Select a filter to configure..."
+msgstr "Choisissez un filtre à configurer..."
+
+#: security/modules/auto_mod.py:1132
+msgid "Configure {emoji} {category_name} Filters"
+msgstr "Configurer les filtres {emoji} {category_name}"
+
+#: security/modules/auto_mod.py:1139
+msgid "\n"
+"- Added Heat: **{added_heat}%**"
+msgstr "\n"
+"- Chaleur ajoutée : **{added_heat}%**"
+
+#: security/modules/auto_mod.py:1167
+msgid "[{count} item{s}]"
+msgstr "[{count} élément{s}]"
+
+#: security/modules/auto_mod.py:1180
+msgid "\n"
+"- Individual Action: {action}"
+msgstr "\n"
+"- Action individuelle : {action}"
+
+#: security/modules/auto_mod.py:1183 security/modules/logging.py:1417
+#: security/modules/logging.py:1444 security/modules/logging.py:1689
+#: security/modules/logging.py:1891 security/modules/sentinel_relay.py:93
+#: security/modules/unauthorized_text_channel_deletions.py:100
+#: security/modules/verification.py:166 security/modules/verification.py:178
+msgid "None"
+msgstr "Aucune"
+
+#: security/modules/auto_mod.py:1191 security/modules/logging.py:1699
+msgid "Enable All"
+msgstr "Tout activer"
+
+#: security/modules/auto_mod.py:1191 security/modules/logging.py:1699
+msgid "Disable All"
+msgstr "Tout désactiver"
+
+#: security/modules/auto_mod.py:1197
+msgid "Toggle All"
+msgstr "Tout basculer"
+
+#: security/modules/auto_mod.py:1219
+msgid "✅ All {category_name} filters have been {state}."
+msgstr "✅ Filtres {category_name} : {state}."
+
+#: security/modules/auto_mod.py:1221 security/modules/lockdown.py:278
+#: security/modules/logging.py:784 security/modules/logging.py:1742
+#: security/modules/logging.py:1890 security/modules/logging.py:1936
+msgid "enabled"
+msgstr "activé"
+
+#: security/modules/auto_mod.py:1221 security/modules/lockdown.py:278
+#: security/modules/logging.py:784 security/modules/logging.py:1742
+#: security/modules/logging.py:1890 security/modules/logging.py:1936
+msgid "disabled"
+msgstr "désactivé"
+
+#: security/modules/auto_mod.py:1290
+msgid "Added Heat:"
+msgstr "Chaleur ajoutée :"
+
+#: security/modules/auto_mod.py:1302
+msgid "Specific Heat for {key}:"
+msgstr "Chaleur propre à {key} :"
+
+#: security/modules/auto_mod.py:1329 security/modules/join_gate.py:437
+msgid "Action ({actions}):"
+msgstr "Action ({actions}) :"
+
+#: security/modules/auto_mod.py:1346
+msgid "Invalid added heat value: {error}"
+msgstr "Valeur de chaleur ajoutée non valide : {error}"
+
+#: security/modules/auto_mod.py:1357
+msgid "Invalid specific heat value for {key}: {error}"
+msgstr "Valeur de chaleur non valide pour {key} : {error}"
+
+#: security/modules/auto_mod.py:1374 security/modules/auto_mod.py:1387
+msgid "Invalid value for {key}: {error}."
+msgstr "Valeur non valide pour {key} : {error}."
+
+#: security/modules/auto_mod.py:1401 security/modules/join_gate.py:468
+msgid "Invalid action: `{action}`. Possible actions are: {actions}"
+msgstr "Action non valide : `{action}`. Les actions possibles sont : {actions}"
+
+#: security/modules/auto_mod.py:1410 security/modules/join_gate.py:477
+msgid "I don't have the required permission `{permission}` to perform this action."
+msgstr "Je n'ai pas la permission requise `{permission}` pour accomplir cette action."
+
+#: security/modules/dank_pool_protection.py:29
+msgid "Invalid amount format. Use a number or a shorthand like `1k`, `2m`, etc."
+msgstr "Format de montant non valide. Utilisez un nombre ou une abréviation comme `1k`, `2m`, etc."
+
+#: security/modules/dank_pool_protection.py:59
+msgid "**Dank Pool Protection** - Attempted to pay themselves."
+msgstr "**Dank Pool Protection** - Tentative de versement à soi-même."
+
+#: security/modules/dank_pool_protection.py:77
+msgid "**Dank Pool Protection** - Attempted to pay over the limit."
+msgstr "**Dank Pool Protection** - Tentative de versement au-delà de la limite."
+
+#: security/modules/dank_pool_protection.py:84
+msgid "**Dank Pool Protection** - Attempted to make too many payouts in a short period."
+msgstr "**Dank Pool Protection** - Tentative d'effectuer trop de versements en peu de temps."
+
+#: security/modules/dank_pool_protection.py:93
+msgid "**Dank Pool Protection** - Attempted to make a payout too quickly after the last one."
+msgstr "**Dank Pool Protection** - Tentative de versement trop rapide après le précédent."
+
+#: security/modules/dank_pool_protection.py:107
+msgid "**Dank Pool Protection** - Attempted to execute payout command without permission."
+msgstr "**Dank Pool Protection** - Tentative d'exécution d'une commande de versement sans permission."
+
+#: security/modules/dank_pool_protection.py:120
+msgid "**Dank Pool Protection** - Attempted to execute event command without permission."
+msgstr "**Dank Pool Protection** - Tentative d'exécution d'une commande d'évènement sans permission."
+
+#: security/modules/dank_pool_protection.py:200
+msgid "New Dank Memer Payout"
+msgstr "Nouveau versement Dank Memer"
+
+#: security/modules/dank_pool_protection.py:204
+msgid "**{emoji} Amount**: {amount}"
+msgstr "**{emoji} Montant** : {amount}"
+
+#: security/modules/dank_pool_protection.py:209
+msgid "\n"
+"**{emoji} Issued By**: {issued_by.mention} (`{issued_by}`)"
+msgstr "\n"
+"**{emoji} Émis par** : {issued_by.mention} (`{issued_by}`)"
+
+#: security/modules/dank_pool_protection.py:221
+msgid "\n"
+"**{emoji} Recipient**: {recipient.mention} (`{recipient}`)"
+msgstr "\n"
+"**{emoji} Destinataire** : {recipient.mention} (`{recipient}`)"
+
+#: security/modules/dank_pool_protection.py:231
+msgid "\n"
+"**{emoji} Message**: {message_jump_url}"
+msgstr "\n"
+"**{emoji} Message** : {message_jump_url}"
+
+#: security/modules/dank_pool_protection.py:291
+msgid "Dank Pool Protection is currently disabled."
+msgstr "Dank Pool Protection est désactivé."
+
+#: security/modules/dank_pool_protection.py:303
+msgid "Missing Permission(s)"
+msgstr "Permission(s) manquante(s)"
+
+#: security/modules/dank_pool_protection.py:304
+msgid "I need the `View Channel`, `Send Messages`, and `Embed Links` permissions in the logs channel to function properly."
+msgstr "J'ai besoin des permissions `View Channel`, `Send Messages` et `Embed Links` dans le salon des journaux pour fonctionner correctement."
+
+#: security/modules/dank_pool_protection.py:313
+msgid "I need the `Manage Messages` permission to function properly."
+msgstr "J'ai besoin de la permission `Manage Messages` pour fonctionner correctement."
+
+#: security/modules/dank_pool_protection.py:321
+msgid "Dank Pool Protection is enabled and configured correctly."
+msgstr "Dank Pool Protection est activé et bien configuré."
+
+#: security/modules/dank_pool_protection.py:330
+msgid "Protect your server's Dank Memer pool from abuse."
+msgstr "Protégez la cagnotte Dank Memer de votre serveur contre les abus."
+
+#: security/modules/dank_pool_protection.py:340
+msgid "\n"
+"\n"
+"**Logs Channel**: {payout_logs_channel}\n"
+"**Quarantine Members**: {quarantine}\n"
+"**Prevent Pool Check (by deleting the message)**: {prevent_pool_check}"
+msgstr "\n"
+"\n"
+"**Salon des journaux** : {payout_logs_channel}\n"
+"**Mettre en quarantaine** : {quarantine}\n"
+"**Empêcher la consultation de la cagnotte (en supprimant le message)** : {prevent_pool_check}"
+
+#: security/modules/dank_pool_protection.py:345
+#: security/modules/reports.py:113 security/modules/reports.py:120
+#: security/modules/verification.py:144
+msgid "Not set"
+msgstr "Non défini"
+
+#: security/modules/dank_pool_protection.py:355
+msgid "\n"
+"**Enabled**: {enabled}"
+msgstr "\n"
+"**Activé** : {enabled}"
+
+#: security/modules/dank_pool_protection.py:359
+msgid "\n"
+"**Limit**: ⏣ {limit}"
+msgstr "\n"
+"**Limite** : ⏣ {limit}"
+
+#: security/modules/dank_pool_protection.py:362
+msgid "\n"
+"**Minute Limit**: {minute_limit}\n"
+"**Hour Limit**: {hour_limit}"
+msgstr "\n"
+"**Limite par minute** : {minute_limit}\n"
+"**Limite par heure** : {hour_limit}"
+
+#: security/modules/dank_pool_protection.py:370
+msgid "\n"
+"**Cooldown**: {cooldown} seconds"
+msgstr "\n"
+"**Délai de récupération** : {cooldown} secondes"
+
+#: security/modules/dank_pool_protection.py:385
+msgid "Payout Logs Channel"
+msgstr "Salon des journaux de versements"
+
+#: security/modules/dank_pool_protection.py:408
+msgid "Create a Payout Logs Channel"
+msgstr "Créer un salon des journaux de versements"
+
+#: security/modules/dank_pool_protection.py:416
+msgid "💸・payout-logs"
+msgstr "💸・payout-logs"
+
+#: security/modules/dank_pool_protection.py:417
+msgid "This channel is used for logging Dank Memer pool payouts."
+msgstr "Ce salon sert à journaliser les versements de la cagnotte Dank Memer."
+
+#: security/modules/dank_pool_protection.py:429
+msgid "Created by Security's Dank Pool Protection Module."
+msgstr "Créé par le module Dank Pool Protection de Security."
+
+#: security/modules/dank_pool_protection.py:434
+msgid "✅ A new payout logs channel has been created: {channel.mention}."
+msgstr "✅ Un nouveau salon des journaux de versements a été créé : {channel.mention}."
+
+#: security/modules/dank_pool_protection.py:464
+msgid "Prevent Pool Check (by deleting the message)"
+msgstr "Empêcher la consultation de la cagnotte (en supprimant le message)"
+
+#: security/modules/dank_pool_protection.py:481
+msgid "Select Dank Pool Protection Options"
+msgstr "Choisissez les options de Dank Pool Protection"
+
+#: security/modules/dank_pool_protection.py:507
+msgid "Configure Values"
+msgstr "Configurer les valeurs"
+
+#: security/modules/dank_pool_protection.py:611
+#: security/modules/dank_pool_protection.py:625
+#: security/modules/dank_pool_protection.py:723
+msgid "{member.mention} (`{member}`) executed `{slash_name}` ({jump_url}) {timestamp}."
+msgstr "{member.mention} (`{member}`) a exécuté `{slash_name}` ({jump_url}) {timestamp}."
+
+#: security/modules/dank_pool_protection.py:721
+msgid "**Dank Pool Protection** - Attempted to check the server's pool."
+msgstr "**Dank Pool Protection** - Tentative de consultation de la cagnotte du serveur."
+
+#: security/modules/dank_pool_protection.py:759
+msgid "Dank Pool Protection - Configure Values"
+msgstr "Dank Pool Protection - Configurer les valeurs"
+
+#: security/modules/dank_pool_protection.py:762
+msgid "High Amount Payment Limit:"
+msgstr "Limite d'un versement élevé :"
+
+#: security/modules/dank_pool_protection.py:769
+msgid "Rapid Payout Minute Limit:"
+msgstr "Limite de versements par minute :"
+
+#: security/modules/dank_pool_protection.py:776
+msgid "Rapid Payout Hour Limit:"
+msgstr "Limite de versements par heure :"
+
+#: security/modules/dank_pool_protection.py:783
+msgid "Payout Cooldown:"
+msgstr "Délai entre deux versements :"
+
+#: security/modules/dank_pool_protection.py:795
+msgid "High amount limit must be at least **⏣ 1,000,000**."
+msgstr "La limite d'un versement élevé doit être d'au moins **⏣ 1,000,000**."
+
+#: security/modules/dank_pool_protection.py:798
+msgid "Minute limit must be at least **1**."
+msgstr "La limite par minute doit être d'au moins **1**."
+
+#: security/modules/dank_pool_protection.py:801
+msgid "Hour limit must be at least **1**."
+msgstr "La limite par heure doit être d'au moins **1**."
+
+#: security/modules/dank_pool_protection.py:804
+msgid "Payout cooldown must be at least **2 seconds**."
+msgstr "Le délai entre deux versements doit être d'au moins **2 secondes**."
+
+#: security/modules/image_checking.py:107
+msgid "Image Checking is currently disabled."
+msgstr "La vérification d'images est désactivée."
+
+#: security/modules/image_checking.py:125
+msgid "Image Checking is enabled and configured correctly."
+msgstr "La vérification d'images est activée et bien configurée."
+
+#: security/modules/image_checking.py:137
+msgid "This module checks images against stored perceptual hashes. This can be used to detect and respond to scam images, among other things. Similar images will be detected even if they have been resized, cropped, or had their colors changed.\n"
+"*Some images are already preloaded (including several from Mr. Beast's scams), but you can add your own hashes as well and remove the default ones.*"
+msgstr "Ce module compare les images à des empreintes perceptuelles enregistrées. Il peut notamment détecter les images d'arnaque et y réagir. Les images similaires sont détectées même redimensionnées, recadrées ou recolorées.\n"
+"*Certaines images sont déjà préchargées (dont plusieurs des arnaques à la Mr. Beast), mais vous pouvez ajouter vos propres empreintes et retirer celles par défaut.*"
+
+#: security/modules/image_checking.py:149
+msgid "Hashes:"
+msgstr "Empreintes :"
+
+#: security/modules/image_checking.py:150
+msgid "{count} hash{plural} stored."
+msgstr "Empreinte{plural} en mémoire : {count}."
+
+#: security/modules/image_checking.py:171
+msgid "Add Hashes"
+msgstr "Ajouter des empreintes"
+
+#: security/modules/image_checking.py:177
+msgid "To add hashes, please send a message with hashes in its content (one per line) and/or the images you want to hash. I will then compute the perceptual hashes and add them to the list."
+msgstr "Pour ajouter des empreintes, envoyez un message contenant des empreintes (une par ligne) et/ou les images dont vous voulez l'empreinte. Je calculerai alors les empreintes perceptuelles et les ajouterai à la liste."
+
+#: security/modules/image_checking.py:197
+msgid "You took too long to send the hashes/images."
+msgstr "Vous avez mis trop de temps à envoyer les empreintes ou les images."
+
+#: security/modules/image_checking.py:218
+msgid "No new hashes were added. All hashes were already present."
+msgstr "Aucune nouvelle empreinte ajoutée. Toutes étaient déjà présentes."
+
+#: security/modules/image_checking.py:225
+msgid "Added {count} new hash{plural}."
+msgstr "Ajout de {count} empreinte{plural}."
+
+#: security/modules/image_checking.py:237
+msgid "Show Hashes"
+msgstr "Voir les empreintes"
+
+#: security/modules/image_checking.py:244
+msgid "No hashes are currently stored."
+msgstr "Aucune empreinte n'est enregistrée."
+
+#: security/modules/image_checking.py:250
+msgid "Stored Hashes ({count})"
+msgstr "Empreintes enregistrées ({count})"
+
+#: security/modules/image_checking.py:282
+msgid "Remove Hashes"
+msgstr "Retirer des empreintes"
+
+#: security/modules/image_checking.py:288
+msgid "To remove hashes, please send a message with hashes in its content (one per line). I will then remove them from the list."
+msgstr "Pour retirer des empreintes, envoyez un message les contenant (une par ligne). Je les retirerai alors de la liste."
+
+#: security/modules/image_checking.py:306
+msgid "You took too long to send the hashes."
+msgstr "Vous avez mis trop de temps à envoyer les empreintes."
+
+#: security/modules/image_checking.py:317
+msgid "No hashes were removed. None of the provided hashes were found."
+msgstr "Aucune empreinte retirée. Aucune des empreintes fournies n'a été trouvée."
+
+#: security/modules/image_checking.py:323
+msgid "Removed {count} hash{plural}."
+msgstr "Retrait de {count} empreinte{plural}."
+
+#: security/modules/image_checking.py:448
+msgid "**Image Checking** - Matching image detected (hash `{hash_value}`)."
+msgstr "**Vérification d'images** - Image correspondante détectée (empreinte `{hash_value}`)."
+
+#: security/modules/join_gate.py:31
+msgid "Invalid regex pattern: {error}"
+msgstr "Expression régulière non valide : {error}"
+
+#: security/modules/join_gate.py:143
+msgid "Join Gate is currently disabled."
+msgstr "Join Gate est désactivé."
+
+#: security/modules/join_gate.py:145
+msgid "No Enabled Options"
+msgstr "Aucune option activée"
+
+#: security/modules/join_gate.py:145
+msgid "There are no Join Gate option enabled."
+msgstr "Aucune option de Join Gate n'est activée."
+
+#: security/modules/join_gate.py:171
+msgid "Join Gate is enabled and configured correctly."
+msgstr "Join Gate est activé et bien configuré."
+
+#: security/modules/join_gate.py:183
+msgid "This module allows you to manage Join Gate options to protect your server from unwanted members/bots."
+msgstr "Ce module permet de gérer les options de Join Gate pour protéger votre serveur des membres et des bots indésirables."
+
+#: security/modules/join_gate.py:201
+msgid "{description}\n"
+"**Enabled:** {enabled}\n"
+"**Action:** {action}"
+msgstr "{description}\n"
+"**Activé :** {enabled}\n"
+"**Action :** {action}"
+
+#: security/modules/join_gate.py:219
+msgid "Configure Option"
+msgstr "Configurer une option"
+
+#: security/modules/join_gate.py:244
+msgid "Set Timeout/Mute Duration"
+msgstr "Définir la durée d'exclusion/sourdine"
+
+#: security/modules/join_gate.py:250
+msgid "Timeout/Mute Duration"
+msgstr "Durée d'exclusion/sourdine"
+
+#: security/modules/join_gate.py:255
+msgid "Enter the duration (e.g. 3h)..."
+msgstr "Saisissez la durée (par ex. 3h)..."
+
+#: security/modules/join_gate.py:270
+msgid "Invalid duration: {error}"
+msgstr "Durée non valide : {error}"
+
+#: security/modules/join_gate.py:283
+msgid "Timeout/Mute duration set to {duration}."
+msgstr "Durée d'exclusion ou de sourdine définie sur {duration}."
+
+#: security/modules/join_gate.py:348
+msgid "**Join Gate** - Triggered by {option}."
+msgstr "**Join Gate** - Déclenché par {option}."
+
+#: security/modules/join_gate.py:349
+msgid "\n"
+"- Account Age: {account_age}\n"
+"- Minimum Age: {minimum_days} days"
+msgstr "\n"
+"- Ancienneté du compte : {account_age}\n"
+"- Ancienneté minimale : {minimum_days} jours"
+
+#: security/modules/join_gate.py:425
+msgid "Join Gate - {option}"
+msgstr "Join Gate - {option}"
+
+#: security/modules/join_gate.py:490
+msgid "Invalid parameter value: {error}."
+msgstr "Valeur de paramètre non valide : {error}."
+
+#: security/modules/lockdown.py:31
+msgid "Prevent members from sending messages in all channels or specific channels."
+msgstr "Empêcher les membres d'envoyer des messages dans tous les salons ou certains salons."
+
+#: security/modules/lockdown.py:39
+msgid "Prevent members from adding or removing roles to/from members."
+msgstr "Empêcher les membres d'ajouter ou de retirer des rôles aux membres."
+
+#: security/modules/lockdown.py:45
+msgid "Prevent members from creating new invites."
+msgstr "Empêcher les membres de créer de nouvelles invitations."
+
+#: security/modules/lockdown.py:51
+msgid "Kick new members who joined while the server is in lockdown."
+msgstr "Expulser les nouveaux membres arrivés pendant le verrouillage du serveur."
+
+#: security/modules/lockdown.py:57
+msgid "Ban new members who joined while the server is in lockdown."
+msgstr "Bannir les nouveaux membres arrivés pendant le verrouillage du serveur."
+
+#: security/modules/lockdown.py:63
+msgid "Quarantine all members with dangerous permissions."
+msgstr "Mettre en quarantaine tous les membres ayant des permissions dangereuses."
+
+#: security/modules/lockdown.py:107
+msgid "No Enabled Modes"
+msgstr "Aucun mode activé"
+
+#: security/modules/lockdown.py:107
+msgid "There are no lockdown modes enabled."
+msgstr "Aucun mode de verrouillage n'est activé."
+
+#: security/modules/lockdown.py:134
+msgid "Lockdown is enabled and configured correctly."
+msgstr "Lockdown est activé et bien configuré."
+
+#: security/modules/lockdown.py:146
+msgid "This module allows you to manage lockdown modes to protect your server during raids or emergencies. Members who try to bypass these modes several times after a warning will be quarantined, if the bot has the permission to do so."
+msgstr "Ce module permet de gérer les modes de verrouillage pour protéger votre serveur pendant un raid ou une urgence. Les membres qui tentent plusieurs fois de contourner ces modes après un avertissement sont mis en quarantaine, si le bot en a la permission."
+
+#: security/modules/lockdown.py:158
+msgid "{description}\n"
+"**Enabled:** {enabled}"
+msgstr "{description}\n"
+"**Activé :** {enabled}"
+
+#: security/modules/lockdown.py:168
+msgid "Lockdown Modes"
+msgstr "Modes de verrouillage"
+
+#: security/modules/lockdown.py:204
+msgid "⚠️ Are you sure you want to enable **{mode}** mode?"
+msgstr "⚠️ Voulez-vous vraiment activer le mode **{mode}** ?"
+
+#: security/modules/lockdown.py:238
+msgid "**Lockdown** - Quarantined for having dangerous permissions during lockdown."
+msgstr "**Lockdown** - Mis en quarantaine pour permissions dangereuses pendant le verrouillage."
+
+#: security/modules/lockdown.py:242
+msgid "{member.mention} ({member}) has dangerous permissions during lockdown."
+msgstr "{member.mention} ({member}) a des permissions dangereuses pendant le verrouillage."
+
+#: security/modules/lockdown.py:265
+msgid "**Lockdown** - Unquarantined after disabling dangerous permissions lockdown mode."
+msgstr "**Lockdown** - Sorti de quarantaine après la désactivation du mode de verrouillage des permissions dangereuses."
+
+#: security/modules/lockdown.py:276
+msgid "✅ **{mode}** mode has been **{status}**."
+msgstr "✅ Le mode **{mode}** a été **{status}**."
+
+#: security/modules/lockdown.py:288
+msgid "Specific Channels..."
+msgstr "Certains salons..."
+
+#: security/modules/lockdown.py:305
+msgid "✅ Specific channels have been updated."
+msgstr "✅ Les salons concernés ont été mis à jour."
+
+#: security/modules/lockdown.py:332 security/modules/lockdown.py:406
+msgid "{emoji} Lockdown Warning"
+msgstr "{emoji} Avertissement de verrouillage"
+
+#: security/modules/lockdown.py:334
+msgid "A lockdown is currently active in this server. You are not allowed to send messages in any channel. **Please do not attempt to bypass this restriction.**"
+msgstr "Un verrouillage est actif sur ce serveur. Vous n'êtes autorisé à envoyer de messages dans aucun salon. **Ne tentez pas de contourner cette restriction.**"
+
+#: security/modules/lockdown.py:338
+msgid "A lockdown is currently active in specific channels of this server. You are not allowed to send messages in this channel. **Please do not attempt to bypass this restriction.**"
+msgstr "Un verrouillage est actif dans certains salons de ce serveur. Vous n'êtes pas autorisé à envoyer de messages dans ce salon. **Ne tentez pas de contourner cette restriction.**"
+
+#: security/modules/lockdown.py:349
+msgid "{author.mention} ({author}) sent a message in {channel.mention} during lockdown."
+msgstr "{author.mention} ({author}) a envoyé un message dans {channel.mention} pendant le verrouillage."
+
+#: security/modules/lockdown.py:360 security/modules/lockdown.py:470
+msgid "**Lockdown** - Several actions during lockdown."
+msgstr "**Lockdown** - Plusieurs actions pendant le verrouillage."
+
+#: security/modules/lockdown.py:373
+msgid "add the role{s} {roles}"
+msgstr "ajouter à son profil : rôle{s} {roles}"
+
+#: security/modules/lockdown.py:381
+msgid "remove the role{s} {roles}"
+msgstr "retirer de son profil : rôle{s} {roles}"
+
+#: security/modules/lockdown.py:386
+msgid "Member {member.mention} [{member}] tried to {action} to/from the member {quarantined_member.mention} [{quarantined_member}] during lockdown."
+msgstr "Le membre {member.mention} [{member}] a tenté de {action} pour le membre {quarantined_member.mention} [{quarantined_member}] pendant le verrouillage."
+
+#: security/modules/lockdown.py:432
+msgid "Security Lockdown: Role change during lockdown."
+msgstr "Verrouillage de Security : changement de rôles pendant le verrouillage."
+
+#: security/modules/lockdown.py:439
+msgid "A lockdown is currently active in this server. You are not allowed to change roles of members. **Please do not attempt to bypass this restriction.**"
+msgstr "Un verrouillage est actif sur ce serveur. Vous n'êtes pas autorisé à modifier les rôles des membres. **Ne tentez pas de contourner cette restriction.**"
+
+#: security/modules/lockdown.py:447
+msgid "Security Lockdown: Invite created during lockdown."
+msgstr "Verrouillage de Security : invitation créée pendant le verrouillage."
+
+#: security/modules/lockdown.py:454
+msgid "A lockdown is currently active in this server. You are not allowed to create invites. **Please do not attempt to bypass this restriction.**"
+msgstr "Un verrouillage est actif sur ce serveur. Vous n'êtes pas autorisé à créer des invitations. **Ne tentez pas de contourner cette restriction.**"
+
+#: security/modules/lockdown.py:459
+msgid "{user.mention} ({user}) created an invite during lockdown."
+msgstr "{user.mention} ({user}) a créé une invitation pendant le verrouillage."
+
+#: security/modules/lockdown.py:481 security/modules/lockdown.py:493
+msgid "Security Lockdown: New member joined during lockdown."
+msgstr "Verrouillage de Security : arrivée d'un nouveau membre pendant le verrouillage."
+
+#: security/modules/lockdown.py:485
+msgid "**Lockdown** - Kicked for joining during lockdown."
+msgstr "**Lockdown** - Expulsé pour être arrivé pendant le verrouillage."
+
+#: security/modules/lockdown.py:487 security/modules/lockdown.py:499
+msgid "{member.mention} ({member}) joined the server during lockdown."
+msgstr "{member.mention} ({member}) a rejoint le serveur pendant le verrouillage."
+
+#: security/modules/lockdown.py:497
+msgid "**Lockdown** - Banned for joining during lockdown."
+msgstr "**Lockdown** - Banni pour être arrivé pendant le verrouillage."
+
+#: security/modules/logging.py:508
+msgid "Logging is currently disabled."
+msgstr "La journalisation est désactivée."
+
+#: security/modules/logging.py:525 security/modules/logging.py:531
+msgid "Warning"
+msgstr "Avertissement"
+
+#: security/modules/logging.py:526
+msgid "Some events are enabled but the channel is not set or inaccessible."
+msgstr "Certains évènements sont activés, mais le salon n'est pas défini ou est inaccessible."
+
+#: security/modules/logging.py:532
+msgid "The bot lacks the `View Audit Log` permission, which will limit logging capabilities a lot."
+msgstr "Le bot n'a pas la permission `View Audit Log`, ce qui limitera beaucoup la journalisation."
+
+#: security/modules/logging.py:540
+msgid "The bot needs the `Manage Webhooks` permission to use webhooks for logging."
+msgstr "Le bot a besoin de la permission `Manage Webhooks` pour journaliser avec des webhooks."
+
+#: security/modules/logging.py:542
+msgid "Logging is enabled and configured."
+msgstr "La journalisation est activée et configurée."
+
+#: security/modules/logging.py:555
+msgid "Configure logging for various events in your server. You can enable or disable specific events, set the logging channel, and more."
+msgstr "Configurez la journalisation de divers évènements de votre serveur. Vous pouvez activer ou désactiver des évènements précis, définir le salon des journaux, et plus encore."
+
+#: security/modules/logging.py:584
+msgid "**Enabled:** {state}"
+msgstr "**Activé :** {state}"
+
+#: security/modules/logging.py:588
+msgid "**Enabled:** 🔀 (Different States)"
+msgstr "**Activé :** 🔀 (états différents)"
+
+#: security/modules/logging.py:595
+msgid "\n"
+"**Channel:** {channel.mention} (`{channel}`)"
+msgstr "\n"
+"**Salon :** {channel.mention} (`{channel}`)"
+
+#: security/modules/logging.py:599
+msgid "\n"
+"**Channel:** None"
+msgstr "\n"
+"**Salon :** aucun"
+
+#: security/modules/logging.py:604
+msgid "\n"
+"**Ignore Bots:** {state}"
+msgstr "\n"
+"**Ignorer les bots :** {state}"
+
+#: security/modules/logging.py:613
+msgid "Use Webhooks"
+msgstr "Utiliser des webhooks"
+
+#: security/modules/logging.py:632
+msgid "Create a Logging Category"
+msgstr "Créer une catégorie de journaux"
+
+#: security/modules/logging.py:654
+msgid "⚠️ Are you sure you want to create a new logging category with some channels? That will overwrite the current logging channel for all events."
+msgstr "⚠️ Voulez-vous vraiment créer une nouvelle catégorie de journaux avec des salons ? Elle remplacera le salon des journaux actuel de tous les évènements."
+
+#: security/modules/logging.py:662
+msgid "{emoji}・Logs"
+msgstr "{emoji}・Journaux"
+
+#: security/modules/logging.py:674 security/modules/logging.py:686
+#: security/modules/logging.py:746
+msgid "Created by Security's Logging Module."
+msgstr "Créé par le module de journalisation de Security."
+
+#: security/modules/logging.py:679
+msgid "{emoji}・{category}-logs"
+msgstr "{emoji}・journaux-{category}"
+
+#: security/modules/logging.py:683
+msgid "This channel is used for logging {category} events."
+msgstr "Ce salon sert à journaliser les évènements de type {category}."
+
+#: security/modules/logging.py:692
+msgid "✅ A new logging category has been created: {category_channel.name}."
+msgstr "✅ Une nouvelle catégorie de journaux a été créée : {category_channel.name}."
+
+#: security/modules/logging.py:703
+msgid "Create a Logging Channel"
+msgstr "Créer un salon de journaux"
+
+#: security/modules/logging.py:725
+msgid "⚠️ Are you sure you want to create a new logging channel? That will overwrite the current logging channel for all events."
+msgstr "⚠️ Voulez-vous vraiment créer un nouveau salon de journaux ? Il remplacera le salon des journaux actuel de tous les évènements."
+
+#: security/modules/logging.py:733
+msgid "{emoji}・logs"
+msgstr "{emoji}・journaux"
+
+#: security/modules/logging.py:734
+msgid "This channel is used for logging various events."
+msgstr "Ce salon sert à journaliser divers évènements."
+
+#: security/modules/logging.py:753
+msgid "✅ A new logging channel has been created: {channel.mention}."
+msgstr "✅ Un nouveau salon de journaux a été créé : {channel.mention}."
+
+#: security/modules/logging.py:764
+msgid "Toggle All Events"
+msgstr "Basculer tous les évènements"
+
+#: security/modules/logging.py:770
+msgid "Disable All Events"
+msgstr "Désactiver tous les évènements"
+
+#: security/modules/logging.py:773
+msgid "Enable All Events"
+msgstr "Activer tous les évènements"
+
+#: security/modules/logging.py:783
+msgid "✅ All logging events have been **{state}**."
+msgstr "✅ Journalisation de tous les évènements : **{state}**."
+
+#: security/modules/logging.py:794 security/modules/logging.py:800
+#: security/modules/logging.py:803 security/modules/logging.py:1654
+#: security/modules/logging.py:1860
+msgid "Ignore Bots"
+msgstr "Ignorer les bots"
+
+#: security/modules/logging.py:813
+msgid "✅ All logging events will now **{state}** bots."
+msgstr "✅ Désormais, tous les évènements journalisés vont **{state}** les bots."
+
+#: security/modules/logging.py:814 security/modules/logging.py:1769
+#: security/modules/logging.py:1972
+msgid "ignore"
+msgstr "ignorer"
+
+#: security/modules/logging.py:814 security/modules/logging.py:1769
+#: security/modules/logging.py:1972
+msgid "log"
+msgstr "inclure"
+
+#: security/modules/logging.py:825
+msgid "Select a channel for all events..."
+msgstr "Choisissez un salon pour tous les évènements..."
+
+#: security/modules/logging.py:839 security/modules/logging.py:846
+msgid "✅ All events will now be logged in {channel.mention}."
+msgstr "✅ Tous les évènements seront désormais journalisés dans {channel.mention}."
+
+#: security/modules/logging.py:857
+msgid "Select an event category to configure..."
+msgstr "Choisissez une catégorie d'évènements à configurer..."
+
+#: security/modules/logging.py:985
+msgid "{emoji} **Responsible:** {responsible.mention} (`{responsible}`) {responsible_emojis} - `{responsible.id}`"
+msgstr "{emoji} **Responsable :** {responsible.mention} (`{responsible}`) {responsible_emojis} - `{responsible.id}`"
+
+#: security/modules/logging.py:993
+msgid "{emoji} **Responsible:** {responsible.mention} (`{responsible}`) - `{responsible.id}`"
+msgstr "{emoji} **Responsable :** {responsible.mention} (`{responsible}`) - `{responsible.id}`"
+
+#: security/modules/logging.py:1016
+msgid "{emoji} **Target Member:** {member.mention} (`{member}`) {member_emoji} - `{member.id}`"
+msgstr "{emoji} **Membre visé :** {member.mention} (`{member}`) {member_emoji} - `{member.id}`"
+
+#: security/modules/logging.py:1024
+msgid "{emoji} **Target User:** {user.mention} (`{user}`) - `{user.id}`"
+msgstr "{emoji} **Utilisateur visé :** {user.mention} (`{user}`) - `{user.id}`"
+
+#: security/modules/logging.py:1028
+msgid "{emoji} **Target Role:** {role.mention} (`{role}`) - `{role.id}`"
+msgstr "{emoji} **Rôle visé :** {role.mention} (`{role}`) - `{role.id}`"
+
+#: security/modules/logging.py:1040
+msgid "{emoji} **Target Channel:** {channel.mention} (`{channel}`) - `{channel.id}`"
+msgstr "{emoji} **Salon visé :** {channel.mention} (`{channel}`) - `{channel.id}`"
+
+#: security/modules/logging.py:1044
+msgid "{emoji} **Target Thread:** {thread.mention} (`{thread}`) - `{thread.id}`"
+msgstr "{emoji} **Fil visé :** {thread.mention} (`{thread}`) - `{thread.id}`"
+
+#: security/modules/logging.py:1051
+msgid "{emoji} **Target Message:** {message.jump_url}"
+msgstr "{emoji} **Message visé :** {message.jump_url}"
+
+#: security/modules/logging.py:1055
+msgid "\n"
+"- **Author:** {target.author.mention} (`{target.author}`){member_emoji} - `{target.author.id}`"
+msgstr "\n"
+"- **Auteur :** {target.author.mention} (`{target.author}`){member_emoji} - `{target.author.id}`"
+
+#: security/modules/logging.py:1065
+msgid "\n"
+"- **Created at:** {created_at} ({created_ago})"
+msgstr "\n"
+"- **Créé le :** {created_at} ({created_ago})"
+
+#: security/modules/logging.py:1075
+msgid "\n"
+"- **Replying to:** [Jump to Message]({jump_link})"
+msgstr "\n"
+"- **En réponse à :** [Aller au message]({jump_link})"
+
+#: security/modules/logging.py:1079
+msgid "{emoji} **Target Emoji:** `{target.name}` - `{target.id}`"
+msgstr "{emoji} **Emoji visé :** `{target.name}` - `{target.id}`"
+
+#: security/modules/logging.py:1086
+msgid "{emoji} **Target Sticker:** `{sticker.name}` - `{sticker.id}`"
+msgstr "{emoji} **Autocollant visé :** `{sticker.name}` - `{sticker.id}`"
+
+#: security/modules/logging.py:1093
+msgid "{emoji} **Target Scheduled Event:** `{event.name}` - `{event.id}`"
+msgstr "{emoji} **Évènement programmé visé :** `{event.name}` - `{event.id}`"
+
+#: security/modules/logging.py:1102
+msgid "{emoji} **Target Channel:** `{target_name}` - `{target.id}`"
+msgstr "{emoji} **Salon visé :** `{target_name}` - `{target.id}`"
+
+#: security/modules/logging.py:1106
+msgid "{emoji} **Target Thread:** `{target_name}` - `{target.id}`"
+msgstr "{emoji} **Fil visé :** `{target_name}` - `{target.id}`"
+
+#: security/modules/logging.py:1110
+msgid "{emoji} **Target Role:** `{target_name}` - `{target.id}`"
+msgstr "{emoji} **Rôle visé :** `{target_name}` - `{target.id}`"
+
+#: security/modules/logging.py:1114
+msgid "🗑️ **Target:** `{target.id}`"
+msgstr "🗑️ **Cible :** `{target.id}`"
+
+#: security/modules/logging.py:1122
+msgid "\n"
+"{emoji} **Target Member:** {member.mention} (`{member}`) - `{member.id}`"
+msgstr "\n"
+"{emoji} **Membre visé :** {member.mention} (`{member}`) - `{member.id}`"
+
+#: security/modules/logging.py:1126
+msgid "\n"
+"{emoji} **Target Role:** {role.mention} (`{role}`) - `{role.id}`"
+msgstr "\n"
+"{emoji} **Rôle visé :** {role.mention} (`{role}`) - `{role.id}`"
+
+#: security/modules/logging.py:1130
+msgid "\n"
+"{emoji} **Reason:**\n"
+">>> {reason}"
+msgstr "\n"
+"{emoji} **Raison :**\n"
+">>> {reason}"
+
+#: security/modules/logging.py:1180
+msgid "Settings:"
+msgstr "Paramètres :"
+
+#: security/modules/logging.py:1189
+msgid "Previous Settings:"
+msgstr "Anciens paramètres :"
+
+#: security/modules/logging.py:1198
+msgid "Changes:"
+msgstr "Modifications :"
+
+#: security/modules/logging.py:1234
+msgid "Added Roles:"
+msgstr "Rôles ajoutés :"
+
+#: security/modules/logging.py:1254
+msgid "Removed Roles:"
+msgstr "Rôles retirés :"
+
+#: security/modules/logging.py:1274
+msgid "Permission Changes:"
+msgstr "Modifications de permissions :"
+
+#: security/modules/logging.py:1313
+msgid "Security Logging"
+msgstr "Journalisation de Security"
+
+#: security/modules/logging.py:1363
+msgid "- Added by {user.mention} (`{user}`) - `{user.id}`"
+msgstr "- Ajouté par {user.mention} (`{user}`) - `{user.id}`"
+
+#: security/modules/logging.py:1368
+msgid "- {vanity_url} (Vanity URL)"
+msgstr "- {vanity_url} (URL personnalisée)"
+
+#: security/modules/logging.py:1381
+msgid "- https://discord.gg/{invite.code}\n"
+"- Invited by {inviter.mention} (`{inviter}`) - `{inviter.id}`"
+msgstr "- https://discord.gg/{invite.code}\n"
+"- Invité par {inviter.mention} (`{inviter}`) - `{inviter.id}`"
+
+#: security/modules/logging.py:1392
+msgid "- https://discord.gg/{code}\n"
+"- Invited by {inviter.mention} (`{inviter}`) - `{inviter.id}`"
+msgstr "- https://discord.gg/{code}\n"
+"- Invité par {inviter.mention} (`{inviter}`) - `{inviter.id}`"
+
+#: security/modules/logging.py:1404
+msgid "\n"
+"🎂 **Account Created:** {created_at} ({created_ago})"
+msgstr "\n"
+"🎂 **Compte créé :** {created_at} ({created_ago})"
+
+#: security/modules/logging.py:1409 security/modules/logging.py:1436
+msgid "\n"
+"👥 **Roles:** {roles}"
+msgstr "\n"
+"👥 **Rôles :** {roles}"
+
+#: security/modules/logging.py:1419
+msgid "\n"
+"🔢 **New Member Count:** {count} incuding {bots} bots"
+msgstr "\n"
+"🔢 **Nouveau nombre de membres :** {count}, dont {bots} bots"
+
+#: security/modules/logging.py:1425
+msgid "🔗 Join Method:"
+msgstr "🔗 Mode d'arrivée :"
+
+#: security/modules/logging.py:1446
+msgid "\n"
+"🔢 **New Member Count:** {count} including {bots} bots"
+msgstr "\n"
+"🔢 **Nouveau nombre de membres :** {count}, dont {bots} bots"
+
+#: security/modules/logging.py:1508
+msgid "{emoji} **Attachments:**"
+msgstr "{emoji} **Pièces jointes :**"
+
+#: security/modules/logging.py:1514
+msgid "{emoji} **Stickers:**"
+msgstr "{emoji} **Autocollants :**"
+
+#: security/modules/logging.py:1541
+msgid "\n"
+"{emoji} **Count:** {count}"
+msgstr "\n"
+"{emoji} **Nombre :** {count}"
+
+#: security/modules/logging.py:1555
+msgid "\n"
+"{emoji} **Deleted Message{s}:**\n"
+msgstr "\n"
+"{emoji} **Suppression{s} :**\n"
+
+#: security/modules/logging.py:1587
+msgid "\n"
+"{emoji} **Reaction:** {reaction}"
+msgstr "\n"
+"{emoji} **Réaction :** {reaction}"
+
+#: security/modules/logging.py:1612
+msgid "\n"
+"{emoji} **Reaction Removed:** {reaction}"
+msgstr "\n"
+"{emoji} **Réaction retirée :** {reaction}"
+
+#: security/modules/logging.py:1653
+msgid "Select a channel to log events..."
+msgstr "Choisissez un salon où journaliser les évènements..."
+
+#: security/modules/logging.py:1655
+msgid "Select an event to configure..."
+msgstr "Choisissez un évènement à configurer..."
+
+#: security/modules/logging.py:1678
+msgid "Configure {emoji} {category_name} Events"
+msgstr "Configurer les évènements {emoji} {category_name}"
+
+#: security/modules/logging.py:1684
+msgid "\n"
+"- Channel: {channel}"
+msgstr "\n"
+"- Salon : {channel}"
+
+#: security/modules/logging.py:1692
+msgid "\n"
+"- Ignore Bots: {ignore_bots}"
+msgstr "\n"
+"- Ignorer les bots : {ignore_bots}"
+
+#: security/modules/logging.py:1740
+msgid "✅ All {category_name} events have been {state}."
+msgstr "✅ Évènements {category_name} : {state}."
+
+#: security/modules/logging.py:1767
+msgid "✅ All {category_name} events will now {state} bots."
+msgstr "✅ Désormais, les évènements {category_name} vont {state} les bots."
+
+#: security/modules/logging.py:1801
+msgid "✅ All {category_name} events will now be logged in {channel.mention}."
+msgstr "✅ Tous les évènements {category_name} seront désormais journalisés dans {channel.mention}."
+
+#: security/modules/logging.py:1809
+msgid "✅ All {category_name} events will no longer be logged in any channel."
+msgstr "✅ Les évènements {category_name} ne seront plus journalisés dans aucun salon."
+
+#: security/modules/logging.py:1859
+msgid "Select a channel to log this event..."
+msgstr "Choisissez un salon où journaliser cet évènement..."
+
+#: security/modules/logging.py:1883
+msgid "Configure {emoji} {event_name}"
+msgstr "Configurer {emoji} {event_name}"
+
+#: security/modules/logging.py:1887
+msgid "This event is currently **{state}**.\n"
+"**Logging Channel:** {channel}\n"
+"**Ignore Bots:** {ignore_bots}"
+msgstr "Cet évènement est actuellement **{state}**.\n"
+"**Salon des journaux :** {channel}\n"
+"**Ignorer les bots :** {ignore_bots}"
+
+#: security/modules/logging.py:1895
+msgid "Enable"
+msgstr "Activer"
+
+#: security/modules/logging.py:1895
+msgid "Disable"
+msgstr "Désactiver"
+
+#: security/modules/logging.py:1934
+msgid "✅ {event_name} has been {state}."
+msgstr "✅ {event_name} : {state}."
+
+#: security/modules/logging.py:1970
+msgid "✅ {event_name} will now {state} bots."
+msgstr "✅ Désormais, {event_name} va {state} les bots."
+
+#: security/modules/logging.py:2014
+msgid "✅ {event_name} events will now be logged in {channel.mention}."
+msgstr "✅ Les évènements {event_name} seront désormais journalisés dans {channel.mention}."
+
+#: security/modules/logging.py:2022
+msgid "✅ {event_name} events will no longer be logged in any channel."
+msgstr "✅ Les évènements {event_name} ne seront plus journalisés dans aucun salon."
+
+#: security/modules/message_analysis.py:198
+msgid "Message Analysis is currently disabled."
+msgstr "L'analyse des messages est désactivée."
+
+#: security/modules/message_analysis.py:203
+msgid "Not Downloaded"
+msgstr "Non téléchargé"
+
+#: security/modules/message_analysis.py:203
+msgid "The model files are not downloaded yet."
+msgstr "Les fichiers du modèle ne sont pas encore téléchargés."
+
+#: security/modules/message_analysis.py:207
+msgid "Error"
+msgstr "Erreur"
+
+#: security/modules/message_analysis.py:208
+msgid "Failed to load the MultilingualDetoxify model (check the logs for more information)."
+msgstr "Impossible de charger le modèle MultilingualDetoxify (consultez les journaux pour plus d'informations)."
+
+#: security/modules/message_analysis.py:228
+msgid "Message Analysis is enabled and configured correctly."
+msgstr "L'analyse des messages est activée et bien configurée."
+
+#: security/modules/message_analysis.py:240
+msgid "This module analyzes messages for potential issues using a **local model**. It can detect severe toxicity, obscene content, threats, insults and identity attacks. Several languages are supported: english, french, spanish, italian, portuguese, turkish and russian.\n"
+msgstr "Ce module analyse les messages à la recherche de problèmes avec un **modèle local**. Il peut détecter la toxicité grave, les obscénités, les menaces, les insultes et les attaques identitaires. Plusieurs langues sont prises en charge : anglais, français, espagnol, italien, portugais, turc et russe.\n"
+
+#: security/modules/message_analysis.py:253
+msgid "Timeout:"
+msgstr "Exclusion temporaire :"
+
+#: security/modules/message_analysis.py:263
+msgid "Increase Duration (each time):"
+msgstr "Augmenter la durée (à chaque fois) :"
+
+#: security/modules/message_analysis.py:278
+msgid "Timeout"
+msgstr "Exclusion temporaire"
+
+#: security/modules/message_analysis.py:294
+msgid "Timeout Duration"
+msgstr "Durée d'exclusion"
+
+#: security/modules/message_analysis.py:307
+msgid "Increase Duration"
+msgstr "Augmenter la durée"
+
+#: security/modules/message_analysis.py:325
+msgid "Download Model"
+msgstr "Télécharger le modèle"
+
+#: security/modules/message_analysis.py:325
+msgid "Redownload Model"
+msgstr "Télécharger à nouveau le modèle"
+
+#: security/modules/message_analysis.py:333
+msgid "Downloading model in the background. This may take a while..."
+msgstr "Téléchargement du modèle en arrière-plan. Cela peut prendre un certain temps..."
+
+#: security/modules/message_analysis.py:359
+msgid "Hide Module"
+msgstr "Masquer le module"
+
+#: security/modules/message_analysis.py:361
+msgid "Unhide Module"
+msgstr "Réafficher le module"
+
+#: security/modules/message_analysis.py:416
+msgid "**Message Analysis** - Message detected as potentially harmful."
+msgstr "**Analyse des messages** - Message détecté comme potentiellement nuisible."
+
+#: security/modules/message_analysis.py:511
+msgid "Configure Level"
+msgstr "Configurer le niveau"
+
+#: security/modules/message_analysis.py:513
+msgid "Value:"
+msgstr "Valeur :"
+
+#: security/modules/message_analysis.py:525
+msgid "Value must be between 0 and 1."
+msgstr "La valeur doit être comprise entre 0 et 1."
+
+#: security/modules/protected_roles.py:40
+msgid "Protected roles are currently disabled."
+msgstr "Les rôles protégés sont désactivés."
+
+#: security/modules/protected_roles.py:42
+msgid "No Protected Roles"
+msgstr "Aucun rôle protégé"
+
+#: security/modules/protected_roles.py:42
+msgid "There are no protected roles configured."
+msgstr "Aucun rôle protégé n'est configuré."
+
+#: security/modules/protected_roles.py:47
+msgid "I need the `View Audit Log` permission to monitor protected roles."
+msgstr "J'ai besoin de la permission `View Audit Log` pour surveiller les rôles protégés."
+
+#: security/modules/protected_roles.py:53
+msgid "I need the `Manage Roles` permission to manage protected roles."
+msgstr "J'ai besoin de la permission `Manage Roles` pour gérer les rôles protégés."
+
+#: security/modules/protected_roles.py:55
+msgid "Protected roles are enabled and configured."
+msgstr "Les rôles protégés sont activés et configurés."
+
+#: security/modules/protected_roles.py:64
+msgid "Security — {emoji} {name} ({count}/25) {status}"
+msgstr "Security — {emoji} {name} ({count}/25) {status}"
+
+#: security/modules/protected_roles.py:70
+msgid "*If someone tries to add one of these roles to an unwhitelisted member, it will be removed automatically and the author will be quarantined. If a trusted admin does this, the member will be whitelisted instead.*\n"
+msgstr "*Si quelqu'un tente d'ajouter l'un de ces rôles à un membre hors liste blanche, le rôle est retiré automatiquement et l'auteur est mis en quarantaine. Si c'est un administrateur de confiance, le membre est plutôt ajouté à la liste blanche.*\n"
+
+#: security/modules/protected_roles.py:80
+msgid "\n"
+"- {role.mention} (`{role.name}`) - {count} whitelisted member{s}"
+msgstr "\n"
+"- {role.mention} (`{role.name}`) - {count} membre{s} sur liste blanche"
+
+#: security/modules/protected_roles.py:91
+msgid "Update Whitelisted Members from Roles"
+msgstr "Mettre à jour la liste blanche d'après les rôles"
+
+#: security/modules/protected_roles.py:112
+msgid "Whitelisted members updated from roles."
+msgstr "Liste blanche mise à jour d'après les rôles."
+
+#: security/modules/protected_roles.py:123
+msgid "Add Protected Role."
+msgstr "Ajouter un rôle protégé."
+
+#: security/modules/protected_roles.py:131
+msgid "This role is already protected."
+msgstr "Ce rôle est déjà protégé."
+
+#: security/modules/protected_roles.py:137
+msgid "This role can't be protected because it is not assignable or is higher than my top role."
+msgstr "Ce rôle ne peut pas être protégé, car il n'est pas attribuable ou est plus haut que mon rôle le plus haut."
+
+#: security/modules/protected_roles.py:150
+msgid "Protected role {role.mention} (`{role.name}`) added."
+msgstr "Rôle protégé {role.mention} (`{role.name}`) ajouté."
+
+#: security/modules/protected_roles.py:159
+msgid "Manage Protected Role."
+msgstr "Gérer un rôle protégé."
+
+#: security/modules/protected_roles.py:210
+msgid "Protected Role `{role.name}` - {count} Whitelisted Members"
+msgstr "Rôle protégé `{role.name}` - {count} membres sur liste blanche"
+
+#: security/modules/protected_roles.py:222
+msgid "- {member_id} (unknown)"
+msgstr "- {member_id} (inconnu)"
+
+#: security/modules/protected_roles.py:226
+msgid "No whitelisted members."
+msgstr "Aucun membre sur liste blanche."
+
+#: security/modules/protected_roles.py:260
+msgid "Protected role removal by Security due to unauthorized addition."
+msgstr "Retrait d'un rôle protégé par Security suite à un ajout non autorisé."
+
+#: security/modules/protected_roles.py:268
+msgid "**Protected Roles** - Added a protected role without permission."
+msgstr "**Protected Roles** - Ajout d'un rôle protégé sans permission."
+
+#: security/modules/protected_roles.py:270
+msgid "Added the protected role {role.mention} (`{role.name}`) to {entry.target.mention} (`{entry.target}`) without permission."
+msgstr "A ajouté sans permission le rôle protégé {role.mention} (`{role.name}`) à {entry.target.mention} (`{entry.target}`)."
+
+#: security/modules/protected_roles.py:282
+msgid "**Protected Roles** - Was given a protected role without permission."
+msgstr "**Protected Roles** - A reçu un rôle protégé sans permission."
+
+#: security/modules/protected_roles.py:286
+msgid "The protected role {role.mention} (`{role.name}`) was added to them by {entry.user.mention} (`{entry.user}`) without permission."
+msgstr "Le rôle protégé {role.mention} (`{role.name}`) lui a été ajouté sans permission par {entry.user.mention} (`{entry.user}`)."
+
+#: security/modules/protected_roles.py:305
+msgid "Select members to add/remove from whitelist..."
+msgstr "Choisissez les membres à ajouter à la liste blanche ou à en retirer..."
+
+#: security/modules/protected_roles.py:337
+msgid "✅ Added to protected role's whitelist: {members}"
+msgstr "✅ Ajoutés à la liste blanche du rôle protégé : {members}"
+
+#: security/modules/protected_roles.py:346
+msgid "❌ Removed from protected role's whitelist: {members}"
+msgstr "❌ Retirés de la liste blanche du rôle protégé : {members}"
+
+#: security/modules/protected_roles.py:355
+msgid "🛡️ Trusted admins and higher not added: {members}"
+msgstr "🛡️ Administrateurs de confiance et supérieurs non ajoutés : {members}"
+
+#: security/modules/protected_roles.py:376
+msgid "Remove from Protected Roles"
+msgstr "Retirer des rôles protégés"
+
+#: security/modules/protected_roles.py:388
+msgid "Protected role {role.mention} (`{role.name}`) removed."
+msgstr "Rôle protégé {role.mention} (`{role.name}`) retiré."
+
+#: security/modules/reports.py:65 security/modules/reports.py:268
+msgid "Reports are currently disabled."
+msgstr "Les signalements sont désactivés."
+
+#: security/modules/reports.py:67
+msgid "No Channel Set"
+msgstr "Aucun salon défini"
+
+#: security/modules/reports.py:67
+msgid "Please set a channel for reports."
+msgstr "Veuillez définir un salon pour les signalements."
+
+#: security/modules/reports.py:68
+msgid "Reports are enabled and configured."
+msgstr "Les signalements sont activés et configurés."
+
+#: security/modules/reports.py:81
+msgid "Configure how members can report other members and messages to staff."
+msgstr "Configurez la façon dont les membres peuvent signaler d'autres membres et des messages au staff."
+
+#: security/modules/reports.py:100
+msgid "Anonymous Reporting:"
+msgstr "Signalement anonyme :"
+
+#: security/modules/reports.py:105
+msgid "Staff Can Act on Reports:"
+msgstr "Le staff peut agir sur les signalements :"
+
+#: security/modules/reports.py:110 security/modules/verification.py:140
+msgid "Channel:"
+msgstr "Salon :"
+
+#: security/modules/reports.py:117
+msgid "Ping Role:"
+msgstr "Rôle à mentionner :"
+
+#: security/modules/reports.py:124
+msgid "Report Cooldown:"
+msgstr "Délai entre deux signalements :"
+
+#: security/modules/reports.py:134
+msgid "Create a Report Channel"
+msgstr "Créer un salon de signalements"
+
+#: security/modules/reports.py:142
+msgid "{emoji}・reports"
+msgstr "{emoji}・signalements"
+
+#: security/modules/reports.py:143
+msgid "This channel is used for reports."
+msgstr "Ce salon sert aux signalements."
+
+#: security/modules/reports.py:155
+msgid "Created by Security's Reports Module."
+msgstr "Créé par le module de signalements de Security."
+
+#: security/modules/reports.py:160
+msgid "✅ A new report channel has been created: {channel.mention}."
+msgstr "✅ Un nouveau salon de signalements a été créé : {channel.mention}."
+
+#: security/modules/reports.py:172
+msgid "Anonymous Reporting"
+msgstr "Signalement anonyme"
+
+#: security/modules/reports.py:189
+msgid "Staff Actions"
+msgstr "Actions du staff"
+
+#: security/modules/reports.py:206
+msgid "Select report channel"
+msgstr "Choisissez le salon des signalements"
+
+#: security/modules/reports.py:226
+msgid "Select ping role"
+msgstr "Choisissez le rôle à mentionner"
+
+#: security/modules/reports.py:246 security/modules/reports.py:322
+msgid "Report Cooldown"
+msgstr "Délai entre signalements"
+
+#: security/modules/reports.py:275
+msgid "Report channel is not set."
+msgstr "Le salon des signalements n'est pas défini."
+
+#: security/modules/reports.py:279
+msgid "You can't report a bot."
+msgstr "Vous ne pouvez pas signaler un bot."
+
+#: security/modules/reports.py:282
+msgid "You can't report yourself."
+msgstr "Vous ne pouvez pas vous signaler vous-même."
+
+#: security/modules/reports.py:290
+msgid "You can't report this target."
+msgstr "Vous ne pouvez pas signaler cette cible."
+
+#: security/modules/reports.py:301
+msgid "⏳ You're reporting too often. You can report again {relative}."
+msgstr "⏳ Vous faites trop de signalements. Vous pourrez signaler de nouveau {relative}."
+
+#: security/modules/reports.py:324
+msgid "Cooldown:"
+msgstr "Délai :"
+
+#: security/modules/reports.py:355
+msgid "Report"
+msgstr "Signaler"
+
+#: security/modules/reports.py:357
+msgid "Member"
+msgstr "Membre"
+
+#: security/modules/reports.py:357
+msgid "Message"
+msgstr "Message"
+
+#: security/modules/reports.py:363 security/modules/reports.py:418
+msgid "Reason:"
+msgstr "Raison :"
+
+#: security/modules/reports.py:375
+msgid "{member.display_name} has been reported! {emoji}"
+msgstr "{member.display_name} a été signalé ! {emoji}"
+
+#: security/modules/reports.py:382
+msgid "👤 **Member:** {member.mention} (`{member}`) {member_emoji}"
+msgstr "👤 **Membre :** {member.mention} (`{member}`) {member_emoji}"
+
+#: security/modules/reports.py:391
+msgid "\n"
+"{emoji} **Reporter:** {reporter.mention} (`{reporter}`) {reporter_emojis}"
+msgstr "\n"
+"{emoji} **Signalé par :** {reporter.mention} (`{reporter}`) {reporter_emojis}"
+
+#: security/modules/reports.py:399
+msgid "\n"
+"{emoji} **Channel:** {channel.mention} (`{channel}`)"
+msgstr "\n"
+"{emoji} **Salon :** {channel.mention} (`{channel}`)"
+
+#: security/modules/reports.py:403
+msgid "\n"
+"{emoji} **Message:** {jump_url}"
+msgstr "\n"
+"{emoji} **Message :** {jump_url}"
+
+#: security/modules/reports.py:410
+msgid "\n"
+"{emoji} **Attachments:**"
+msgstr "\n"
+"{emoji} **Pièces jointes :**"
+
+#: security/modules/reports.py:450
+msgid "Your report has been submitted successfully. Thank you!"
+msgstr "Votre signalement a bien été envoyé. Merci !"
+
+#: security/modules/sentinel_relay.py:50
+msgid "Sentinel Relay is currently disabled."
+msgstr "Sentinel Relay est désactivé."
+
+#: security/modules/sentinel_relay.py:52
+msgid "No Main Bot"
+msgstr "Aucun bot principal"
+
+#: security/modules/sentinel_relay.py:52
+msgid "No main bot selected."
+msgstr "Aucun bot principal n'est sélectionné."
+
+#: security/modules/sentinel_relay.py:56
+msgid "No Presence Intent"
+msgstr "Aucun intent de présence"
+
+#: security/modules/sentinel_relay.py:57
+msgid "The bot's presence intent is required for this module to function correctly."
+msgstr "Ce module a besoin de l'intent de présence du bot pour fonctionner correctement."
+
+#: security/modules/sentinel_relay.py:59
+msgid "Sentinel Relay is enabled and configured correctly."
+msgstr "Sentinel Relay est activé et bien configuré."
+
+#: security/modules/sentinel_relay.py:68
+msgid "This module automatically enables specified modules when the main bot goes offline, ensuring essential functionality and continuity. This ensures that both bots won't conflict with each other.\n"
+msgstr "Ce module active automatiquement les modules choisis quand le bot principal est hors ligne, pour assurer les fonctions essentielles et la continuité. Les deux bots ne peuvent ainsi pas entrer en conflit.\n"
+
+#: security/modules/sentinel_relay.py:80
+msgid "\n"
+"**Main Bot:** {main_bot}\n"
+"**Modules to Enable:** {modules_to_enable}"
+msgstr "\n"
+"**Bot principal :** {main_bot}\n"
+"**Modules à activer :** {modules_to_enable}"
+
+#: security/modules/sentinel_relay.py:85
+msgid "Not Set"
+msgstr "Non défini"
+
+#: security/modules/sentinel_relay.py:99
+msgid "Select the main bot"
+msgstr "Choisissez le bot principal"
+
+#: security/modules/sentinel_relay.py:110
+msgid "You can only select a bot as the main bot."
+msgstr "Seul un bot peut être choisi comme bot principal."
+
+#: security/modules/sentinel_relay.py:116
+msgid "You can't select me as the main bot."
+msgstr "Vous ne pouvez pas me choisir comme bot principal."
+
+#: security/modules/sentinel_relay.py:122
+msgid "{selected} has been set as the main bot."
+msgstr "{selected} est désormais le bot principal."
+
+#: security/modules/sentinel_relay.py:128
+msgid "The main bot has been unset."
+msgstr "Le bot principal a été retiré."
+
+#: security/modules/sentinel_relay.py:142
+msgid "Select modules to enable"
+msgstr "Choisissez les modules à activer"
+
+#: security/modules/sentinel_relay.py:192
+msgid "Sentinel Relay Triggered!"
+msgstr "Sentinel Relay déclenché !"
+
+#: security/modules/sentinel_relay.py:193
+msgid "The main bot ({mention}) is offline, triggering the relay."
+msgstr "Le bot principal ({mention}) est hors ligne, le relais est déclenché."
+
+#: security/modules/sentinel_relay.py:201
+msgid "Enabled Modules:"
+msgstr "Modules activés :"
+
+#: security/modules/sentinel_relay.py:219
+msgid "Sentinel Relay Untriggered!"
+msgstr "Sentinel Relay arrêté !"
+
+#: security/modules/sentinel_relay.py:220
+msgid "The main bot ({mention}) is back online, untriggering the relay."
+msgstr "Le bot principal ({mention}) est de nouveau en ligne, le relais s'arrête."
+
+#: security/modules/sentinel_relay.py:228
+msgid "Disabled Modules:"
+msgstr "Modules désactivés :"
+
+#: security/modules/unauthorized_text_channel_deletions.py:54
+msgid "This module is currently disabled."
+msgstr "Ce module est désactivé."
+
+#: security/modules/unauthorized_text_channel_deletions.py:58
+msgid "This module is enabled and monitoring unauthorized channel deletions."
+msgstr "Ce module est activé et surveille les suppressions de salons non autorisées."
+
+#: security/modules/unauthorized_text_channel_deletions.py:72
+msgid "This module monitors unauthorized text channel deletions and retrieves the last messages from the deleted channel."
+msgstr "Ce module surveille les suppressions non autorisées de salons textuels et récupère les derniers messages du salon supprimé."
+
+#: security/modules/unauthorized_text_channel_deletions.py:81
+msgid "Cache Last Messages:"
+msgstr "Mettre en cache les derniers messages :"
+
+#: security/modules/unauthorized_text_channel_deletions.py:86
+msgid "DM Extra Owners+ on Deletion:"
+msgstr "Prévenir les Extra Owners+ par message privé :"
+
+#: security/modules/unauthorized_text_channel_deletions.py:91
+msgid "Specific Channels:"
+msgstr "Salons précis :"
+
+#: security/modules/unauthorized_text_channel_deletions.py:110
+msgid "Cache Last Messages"
+msgstr "Garder les derniers messages"
+
+#: security/modules/unauthorized_text_channel_deletions.py:127
+msgid "DM Extra Owners and higher"
+msgstr "Prévenir les Extra Owners et au-dessus"
+
+#: security/modules/unauthorized_text_channel_deletions.py:145
+msgid "Select Specific Channels..."
+msgstr "Choisissez des salons précis..."
+
+#: security/modules/unauthorized_text_channel_deletions.py:201
+msgid "Unauthorized Text Channel Deletion Detected {emoji}"
+msgstr "Suppression non autorisée d'un salon textuel détectée {emoji}"
+
+#: security/modules/unauthorized_text_channel_deletions.py:209
+msgid "🛡️ **Responsible:** {responsible.mention} (`{responsible}`) {responsible_emojis} - `{responsible.id}`\n"
+"#️⃣ **Target:** `{channel_name}` - `{channel.id}`"
+msgstr "🛡️ **Responsable :** {responsible.mention} (`{responsible}`) {responsible_emojis} - `{responsible.id}`\n"
+"#️⃣ **Cible :** `{channel_name}` - `{channel.id}`"
+
+#: security/modules/unauthorized_text_channel_deletions.py:222
+msgid "You can find the last {count} message{s} in this channel in the transcript."
+msgstr "Vous trouverez {count} message{s} de ce salon dans la transcription."
+
+#: security/modules/unauthorized_text_channel_deletions.py:277
+msgid "No recent messages found in this channel before deletion."
+msgstr "Aucun message récent trouvé dans ce salon avant sa suppression."
+
+#: security/modules/verification.py:52
+msgid "Verification is currently disabled."
+msgstr "La vérification est désactivée."
+
+#: security/modules/verification.py:56
+msgid "Channel not set"
+msgstr "Salon non défini"
+
+#: security/modules/verification.py:56
+msgid "Verification channel is not set or invalid."
+msgstr "Le salon de vérification n'est pas défini ou n'est pas valide."
+
+#: security/modules/verification.py:71 security/modules/verification.py:81
+#: security/modules/verification.py:98
+msgid "Role not assignable"
+msgstr "Rôle non attribuable"
+
+#: security/modules/verification.py:72
+msgid "The role {role} is higher than my highest role and can't be assigned."
+msgstr "Le rôle {role} est plus haut que mon rôle le plus haut et ne peut pas être attribué."
+
+#: security/modules/verification.py:82
+msgid "The role {role} is not assignable because it has dangerous permissions. Please remove those permissions or choose a different role."
+msgstr "Le rôle {role} ne peut pas être attribué, car il a des permissions dangereuses. Retirez ces permissions ou choisissez un autre rôle."
+
+#: security/modules/verification.py:99
+msgid "The role {role} is higher than my highest role and can't be removed."
+msgstr "Le rôle {role} est plus haut que mon rôle le plus haut et ne peut pas être retiré."
+
+#: security/modules/verification.py:116
+msgid "Verification is enabled and configured correctly."
+msgstr "La vérification est activée et bien configurée."
+
+#: security/modules/verification.py:128
+msgid "This module verifies new members using captcha before they can access the server. Members will be required to solve a captcha and can be automatically assigned roles upon successful verification."
+msgstr "Ce module vérifie les nouveaux membres par captcha avant qu'ils accèdent au serveur. Les membres doivent résoudre un captcha, et des rôles peuvent leur être attribués automatiquement en cas de réussite."
+
+#: security/modules/verification.py:148 security/modules/verification.py:647
+msgid "Max Attempts:"
+msgstr "Nombre maximal d'essais :"
+
+#: security/modules/verification.py:153 security/modules/verification.py:695
+msgid "Kick Timeout:"
+msgstr "Délai avant expulsion :"
+
+#: security/modules/verification.py:158
+msgid "Roles to Add:"
+msgstr "Rôles à ajouter :"
+
+#: security/modules/verification.py:170
+msgid "Roles to Remove:"
+msgstr "Rôles à retirer :"
+
+#: security/modules/verification.py:187
+msgid "Create a Verification Channel"
+msgstr "Créer un salon de vérification"
+
+#: security/modules/verification.py:195
+msgid "{emoji}・verification"
+msgstr "{emoji}・vérification"
+
+#: security/modules/verification.py:196
+msgid "This channel is used for verification."
+msgstr "Ce salon sert à la vérification."
+
+#: security/modules/verification.py:208
+msgid "Created by Security's Verification Module."
+msgstr "Créé par le module de vérification de Security."
+
+#: security/modules/verification.py:213
+msgid "✅ A new verification channel has been created: {channel.mention}."
+msgstr "✅ Un nouveau salon de vérification a été créé : {channel.mention}."
+
+#: security/modules/verification.py:225
+msgid "Set Max Attempts"
+msgstr "Définir le nombre d'essais"
+
+#: security/modules/verification.py:239
+msgid "Set Kick Timeout"
+msgstr "Définir le délai d'expulsion"
+
+#: security/modules/verification.py:253
+msgid "Select verification channel"
+msgstr "Choisissez le salon de vérification"
+
+#: security/modules/verification.py:274
+msgid "Select roles to add"
+msgstr "Choisissez les rôles à ajouter"
+
+#: security/modules/verification.py:295
+msgid "Select roles to remove"
+msgstr "Choisissez les rôles à retirer"
+
+#: security/modules/verification.py:478
+msgid "{emoji} Verification Required (Attempt {attempt}/{max_attempts})!"
+msgstr "{emoji} Vérification requise (essai {attempt}/{max_attempts}) !"
+
+#: security/modules/verification.py:483
+msgid "Welcome to **{guild}**! To gain access, please solve the captcha below. If you fail to solve it within {max_attempts} attempts or the timeout period (`{timeout}`), you will be kicked from the server."
+msgstr "Bienvenue sur **{guild}** ! Pour y accéder, résolvez le captcha ci-dessous. Si vous ne le résolvez pas en {max_attempts} essais ou avant la fin du délai (`{timeout}`), vous serez expulsé du serveur."
+
+#: security/modules/verification.py:520
+msgid "**Verification** - Failed to verify in time and was kicked."
+msgstr "**Vérification** - Expulsé faute de vérification à temps."
+
+#: security/modules/verification.py:523
+msgid "They failed to verify in time and were kicked."
+msgstr "Ce membre n'a pas fait la vérification à temps et a été expulsé."
+
+#: security/modules/verification.py:528
+msgid "You failed to verify in time and have been kicked from **{guild}**."
+msgstr "Vous n'avez pas fait la vérification à temps et avez été expulsé de **{guild}**."
+
+#: security/modules/verification.py:550
+msgid "{member.mention}, that was incorrect. Please try again."
+msgstr "{member.mention}, c'est incorrect. Réessayez."
+
+#: security/modules/verification.py:561
+msgid "**Verification** - Failed to verify after {max_attempts} attempts."
+msgstr "**Vérification** - Échec après {max_attempts} essais."
+
+#: security/modules/verification.py:568
+msgid "They failed to verify after {max_attempts} attempts and were kicked."
+msgstr "Ce membre a échoué à la vérification après {max_attempts} essais et a été expulsé."
+
+#: security/modules/verification.py:577
+msgid "You failed to verify after {max_attempts} attempts and have been kicked from **{guild}**."
+msgstr "Vous avez échoué à la vérification après {max_attempts} essais et avez été expulsé de **{guild}**."
+
+#: security/modules/verification.py:593
+msgid "{member.mention}, you have successfully verified!"
+msgstr "{member.mention}, vérification réussie !"
+
+#: security/modules/verification.py:645
+msgid "Configure Max Attempts"
+msgstr "Configurer le nombre d'essais"
+
+#: security/modules/verification.py:666
+msgid "Max attempts must be at least 1."
+msgstr "Le nombre maximal d'essais doit être d'au moins 1."
+
+#: security/modules/verification.py:672
+msgid "Max attempts cannot exceed 10."
+msgstr "Le nombre maximal d'essais ne peut pas dépasser 10."
+
+#: security/modules/verification.py:693
+msgid "Configure Kick Timeout"
+msgstr "Configurer le délai d'expulsion"

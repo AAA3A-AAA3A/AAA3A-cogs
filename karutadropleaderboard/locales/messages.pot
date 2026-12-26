@@ -2,37 +2,69 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-05-31 01:00+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: karutadropleaderboard\karutadropleaderboard.py:22
+#: karutadropleaderboard/karutadropleaderboard.py:25
 #, docstring
 msgid "Get a leaderboard of Karuta drops in your server!"
 msgstr ""
 
-#: karutadropleaderboard\karutadropleaderboard.py:97
+#: karutadropleaderboard/karutadropleaderboard.py:143
+#, docstring
+msgid "Show leaderboard of Karuta drops."
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:151
 msgid "No one has dropped cards yet."
 msgstr ""
 
-#: karutadropleaderboard\karutadropleaderboard.py:108
+#: karutadropleaderboard/karutadropleaderboard.py:162
 msgid "Leaderboard of Karuta drops"
 msgstr ""
 
-#: karutadropleaderboard\karutadropleaderboard.py:117
+#: karutadropleaderboard/karutadropleaderboard.py:171
 msgid "drops"
 msgstr ""
 
-#: karutadropleaderboard\karutadropleaderboard.py:117
+#: karutadropleaderboard/karutadropleaderboard.py:171
 msgid "drop"
 msgstr ""
 
-#: karutadropleaderboard\karutadropleaderboard.py:136
+#: karutadropleaderboard/karutadropleaderboard.py:189
+#, docstring
+msgid "Check Karuta drop requirement for a member."
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:191
+msgid "Karuta Drop Requirement"
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:211
+msgid "✅ Requirement met!"
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:211
+msgid "❌ Requirement not met!"
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:212
+msgid ""
+"{within_last_12_hours} drop{s}/{drop_requirement} in the last 12 hours..."
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:227
+#, docstring
+msgid "Group of commands to set up Karuta Drop Leaderboard."
+msgstr ""
+
+#: karutadropleaderboard/karutadropleaderboard.py:231
 #, docstring
 msgid "Reset leaderboard in the guild."
 msgstr ""

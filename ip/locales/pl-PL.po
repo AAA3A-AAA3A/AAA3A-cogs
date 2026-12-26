@@ -17,26 +17,30 @@ msgstr ""
 "X-Crowdin-File-ID: 88\n"
 "Language: pl_PL\n"
 
-#: ip\ip.py:23
+#: ip/ip.py:22
 #, docstring
 msgid "A cog to get the ip address  of the bot's host machine!"
 msgstr "Tryb umożliwiający uzyskanie adresu IP komputera hosta bota!"
 
-#: ip\ip.py:67
+#: ip/ip.py:71
+#, docstring
+msgid "Commands group for Ip."
+msgstr ""
+
+#: ip/ip.py:75
 #, docstring
 msgid "Get the ip address of the bot's host machine."
 msgstr "Pobiera adres IP komputera hosta bota."
 
-#: ip\ip.py:72
+#: ip/ip.py:77
 msgid "The ip address of your bot is `{ip}`."
 msgstr "Adres ip twojego bota to `{ip}`."
 
-#: ip\ip.py:76
+#: ip/ip.py:81
 #, docstring
 msgid "Get the ip address website of the bot's host machine."
 msgstr "Uzyskaj adres IP strony internetowej komputera hosta bota."
 
-#: ip\ip.py:83
+#: ip/ip.py:85
 msgid "The Administrator Panel website is http://{ip}:{port}/."
 msgstr "Strona internetowa Panelu Administratora to http://{ip}:{port}/."
-

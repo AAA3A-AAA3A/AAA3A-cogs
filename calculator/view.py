@@ -4,7 +4,10 @@ from redbot.core import commands
 from redbot.core.i18n import Translator
 from redbot.core.utils.chat_formatting import box
 
-_: Translator = Translator("Calculator", __file__)
+
+def _(untranslated: str) -> str:  # `redgettext` will find these strings.
+    return untranslated
+
 
 NORMAL_BUTTONS = [
     {"style": 2, "label": "1", "emoji": None, "custom_id": "1"},
@@ -141,6 +144,8 @@ SCIENTIST_BUTTONS = [
     },
 ]
 
+_: Translator = Translator("Calculator", __file__)
+
 
 class CalculatorView(discord.ui.View):
     def __init__(self, cog: commands.Cog) -> None:
@@ -160,6 +165,7 @@ class CalculatorView(discord.ui.View):
         self.ctx: commands.Context = ctx
         for button in NORMAL_BUTTONS:
             button = button.copy()
+            button["label"] = _(button["label"])
             if "style" in button:
                 button["style"] = discord.ButtonStyle(button["style"])
             button = discord.ui.Button(**button)
@@ -167,6 +173,7 @@ class CalculatorView(discord.ui.View):
             self.NORMAL_BUTTONS.append(button)
         for button in SCIENTIST_BUTTONS:
             button = button.copy()
+            button["label"] = _(button["label"])
             if "style" in button:
                 button["style"] = discord.ButtonStyle(button["style"])
             button = discord.ui.Button(**button)

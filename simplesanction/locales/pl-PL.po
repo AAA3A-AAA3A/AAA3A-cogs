@@ -17,401 +17,455 @@ msgstr ""
 "X-Crowdin-File-ID: 98\n"
 "Language: pl_PL\n"
 
-#: simplesanction\constants.py:18
-msgid "Here is my informations about {member.display_name} ({member.id})."
-msgstr "Oto moje informacje na temat {member.display_name} ({member.id})."
+#: simplesanction/constants.py:15
+msgid "Here is my information about {member.display_name} ({member.id})."
+msgstr ""
 
-#: simplesanction\constants.py:27
+#: simplesanction/constants.py:24
 msgid "Why do you want to warn {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz ostrzec {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:31
+#: simplesanction/constants.py:28
 msgid "The member {member.display_name} ({member.id}) has received a warning."
 msgstr "Użytkownik {member.display_name} ({member.id}) otrzymał ostrzeżenie."
 
-#: simplesanction\constants.py:42
+#: simplesanction/constants.py:39
 msgid "Why do you want to ban {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz zablokować {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:45
+#: simplesanction/constants.py:42
 msgid "Do you really want to ban {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz zbanować {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:48
+#: simplesanction/constants.py:45
 msgid "The member {member.display_name} ({member.id}) has been banned."
 msgstr "Użytkownik {member.display_name} ({member.id}) został zbanowany."
 
-#: simplesanction\constants.py:57
+#: simplesanction/constants.py:54
 msgid "Why do you want to softban {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz usunąć stronę {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:60
+#: simplesanction/constants.py:57
 msgid "Do you really want to softban {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz softban {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:63
+#: simplesanction/constants.py:60
 msgid "The member {member.display_name} ({member.id}) has been softbanned."
 msgstr "Użytkownik {member.display_name} ({member.id}) został zbanowany."
 
-#: simplesanction\constants.py:71
+#: simplesanction/constants.py:68
 msgid "How long do you want to tempban {member.display_name} ({member.id})? (Type `cancel` to cancel.)"
 msgstr "Jak długo ma obowiązywać tempban {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować.)"
 
-#: simplesanction\constants.py:74
+#: simplesanction/constants.py:71
 msgid "Why do you want to tempban {member.display_name} ({member.id}) during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz tempbana {member.display_name} ({member.id}) podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:77
+#: simplesanction/constants.py:74
 msgid "Do you really want to tempban {member.display_name} ({member.id}) during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz tempbana {member.display_name} ({member.id}) podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:80
+#: simplesanction/constants.py:77
 msgid "The member {member.display_name} ({member.id}) has been tempbanned and will be unbanned in {duration}."
 msgstr "Członek {member.display_name} ({member.id}) został tymczasowo zbanowany i zostanie odbanowany w {duration}."
 
-#: simplesanction\constants.py:91
+#: simplesanction/constants.py:88
 msgid "Why do you want to kick {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz wyrzucić {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:94
+#: simplesanction/constants.py:91
 msgid "Do you really want to kick {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz kopnąć {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:97
+#: simplesanction/constants.py:94
 msgid "The member {member.display_name} ({member.id}) has been kicked."
 msgstr "Użytkownik {member.display_name} ({member.id}) został usunięty."
 
-#: simplesanction\constants.py:106
+#: simplesanction/constants.py:103
 msgid "Why do you want to mute {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz wyciszyć {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:109
+#: simplesanction/constants.py:106
 msgid "Do you really want to mute {member.display_name} ({member.id})? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz wyciszyć {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:112
+#: simplesanction/constants.py:109
 msgid "The member {member.display_name} ({member.id}) has been muted."
 msgstr "Użytkownik {member.display_name} ({member.id}) został wyciszony."
 
-#: simplesanction\constants.py:121
+#: simplesanction/constants.py:118
 msgid "Why do you want to mute {member.display_name} ({member.id}) in {channel.mention}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz wyciszyć {member.display_name} ({member.id}) w {channel.mention}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:124
+#: simplesanction/constants.py:121
 msgid "Do you really want to mute {member.display_name} ({member.id}) in {channel.mention}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz wyciszyć {member.display_name} ({member.id}) w {channel.mention}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować)."
 
-#: simplesanction\constants.py:127
+#: simplesanction/constants.py:124
 msgid "The member {member.display_name} ({member.id}) has been muted in {channel.mention}."
 msgstr "Człon {member.display_name} ({member.id}) został wyciszony w {channel.mention}."
 
-#: simplesanction\constants.py:137
+#: simplesanction/constants.py:134
 msgid "How long do you want to tempmute {member.display_name} ({member.id})? (Type `cancel` to cancel.)"
 msgstr "Jak długo chcesz wyciszyć {member.display_name} ({member.id})? (Wpisz `cancel`, aby anulować)."
 
-#: simplesanction\constants.py:140
+#: simplesanction/constants.py:137
 msgid "Why do you want to tempmute {member.display_name} ({member.id}) during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz wyciszyć {member.display_name} ({member.id}) podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:143
+#: simplesanction/constants.py:140
 msgid "Do you really want to tempmute {member.display_name} ({member.id}) during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz wyciszyć {member.display_name} ({member.id}) podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:146
+#: simplesanction/constants.py:143
 msgid "The member {member.display_name} ({member.id}) has been tempmuted and will be unmuted in {duration}."
 msgstr "Członek {member.display_name} ({member.id}) został tymczasowo wyciszony i zostanie wyciszony w {duration}."
 
-#: simplesanction\constants.py:156
+#: simplesanction/constants.py:153
 msgid "How long do you want to tempmute {member.display_name} ({member.id}) in {channel.mention}? (Type `cancel` to cancel.)"
 msgstr "Jak długo chcesz tempmute {member.display_name} ({member.id}) w {channel.mention}? (Wpisz `cancel`, aby anulować.)"
 
-#: simplesanction\constants.py:159
+#: simplesanction/constants.py:156
 msgid "Why do you want to tempmute {member.display_name} ({member.id}) in {channel.mention} during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Dlaczego chcesz tempmute {member.display_name} ({member.id}) w {channel.mention} podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:162
+#: simplesanction/constants.py:159
 msgid "Do you really want to tempmute {member.display_name} ({member.id}) in {channel.mention} during {duration}? (Type `cancel` to cancel or `not` to none.)"
 msgstr "Czy naprawdę chcesz tempmute {member.display_name} ({member.id}) w {channel.mention} podczas {duration}? (Wpisz `cancel`, aby anulować lub `not`, aby nie anulować.)"
 
-#: simplesanction\constants.py:165
+#: simplesanction/constants.py:162
 msgid "The member {member.display_name} ({member.id}) has been tempmuted in {channel.mention} and will be unmuted in {duration}."
 msgstr "Członek {member.display_name} ({member.id}) został wyciszony w {channel.mention} i zostanie wyciszony w {duration}."
 
-#: simplesanction\simplesanction.py:48
+#: simplesanction/simplesanction.py:47
 msgid "You're not allowed to execute the `[p]sanction` command in this channel."
 msgstr "Na tym kanale nie można wykonywać polecenia `[p]sanction`."
 
-#: simplesanction\simplesanction.py:56
+#: simplesanction/simplesanction.py:57
 #, docstring
 msgid "A cog to sanction members, with buttons!"
 msgstr "Tryb do sankcjonowania członków, z przyciskami!"
 
-#: simplesanction\simplesanction.py:201
+#: simplesanction/simplesanction.py:135
+#, docstring
+msgid "Configure SimpleSanction for your server."
+msgstr ""
+
+#: simplesanction/simplesanction.py:157
 #, docstring
 msgid "\n"
-"        - Sanction a member quickly and easily.\n\n"
+"        Sanction a member quickly and easily.\n"
+"\n"
+"        All arguments are optional and will be requested during the action if necessary. You must specify the parameters in this order.\n"
+"\n"
+"        Parameters:\n"
+"        - `user`: Server member.\t\t\t    Who is the user concerned?\n"
+"        - `confirmation`: True or False.\t\tConfirm the action directly. (Default is the recorded value)\n"
+"        - `show_author`: True or False.\t\t\tDo you want the bot to show in its embeds who is the author of the command/sanction? (Default is the recorded value)\n"
+"        - `finish_message`: True or False.\t\tDo you want the bot to show an embed just before the action summarising the action and giving the sanctioned user and the reason? (Default is the recorded value)\n"
+"        - `fake_action`: True or False.\t\t    Do you want the command to do everything as usual, but (unintentionally) forget to execute the action?\n"
+"        - `duration`: Duration. (5d, 8h, 1m...)\tIf you choose a TempBan, TempMute or TempMuteChanne, this value will be used for the duration of that action.\n"
+"        - `reason`: Text.\t\t\t\t        The reason for this action. (`not` to not specify one, unless the reason has been made falcutative in the parameters)\n"
+"\n"
+"        Short version: [p]sanction\n"
+"        Long version:  [p]sanction 10 @member true true true true true true 3d Spam.\n"
+"        "
+msgstr ""
+
+#: simplesanction/simplesanction.py:202
+#, docstring
+msgid "\n"
+"        - Sanction a member quickly and easily.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 0 @member`\n"
 "        - `[p]sanction 0 @member What are these roles?`\n"
 "        - `[p]sanction 0 012345678987654321`\n"
 "        "
 msgstr "\n"
-"        - Szybkie i łatwe nakładanie sankcji na użytkownika.\n\n"
+"        - Szybkie i łatwe nakładanie sankcji na użytkownika.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sankcja 0 @członek`\n"
 "        - `[p]sankcja 0 @członek Jakie są te role? `\n"
 "        - `[p]sankcja 0 012345678987654321`\n"
 "        "
 
-#: simplesanction\simplesanction.py:236
+#: simplesanction/simplesanction.py:237
 #, docstring
 msgid "\n"
-"         - ℹ️ Show informations about a member.\n\n"
+"         - ℹ️ Show information about a member.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 1 @member`: UserInfo for no reason.\n"
 "        - `[p]sanction 1 @member What are these roles?`: UserInfo for the reason \"What are these roles?\".\n"
 "        - `[p]sanction 1 012345678987654321`: UserInfo with the ID provided.\n"
 "        "
-msgstr "\n"
-"         - ℹ️ Wyświetla informacje o użytkowniku.\n\n"
-"        Przykłady:\n"
-"        - `[p]sanction 1 @member`: UserInfo bez powodu.\n"
-"        - `[p]sanction 1 @member What are these roles?`: UserInfo dla powodu \"Jakie są te role?\".\n"
-"        - `[p]sanction 1 012345678987654321`: UserInfo z podanym identyfikatorem.\n"
-"        "
+msgstr ""
 
-#: simplesanction\simplesanction.py:272
+#: simplesanction/simplesanction.py:273
 #, docstring
 msgid "\n"
-"         - ⚠️ Add a simple warning on a member.\n\n"
+"         - ⚠️ Add a simple warning on a member.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 2 @member not`: Warn for no reason.\n"
 "        - `[p]sanction 2 @member Insults`: Warn for the reason \"Insults\".\n"
 "        - `[p]sanction 2 012345678987654321 Advertising`: Warn the user with the ID provided.\n"
 "        "
 msgstr "\n"
-"         - ⚠️ Dodaje proste ostrzeżenie dla członka.\n\n"
+"         - ⚠️ Dodaje proste ostrzeżenie dla członka.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 2 @member not`: Ostrzeżenie bez powodu.\n"
 "        - `[p]sanction 2 @member Insults`: Ostrzeżenie z powodu \"Obelgi\".\n"
 "        - `[p]sankcja 2 012345678987654321 Reklama`: Ostrzega użytkownika o podanym ID.\n"
 "        "
 
-#: simplesanction\simplesanction.py:307
+#: simplesanction/simplesanction.py:308
 #, docstring
 msgid "\n"
-"         - 🔨 Ban a member from this server.\n\n"
-"        It won't delete messages by default.\n\n"
+"         - 🔨 Ban a member from this server.\n"
+"\n"
+"        It won't delete messages by default.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 3 @member not`: Ban for no reason.\n"
 "        - `[p]sanction 3 @member Insults`: Ban for the reason \"Insults\".\n"
 "        - `[p]sanction 3 012345678987654321 Advertising`: Ban the user with the ID provided.\n"
 "        "
 msgstr "\n"
-"         - Zbanowanie użytkownika na tym serwerze.\n\n"
-"        Domyślnie nie usuwa wiadomości.\n\n"
+"         - Zbanowanie użytkownika na tym serwerze.\n"
+"\n"
+"        Domyślnie nie usuwa wiadomości.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 3 @member not`: Ban bez powodu.\n"
 "        - `[p]sanction 3 @member Insults`: Ban za powód \"Obelgi\".\n"
 "        - `[p]sanction 3 012345678987654321 Advertising`: Ban dla użytkownika z podanym ID.\n"
 "        "
 
-#: simplesanction\simplesanction.py:344
+#: simplesanction/simplesanction.py:345
 #, docstring
 msgid "\n"
-"         - 🔂 SoftBan a member from this server.\n\n"
-"        This means that the user will be banned and immediately unbanned, so it will purge their messages in a period, in all channels.\n\n"
+"         - 🔂 SoftBan a member from this server.\n"
+"\n"
+"        This means that the user will be banned and immediately unbanned, so it will purge their messages in a period, in all channels.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 4 @member not`: SoftBan for no reason\n"
 "        - `[p]sanction 4 @member Insults`: SoftBan for the reason \"Insults\"\n"
 "        - `[p]sanction 4 012345678987654321 Advertising`: SoftBan the user with the ID provided.\n"
 "        "
 msgstr "\n"
-"         - SoftBan użytkownika z tego serwera.\n\n"
-"        Oznacza to, że użytkownik zostanie zbanowany i natychmiast odbanowany, co spowoduje wyczyszczenie jego wiadomości we wszystkich kanałach.\n\n"
+"         - SoftBan użytkownika z tego serwera.\n"
+"\n"
+"        Oznacza to, że użytkownik zostanie zbanowany i natychmiast odbanowany, co spowoduje wyczyszczenie jego wiadomości we wszystkich kanałach.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 4 @member not`: SoftBan bez powodu\n"
 "        - `[p]sanction 4 @member Insults`: SoftBan z powodu \"Obelgi\"\n"
 "        - `[p]sankcja 4 012345678987654321 Reklama`: SoftBan użytkownika z podanym ID.\n"
 "        "
 
-#: simplesanction\simplesanction.py:382
+#: simplesanction/simplesanction.py:383
 #, docstring
 msgid "\n"
-"         - 💨 TempBan a member from this server.\n\n"
+"         - 💨 TempBan a member from this server.\n"
+"\n"
 "        It won't delete messages by default.\n"
-"        If you want to perform a temporary ban, provide the time before the reason.\n\n"
+"        If you want to perform a temporary ban, provide the time before the reason.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 5 @member not`: Ban for no reason.\n"
 "        - `[p]sanction 5 @member 7d Insults`: 7 days ban for the reason \"Insults\".\n"
 "        - `[p]sanction 5 012345678987654321 Advertising`: Ban the user with the ID provided.\n"
 "        "
 msgstr "\n"
-"         - TempBan członka z tego serwera.\n\n"
+"         - TempBan członka z tego serwera.\n"
+"\n"
 "        Domyślnie nie usuwa wiadomości.\n"
-"        Jeśli chcesz wykonać tymczasowy ban, podaj czas przed powodem.\n\n"
+"        Jeśli chcesz wykonać tymczasowy ban, podaj czas przed powodem.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 5 @member not`: Ban bez powodu.\n"
 "        - `[p]sanction 5 @member 7d Insults`: 7-dniowy ban z powodu \"Obelg\".\n"
 "        - `[p]sanction 5 012345678987654321 Advertising`: Ban dla użytkownika z podanym ID.\n"
 "        "
 
-#: simplesanction\simplesanction.py:420
+#: simplesanction/simplesanction.py:421
 #, docstring
 msgid "\n"
-"         - 👢 Kick a member from this server.\n\n"
+"         - 👢 Kick a member from this server.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 6 @member not`: Kick for no reason.\n"
 "        - `[p]sanction 6 @member Insults`: Kick for the reason \"Insults\".\n"
 "        - `[p]sanction 6 012345678987654321 Advertising`: Kick the user with the ID provided.\n"
 "        "
 msgstr "\n"
-"         - Wykop członka z tego serwera.\n\n"
+"         - Wykop członka z tego serwera.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 6 @member not`: Kopnięcie bez powodu.\n"
 "        - `[p]sanction 6 @member Insults`: Wyrzucenie z powodu \"Obelgi\".\n"
 "        - `[p]sanction 6 012345678987654321 Advertising`: Kopnięcie użytkownika z podanym identyfikatorem.\n"
 "        "
 
-#: simplesanction\simplesanction.py:455
+#: simplesanction/simplesanction.py:456
 #, docstring
 msgid "\n"
-"         - 🔇 Mute a member in all channels, including voice channels.\n\n"
+"         - 🔇 Mute a member in all channels, including voice channels.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 7 @member not`: Infinite mute for no reason.\n"
 "        - `[p]sanction 7 @member Spam`:Infinite  mute for the reason \"Spam\".\n"
 "        - `[p]sanction 7 @member Advertising`: Infinite mute for the reason \"Advertising\".\n"
 "        "
 msgstr "\n"
-"         - Wyciszenie członka we wszystkich kanałach, w tym w kanałach głosowych.\n\n"
+"         - Wyciszenie członka we wszystkich kanałach, w tym w kanałach głosowych.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 7 @member not`: Nieskończone wyciszenie bez powodu.\n"
 "        - `[p]sanction 7 @member Spam`: Nieskończone wyciszenie z powodu \"Spam\".\n"
 "        - `[p]sankcja 7 @member Advertising`: Nieskończone wyciszenie z powodu \"Reklama\".\n"
 "        "
 
-#: simplesanction\simplesanction.py:490
+#: simplesanction/simplesanction.py:491
 #, docstring
 msgid "\n"
-"         - 👊 Mute a member in this channel.\n\n"
+"         - 👊 Mute a member in this channel.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 8 @member not`: Infinite mute for no reason.\n"
 "        - `[p]sanction 8 @member Spam`: Infinite mute for the reason \"Spam\".\n"
 "        - `[p]sanction 8 @member Advertising`: Infinite mute for the reason \"Advertising\".\n"
 "        "
 msgstr "\n"
-"         - Wyciszenie użytkownika na tym kanale.\n\n"
+"         - Wyciszenie użytkownika na tym kanale.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 8 @member not`: Nieskończone wyciszenie bez powodu.\n"
 "        - `[p]sanction 8 @member Spam`: Nieskończone wyciszenie z powodu \"Spam\".\n"
 "        - `[p]sankcja 8 @member Advertising`: Nieskończone wyciszenie z powodu \"Reklama\".\n"
 "        "
 
-#: simplesanction\simplesanction.py:526
+#: simplesanction/simplesanction.py:527
 #, docstring
 msgid "\n"
-"         - ⏳ TempMute a member in all channels, including voice channels.\n\n"
-"        You can set a timed mute by providing a valid time before the reason.\n\n"
+"         - ⏳ TempMute a member in all channels, including voice channels.\n"
+"\n"
+"        You can set a timed mute by providing a valid time before the reason.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 9 @member 30m not`: 30 minutes mute for no reason.\n"
 "        - `[p]sanction 9 @member 5h Spam`: 5 hours mute for the reason \"Spam\".\n"
 "        - `[p]sanction 9 @member 3d Advertising`: 3 days mute for the reason \"Advertising\".\n"
 "        "
 msgstr "\n"
-"         - TempMute członka we wszystkich kanałach, w tym w kanałach głosowych.\n\n"
-"        Można ustawić wyciszenie czasowe, podając prawidłowy czas przed podaniem przyczyny.\n\n"
+"         - TempMute członka we wszystkich kanałach, w tym w kanałach głosowych.\n"
+"\n"
+"        Można ustawić wyciszenie czasowe, podając prawidłowy czas przed podaniem przyczyny.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 9 @member 30m not`: 30 minut wyciszenia bez podania przyczyny.\n"
 "        - `[p]sanction 9 @member 5h Spam`: 5 godzin wyciszenia z powodu \"Spam\".\n"
 "        - `[p]sankcja 9 @member 3d Reklama`: 3 dni wyciszenia z powodu \"Reklama\".\n"
 "        "
 
-#: simplesanction\simplesanction.py:564
+#: simplesanction/simplesanction.py:565
 #, docstring
 msgid "\n"
-"         - ⌛ TempMute a member in this channel.\n\n"
-"        You can set a timed mute by providing a valid time before the reason.\n\n"
+"         - ⌛ TempMute a member in this channel.\n"
+"\n"
+"        You can set a timed mute by providing a valid time before the reason.\n"
+"\n"
 "        Examples:\n"
 "        - `[p]sanction 10 @member 30m not`: 30 minutes mute for no reason.\n"
 "        - `[p]sanction 10 @member 5h Spam`: 5 hours mute for the reason \"Spam\".\n"
 "        - `[p]sanction 10 @member 3d Advertising`: 3 days mute for the reason \"Advertising\".\n"
 "        "
 msgstr "\n"
-"         - TempMute członka w tym kanale.\n\n"
-"        Można ustawić wyciszenie czasowe, podając prawidłowy czas przed podaniem przyczyny.\n\n"
+"         - TempMute członka w tym kanale.\n"
+"\n"
+"        Można ustawić wyciszenie czasowe, podając prawidłowy czas przed podaniem przyczyny.\n"
+"\n"
 "        Przykłady:\n"
 "        - `[p]sanction 10 @member 30m not`: 30 minut wyciszenia bez podania przyczyny.\n"
 "        - `[p]sanction 10 @member 5h Spam`: 5 godzin wyciszenia z powodu \"Spam\".\n"
 "        - `[p]sankcja 10 @member 3d Reklama`: 3 dni wyciszenia z powodu \"Reklama\".\n"
 "        "
 
-#: simplesanction\simplesanction.py:606 simplesanction\types.py:89
-#: simplesanction\types.py:103 simplesanction\types.py:146
-#: simplesanction\types.py:151
+#: simplesanction/simplesanction.py:607 simplesanction/types.py:88
+#: simplesanction/types.py:103 simplesanction/types.py:146
+#: simplesanction/types.py:151
 msgid "The reason was not given."
 msgstr "Powód nie został podany."
 
-#: simplesanction\simplesanction.py:610 simplesanction\view.py:99
+#: simplesanction/simplesanction.py:611 simplesanction/view.py:100
 msgid "Sanction Member"
 msgstr "Członek sankcji"
 
-#: simplesanction\simplesanction.py:611
+#: simplesanction/simplesanction.py:612
 msgid "Which member do you want to sanction? (Type `cancel` to cancel.)"
 msgstr "Którego członka chcesz ukarać? (Wpisz `cancel`, aby anulować.)"
 
-#: simplesanction\simplesanction.py:629 simplesanction\types.py:125
-#: simplesanction\types.py:148
+#: simplesanction/simplesanction.py:630 simplesanction/types.py:125
+#: simplesanction/types.py:148
 msgid "Timed out, please try again."
 msgstr "Czas minął, proszę spróbować ponownie."
 
-#: simplesanction\types.py:65
+#: simplesanction/types.py:64
 msgid "The cog `{cog_required}` is not loaded. Please load it, with the command `{prefix}load {cog_required_lowered}`."
 msgstr "Tryb `{cog_required}` nie jest załadowany. Należy go załadować poleceniem `{prefix}load {cog_required_lowered}`."
 
-#: simplesanction\types.py:82
+#: simplesanction/types.py:81
 msgid "The sanction duration."
 msgstr "Czas trwania sankcji."
 
-#: simplesanction\types.py:173
+#: simplesanction/types.py:173
 msgid "This cog allows you to easily sanction a server member.\n"
 "Member mention: {member.mention} - Member ID: {member.id}"
 msgstr "Ten tryb pozwala łatwo usankcjonować członka serwera.\n"
 "Wzmianka o członku: {member.mention} - Identyfikator członka: {member.id}"
 
-#: simplesanction\types.py:197
+#: simplesanction/types.py:197
 msgid "\n"
 "*The command may have failed. If so, an error will be displayed below.*"
 msgstr "\n"
 "*Polecenie mogło się nie powieść. Jeśli tak, poniżej zostanie wyświetlony błąd.*"
 
-#: simplesanction\types.py:203 simplesanction\view.py:125
+#: simplesanction/types.py:201 simplesanction/view.py:127
 msgid "Reason:"
 msgstr "Uzasadnienie:"
 
-#: simplesanction\types.py:208 simplesanction\types.py:214
-#: simplesanction\view.py:128
+#: simplesanction/types.py:206 simplesanction/types.py:212
+#: simplesanction/view.py:131
 msgid "Duration:"
 msgstr "Czas trwania:"
 
-#: simplesanction\types.py:215
+#: simplesanction/types.py:213
 msgid "Infinity"
 msgstr "Infinity"
 
-#: simplesanction\types.py:238
+#: simplesanction/types.py:236
 msgid "This command doesn't exist."
 msgstr "To polecenie nie istnieje."
 
-#: simplesanction\types.py:243
+#: simplesanction/types.py:241
 msgid "You can't execute this command, in this context."
 msgstr "Nie można wykonać tego polecenia w tym kontekście."
 
-#: simplesanction\view.py:101
+#: simplesanction/view.py:69
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: simplesanction/view.py:103
 msgid "This tool allows you to easily sanction a server member.\n"
 "Member mention: {member.mention} - Member ID: {member.id}"
 msgstr "To narzędzie pozwala na łatwe ukaranie członka serwera.\n"
 "Wzmianka o członku: {member.mention} - Identyfikator członka: {member.id}"
 
-#: simplesanction\view.py:135
+#: simplesanction/view.py:139
 msgid "You are using this command in Fake mode, so no action will be taken, but I will pretend it is the case."
 msgstr "Używasz tego polecenia w trybie Fake, więc żadne działanie nie zostanie podjęte, ale będę udawać, że tak jest."
-

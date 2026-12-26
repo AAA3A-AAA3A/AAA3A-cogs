@@ -17,209 +17,292 @@ msgstr ""
 "X-Crowdin-File-ID: 247\n"
 "Language: el_GR\n"
 
-#: temproles\temproles.py:39
+#: temproles/temproles.py:41
 #, docstring
-msgid "A cog to assign temporary roles to users, expiring after a set time!"
-msgstr "Ένα γρανάζι για την ανάθεση προσωρινών ρόλων σε χρήστες, οι οποίοι λήγουν μετά από ένα καθορισμένο χρονικό διάστημα!"
+msgid "A cog to assign temporary roles to users, expiring after a set duration!"
+msgstr ""
 
-#: temproles\temproles.py:158 temproles\temproles.py:244
-#: temproles\temproles.py:302 temproles\temproles.py:347
-#: temproles\temproles.py:431
+#: temproles/temproles.py:164 temproles/temproles.py:355
+#: temproles/temproles.py:418 temproles/temproles.py:471
+#: temproles/temproles.py:496
 msgid "Temp Roles"
 msgstr "Προσωρινοί ρόλοι"
 
-#: temproles\temproles.py:159
+#: temproles/temproles.py:165
 msgid "Temp Role {temp_role.mention} ({temp_role.id}) has been automatically unassigned from {member.mention} ({member.id})."
 msgstr "Ο προσωρινός ρόλος {temp_role.mention} ({temp_role.id}) αποδεσμεύτηκε αυτόματα από το {member.mention} ({member.id})."
 
-#: temproles\temproles.py:189
+#: temproles/temproles.py:223 temproles/temproles.py:765
+msgid "Joining Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:224
+msgid "Joining Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:268 temproles/temproles.py:827
+msgid "Auto Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:269
+msgid "Auto Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:280
+#, docstring
+msgid "Assign TempRoles roles to users, expiring after a set time."
+msgstr ""
+
+#: temproles/temproles.py:288
+msgid "You can't assign this role to this member, due to the Discord role hierarchy."
+msgstr "Δεν μπορείτε να εκχωρήσετε αυτόν τον ρόλο σε αυτό το μέλος, λόγω της ιεραρχίας ρόλων του Discord."
+
+#: temproles/temproles.py:292
+msgid "You can't manage a role higher than or equal to your top role."
+msgstr ""
+
+#: temproles/temproles.py:305
 #, docstring
 msgid "Assign/Add a TempRole to a member, for a specified duration."
 msgstr "Ανάθεση/προσθήκη ενός TempRole σε ένα μέλος, για καθορισμένη διάρκεια."
 
-#: temproles\temproles.py:198
+#: temproles/temproles.py:314
 msgid "This role is already a TempRole of this member. Do you want to edit the duration?\n"
 "Currently, this Temp Role expires {timestamp}."
 msgstr "Αυτός ο ρόλος είναι ήδη ένας TempRole αυτού του μέλους. Θέλετε να επεξεργαστείτε τη διάρκεια;\n"
 "Επί του παρόντος, αυτός ο προσωρινός ρόλος λήγει {timestamp}."
 
-#: temproles\temproles.py:206
+#: temproles/temproles.py:328
 msgid "This member already has {role.mention} ({role.id})."
 msgstr "Αυτό το μέλος έχει ήδη {role.mention} ({role.id})."
 
-#: temproles\temproles.py:212
-msgid "This role cannot be assigned due to the Discord role hierarchy."
-msgstr "Αυτός ο ρόλος δεν μπορεί να εκχωρηθεί λόγω της ιεραρχίας ρόλων του Discord."
+#: temproles/temproles.py:331
+msgid "This role can't be assigned."
+msgstr ""
 
-#: temproles\temproles.py:220
-msgid "You can't assign this role to this member, due to the Discord role hierarchy."
-msgstr "Δεν μπορείτε να εκχωρήσετε αυτόν τον ρόλο σε αυτό το μέλος, λόγω της ιεραρχίας ρόλων του Discord."
-
-#: temproles\temproles.py:226 temproles\temproles.py:285
+#: temproles/temproles.py:337 temproles/temproles.py:401
 msgid "The time set is way too high, consider setting something reasonable."
 msgstr "Ο καθορισμένος χρόνος είναι πολύ υψηλός, σκεφτείτε να ορίσετε κάτι λογικό."
 
-#: temproles\temproles.py:245 temproles\temproles.py:253
+#: temproles/temproles.py:356 temproles/temproles.py:369
 msgid "Self "
 msgstr "Αυτο "
 
-#: temproles\temproles.py:246
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Ο προσωρινός ρόλος {role.mention} ({role.id}) έχει ανατεθεί στο {member.mention} ({member.id}) από το {author.mention} ({author.id}). Λήγει στο {time_string}."
+#: temproles/temproles.py:357
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:254
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Ο προσωρινός ρόλος {role.mention} ({role.id}) έχει εκχωρηθεί στο {member.mention} ({member.id}). Λήγει **στο {time_string}** ({timestamp})."
+#: temproles/temproles.py:370
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:275
+#: temproles/temproles.py:392
 #, docstring
 msgid "Edit a TempRole for a member, for a specified duration."
 msgstr "Επεξεργασία ενός TempRole για ένα μέλος, για καθορισμένη διάρκεια."
 
-#: temproles\temproles.py:279
+#: temproles/temproles.py:395
 msgid "This role isn't a TempRole of this member."
 msgstr "Αυτός ο ρόλος δεν είναι TempRole αυτού του μέλους."
 
-#: temproles\temproles.py:303
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Ο προσωρινός ρόλος {role.mention} ({role.id}) έχει επεξεργαστεί για το {member.mention} ({member.id}) από το {author.mention} ({author.id}). Λήγει στο {time_string}."
+#: temproles/temproles.py:419
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:310
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Ο προσωρινός ρόλος {role.mention} ({role.id}) έχει επεξεργαστεί για {member.mention} ({member.id}). Λήγει **στο {time_string}** ({timestamp})."
+#: temproles/temproles.py:431
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:326
+#: temproles/temproles.py:450
 #, docstring
 msgid "Unassign/Remove a TempRole from a member."
 msgstr "Ακύρωση/αφαίρεση ενός TempRole από ένα μέλος."
 
-#: temproles\temproles.py:330
+#: temproles/temproles.py:453
 msgid "This role isn't a temprole of this member."
 msgstr "Αυτός ο ρόλος δεν αποτελεί πρότυπο αυτού του μέλους."
 
-#: temproles\temproles.py:348
+#: temproles/temproles.py:472
 msgid "TempRole {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id}) by {author.mention} ({author.id})."
 msgstr "Το TempRole {role.mention} ({role.id}) έχει αποδεσμευτεί από το {member.mention} ({member.id}) από το {author.mention} ({author.id})."
 
-#: temproles\temproles.py:355
+#: temproles/temproles.py:479
 msgid "Temp Role {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id})."
 msgstr "Ο προσωρινός ρόλος {role.mention} ({role.id}) έχει αποδεσμευτεί από τον ρόλο {member.mention} ({member.id})."
 
-#: temproles\temproles.py:370
+#: temproles/temproles.py:494
 #, docstring
 msgid "List active Temp Roles on this server, for optional specified member and/or role."
 msgstr "Λίστα ενεργών ρόλων Temp σε αυτόν τον διακομιστή, για προαιρετικά καθορισμένο μέλος ή/και ρόλο."
 
-#: temproles\temproles.py:373
+#: temproles/temproles.py:502
 msgid "This member has this Temp Role."
 msgstr "Αυτό το μέλος έχει αυτόν τον Προσωρινό Ρόλο."
 
-#: temproles\temproles.py:375
+#: temproles/temproles.py:504
 msgid "This member hasn't this Temp Role."
 msgstr "Αυτό το μέλος δεν έχει αυτόν τον Προσωρινό Ρόλο."
 
-#: temproles\temproles.py:378
+#: temproles/temproles.py:511
 msgid "This member hasn't any Temp Roles."
 msgstr "Αυτό το μέλος δεν έχει κανέναν Προσωρινό Ρόλο."
 
-#: temproles\temproles.py:380
-msgid "This member has these Temp Roles: {temp_roles}."
-msgstr "Αυτό το μέλος έχει τους εξής προσωρινούς ρόλους: {temp_roles}."
-
-#: temproles\temproles.py:399
+#: temproles/temproles.py:531
 msgid "No members have this Temp Role."
 msgstr "Κανένα μέλος δεν έχει αυτόν τον Προσωρινό Ρόλο."
 
-#: temproles\temproles.py:401
-msgid "These members have this Temp Role: {temp_roles_members}."
-msgstr "Αυτά τα μέλη έχουν αυτόν τον προσωρινό ρόλο: {temp_roles_members}."
-
-#: temproles\temproles.py:426
+#: temproles/temproles.py:556
 msgid "No active Temp Roles on this server."
 msgstr "Δεν υπάρχουν ενεργοί ρόλοι Temp σε αυτόν τον διακομιστή."
 
-#: temproles\temproles.py:442
+#: temproles/temproles.py:568
+#, docstring
+msgid "List active Temp Roles for yourself."
+msgstr ""
+
+#: temproles/temproles.py:578
 #, docstring
 msgid "Set the logs channel for Temp Roles."
 msgstr "Ορίστε το κανάλι καταγραφής για τους ρόλους Temp."
 
-#: temproles\temproles.py:445
+#: temproles/temproles.py:581
 msgid "Logs channel unset."
 msgstr "Καταγράφει κανάλι μη ρυθμισμένο."
 
-#: temproles\temproles.py:449
+#: temproles/temproles.py:585
 msgid "I need of the `embed_links` permission in the logs channel."
 msgstr "Χρειάζομαι την άδεια `embed_links` στο κανάλι των αρχείων καταγραφής."
 
-#: temproles\temproles.py:452
+#: temproles/temproles.py:588
 msgid "Logs channel set."
 msgstr "Σετ καναλιών καταγραφής."
 
-#: temproles\temproles.py:463
+#: temproles/temproles.py:599
 #, docstring
-msgid "Add an allowed self Temp Role.\n\n"
+msgid "Add an allowed self Temp Role.\n"
+"\n"
 "        **Parameters:**\n"
-"        - `min_time`: The minimum time for the self temp role. `none` to disable. Defaults is 1 day.\n"
-"        - `max_time`: The minimum time for the self temp role. `none` to disable. Defaults is 365 days.\n"
+"        - `min_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 1 day.\n"
+"        - `max_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 365 days.\n"
 "        "
-msgstr "Προσθέστε έναν επιτρεπόμενο αυτο-Ρόλο Temp.\n\n"
-"        **Παράμετροι:**\n"
-"        - `min_time`: Ο ελάχιστος χρόνος για τον προσωρινό ρόλο self. `none` για απενεργοποίηση. Οι προεπιλογές είναι 1 ημέρα.\n"
-"        - `max_time`: Ο ελάχιστος χρόνος για το ρόλο self temp. `none` για απενεργοποίηση. Οι προεπιλογές είναι 365 ημέρες.\n"
-"        "
+msgstr ""
 
-#: temproles\temproles.py:473
+#: temproles/temproles.py:607 temproles/temproles.py:726
+#: temproles/temproles.py:788
 msgid "The role {role.mention} ({role.id}) cannot be assigned due to the Discord role hierarchy."
 msgstr "Ο ρόλος {role.mention} ({role.id}) δεν μπορεί να εκχωρηθεί λόγω της ιεραρχίας των ρόλων του Discord."
 
-#: temproles\temproles.py:480
+#: temproles/temproles.py:614
 msgid "This role is already an allowed self temp role."
 msgstr "Αυτός ο ρόλος είναι ήδη ένας επιτρεπόμενος ρόλος self temp."
 
-#: temproles\temproles.py:487
+#: temproles/temproles.py:621
 msgid "Allowed self Temp Role added."
 msgstr "Επιτρεπόμενος αυτοπροσδιορισμός Προστέθηκε ο ρόλος Temp."
 
-#: temproles\temproles.py:492
+#: temproles/temproles.py:626
 #, docstring
 msgid "Remove an allowed self Temp Role."
 msgstr "Αφαίρεση ενός επιτρεπόμενου ρόλου Temp."
 
-#: temproles\temproles.py:496
+#: temproles/temproles.py:629
 msgid "This role isn't an allowed self temp role."
 msgstr "Αυτός ο ρόλος δεν είναι ένας επιτρεπόμενος ρόλος αυτοπροσωποποίησης."
 
-#: temproles\temproles.py:500
+#: temproles/temproles.py:632
 msgid "Allowed self Temp Role removed."
 msgstr "Επιτρέπεται αυτοαπαλλαγή Ρόλος Temp καταργήθηκε."
 
-#: temproles\temproles.py:506
+#: temproles/temproles.py:642
 #, docstring
 msgid "Assign/Add an allowed self Temp Role to yourself, for a specified duration."
 msgstr "Αναθέστε/προσθέστε έναν επιτρεπόμενο προσωρινό ρόλο στον εαυτό σας, για μια καθορισμένη διάρκεια."
 
-#: temproles\temproles.py:511
+#: temproles/temproles.py:647
 msgid "This role isn't an allowed self Temp Role on this server."
 msgstr "Αυτός ο ρόλος δεν είναι ένας επιτρεπόμενος ρόλος self Temp σε αυτόν τον διακομιστή."
 
-#: temproles\temproles.py:519
-msgid "The time for this role must be greater than {min_time_string}."
-msgstr "Ο χρόνος για τον ρόλο αυτό πρέπει να είναι μεγαλύτερος από {min_time_string}."
+#: temproles/temproles.py:655
+msgid "The duration for this role must be greater than {min_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:529
-msgid "The time for this role must be less than {max_time_string}."
-msgstr "Ο χρόνος για τον ρόλο αυτό πρέπει να είναι μικρότερος από {max_time_string}."
+#: temproles/temproles.py:665
+msgid "The duration for this role must be less than {max_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:537 temproles\temproles.py:544
+#: temproles/temproles.py:673 temproles/temproles.py:680
 #, docstring
 msgid "Unassign/Remove an allowed self Temp Role from yourself."
 msgstr "Ακυρώστε/αφαιρέστε έναν επιτρεπόμενο αυτορυθμιζόμενο προσωρινό ρόλο από τον εαυτό σας."
 
-#: temproles\temproles.py:539
+#: temproles/temproles.py:675
 msgid "You can't remove this role from yourself."
 msgstr "Δεν μπορείτε να αφαιρέσετε αυτόν τον ρόλο από τον εαυτό σας."
 
-#: temproles\temproles.py:567
+#: temproles/temproles.py:703
 msgid "Self Temp Roles"
 msgstr "Ρόλοι Self Temp"
 
+#: temproles/temproles.py:718
+#, docstring
+msgid "Add a joining Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:732
+msgid "This role is already a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:739
+#, docstring
+msgid "Remove a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:742
+msgid "This role isn't a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:749
+#, docstring
+msgid "List the joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:752
+msgid "No joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:780
+#, docstring
+msgid "Add an auto Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:794
+msgid "This role is already an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:801
+#, docstring
+msgid "Remove an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:804
+msgid "This role isn't an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:811
+#, docstring
+msgid "List the auto Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:814
+msgid "No auto Temp Roles."
+msgstr ""

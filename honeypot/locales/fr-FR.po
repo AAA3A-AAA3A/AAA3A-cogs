@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+#: honeypot/honeypot.py:21
+#, docstring
+msgid "Create a channel at the top of the server to attract self bots/scammers and notify/mute/kick/ban them immediately!"
+msgstr "Créez un salon en haut du serveur pour attirer les self-bots et les arnaqueurs, puis soyez averti, rendez-les muets, expulsez-les ou bannissez-les immédiatement !"
+
+#: honeypot/honeypot.py:119
+msgid "Honeypot — Self Bot/Scammer Detected!"
+msgstr "Honeypot — Self-bot ou arnaqueur détecté !"
+
+#: honeypot/honeypot.py:139
+msgid "**Failed:** The mute role is not set or doesn't exist anymore."
+msgstr "**Échec :** le rôle muet n'est pas défini ou n'existe plus."
+
+#: honeypot/honeypot.py:148
+msgid "**Failed:** An error occurred while trying to take action against the member:\n"
+msgstr "**Échec :** une erreur est survenue en tentant d'agir contre le membre :\n"
+
+#: honeypot/honeypot.py:162
+msgid "Action:"
+msgstr "Action :"
+
+#: honeypot/honeypot.py:165
+msgid "The member has been muted."
+msgstr "Le membre a été rendu muet."
+
+#: honeypot/honeypot.py:168
+msgid "The member has been kicked."
+msgstr "Le membre a été expulsé."
+
+#: honeypot/honeypot.py:170
+msgid "The member has been banned."
+msgstr "Le membre a été banni."
+
+#: honeypot/honeypot.py:194
+#, docstring
+msgid "Set the honeypot settings. Only the server owner can use this command for security reasons."
+msgstr "Configurer le honeypot. Pour des raisons de sécurité, seul le propriétaire du serveur peut utiliser cette commande."
+
+#: honeypot/honeypot.py:199
+#, docstring
+msgid "Create the honeypot channel."
+msgstr "Créer le salon honeypot."
+
+#: honeypot/honeypot.py:206
+msgid "The honeypot channel already exists: {honeypot_channel.mention} ({honeypot_channel.id})."
+msgstr "Le salon honeypot existe déjà : {honeypot_channel.mention} ({honeypot_channel.id})."
+
+#: honeypot/honeypot.py:230
+msgid "⚠️ DO NOT POST HERE! ⚠️"
+msgstr "⚠️ NE PUBLIEZ RIEN ICI ! ⚠️"
+
+#: honeypot/honeypot.py:231
+msgid "An action will be immediately taken against you if you send a message in this channel."
+msgstr "Une sanction sera immédiatement appliquée si vous envoyez un message dans ce salon."
+
+#: honeypot/honeypot.py:237
+msgid "What not to do?"
+msgstr "Que ne pas faire ?"
+
+#: honeypot/honeypot.py:238
+msgid "Do not send any messages in this channel."
+msgstr "N'envoyez aucun message dans ce salon."
+
+#: honeypot/honeypot.py:242
+msgid "What WILL happen?"
+msgstr "Que va-t-il se passer ?"
+
+#: honeypot/honeypot.py:243
+msgid "An action will be taken against you."
+msgstr "Une sanction sera appliquée contre vous."
+
+#: honeypot/honeypot.py:249
+msgid "## ⚠️ WARNING ⚠️"
+msgstr "## ⚠️ ATTENTION ⚠️"
+
+#: honeypot/honeypot.py:255
+msgid "The honeypot channel has been set to {honeypot_channel.mention} ({honeypot_channel.id}). You can now start attracting self bots/scammers!\n"
+"Please make sure to enable the cog and set the logs channel, the action to take, the role to ping (and the mute role) if you haven't already."
+msgstr "Le salon honeypot a été défini sur {honeypot_channel.mention} ({honeypot_channel.id}). Vous pouvez maintenant attirer les self-bots et les arnaqueurs !\n"
+"Pensez à activer le cog et à définir le salon des journaux, l'action à appliquer, le rôle à mentionner (et le rôle muet), si ce n'est pas déjà fait."

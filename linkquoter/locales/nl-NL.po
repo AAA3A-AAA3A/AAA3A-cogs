@@ -17,65 +17,90 @@ msgstr ""
 "X-Crowdin-File-ID: 316\n"
 "Language: nl_NL\n"
 
-#: linkquoter\converters.py:45 linkquoter\converters.py:57
+#: linkquoter/converters.py:47 linkquoter/converters.py:59
 msgid "Can't read messages in {channel.mention}."
 msgstr "Kan geen berichten lezen in {channel.mention}."
 
-#: linkquoter\converters.py:49
+#: linkquoter/converters.py:51
 msgid "Can't read message history in {channel.mention}."
 msgstr "Kan de berichtgeschiedenis niet lezen in {channel.mention}."
 
-#: linkquoter\converters.py:65
+#: linkquoter/converters.py:67
 msgid "I can only quote messages from servers."
 msgstr "Ik kan alleen berichten van servers citeren."
 
-#: linkquoter\converters.py:69
+#: linkquoter/converters.py:71
 msgid "Messages from NSFW channels cannot be quoted in non-NSFW channels."
 msgstr "Berichten uit NSFW-kanalen kunnen niet geciteerd worden in niet-NSFW-kanalen."
 
-#: linkquoter\converters.py:82
+#: linkquoter/converters.py:84
 msgid "This server is not opted in to quote messages from other servers."
 msgstr "Deze server is niet aangemeld om berichten van andere servers te citeren."
 
-#: linkquoter\converters.py:86
+#: linkquoter/converters.py:88
 msgid "That server is not opted in to allow its messages to be quoted in other servers."
 msgstr "Die server is niet aangemeld om zijn berichten te laten citeren in andere servers."
 
-#: linkquoter\converters.py:95
+#: linkquoter/converters.py:97
 msgid "You don't have permission to read messages in that channel."
 msgstr "Je hebt geen toestemming om berichten in dat kanaal te lezen."
 
-#: linkquoter\linkquoter.py:56
+#: linkquoter/linkquoter.py:35
+msgid "Jump to Message!"
+msgstr ""
+
+#: linkquoter/linkquoter.py:46
+msgid "Linked by {invoker.display_name}"
+msgstr ""
+
+#: linkquoter/linkquoter.py:55
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: linkquoter/linkquoter.py:80
 #, docstring
 msgid "Quote any Discord message from its link!"
 msgstr "Citeer een Discord bericht vanaf de link!"
 
-#: linkquoter\linkquoter.py:218
+#: linkquoter/linkquoter.py:248
 msgid "{author.display_name} said..."
 msgstr "{author.display_name} zei..."
 
-#: linkquoter\linkquoter.py:244
+#: linkquoter/linkquoter.py:266
+msgid "*NSFW* "
+msgstr ""
+
+#: linkquoter/linkquoter.py:273
 msgid "Attachments:"
 msgstr "Bijlagen:"
 
-#: linkquoter\linkquoter.py:255
+#: linkquoter/linkquoter.py:290
 msgid "Stickers:"
 msgstr "Stickers:"
 
-#: linkquoter\linkquoter.py:267
+#: linkquoter/linkquoter.py:308
 msgid "Replying to:"
 msgstr "Beantwoorden:"
 
-#: linkquoter\linkquoter.py:268
+#: linkquoter/linkquoter.py:309
 msgid "Click to view attachments."
 msgstr "Klik om bijlagen te bekijken."
 
-#: linkquoter\linkquoter.py:337
+#: linkquoter/linkquoter.py:333
+#, docstring
+msgid "Quote a message from a link."
+msgstr ""
+
+#: linkquoter/linkquoter.py:378
+#, docstring
+msgid "Commands to configure LinkQuoter."
+msgstr ""
+
+#: linkquoter/linkquoter.py:383
 #, docstring
 msgid "Migrate config from LinkQuoter by Phen."
 msgstr "Migreer config van LinkQuoter door Phen."
 
-#: linkquoter\linkquoter.py:362
+#: linkquoter/linkquoter.py:408
 msgid "Data successfully migrated from LinkQuoter by Phen."
 msgstr "Gegevens succesvol gemigreerd van LinkQuoter door Phen."
-

@@ -17,26 +17,39 @@ msgstr ""
 "X-Crowdin-File-ID: 237\n"
 "Language: fr_FR\n"
 
-#: recipes\recipes.py:33
+#: recipes/recipes.py:34
 #, docstring
 msgid "A cog to search and show a cooking recipe!"
-msgstr "Un rouage pour rechercher et afficher une recette de cuisine !"
+msgstr "Un cog pour rechercher et afficher une recette de cuisine !"
 
-#: recipes\recipes.py:140 recipes\recipes.py:158
+#: recipes/recipes.py:156
+#, docstring
+msgid "Show a recipe of Food52, from a query."
+msgstr "Afficher une recette de Food52 à partir d'une recherche."
+
+#: recipes/recipes.py:159 recipes/recipes.py:182
 msgid "No recipe found."
 msgstr "Aucune recette n'a été trouvée."
 
-#: recipes\recipes.py:146
+#: recipes/recipes.py:165
 msgid "Error in parsing the response.\n"
 "{error}"
 msgstr "Erreur dans l'analyse de la réponse.\n"
 "{error}"
 
-#: recipes\recipes.py:163
+#: recipes/recipes.py:179
+#, docstring
+msgid "Search cooking recipes on Food52, from a query."
+msgstr "Chercher des recettes de cuisine sur Food52 à partir d'une recherche."
+
+#: recipes/recipes.py:187
 msgid "View results on Food52"
 msgstr "Voir les résultats sur Food52"
 
-#: recipes\view.py:47
+#: recipes/view.py:48
 msgid "View recipe on Food52"
 msgstr "Voir la recette sur Food52"
 
+#: recipes/view.py:63
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."

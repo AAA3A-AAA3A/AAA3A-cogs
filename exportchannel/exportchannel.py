@@ -251,7 +251,11 @@ class ExportChannel(Cog):
             messages=[message],
         )
         message = await ctx.send(
-            _(RESULT_MESSAGE).format(channel=message.channel, count_messages=count_messages),
+            _(RESULT_MESSAGE).format(
+                mode=mode,
+                channel=message.channel,
+                count_messages=count_messages,
+            ),
             file=file,
         )
         if mode == "html":

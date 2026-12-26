@@ -2,90 +2,99 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-11 22:17+0200\n"
+"POT-Creation-Date: 2026-12-25 12:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: redgettext 3.4.2\n"
+"Generated-By: redgettext 4.0.0\n"
 
-#: passwordsgenerator\passwordsgenerator.py:24
+#: passwordsgenerator/passwordsgenerator.py:32
 #, docstring
 msgid ""
 "Generate random and possibly easier to remember passwords with specific "
 "requirements!"
 msgstr ""
 
-#: passwordsgenerator\passwordsgenerator.py:72
+#: passwordsgenerator/passwordsgenerator.py:72
+msgid "No word matches these lengths."
+msgstr ""
+
+#: passwordsgenerator/passwordsgenerator.py:89
 msgid "Generated Password"
 msgstr ""
 
-#: passwordsgenerator\passwordsgenerator.py:81
+#: passwordsgenerator/passwordsgenerator.py:98
 msgid "Length:"
 msgstr ""
 
-#: passwordsgenerator\passwordsgenerator.py:85
+#: passwordsgenerator/passwordsgenerator.py:102
 msgid "Strength:"
 msgstr ""
 
-#: passwordsgenerator\view.py:47
+#: passwordsgenerator/passwordsgenerator.py:118
+#, docstring
+msgid "Generate a random password."
+msgstr ""
+
+#: passwordsgenerator/view.py:47
 msgid "Ephemeral"
 msgstr ""
 
-#: passwordsgenerator\view.py:48 passwordsgenerator\view.py:205
+#: passwordsgenerator/view.py:48 passwordsgenerator/view.py:212
 msgid "Lengths"
 msgstr ""
 
-#: passwordsgenerator\view.py:49
+#: passwordsgenerator/view.py:49
 msgid "Include Characters"
 msgstr ""
 
-#: passwordsgenerator\view.py:50
+#: passwordsgenerator/view.py:50
 msgid "Hashes"
 msgstr ""
 
-#: passwordsgenerator\view.py:79
+#: passwordsgenerator/view.py:79
 msgid "Easy to Remember"
 msgstr ""
 
-#: passwordsgenerator\view.py:82
+#: passwordsgenerator/view.py:82
 msgid "Upper Characters"
 msgstr ""
 
-#: passwordsgenerator\view.py:87
+#: passwordsgenerator/view.py:87
 msgid "Lower Characters"
 msgstr ""
 
-#: passwordsgenerator\view.py:92
+#: passwordsgenerator/view.py:92
 msgid "Digits"
 msgstr ""
 
-#: passwordsgenerator\view.py:97
+#: passwordsgenerator/view.py:97
 msgid "Special Characters"
 msgstr ""
 
-#: passwordsgenerator\view.py:114
+#: passwordsgenerator/view.py:114
 msgid "Random"
 msgstr ""
 
-#: passwordsgenerator\view.py:127
+#: passwordsgenerator/view.py:127
 msgid "You are not allowed to use this interaction."
 msgstr ""
 
-#: passwordsgenerator\view.py:189
+#: passwordsgenerator/view.py:196
 msgid "Password Hashes:"
 msgstr ""
 
-#: passwordsgenerator\view.py:243
+#: passwordsgenerator/view.py:250
 msgid "You must enter a valid number."
 msgstr ""
 
-#: passwordsgenerator\view.py:248
+#: passwordsgenerator/view.py:256
 msgid "The value must be positive."
 msgstr ""
 
-#: passwordsgenerator\view.py:253
+#: passwordsgenerator/view.py:262
 msgid "The value must be less than 100."
 msgstr ""

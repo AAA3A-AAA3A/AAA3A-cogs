@@ -17,26 +17,30 @@ msgstr ""
 "X-Crowdin-File-ID: 88\n"
 "Language: el_GR\n"
 
-#: ip\ip.py:23
+#: ip/ip.py:22
 #, docstring
 msgid "A cog to get the ip address  of the bot's host machine!"
 msgstr "Ένα γρανάζι για να λαμβάνετε τη διεύθυνση ip του υπολογιστή-ξενιστή του bot!"
 
-#: ip\ip.py:67
+#: ip/ip.py:71
+#, docstring
+msgid "Commands group for Ip."
+msgstr ""
+
+#: ip/ip.py:75
 #, docstring
 msgid "Get the ip address of the bot's host machine."
 msgstr "Λαμβάνετε τη διεύθυνση ip του κεντρικού υπολογιστή του bot."
 
-#: ip\ip.py:72
+#: ip/ip.py:77
 msgid "The ip address of your bot is `{ip}`."
 msgstr "Η διεύθυνση ip του bot σας είναι \"{ip}\"."
 
-#: ip\ip.py:76
+#: ip/ip.py:81
 #, docstring
 msgid "Get the ip address website of the bot's host machine."
 msgstr "Λάβετε τον ιστότοπο με τη διεύθυνση ip του μηχανήματος υποδοχής του bot."
 
-#: ip\ip.py:83
+#: ip/ip.py:85
 msgid "The Administrator Panel website is http://{ip}:{port}/."
 msgstr "Ο δικτυακός τόπος του πίνακα διαχειριστών είναι http://{ip}:{port}/."
-

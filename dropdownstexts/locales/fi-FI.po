@@ -17,128 +17,134 @@ msgstr ""
 "X-Crowdin-File-ID: 158\n"
 "Language: fi_FI\n"
 
-#: dropdownstexts\converters.py:64
+#: dropdownstexts/converters.py:68
 msgid "Dropdown Text must be an `emoji`, followed by a `label` and a `text_or_message`, separated by either `;`, `,`, `|`, or `-`."
 msgstr "Pudotusvalikon tekstin on oltava `emoji`, jota seuraa `label` ja `text_or_message`, erotettuna joko `;`, `,`, `|` tai `-`."
 
-#: dropdownstexts\dropdownstexts.py:28
+#: dropdownstexts/dropdownstexts.py:27
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "Minun on oltava viestin kirjoittaja. Voit käyttää AAA3A:n EmbedUtils-ohjelmaa sellaisen lähettämiseen."
 
-#: dropdownstexts\dropdownstexts.py:37
+#: dropdownstexts/dropdownstexts.py:36
 #, docstring
 msgid "A cog to have dropdowns-texts!"
 msgstr "Hammasratas, jolla on pudotusvalikot - tekstit!"
 
-#: dropdownstexts\dropdownstexts.py:139
+#: dropdownstexts/dropdownstexts.py:141
 msgid "This message is not in Config."
 msgstr "Tämä viesti ei ole Configissa."
 
-#: dropdownstexts\dropdownstexts.py:143
+#: dropdownstexts/dropdownstexts.py:145
 msgid "This option is not in Config."
 msgstr "Tämä vaihtoehto ei ole Configissa."
 
-#: dropdownstexts\dropdownstexts.py:187
+#: dropdownstexts/dropdownstexts.py:176
+#, docstring
+msgid "Group of commands to use DropdownsTexts."
+msgstr ""
+
+#: dropdownstexts/dropdownstexts.py:188
 #, docstring
 msgid "Add a dropdown-text for a message."
 msgstr "Lisää pudotusteksti viestille."
 
-#: dropdownstexts\dropdownstexts.py:195 dropdownstexts\dropdownstexts.py:265
+#: dropdownstexts/dropdownstexts.py:196 dropdownstexts/dropdownstexts.py:267
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to see the messages in that channel."
 msgstr "Minulla ei ole riittäviä oikeuksia kanavaan, jossa määrittämäsi viesti sijaitsee.\n"
 "Tarvitsen oikeudet nähdäkseni kyseisen kanavan viestit."
 
-#: dropdownstexts\dropdownstexts.py:204
+#: dropdownstexts/dropdownstexts.py:205
 msgid "The emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: dropdownstexts\dropdownstexts.py:211 dropdownstexts\dropdownstexts.py:284
+#: dropdownstexts/dropdownstexts.py:212 dropdownstexts/dropdownstexts.py:286
 msgid "This message already has components."
 msgstr "Tässä viestissä on jo komponentteja."
 
-#: dropdownstexts\dropdownstexts.py:215 dropdownstexts\dropdownstexts.py:288
+#: dropdownstexts/dropdownstexts.py:216 dropdownstexts/dropdownstexts.py:290
 msgid "I can't do more than 25 dropdown-texts for one message."
 msgstr "En voi tehdä enempää kuin 25 pudotustekstiä yhteen viestiin."
 
-#: dropdownstexts\dropdownstexts.py:253
+#: dropdownstexts/dropdownstexts.py:255
 #, docstring
 msgid "Add dropdown-texts for a message."
 msgstr "Lisää pudotustekstejä viestiin."
 
-#: dropdownstexts\dropdownstexts.py:256
+#: dropdownstexts/dropdownstexts.py:258
 msgid "You have not specified any valid dropdown-text."
 msgstr "Et ole määritellyt kelvollista pudotustekstiä."
 
-#: dropdownstexts\dropdownstexts.py:277
+#: dropdownstexts/dropdownstexts.py:279
 msgid "An emoji you selected seems invalid. Check that it is an emoji. If you have Nitro, you may have used a custom emoji from another server."
 msgstr "Valitsemasi emoji vaikuttaa virheelliseltä. Tarkista, että se on emoji. Jos sinulla on Nitro, olet saattanut käyttää muokatun emojin toisesta palvelimesta."
 
-#: dropdownstexts\dropdownstexts.py:327
+#: dropdownstexts/dropdownstexts.py:330
 #, docstring
-msgid "Remove a dropdown-text for a message.\n\n"
+msgid "Remove a dropdown-text for a message.\n"
+"\n"
 "        Use `[p]dropdownstexts list <message>` to find the config identifier.\n"
 "        "
-msgstr "Poista pudotusteksti viestistä.\n\n"
+msgstr "Poista pudotusteksti viestistä.\n"
+"\n"
 "        Käytä `[p]dropdownstexts list <message>` löytääksesi konfiguraatiotunnisteen.\n"
 "        "
 
-#: dropdownstexts\dropdownstexts.py:334 dropdownstexts\dropdownstexts.py:360
+#: dropdownstexts/dropdownstexts.py:337 dropdownstexts/dropdownstexts.py:363
 msgid "No dropdown-texts is configured for this message."
 msgstr "Tälle viestille ei ole määritetty pudotustekstejä."
 
-#: dropdownstexts\dropdownstexts.py:338
+#: dropdownstexts/dropdownstexts.py:341
 msgid "I wasn't watching for this dropdown-text on this message."
 msgstr "En ollut tarkkana tämän viestin pudotustekstin suhteen."
 
-#: dropdownstexts\dropdownstexts.py:352
+#: dropdownstexts/dropdownstexts.py:355
 msgid "Dropdowns-buttons cleared for this message."
 msgstr "Pudotusvalikot-painikkeet poistettu tämän viestin osalta."
 
-#: dropdownstexts\dropdownstexts.py:356
+#: dropdownstexts/dropdownstexts.py:359
 #, docstring
 msgid "Clear a dropdown-texts for a message."
 msgstr "Tyhjennä viestin pudotusvalikon tekstit."
 
-#: dropdownstexts\dropdownstexts.py:368
+#: dropdownstexts/dropdownstexts.py:371
 msgid "Dropdown-texts cleared for this message."
 msgstr "Pudotustekstit poistettu tämän viestin osalta."
 
-#: dropdownstexts\dropdownstexts.py:373
+#: dropdownstexts/dropdownstexts.py:376
 #, docstring
 msgid "List all dropdowns-texts of this server or display the settings for a specific one."
 msgstr "Luetteloi kaikki tämän palvelimen pudotustekstit tai näytä tietyn palvelimen asetukset."
 
-#: dropdownstexts\dropdownstexts.py:381
+#: dropdownstexts/dropdownstexts.py:384
 msgid "No dropdown-text is configured for this message."
 msgstr "Tälle viestille ei ole määritetty pudotustekstiä."
 
-#: dropdownstexts\dropdownstexts.py:387
+#: dropdownstexts/dropdownstexts.py:390
 msgid "No dropdowns-texts in this server."
 msgstr "Tällä palvelimella ei ole pudotustekstejä."
 
-#: dropdownstexts\dropdownstexts.py:389
+#: dropdownstexts/dropdownstexts.py:392
 msgid "Dropdowns Texts"
 msgstr "Pudotusvalikot Tekstit"
 
-#: dropdownstexts\dropdownstexts.py:390
+#: dropdownstexts/dropdownstexts.py:393
 msgid "There is {len_dropdowns_texts} dropdowns texts in this server."
 msgstr "Tällä palvelimella on {len_dropdowns_texts} pudotettavat tekstit."
 
-#: dropdownstexts\dropdownstexts.py:401
+#: dropdownstexts/dropdownstexts.py:404
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "Viestin hyppylinkki: {message_jump_link}\n"
 
-#: dropdownstexts\dropdownstexts.py:422
+#: dropdownstexts/dropdownstexts.py:425
 #, docstring
 msgid "Clear all dropdowns-texts for a guild."
 msgstr "Tyhjennä kaikki killan pudotusvalikot."
 
-#: dropdownstexts\dropdownstexts.py:424
+#: dropdownstexts/dropdownstexts.py:427
 msgid "All dropdowns-texts purged."
 msgstr "Kaikki pudotustekstit puhdistettu."
 
-#: dropdownstexts\dropdownstexts.py:456
+#: dropdownstexts/dropdownstexts.py:461
 msgid "Select an option."
 msgstr "Valitse vaihtoehto."
-

@@ -17,48 +17,76 @@ msgstr ""
 "X-Crowdin-File-ID: 92\n"
 "Language: pt_BR\n"
 
-#: memberprefix\memberprefix.py:20
+#: memberprefix/memberprefix.py:21
 #, docstring
 msgid "A cog to allow a member to choose custom prefixes, just for them!"
 msgstr "Uma engrenagem para permitir a um membro escolher prefixos personalizados, só para eles!"
 
-#: memberprefix\memberprefix.py:160
+#: memberprefix/memberprefix.py:153
+#, docstring
+msgid "Sets [botname]'s prefix(es) for you only.\n"
+"        Warning: This is not additive. It will replace all current prefixes.\n"
+"        The real prefixes will no longer work for you.\n"
+"\n"
+"        **Examples:**\n"
+"            - `[p]memberprefix !`\n"
+"            - `[p]memberprefix \"! \"` - Quotes are needed to use spaces in prefixes.\n"
+"            - `[p]memberprefix ! ? .` - Sets multiple prefixes.\n"
+"        **Arguments:**\n"
+"            - `<prefixes...>` - The prefixes the bot will respond for you only.\n"
+"        "
+msgstr "Define o(s) prefixo(s) do [botname] só para você.\n"
+"Atenção: isso não é cumulativo. Vai substituir todos os prefixos atuais.\n"
+"Os prefixos originais não vão mais funcionar pra você.\n"
+"\n"
+"**Exemplos:**\n"
+"    - `[p]memberprefix !`\n"
+"    - `[p]memberprefix \"! \"` - É preciso usar aspas para incluir espaços nos prefixos.\n"
+"    - `[p]memberprefix ! ? .` - Define vários prefixos.\n"
+"**Argumentos:**\n"
+"    - `<prefixes...>` - Os prefixos aos quais o bot vai responder só para você."
+
+#: memberprefix/memberprefix.py:166
 msgid "You now use this server or global prefixes."
 msgstr "Utiliza agora este servidor ou prefixos globais."
 
-#: memberprefix\memberprefix.py:164
+#: memberprefix/memberprefix.py:170
 msgid "A prefix is above the maximal length (25 characters).\n"
 "This is possible for global or per-server prefixes, but not for per-member prefixes."
 msgstr "Um prefixo está acima do comprimento máximo (25 caracteres).\n"
 "Isto é possível para os prefixos globais ou por servidor, mas não para os prefixos por membro."
 
-#: memberprefix\memberprefix.py:170
+#: memberprefix/memberprefix.py:176
 msgid "Prefixes cannot start with `/`, as it conflicts with Discord's slash commands."
 msgstr "Os prefixos não podem começar com `/`, uma vez que entram em conflito com os comandos de corte da Discord."
 
-#: memberprefix\memberprefix.py:175
+#: memberprefix/memberprefix.py:181
 msgid "Prefix for you only set. You can use current prefixes or mention the bot to invoke a command, or reset your prefixes with the same command if you forget them."
 msgstr "Prefixo para si apenas definido. Pode utilizar os prefixos actuais ou mencionar o bot para invocar um comando, ou repor os seus prefixos com o mesmo comando se se esquecer deles."
 
-#: memberprefix\memberprefix.py:181
+#: memberprefix/memberprefix.py:187
 msgid "Prefixes for you only set. You can use current prefixes or mention the bot to invoke a command, or reset your prefixes with the same command if you forget them."
 msgstr "Os prefixos só são definidos por si. Pode utilizar os prefixos actuais ou mencionar o bot para invocar um comando, ou repor os seus prefixos com o mesmo comando se se esquecer deles."
 
-#: memberprefix\memberprefix.py:196
+#: memberprefix/memberprefix.py:196
+#, docstring
+msgid "Configure MemberPrefix."
+msgstr "Configure o MemberPrefix."
+
+#: memberprefix/memberprefix.py:205
 #, docstring
 msgid "Clear prefixes for a specified member in a specified server."
 msgstr "Limpa os prefixos de um membro especificado num servidor especificado."
 
-#: memberprefix\memberprefix.py:198
+#: memberprefix/memberprefix.py:207
 msgid "Prefixes cleared for this member in this guild."
 msgstr "Prefixos autorizados para este membro neste grémio."
 
-#: memberprefix\memberprefix.py:202
+#: memberprefix/memberprefix.py:211
 #, docstring
 msgid "Clear all members prefixes for a specified server."
 msgstr "Limpa todos os prefixos de membros de um servidor especificado."
 
-#: memberprefix\memberprefix.py:204
+#: memberprefix/memberprefix.py:213
 msgid "All members prefixes purged in this guild."
 msgstr "Os prefixos de todos os membros são eliminados neste grémio."
-

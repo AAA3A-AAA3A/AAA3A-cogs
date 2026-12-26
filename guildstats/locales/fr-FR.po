@@ -17,393 +17,433 @@ msgstr ""
 "X-Crowdin-File-ID: 271\n"
 "Language: fr_FR\n"
 
-#: guildstats\guildstats.py:68
+#: guildstats/guildstats.py:69
 msgid "No member/category/text channel/voice channel found."
-msgstr "Aucun membre/catégorie/canal texte/canal voix n'a été trouvé."
+msgstr "Aucun membre, catégorie, salon textuel ou salon vocal trouvé."
 
-#: guildstats\guildstats.py:74
+#: guildstats/guildstats.py:75
 #, docstring
 msgid "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!"
-msgstr "Un cog pour générer des images avec des messages et des statistiques vocales, pour les membres, les rôles, les guildes, les catégories, les canaux textuels, les canaux vocaux et les activités !"
+msgstr "Un cog pour générer des images de statistiques de messages et de vocal, pour les membres, les rôles, les serveurs, les catégories, les salons textuels, les salons vocaux et les activités !"
 
-#: guildstats\guildstats.py:2944
+#: guildstats/guildstats.py:3248
 msgid "Role {_object.name}"
 msgstr "Rôle {_object.name}"
 
-#: guildstats\guildstats.py:2951
+#: guildstats/guildstats.py:3256
 msgid "Guild Stats"
-msgstr "Statistiques de la guilde"
+msgstr "Statistiques du serveur"
 
-#: guildstats\guildstats.py:2966
+#: guildstats/guildstats.py:3275
 msgid "Messages Stats"
-msgstr "Messages Stats"
+msgstr "Statistiques des messages"
 
-#: guildstats\guildstats.py:2973
+#: guildstats/guildstats.py:3283
 msgid "Voice Stats"
 msgstr "Statistiques vocales"
 
-#: guildstats\guildstats.py:2979
+#: guildstats/guildstats.py:3291
 msgid "Activities Stats"
 msgstr "Statistiques sur les activités"
 
-#: guildstats\guildstats.py:2988
+#: guildstats/guildstats.py:3300
 msgid "Top Stats"
-msgstr "Top Stats"
+msgstr "Classements"
 
-#: guildstats\guildstats.py:2996
+#: guildstats/guildstats.py:3308
+msgid "Weekly Top Stats"
+msgstr "Meilleures statistiques de la semaine"
+
+#: guildstats/guildstats.py:3316
+msgid "Monthly Top Stats"
+msgstr "Meilleures statistiques du mois"
+
+#: guildstats/guildstats.py:3324
 msgid "Activity - {activity_name}"
 msgstr "Activité - {activity_name}"
 
-#: guildstats\guildstats.py:3008
+#: guildstats/guildstats.py:3336
 msgid "Category - {_object.name}"
 msgstr "Catégorie - {_object.name}"
 
-#: guildstats\guildstats.py:3094 guildstats\guildstats.py:3128
+#: guildstats/guildstats.py:3426 guildstats/guildstats.py:3460
 msgid "Created On"
 msgstr "Créé le"
 
-#: guildstats\guildstats.py:3109
+#: guildstats/guildstats.py:3441
 msgid "Joined On"
-msgstr "Joined On (en anglais)"
+msgstr "A rejoint le"
 
-#: guildstats\guildstats.py:3226 guildstats\guildstats.py:3904
-#: guildstats\guildstats.py:4746 guildstats\guildstats.py:4806
-#: guildstats\guildstats.py:4857 guildstats\guildstats.py:4874
-#: guildstats\guildstats.py:5337 guildstats\guildstats.py:5556
+#: guildstats/guildstats.py:3556 guildstats/guildstats.py:4271
+#: guildstats/guildstats.py:4333 guildstats/guildstats.py:5179
+#: guildstats/guildstats.py:5243 guildstats/guildstats.py:5298
+#: guildstats/guildstats.py:5315 guildstats/guildstats.py:5814
+#: guildstats/guildstats.py:6048
 msgid "Graphic"
 msgstr "Graphique"
 
-#: guildstats\guildstats.py:3291 guildstats\guildstats.py:4264
-#: guildstats\guildstats.py:4526 guildstats\guildstats.py:5205
-#: guildstats\guildstats.py:5424
+#: guildstats/guildstats.py:3620 guildstats/guildstats.py:4693
+#: guildstats/guildstats.py:4955 guildstats/guildstats.py:5676
+#: guildstats/guildstats.py:5910
 msgid "Contributors"
-msgstr "Les contributeurs"
+msgstr "Contributeurs"
 
-#: guildstats\guildstats.py:3499 guildstats\guildstats.py:5592
-#: guildstats\guildstats.py:5634
-msgid "Tracking data in this server for {interval_string}."
-msgstr "Données de suivi dans ce serveur pour {interval_string}."
-
-#: guildstats\guildstats.py:3508 guildstats\guildstats.py:5601
-#: guildstats\guildstats.py:5643
-msgid "Only {members_type} are taken into account."
-msgstr "Seul le site {members_type} est pris en compte."
-
-#: guildstats\guildstats.py:3640 guildstats\guildstats.py:3922
-#: guildstats\guildstats.py:4185 guildstats\guildstats.py:4447
-#: guildstats\guildstats.py:4891 guildstats\guildstats.py:5135
-#: guildstats\guildstats.py:5354
-msgid "Server Lookback"
-msgstr "Retour sur le serveur"
-
-#: guildstats\guildstats.py:3650 guildstats\guildstats.py:3933
-#: guildstats\guildstats.py:4901
-msgid "Text"
-msgstr "Texte"
-
-#: guildstats\guildstats.py:3661 guildstats\guildstats.py:3805
-#: guildstats\guildstats.py:3947 guildstats\guildstats.py:4765
-#: guildstats\guildstats.py:4912
+#: guildstats/guildstats.py:3686 guildstats/guildstats.py:3997
+#: guildstats/guildstats.py:4164 guildstats/guildstats.py:4376
+#: guildstats/guildstats.py:5198 guildstats/guildstats.py:5357
 msgid "Voice"
 msgstr "Voix"
 
-#: guildstats\guildstats.py:3674 guildstats\guildstats.py:3962
-#: guildstats\guildstats.py:4210 guildstats\guildstats.py:4765
-#: guildstats\guildstats.py:4925 guildstats\guildstats.py:5160
+#: guildstats/guildstats.py:3743 guildstats/guildstats.py:4012
+#: guildstats/guildstats.py:4391 guildstats/guildstats.py:4639
+#: guildstats/guildstats.py:5198 guildstats/guildstats.py:5372
+#: guildstats/guildstats.py:5622
 msgid "Messages"
 msgstr "Messages"
 
-#: guildstats\guildstats.py:3684 guildstats\guildstats.py:3729
-#: guildstats\guildstats.py:3973 guildstats\guildstats.py:4027
-#: guildstats\guildstats.py:4221 guildstats\guildstats.py:4275
-#: guildstats\guildstats.py:4483 guildstats\guildstats.py:4537
-#: guildstats\guildstats.py:4935 guildstats\guildstats.py:4980
-#: guildstats\guildstats.py:5170 guildstats\guildstats.py:5215
-#: guildstats\guildstats.py:5389 guildstats\guildstats.py:5434
+#: guildstats/guildstats.py:3834 guildstats/guildstats.py:6091
+#: guildstats/guildstats.py:6134
+msgid "Tracking data in this server for {interval_string}."
+msgstr "Données suivies sur ce serveur depuis {interval_string}."
+
+#: guildstats/guildstats.py:3844 guildstats/guildstats.py:6101
+#: guildstats/guildstats.py:6144
+msgid "Only {members_type} are taken into account."
+msgstr "Seuls les {members_type} sont pris en compte."
+
+#: guildstats/guildstats.py:3972 guildstats/guildstats.py:4351
+#: guildstats/guildstats.py:4614 guildstats/guildstats.py:4876
+#: guildstats/guildstats.py:5332 guildstats/guildstats.py:5597
+#: guildstats/guildstats.py:5831
+msgid "Server Lookback"
+msgstr "Période d'analyse du serveur"
+
+#: guildstats/guildstats.py:3983 guildstats/guildstats.py:4362
+#: guildstats/guildstats.py:5343
+msgid "Text"
+msgstr "Texte"
+
+#: guildstats/guildstats.py:4023 guildstats/guildstats.py:4077
+#: guildstats/guildstats.py:4402 guildstats/guildstats.py:4456
+#: guildstats/guildstats.py:4650 guildstats/guildstats.py:4704
+#: guildstats/guildstats.py:4912 guildstats/guildstats.py:4966
+#: guildstats/guildstats.py:5383 guildstats/guildstats.py:5437
+#: guildstats/guildstats.py:5633 guildstats/guildstats.py:5687
+#: guildstats/guildstats.py:5867 guildstats/guildstats.py:5921
 msgid "1d"
-msgstr "1d"
+msgstr "1j"
 
-#: guildstats\guildstats.py:3695 guildstats\guildstats.py:3740
-#: guildstats\guildstats.py:3987 guildstats\guildstats.py:4041
-#: guildstats\guildstats.py:4235 guildstats\guildstats.py:4289
-#: guildstats\guildstats.py:4497 guildstats\guildstats.py:4551
-#: guildstats\guildstats.py:4946 guildstats\guildstats.py:4991
-#: guildstats\guildstats.py:5181 guildstats\guildstats.py:5226
-#: guildstats\guildstats.py:5400 guildstats\guildstats.py:5445
+#: guildstats/guildstats.py:4037 guildstats/guildstats.py:4091
+#: guildstats/guildstats.py:4416 guildstats/guildstats.py:4470
+#: guildstats/guildstats.py:4664 guildstats/guildstats.py:4718
+#: guildstats/guildstats.py:4926 guildstats/guildstats.py:4980
+#: guildstats/guildstats.py:5397 guildstats/guildstats.py:5451
+#: guildstats/guildstats.py:5647 guildstats/guildstats.py:5701
+#: guildstats/guildstats.py:5881 guildstats/guildstats.py:5935
 msgid "7d"
-msgstr "7d"
+msgstr "7j"
 
-#: guildstats\guildstats.py:3706 guildstats\guildstats.py:3752
-#: guildstats\guildstats.py:4001 guildstats\guildstats.py:4055
-#: guildstats\guildstats.py:4249 guildstats\guildstats.py:4303
-#: guildstats\guildstats.py:4511 guildstats\guildstats.py:4565
-#: guildstats\guildstats.py:4957 guildstats\guildstats.py:5003
-#: guildstats\guildstats.py:5192 guildstats\guildstats.py:5238
-#: guildstats\guildstats.py:5411 guildstats\guildstats.py:5457
+#: guildstats/guildstats.py:4051 guildstats/guildstats.py:4105
+#: guildstats/guildstats.py:4430 guildstats/guildstats.py:4484
+#: guildstats/guildstats.py:4678 guildstats/guildstats.py:4732
+#: guildstats/guildstats.py:4940 guildstats/guildstats.py:4994
+#: guildstats/guildstats.py:5411 guildstats/guildstats.py:5465
+#: guildstats/guildstats.py:5661 guildstats/guildstats.py:5715
+#: guildstats/guildstats.py:5895 guildstats/guildstats.py:5949
 msgid "30d"
-msgstr "30d"
+msgstr "30j"
 
-#: guildstats\guildstats.py:3719 guildstats\guildstats.py:4016
-#: guildstats\guildstats.py:4472 guildstats\guildstats.py:4970
-#: guildstats\guildstats.py:5379
+#: guildstats/guildstats.py:4066 guildstats/guildstats.py:4445
+#: guildstats/guildstats.py:4901 guildstats/guildstats.py:5426
+#: guildstats/guildstats.py:5856
 msgid "Voice Activity"
 msgstr "Activité vocale"
 
-#: guildstats\guildstats.py:3782
+#: guildstats/guildstats.py:4135
 msgid "Server Ranks"
-msgstr "Classement des serveurs"
+msgstr "Rangs sur le serveur"
 
-#: guildstats\guildstats.py:3798 guildstats\guildstats.py:3811
+#: guildstats/guildstats.py:4155 guildstats/guildstats.py:4173
 msgid "No data."
 msgstr "Pas de données."
 
-#: guildstats\guildstats.py:3820
+#: guildstats/guildstats.py:4183
 msgid "Top Channels & Activity"
-msgstr "Principales chaînes et activités"
+msgstr "Salons et activités les plus actifs"
 
-#: guildstats\guildstats.py:4070 guildstats\guildstats.py:4822
-#: guildstats\guildstats.py:5018
-msgid "Top Members"
-msgstr "Principaux membres"
-
-#: guildstats\guildstats.py:4128 guildstats\guildstats.py:5076
-msgid "Top Channels"
-msgstr "Principales chaînes"
-
-#: guildstats\guildstats.py:4318 guildstats\guildstats.py:5272
-msgid "Top Messages Members"
-msgstr "Messages les plus importants Membres"
-
-#: guildstats\guildstats.py:4382
-msgid "Top Messages Channels"
-msgstr "Principaux canaux de messages"
-
-#: guildstats\guildstats.py:4580 guildstats\guildstats.py:5491
-msgid "Top Voice Members"
-msgstr "Membres de Top Voice"
-
-#: guildstats\guildstats.py:4644
-msgid "Top Voice Channels"
-msgstr "Principales chaînes vocales"
-
-#: guildstats\guildstats.py:4709
+#: guildstats/guildstats.py:4292 guildstats/guildstats.py:5138
 msgid "Top Activities (Applications)"
-msgstr "Principales activités (applications)"
+msgstr "Activités les plus fréquentes (applications)"
 
-#: guildstats\guildstats.py:4764
-msgid "Tope"
-msgstr "Tope"
+#: guildstats/guildstats.py:4499 guildstats/guildstats.py:5259
+#: guildstats/guildstats.py:5480
+msgid "Top Members"
+msgstr "Membres les plus actifs"
 
-#: guildstats\guildstats.py:4765
+#: guildstats/guildstats.py:4557 guildstats/guildstats.py:5538
+msgid "Top Channels"
+msgstr "Salons les plus actifs"
+
+#: guildstats/guildstats.py:4747 guildstats/guildstats.py:5749
+msgid "Top Messages Members"
+msgstr "Membres les plus actifs (messages)"
+
+#: guildstats/guildstats.py:4811
+msgid "Top Messages Channels"
+msgstr "Salons les plus actifs (messages)"
+
+#: guildstats/guildstats.py:5009 guildstats/guildstats.py:5983
+msgid "Top Voice Members"
+msgstr "Membres les plus actifs (vocal)"
+
+#: guildstats/guildstats.py:5073
+msgid "Top Voice Channels"
+msgstr "Salons vocaux les plus actifs"
+
+#: guildstats/guildstats.py:5197
+msgid "Top"
+msgstr "Classement"
+
+#: guildstats/guildstats.py:5198
 msgid "Members"
-msgstr "Les membres"
+msgstr "Membres"
 
-#: guildstats\guildstats.py:4765
+#: guildstats/guildstats.py:5198
 msgid "Channels"
-msgstr "Canaux"
+msgstr "Salons"
 
-#: guildstats\guildstats.py:5253 guildstats\guildstats.py:5472
+#: guildstats/guildstats.py:5730 guildstats/guildstats.py:5964
 msgid "Server Rank"
 msgstr "Rang du serveur"
 
-#: guildstats\guildstats.py:5764 guildstats\guildstats.py:5804
-#: guildstats\guildstats.py:5840 guildstats\guildstats.py:5866
-#: guildstats\guildstats.py:5892 guildstats\guildstats.py:5918
-#: guildstats\guildstats.py:5947 guildstats\guildstats.py:5980
-#: guildstats\guildstats.py:6010 guildstats\guildstats.py:6041
-#: guildstats\guildstats.py:6072 guildstats\guildstats.py:6105
-msgid "This cog is disabled in this guild. Administrators can enable it with the command `{prefix}guildstats enable`."
-msgstr "Ce cog est désactivé dans cette guilde. Les administrateurs peuvent l'activer avec la commande `{prefix}guildstats enable`."
+#: guildstats/guildstats.py:6261
+#, docstring
+msgid "Generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities."
+msgstr "Générez des images avec les statistiques de messages et de vocal, pour les membres, rôles, serveurs, catégories, salons textuels, salons vocaux et activités."
 
-#: guildstats\guildstats.py:5771 guildstats\guildstats.py:5811
-#: guildstats\guildstats.py:6112
+#: guildstats/guildstats.py:6270 guildstats/guildstats.py:6308
+#: guildstats/guildstats.py:6344 guildstats/guildstats.py:6370
+#: guildstats/guildstats.py:6396 guildstats/guildstats.py:6422
+#: guildstats/guildstats.py:6449 guildstats/guildstats.py:6482
+#: guildstats/guildstats.py:6510 guildstats/guildstats.py:6541
+#: guildstats/guildstats.py:6570 guildstats/guildstats.py:6597
+#: guildstats/guildstats.py:6626 guildstats/guildstats.py:6654
+#: guildstats/guildstats.py:6692
+msgid "This cog is disabled in this guild. Administrators can enable it with the command `{prefix}guildstats enable`."
+msgstr "Ce cog est désactivé sur ce serveur. Les administrateurs peuvent l'activer avec la commande `{prefix}guildstats enable`."
+
+#: guildstats/guildstats.py:6277 guildstats/guildstats.py:6315
+#: guildstats/guildstats.py:6661 guildstats/guildstats.py:6699
 msgid "This user is in the ignored users list (`{prefix}guildstats ignoreme`)."
 msgstr "Cet utilisateur est dans la liste des utilisateurs ignorés (`{prefix}guildstats ignoreme`)."
 
-#: guildstats\guildstats.py:5795
+#: guildstats/guildstats.py:6301
 #, docstring
 msgid "Display stats for a specified member."
 msgstr "Affiche les statistiques d'un membre spécifié."
 
-#: guildstats\guildstats.py:5831
+#: guildstats/guildstats.py:6335
 #, docstring
 msgid "Display stats for a specified role."
 msgstr "Affiche les statistiques pour un rôle spécifié."
 
-#: guildstats\guildstats.py:5859
+#: guildstats/guildstats.py:6363
 #, docstring
 msgid "Display stats for this guild."
-msgstr "Affiche les statistiques de cette guilde."
+msgstr "Affiche les statistiques de ce serveur."
 
-#: guildstats\guildstats.py:5885
+#: guildstats/guildstats.py:6389
 #, docstring
 msgid "Display stats for the messages in this guild."
-msgstr "Affiche les statistiques des messages de cette guilde."
+msgstr "Affiche les statistiques des messages de ce serveur."
 
-#: guildstats\guildstats.py:5911
+#: guildstats/guildstats.py:6415
 #, docstring
 msgid "Display stats for the voice in this guild."
-msgstr "Affiche les statistiques de la voix dans cette guilde."
+msgstr "Affiche les statistiques vocales de ce serveur."
 
-#: guildstats\guildstats.py:5936
+#: guildstats/guildstats.py:6440
 #, docstring
 msgid "Display stats for activities in this guild."
-msgstr "Affiche les statistiques des activités de cette guilde."
+msgstr "Affiche les statistiques des activités de ce serveur."
 
-#: guildstats\guildstats.py:5939 guildstats\guildstats.py:6064
-#: guildstats\guildstats.py:6097
+#: guildstats/guildstats.py:6442 guildstats/guildstats.py:6619
+#: guildstats/guildstats.py:6647 guildstats/guildstats.py:6685
 msgid "Activities stats are disabled on this bot."
 msgstr "Les statistiques d'activités sont désactivées sur ce bot."
 
-#: guildstats\guildstats.py:5968
+#: guildstats/guildstats.py:6470
 #, docstring
 msgid "Display stats for a specified category."
 msgstr "Affiche les statistiques pour une catégorie spécifiée."
 
-#: guildstats\guildstats.py:6001
+#: guildstats/guildstats.py:6503
 #, docstring
 msgid "Display stats for a specified channel."
-msgstr "Affiche les statistiques d'un canal spécifique."
+msgstr "Affiche les statistiques d'un salon précis."
 
-#: guildstats\guildstats.py:6015
+#: guildstats/guildstats.py:6515
 msgid "Threads aren't supported by this cog."
-msgstr "Les fils ne sont pas pris en charge par ce rouage."
+msgstr "Les fils ne sont pas pris en charge par ce cog."
 
-#: guildstats\guildstats.py:6032
+#: guildstats/guildstats.py:6532
 #, docstring
-msgid "Display top stats for voice/messages members/channels."
-msgstr "Afficher les statistiques les plus importantes pour les membres/canaux de voix/messages."
+msgid "Display top stats leaderboard for voice/messages members/channels."
+msgstr "Afficher le classement des membres et des salons, en vocal et en messages."
 
-#: guildstats\guildstats.py:6061
+#: guildstats/guildstats.py:6561
+#, docstring
+msgid "Display weekly stats leaderboard for voice/messages members/channels."
+msgstr "Afficher le classement hebdomadaire des membres et des salons, en vocal et en messages."
+
+#: guildstats/guildstats.py:6590
+#, docstring
+msgid "Display monthly stats leaderboard for voice/messages members/channels."
+msgstr "Afficher le classement mensuel des membres et des salons, en vocal et en messages."
+
+#: guildstats/guildstats.py:6617
 #, docstring
 msgid "Display stats for a specific activity in this guild."
-msgstr "Affiche les statistiques d'une activité spécifique dans cette guilde."
+msgstr "Affiche les statistiques d'une activité précise sur ce serveur."
 
-#: guildstats\guildstats.py:6092
+#: guildstats/guildstats.py:6645
+#, docstring
+msgid "Display stats for the activities of a specified member."
+msgstr "Afficher les statistiques des activités d'un membre donné."
+
+#: guildstats/guildstats.py:6681
 #, docstring
 msgid "Display graphic for members, roles guilds, text channels, voice channels and activities."
-msgstr "Affiche le graphique des membres, des guildes de rôles, des canaux textuels, des canaux vocaux et des activités."
+msgstr "Affiche un graphique pour les membres, les rôles, les serveurs, les salons textuels, les salons vocaux et les activités."
 
-#: guildstats\guildstats.py:6128
+#: guildstats/guildstats.py:6717
 #, docstring
 msgid "Asking GuildStats to ignore your actions."
 msgstr "Demander à GuildStats d'ignorer vos actions."
 
-#: guildstats\guildstats.py:6136
+#: guildstats/guildstats.py:6725
 msgid "You will no longer be seen by this cog and the data I held on you have been deleted."
 msgstr "Vous ne serez plus vu par ce cog et les données que je détenais sur vous ont été supprimées."
 
-#: guildstats\guildstats.py:6143
+#: guildstats/guildstats.py:6732
 msgid "You'll be seen again by this cog."
-msgstr "Vous serez revu par ce rouage."
+msgstr "Ce cog vous verra de nouveau."
 
-#: guildstats\guildstats.py:6148
+#: guildstats/guildstats.py:6737
 #, docstring
 msgid "Ignore or unignore a specific user."
-msgstr "Ignorer ou désignera un utilisateur spécifique."
+msgstr "Ignorer ou ne plus ignorer un utilisateur."
 
-#: guildstats\guildstats.py:6155
+#: guildstats/guildstats.py:6744
 msgid "{user.mention} ({user.id}) will no longer be seen by this cog, and their data has been deleted."
-msgstr "{user.mention} ({user.id}) ne seront plus vus par ce cog, et leurs données ont été supprimées."
+msgstr "{user.mention} ({user.id}) ne sera plus vu par ce cog, et ses données ont été supprimées."
 
-#: guildstats\guildstats.py:6164
+#: guildstats/guildstats.py:6753
 msgid "{user.mention} ({user.id}) will be seen again by this cog."
-msgstr "{user.mention} ({user.id}) sera revu par ce rouage."
+msgstr "Ce cog verra de nouveau {user.mention} ({user.id})."
 
-#: guildstats\guildstats.py:6171
+#: guildstats/guildstats.py:6760
 #, docstring
 msgid "Ignore or unignore a specific category."
-msgstr "Ignorer ou supprimer une catégorie spécifique."
+msgstr "Ignorer ou ne plus ignorer une catégorie."
 
-#: guildstats\guildstats.py:6179
+#: guildstats/guildstats.py:6768
 msgid "`{category.name}` ({category.id}) will now be ignored in stats (except for the specific category one)."
 msgstr "`{category.name}` ({category.id}) sera désormais ignoré dans les statistiques (à l'exception de la catégorie spécifique)."
 
-#: guildstats\guildstats.py:6187
+#: guildstats/guildstats.py:6776
 msgid "`{category.name}` ({category.id}) will no longer be ignored in stats."
 msgstr "`{category.name}` ({category.id}) ne sera plus ignoré dans les statistiques."
 
-#: guildstats\guildstats.py:6200
+#: guildstats/guildstats.py:6789
 #, docstring
 msgid "Ignore or unignore a specific channel."
-msgstr "Ignore ou désignera un canal spécifique."
+msgstr "Ignorer ou ne plus ignorer un salon."
 
-#: guildstats\guildstats.py:6206
+#: guildstats/guildstats.py:6795
 msgid "{channel.mention} ({channel.id}) will now be ignored in stats (except for the specific channel one)."
-msgstr "{channel.mention} ({channel.id}) sera désormais ignorée dans les statistiques (sauf pour le canal spécifique)."
+msgstr "{channel.mention} ({channel.id}) sera désormais ignoré dans les statistiques (sauf dans celles propres à ce salon)."
 
-#: guildstats\guildstats.py:6214
+#: guildstats/guildstats.py:6803
 msgid "{channel.mention} ({channel.id}) will no longer be ignored in stats."
 msgstr "{channel.mention} ({channel.id}) ne sera plus ignoré dans les statistiques."
 
-#: guildstats\guildstats.py:6222
+#: guildstats/guildstats.py:6811
 #, docstring
 msgid "Ignore or unignore a specific activity."
-msgstr "Ignorer ou désignera une activité spécifique."
+msgstr "Ignorer ou ne plus ignorer une activité."
 
-#: guildstats\guildstats.py:6230
+#: guildstats/guildstats.py:6819
 msgid "The activity `{activity_name}` will now be ignored in stats (except for the specific activity one)."
 msgstr "L'activité `{activity_name}` sera désormais ignorée dans les statistiques (sauf pour l'activité spécifique)."
 
-#: guildstats\guildstats.py:6238
+#: guildstats/guildstats.py:6827
 msgid "The activity `{activity_name}` will no longer be ignored in stats."
 msgstr "L'activité `{activity_name}` ne sera plus ignorée dans les statistiques."
 
-#: guildstats\guildstats.py:6246
+#: guildstats/guildstats.py:6835
 #, docstring
 msgid "Enable or disable activities stats."
 msgstr "Activer ou désactiver les statistiques sur les activités."
 
-#: guildstats\guildstats.py:6252
+#: guildstats/guildstats.py:6841
 #, docstring
 msgid "Enable or disable by default the cog in the bot guilds."
-msgstr "Activer ou désactiver par défaut le cog dans les guildes de bot."
+msgstr "Activer ou désactiver le cog par défaut sur les serveurs du bot."
 
-#: guildstats\guildstats.py:6258
+#: guildstats/guildstats.py:6847
 #, docstring
 msgid "Enable the cog in this guild/server."
-msgstr "Activer le cog dans cette guilde/serveur."
+msgstr "Activer le cog sur ce serveur."
 
-#: guildstats\guildstats.py:6262
+#: guildstats/guildstats.py:6851
 msgid "GuildStats already enabled in this guild/server."
-msgstr "GuildStats est déjà activé dans cette guilde/serveur."
+msgstr "GuildStats est déjà activé sur ce serveur."
 
-#: guildstats\guildstats.py:6265
+#: guildstats/guildstats.py:6854
 msgid "GuildStats enabled in this guild/server."
-msgstr "GuildStats activé dans cette guilde/serveur."
+msgstr "GuildStats activé sur ce serveur."
 
-#: guildstats\guildstats.py:6270
+#: guildstats/guildstats.py:6859
 #, docstring
 msgid "Disable the cog in this guild/server."
-msgstr "Désactiver le cog dans cette guilde/serveur."
+msgstr "Désactiver le cog sur ce serveur."
 
-#: guildstats\guildstats.py:6274
+#: guildstats/guildstats.py:6863
 msgid "GuildStats already disabled in this guild/server."
-msgstr "GuildStats est déjà désactivé dans cette guilde/serveur."
+msgstr "GuildStats est déjà désactivé sur ce serveur."
 
-#: guildstats\guildstats.py:6277
+#: guildstats/guildstats.py:6866
 msgid "GuildStats disabled in this guild/server."
-msgstr "GuildStats désactivé dans cette guilde/serveur."
+msgstr "GuildStats désactivé sur ce serveur."
 
-#: guildstats\guildstats.py:6283
+#: guildstats/guildstats.py:6872
 #, docstring
 msgid "Get an embed for check loop status."
-msgstr "Obtenir un embed pour vérifier l'état de la boucle."
+msgstr "Obtenir un embed pour vérifier l'état des boucles."
 
-#: guildstats\guildstats.py:6294
+#: guildstats/guildstats.py:6879
+#, docstring
+msgid "Purge old members data."
+msgstr "Purger les données des anciens membres."
+
+#: guildstats/guildstats.py:6913
 #, docstring
 msgid "Purge Config for the current guild."
-msgstr "Purge Config pour la guilde actuelle."
+msgstr "Purger la configuration du serveur actuel."
 
-#: guildstats\guildstats.py:6299
+#: guildstats/guildstats.py:6918
 msgid "All GuildStats data purged for this guild."
-msgstr "Toutes les données GuildStats sont purgées pour cette guilde."
+msgstr "Toutes les données GuildStats de ce serveur ont été purgées."
 
-#: guildstats\guildstats.py:6302
+#: guildstats/guildstats.py:6921
 msgid "All GuildStats activities data purged for this guild."
-msgstr "Toutes les données d'activités de GuildStats sont purgées pour cette guilde."
+msgstr "Toutes les données d'activités GuildStats de ce serveur ont été purgées."
 
-#: guildstats\guildstats.py:6321
+#: guildstats/guildstats.py:6940
 msgid "All GuildStats {_type} data purged for this guild."
-msgstr "Toutes les données de GuildStats {_type} sont purgées pour cette guilde."
+msgstr "Toutes les données {_type} de GuildStats de ce serveur ont été purgées."
 
+#: guildstats/view.py:91
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."

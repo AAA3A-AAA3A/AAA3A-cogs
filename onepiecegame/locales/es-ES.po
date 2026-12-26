@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: onepiecegame/onepiecegame.py:43
+#, docstring
+msgid "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster!"
+msgstr "¡Adivina los personajes de One Piece por sus características, su fruta del diablo o su cartel de «Se busca» borroso!"
+
+#: onepiecegame/onepiecegame.py:409
+msgid "One Piece Game - {mode}"
+msgstr "Juego de One Piece - {mode}"
+
+#: onepiecegame/onepiecegame.py:411
+msgid "Classic mode"
+msgstr "Modo clásico"
+
+#: onepiecegame/onepiecegame.py:412
+msgid "Devil Fruit mode"
+msgstr "Modo «Devil Fruit»"
+
+#: onepiecegame/onepiecegame.py:413
+msgid "Wanted Poster mode"
+msgstr "Modo «Cartel de buscado»"
+
+#: onepiecegame/onepiecegame.py:417
+msgid "Guess the character from its characteristics! Make a guess to reveal more of the character."
+msgstr "¡Adivina el personaje por sus características! Haz una suposición para descubrir más cosas sobre él."
+
+#: onepiecegame/onepiecegame.py:420
+msgid "Guess the character from its devil fruit name!"
+msgstr "¡Adivina el personaje por el nombre de su fruta del diablo!"
+
+#: onepiecegame/onepiecegame.py:421
+msgid "Use the blurry wanted poster to guess the character! Each guess will reveal more of the poster."
+msgstr "¡Usa el cartel de «Se busca» borroso para adivinar el personaje! Cada intento revelará un poco más del cartel."
+
+#: onepiecegame/onepiecegame.py:462
+msgid "You guessed it!"
+msgstr "¡Lo has adivinado!"
+
+#: onepiecegame/onepiecegame.py:463
+msgid "The character was: **{character.name}**."
+msgstr "El personaje era: **{character.name}**."
+
+#: onepiecegame/onepiecegame.py:490
+msgid "First Apparition hint"
+msgstr "Pista sobre la «Primera aparición»"
+
+#: onepiecegame/onepiecegame.py:492
+msgid "Chapter {manga} / Episode {anime}"
+msgstr "Capítulo {manga} / Episodio {anime}"
+
+#: onepiecegame/onepiecegame.py:497
+msgid "Devil Fruit hint"
+msgstr "Pista sobre la Fruta del Diablo"
+
+#: onepiecegame/onepiecegame.py:501
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: onepiecegame/onepiecegame.py:506
+msgid "Type hint"
+msgstr "Sugerencia de tipo"
+
+#: onepiecegame/onepiecegame.py:510
+msgid "Translation hint"
+msgstr "Consejo de traducción"
+
+#: onepiecegame/onepiecegame.py:517
+msgid "Bounty hint"
+msgstr "Pista para la recompensa"
+
+#: onepiecegame/onepiecegame.py:529
+#, docstring
+msgid "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster."
+msgstr "Adivina los personajes de One Piece por sus características, su fruta del diablo o su cartel de «Se busca» borroso."
+
+#: onepiecegame/onepiecegame.py:533
+#, docstring
+msgid "Play the **Classic mode** of the game: guess the character from its characteristics."
+msgstr "Juega al **modo clásico** del juego: adivina el personaje a partir de sus características."
+
+#: onepiecegame/onepiecegame.py:538
+#, docstring
+msgid "Play the **Devil Fruit mode** of the game: guess the character from its devil fruit."
+msgstr "Juega al modo «**Fruta del Diablo»** del juego: adivina el personaje por su fruta del diablo."
+
+#: onepiecegame/onepiecegame.py:543
+#, docstring
+msgid "Play the **Wanted Poster** mode of the game: guess the character from its blurry wanted poster."
+msgstr "Juega al modo **Cartel de «Se busca»** del juego: adivina el personaje a partir de su cartel de «Se busca» borroso."
+
+#: onepiecegame/onepiecegame.py:568
+#, docstring
+msgid "Autocomplete a character name."
+msgstr "Autocompletar el nombre de un personaje."
+
+#: onepiecegame/onepiecegame.py:571 onepiecegame/view.py:126
+msgid "This character does not exist or is not supported by the game."
+msgstr "Este carácter no existe o no es compatible con el juego."
+
+#: onepiecegame/onepiecegame.py:579
+#, docstring
+msgid "Display the list of arcs in the game."
+msgstr "Muestra la lista de arcos del juego."
+
+#: onepiecegame/onepiecegame.py:581
+msgid "Arcs"
+msgstr "Arcs"
+
+#: onepiecegame/onepiecegame.py:582
+msgid "The following arcs are available in the game:"
+msgstr "En el juego están disponibles las siguientes tramas:"
+
+#: onepiecegame/onepiecegame.py:592
+msgid "Chapters **{start}** to **{end}**"
+msgstr "Capítulos: ** {start} ** hasta ** {end} <img id=\"6\"/>**"
+
+#: onepiecegame/onepiecegame.py:594
+msgid "ongoing"
+msgstr "en curso"
+
+#: onepiecegame/view.py:41
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: onepiecegame/view.py:64
+msgid "Each attempt decreases blurry level"
+msgstr "Cada intento reduce el nivel de desenfoque"
+
+#: onepiecegame/view.py:70
+msgid "Show colors"
+msgstr "Mostrar colores"
+
+#: onepiecegame/view.py:114
+msgid "You have cancelled the game. The character was: **{character.name}**."
+msgstr "Has cancelado la partida. El personaje era: **{character.name}**."
+
+#: onepiecegame/view.py:166
+msgid "You took too long to guess the character. The character was: **{character.name}**."
+msgstr "Has tardado demasiado en adivinar el personaje. El personaje era: **{character.name}**."
+
+#: onepiecegame/view.py:185
+msgid "You are not allowed to use this interaction."
+msgstr "No puedes usar esta interacción."

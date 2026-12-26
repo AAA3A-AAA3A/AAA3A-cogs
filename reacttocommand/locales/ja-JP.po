@@ -17,74 +17,80 @@ msgstr ""
 "X-Crowdin-File-ID: 94\n"
 "Language: ja_JP\n"
 
-#: reacttocommand\reacttocommand.py:66
+#: reacttocommand/reacttocommand.py:67
 #, docstring
 msgid "A cog to allow a user to execute a command by clicking on a reaction!"
 msgstr "リアクションをクリックすることでコマンドを実行できるようにするためのコグです！"
 
-#: reacttocommand\reacttocommand.py:249
+#: reacttocommand/reacttocommand.py:247
 #, docstring
-msgid "Add a reaction-command for a message.\n\n"
+msgid "Group of commands to use ReactToCommand."
+msgstr ""
+
+#: reacttocommand/reacttocommand.py:258
+#, docstring
+msgid "Add a reaction-command for a message.\n"
+"\n"
 "        There should be no prefix in the command.\n"
 "        The command will be invoked with the permissions of the user who clicked on the reaction.\n"
 "        This user must be able to see writing in the channel.\n"
 "        "
-msgstr "メッセージに対するリアクションコマンドを追加します。\n\n"
+msgstr "メッセージに対するリアクションコマンドを追加します。\n"
+"\n"
 "        コマンドには接頭辞をつけてはいけません。\n"
 "        コマンドはリアクションをクリックしたユーザのパーミッションで起動されます。\n"
 "        このユーザはチャンネル内の書き込みを見ることができなければなりません。\n"
 "        "
 
-#: reacttocommand\reacttocommand.py:263
+#: reacttocommand/reacttocommand.py:272
 msgid "I don't have sufficient permissions on the channel where the message you specified is located.\n"
 "I need the permissions to add reactions and to see the messages in that channel."
 msgstr "指定されたメッセージがあるチャンネルのパーミッションが十分ではありません。\n"
 "リアクションを追加し、そのチャンネルのメッセージを見るためのパーミッションが必要です。"
 
-#: reacttocommand\reacttocommand.py:273
+#: reacttocommand/reacttocommand.py:282
 msgid "You have not specified a correct command."
 msgstr "正しいコマンドを指定していません。"
 
-#: reacttocommand\reacttocommand.py:279
+#: reacttocommand/reacttocommand.py:288
 msgid "An error has occurred. It is possible that the emoji you provided is invalid."
 msgstr "エラーが発生しました。入力された絵文字が無効である可能性があります。"
 
-#: reacttocommand\reacttocommand.py:286
+#: reacttocommand/reacttocommand.py:295
 msgid "Reaction-command added to this message."
 msgstr "このメッセージにリアクション・コマンドが追加された。"
 
-#: reacttocommand\reacttocommand.py:290
+#: reacttocommand/reacttocommand.py:299
 #, docstring
 msgid "Remove a reaction-command for a message."
 msgstr "メッセージのリアクションコマンドを削除する。"
 
-#: reacttocommand\reacttocommand.py:294 reacttocommand\reacttocommand.py:316
+#: reacttocommand/reacttocommand.py:303 reacttocommand/reacttocommand.py:325
 msgid "No reaction-command is configured for this message."
 msgstr "このメッセージには、リアクションコマンドは設定されていません。"
 
-#: reacttocommand\reacttocommand.py:298
+#: reacttocommand/reacttocommand.py:307
 msgid "I wasn't watching for this reaction on this message."
 msgstr "このメッセージでこの反応を見ることはなかった。"
 
-#: reacttocommand\reacttocommand.py:308
+#: reacttocommand/reacttocommand.py:317
 msgid "Reaction-command removed from this message."
 msgstr "このメッセージからリアクションコマンドが削除された。"
 
-#: reacttocommand\reacttocommand.py:312
+#: reacttocommand/reacttocommand.py:321
 #, docstring
 msgid "Clear all reactions-commands for a message."
 msgstr "メッセージのリアクション・コマンドをすべてクリアする。"
 
-#: reacttocommand\reacttocommand.py:325
+#: reacttocommand/reacttocommand.py:334
 msgid "Reactions-commands cleared for this message."
 msgstr "リアクション-このメッセージに対してクリアされたコマンド。"
 
-#: reacttocommand\reacttocommand.py:329
+#: reacttocommand/reacttocommand.py:338
 #, docstring
 msgid "Clear all reactions-commands for a guild."
 msgstr "ギルドのリアクション・コマンドをすべてクリアする。"
 
-#: reacttocommand\reacttocommand.py:331
+#: reacttocommand/reacttocommand.py:340
 msgid "All reactions-commands purged."
 msgstr "すべての反応とコマンドは消去された。"
-

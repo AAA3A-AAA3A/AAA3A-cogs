@@ -17,209 +17,292 @@ msgstr ""
 "X-Crowdin-File-ID: 247\n"
 "Language: ja_JP\n"
 
-#: temproles\temproles.py:39
+#: temproles/temproles.py:41
 #, docstring
-msgid "A cog to assign temporary roles to users, expiring after a set time!"
-msgstr "ユーザーに一時的なロールを割り当てるための歯車！"
+msgid "A cog to assign temporary roles to users, expiring after a set duration!"
+msgstr ""
 
-#: temproles\temproles.py:158 temproles\temproles.py:244
-#: temproles\temproles.py:302 temproles\temproles.py:347
-#: temproles\temproles.py:431
+#: temproles/temproles.py:164 temproles/temproles.py:355
+#: temproles/temproles.py:418 temproles/temproles.py:471
+#: temproles/temproles.py:496
 msgid "Temp Roles"
 msgstr "臨時の役割"
 
-#: temproles\temproles.py:159
+#: temproles/temproles.py:165
 msgid "Temp Role {temp_role.mention} ({temp_role.id}) has been automatically unassigned from {member.mention} ({member.id})."
 msgstr "Temp Role {temp_role.mention} ({temp_role.id}) は {member.mention} ({member.id}) から自動的に割り当て解除されました。"
 
-#: temproles\temproles.py:189
+#: temproles/temproles.py:223 temproles/temproles.py:765
+msgid "Joining Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:224
+msgid "Joining Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:268 temproles/temproles.py:827
+msgid "Auto Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:269
+msgid "Auto Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:280
+#, docstring
+msgid "Assign TempRoles roles to users, expiring after a set time."
+msgstr ""
+
+#: temproles/temproles.py:288
+msgid "You can't assign this role to this member, due to the Discord role hierarchy."
+msgstr "Discordのロール階層により、このメンバーにこのロールを割り当てることはできません。"
+
+#: temproles/temproles.py:292
+msgid "You can't manage a role higher than or equal to your top role."
+msgstr ""
+
+#: temproles/temproles.py:305
 #, docstring
 msgid "Assign/Add a TempRole to a member, for a specified duration."
 msgstr "指定された期間、メンバーに TempRole を割り当て/追加します。"
 
-#: temproles\temproles.py:198
+#: temproles/temproles.py:314
 msgid "This role is already a TempRole of this member. Do you want to edit the duration?\n"
 "Currently, this Temp Role expires {timestamp}."
 msgstr "このロールはすでにこのメンバーのTempRoleです。期間を編集しますか？\n"
 "現在、この Temp Role の有効期限は {timestamp}です。"
 
-#: temproles\temproles.py:206
+#: temproles/temproles.py:328
 msgid "This member already has {role.mention} ({role.id})."
 msgstr "このメンバーはすでに {role.mention} ({role.id})を持っている。"
 
-#: temproles\temproles.py:212
-msgid "This role cannot be assigned due to the Discord role hierarchy."
-msgstr "Discordのロール階層により、このロールを割り当てることはできません。"
+#: temproles/temproles.py:331
+msgid "This role can't be assigned."
+msgstr ""
 
-#: temproles\temproles.py:220
-msgid "You can't assign this role to this member, due to the Discord role hierarchy."
-msgstr "Discordのロール階層により、このメンバーにこのロールを割り当てることはできません。"
-
-#: temproles\temproles.py:226 temproles\temproles.py:285
+#: temproles/temproles.py:337 temproles/temproles.py:401
 msgid "The time set is way too high, consider setting something reasonable."
 msgstr "設定時間が高すぎる。"
 
-#: temproles\temproles.py:245 temproles\temproles.py:253
+#: temproles/temproles.py:356 temproles/temproles.py:369
 msgid "Self "
 msgstr "セルフ "
 
-#: temproles\temproles.py:246
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "一時的な役割 {role.mention} ({role.id}) は {author.mention} ({author.id}) によって {member.mention} ({member.id}) に割り当てられました。 {time_string}で期限切れ。"
+#: temproles/temproles.py:357
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:254
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Temp Role {role.mention} ({role.id}) は {member.mention} ({member.id}) に割り当てられました。有効期限は ** {time_string}** ({timestamp}) です。"
+#: temproles/temproles.py:370
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:275
+#: temproles/temproles.py:392
 #, docstring
 msgid "Edit a TempRole for a member, for a specified duration."
 msgstr "指定された期間、メンバーの TempRole を編集します。"
 
-#: temproles\temproles.py:279
+#: temproles/temproles.py:395
 msgid "This role isn't a TempRole of this member."
 msgstr "このロールは、このメンバーのTempRoleではありません。"
 
-#: temproles\temproles.py:303
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Temp Role {role.mention} ({role.id}) は {member.mention} ({member.id}) を {author.mention} ({author.id}) が編集しました。 {time_string}で期限切れ。"
+#: temproles/temproles.py:419
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:310
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Temp Role {role.mention} ({role.id}) は {member.mention} ({member.id}) のために編集されました。Expires **in {time_string}** ({timestamp})."
+#: temproles/temproles.py:431
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:326
+#: temproles/temproles.py:450
 #, docstring
 msgid "Unassign/Remove a TempRole from a member."
 msgstr "メンバーから TempRole の割り当てを解除/削除します。"
 
-#: temproles\temproles.py:330
+#: temproles/temproles.py:453
 msgid "This role isn't a temprole of this member."
 msgstr "この役割は、このメンバーのテンプレではない。"
 
-#: temproles\temproles.py:348
+#: temproles/temproles.py:472
 msgid "TempRole {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id}) by {author.mention} ({author.id})."
 msgstr "TempRole {role.mention} ({role.id}) は、 {member.mention} ({member.id}) から、 {author.mention} ({author.id}) によって割り当て解除された。"
 
-#: temproles\temproles.py:355
+#: temproles/temproles.py:479
 msgid "Temp Role {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id})."
 msgstr "Temp Role {role.mention} ({role.id}) が {member.mention} ({member.id}) から割り当て解除されました。"
 
-#: temproles\temproles.py:370
+#: temproles/temproles.py:494
 #, docstring
 msgid "List active Temp Roles on this server, for optional specified member and/or role."
 msgstr "このサーバー上のアクティブな一時的ロールの一覧を表示します。"
 
-#: temproles\temproles.py:373
+#: temproles/temproles.py:502
 msgid "This member has this Temp Role."
 msgstr "このメンバーにはこの派遣の役割がある。"
 
-#: temproles\temproles.py:375
+#: temproles/temproles.py:504
 msgid "This member hasn't this Temp Role."
 msgstr "このメンバーはこの派遣の役割を担っていない。"
 
-#: temproles\temproles.py:378
+#: temproles/temproles.py:511
 msgid "This member hasn't any Temp Roles."
 msgstr "このメンバーには派遣の役割はありません。"
 
-#: temproles\temproles.py:380
-msgid "This member has these Temp Roles: {temp_roles}."
-msgstr "{temp_roles}。"
-
-#: temproles\temproles.py:399
+#: temproles/temproles.py:531
 msgid "No members have this Temp Role."
 msgstr "この派遣の役割を持つメンバーはいない。"
 
-#: temproles\temproles.py:401
-msgid "These members have this Temp Role: {temp_roles_members}."
-msgstr "これらのメンバーはこの派遣の役割を持っている: {temp_roles_members}。"
-
-#: temproles\temproles.py:426
+#: temproles/temproles.py:556
 msgid "No active Temp Roles on this server."
 msgstr "このサーバーにアクティブな Temp Roles はありません。"
 
-#: temproles\temproles.py:442
+#: temproles/temproles.py:568
+#, docstring
+msgid "List active Temp Roles for yourself."
+msgstr ""
+
+#: temproles/temproles.py:578
 #, docstring
 msgid "Set the logs channel for Temp Roles."
 msgstr "Temp Rolesのログチャンネルを設定する。"
 
-#: temproles\temproles.py:445
+#: temproles/temproles.py:581
 msgid "Logs channel unset."
 msgstr "チャンネルが設定されていないことをログに記録する。"
 
-#: temproles\temproles.py:449
+#: temproles/temproles.py:585
 msgid "I need of the `embed_links` permission in the logs channel."
 msgstr "ログチャンネルに`embed_links`パーミッションが必要です。"
 
-#: temproles\temproles.py:452
+#: temproles/temproles.py:588
 msgid "Logs channel set."
 msgstr "チャンネルセットのログ。"
 
-#: temproles\temproles.py:463
+#: temproles/temproles.py:599
 #, docstring
-msgid "Add an allowed self Temp Role.\n\n"
+msgid "Add an allowed self Temp Role.\n"
+"\n"
 "        **Parameters:**\n"
-"        - `min_time`: The minimum time for the self temp role. `none` to disable. Defaults is 1 day.\n"
-"        - `max_time`: The minimum time for the self temp role. `none` to disable. Defaults is 365 days.\n"
+"        - `min_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 1 day.\n"
+"        - `max_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 365 days.\n"
 "        "
-msgstr "許可された自己の Temp Role を追加する。\n\n"
-"        **Parameters:**\n"
-"        - `min_time`：self Temp Roleの最低利用時間。none`を指定すると無効になる。デフォルトは1日。\n"
-"        - max_time`：self temp ロールの最小時間。none`で無効にする。デフォルトは365日。\n"
-"        "
+msgstr ""
 
-#: temproles\temproles.py:473
+#: temproles/temproles.py:607 temproles/temproles.py:726
+#: temproles/temproles.py:788
 msgid "The role {role.mention} ({role.id}) cannot be assigned due to the Discord role hierarchy."
 msgstr "Discordのロール階層により、ロール {role.mention} ({role.id})を割り当てることはできません。"
 
-#: temproles\temproles.py:480
+#: temproles/temproles.py:614
 msgid "This role is already an allowed self temp role."
 msgstr "この役割は、すでに許可された自己派遣の役割である。"
 
-#: temproles\temproles.py:487
+#: temproles/temproles.py:621
 msgid "Allowed self Temp Role added."
 msgstr "許可された自己の一時的な役割が追加されました。"
 
-#: temproles\temproles.py:492
+#: temproles/temproles.py:626
 #, docstring
 msgid "Remove an allowed self Temp Role."
 msgstr "許可された自己の Temp Role を削除する。"
 
-#: temproles\temproles.py:496
+#: temproles/temproles.py:629
 msgid "This role isn't an allowed self temp role."
 msgstr "この役割は、自己派遣の役割としては認められていない。"
 
-#: temproles\temproles.py:500
+#: temproles/temproles.py:632
 msgid "Allowed self Temp Role removed."
 msgstr "許可された自己の一時的な役割は削除された。"
 
-#: temproles\temproles.py:506
+#: temproles/temproles.py:642
 #, docstring
 msgid "Assign/Add an allowed self Temp Role to yourself, for a specified duration."
 msgstr "指定された期間、許可された自己の一時的な役割を自分に割り当てる/追加する。"
 
-#: temproles\temproles.py:511
+#: temproles/temproles.py:647
 msgid "This role isn't an allowed self Temp Role on this server."
 msgstr "このロールは、このサーバーで許可されている自己派遣ロールではありません。"
 
-#: temproles\temproles.py:519
-msgid "The time for this role must be greater than {min_time_string}."
-msgstr "この役割の時間は {min_time_string}以上でなければならない。"
+#: temproles/temproles.py:655
+msgid "The duration for this role must be greater than {min_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:529
-msgid "The time for this role must be less than {max_time_string}."
-msgstr "この職務にかかる時間は {max_time_string}未満でなければならない。"
+#: temproles/temproles.py:665
+msgid "The duration for this role must be less than {max_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:537 temproles\temproles.py:544
+#: temproles/temproles.py:673 temproles/temproles.py:680
 #, docstring
 msgid "Unassign/Remove an allowed self Temp Role from yourself."
 msgstr "許可された自己の一時的な役割の割り当てを解除する。"
 
-#: temproles\temproles.py:539
+#: temproles/temproles.py:675
 msgid "You can't remove this role from yourself."
 msgstr "この役割を自分から外すことはできない。"
 
-#: temproles\temproles.py:567
+#: temproles/temproles.py:703
 msgid "Self Temp Roles"
 msgstr "自己派遣の役割"
 
+#: temproles/temproles.py:718
+#, docstring
+msgid "Add a joining Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:732
+msgid "This role is already a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:739
+#, docstring
+msgid "Remove a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:742
+msgid "This role isn't a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:749
+#, docstring
+msgid "List the joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:752
+msgid "No joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:780
+#, docstring
+msgid "Add an auto Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:794
+msgid "This role is already an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:801
+#, docstring
+msgid "Remove an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:804
+msgid "This role isn't an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:811
+#, docstring
+msgid "List the auto Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:814
+msgid "No auto Temp Roles."
+msgstr ""

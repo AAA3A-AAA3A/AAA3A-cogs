@@ -17,16 +17,24 @@ msgstr ""
 "X-Crowdin-File-ID: 229\n"
 "Language: fr_FR\n"
 
-#: dictionary\dictionary.py:23
+#: dictionary/dictionary.py:24
 #, docstring
 msgid "A cog to search an english term/word in the dictionary! Synonyms, antonyms, phonetics (with audio)..."
-msgstr "Un rouage pour rechercher un terme/mot anglais dans le dictionnaire ! Synonymes, antonymes, phonétique (avec audio)..."
+msgstr "Un cog pour chercher un mot anglais dans le dictionnaire ! Synonymes, antonymes, phonétique (avec audio)..."
 
-#: dictionary\dictionary.py:86
+#: dictionary/dictionary.py:86
+#, docstring
+msgid "Search a word in the english dictionnary."
+msgstr "Chercher un mot dans le dictionnaire anglais."
+
+#: dictionary/dictionary.py:89
 msgid "Word not found in English dictionary."
 msgstr "Mot non trouvé dans le dictionnaire anglais."
 
-#: dictionary\view.py:33
+#: dictionary/view.py:33
 msgid "View the source"
 msgstr "Voir la source"
 
+#: dictionary/view.py:46
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."

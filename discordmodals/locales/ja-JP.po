@@ -17,123 +17,134 @@ msgstr ""
 "X-Crowdin-File-ID: 84\n"
 "Language: ja_JP\n"
 
-#: discordmodals\discordmodals.py:34
+#: discordmodals/discordmodals.py:34
 msgid "I have to be the author of the message. You can use EmbedUtils by AAA3A to send one."
 msgstr "メッセージの作者でなければならない。AAA3AのEmbedUtilsを使って送信できます。"
 
-#: discordmodals\discordmodals.py:111
+#: discordmodals/discordmodals.py:116
 msgid "Error parsing YAML. Please make sure the format is valid (a YAML validator may help)"
 msgstr "YAMLのパースでエラーが発生しました。フォーマットが有効であることを確認してください（YAMLバリデーターが役立つかもしれません）。"
 
-#: discordmodals\discordmodals.py:130
+#: discordmodals/discordmodals.py:135
 msgid "The argument `/{arg}` is required in the root in the YAML."
 msgstr "引数 `/{arg}` は、YAML内のルートで必要です。"
 
-#: discordmodals\discordmodals.py:135
+#: discordmodals/discordmodals.py:140
 msgid "The argument `/{arg}` is invalid in in the YAML. Check the spelling."
 msgstr "YAML の引数 `/{arg}` が無効です。スペルを確認してください。"
 
-#: discordmodals\discordmodals.py:145
+#: discordmodals/discordmodals.py:150
 msgid "The argument `/button/{arg}` is required in the YAML."
 msgstr "YAML では、引数 `/button/{arg}` が必要です。"
 
-#: discordmodals\discordmodals.py:150
+#: discordmodals/discordmodals.py:155
 msgid "The argument `/button/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "YAML の引数 `/button/{arg}` が無効です。スペルを確認してください。"
 
-#: discordmodals\discordmodals.py:164 discordmodals\discordmodals.py:168
+#: discordmodals/discordmodals.py:170 discordmodals/discordmodals.py:174
 msgid "The argument `/button/style` must be a number between 1 and 4."
 msgstr "引数 `/button/style` には1から4までの数値を指定する。"
 
-#: discordmodals\discordmodals.py:176
+#: discordmodals/discordmodals.py:182
 msgid "The argument `/button/modal` must be a list of text inputs."
 msgstr "引数 `/button/modal` はテキスト入力のリストでなければならない。"
 
-#: discordmodals\discordmodals.py:188
+#: discordmodals/discordmodals.py:194
 msgid "You can only have 5 text inputs by modal."
 msgstr "モーダルで入力できるテキストは 5 つまでです。"
 
-#: discordmodals\discordmodals.py:194
+#: discordmodals/discordmodals.py:200
 msgid "The argument `/modal/{count}/{arg}` is required in the YAML."
 msgstr "YAMLでは、引数 `/modal/{count}/{arg}` が必要です。"
 
-#: discordmodals\discordmodals.py:201
+#: discordmodals/discordmodals.py:208
 msgid "The argument `/modal/{count}/{arg}` is invalid in the YAML. Check the spelling."
 msgstr "YAML の引数 `/modal/{count}/{arg}` が無効です。スペルを確認してください。"
 
-#: discordmodals\discordmodals.py:207
+#: discordmodals/discordmodals.py:214
 msgid "The argument `/modal/{count}/label` must be less than 45 characters long."
 msgstr "引数 `/modal/{count}/label` は45文字以下でなければならない。"
 
-#: discordmodals\discordmodals.py:217 discordmodals\discordmodals.py:223
+#: discordmodals/discordmodals.py:224 discordmodals/discordmodals.py:230
 msgid "The argument `/modal/{count}/style` must be a number between 1 and 2."
 msgstr "引数 `/modal/{count}/style` には1と2の間の数値を指定する。"
 
-#: discordmodals\discordmodals.py:235
+#: discordmodals/discordmodals.py:242
 msgid "The argument `/modal/{count}/required` must be a boolean (True or False)."
 msgstr "引数 `/modal/{count}/required` には真偽値を指定する。"
 
-#: discordmodals\discordmodals.py:245
+#: discordmodals/discordmodals.py:252
 msgid "The argument `/modal/{count}/default` must be less than 4000 characters long."
 msgstr "引数 `/modal/{count}/default` は4000文字以下でなければならない。"
 
-#: discordmodals\discordmodals.py:253
+#: discordmodals/discordmodals.py:260
 msgid "The argument `/modal/{count}/placeholder` must be less than 100 characters long."
 msgstr "引数 `/modal/{count}/placeholder` は100文字以下でなければならない。"
 
-#: discordmodals\discordmodals.py:261
+#: discordmodals/discordmodals.py:268
 msgid "The argument `/modal/{count}/min_length` must be between 0 and 4000."
 msgstr "引数 `/modal/{count}/min_length` は0から4000の間でなければならない。"
 
-#: discordmodals\discordmodals.py:269
+#: discordmodals/discordmodals.py:276
 msgid "The argument `/modal/{count}/max_length` must be between 0 and 4000."
 msgstr "引数 `/modal/{count}/max_length` は0から4000の間でなければならない。"
 
-#: discordmodals\discordmodals.py:295
+#: discordmodals/discordmodals.py:302
 msgid "The argument `/anonymous` must be a boolean (True or False)."
 msgstr "引数 `/anonymous` には真偽値を指定する。"
 
-#: discordmodals\discordmodals.py:305
+#: discordmodals/discordmodals.py:312
 msgid "The argument `/unique_answer` must be a boolean (True or False)."
 msgstr "引数 `/unique_answer` には真偽値を指定する。"
 
-#: discordmodals\discordmodals.py:351
+#: discordmodals/discordmodals.py:358
 #, docstring
 msgid "A cog to use Discord Modals, forms with graphic interface!"
 msgstr "Discord Modalsを利用するための歯車で、グラフィックインターフェイスを持つフォームです！"
 
-#: discordmodals\discordmodals.py:463
+#: discordmodals/discordmodals.py:464 discordmodals/discordmodals.py:487
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: discordmodals/discordmodals.py:471
 msgid "This message is not in Config."
 msgstr "このメッセージはConfigではありません。"
 
-#: discordmodals\discordmodals.py:511 discordmodals\discordmodals.py:603
+#: discordmodals/discordmodals.py:522 discordmodals/discordmodals.py:617
 msgid "Sorry. An error has occurred."
 msgstr "申し訳ありません。エラーが発生しました。"
 
-#: discordmodals\discordmodals.py:527
+#: discordmodals/discordmodals.py:541
 msgid "The channel in which I was to send the results of this Modal no longer exists. Please notify an administrator of this server."
 msgstr "このModalの結果を送信する予定だったチャンネルが存在しなくなりました。このサーバーの管理者にお知らせください。"
 
-#: discordmodals\discordmodals.py:542
+#: discordmodals/discordmodals.py:556
 msgid "I don't have sufficient permissions in the destination channel (view channel, send messages, send embeds). Please notify an administrator of this server."
 msgstr "送信先チャンネルに十分な権限がありません（チャンネルの表示、メッセージの送信、エンベッドの送信）。このサーバーの管理者にお知らせください。"
 
-#: discordmodals\discordmodals.py:582
+#: discordmodals/discordmodals.py:596
 msgid "The role that was to be assigned no longer exists. Please notify an administrator."
 msgstr "割り当てられるはずだったロールが存在しなくなりました。管理者にお知らせください。"
 
-#: discordmodals\discordmodals.py:592
+#: discordmodals/discordmodals.py:606
 msgid "The role that was to be assigned could not be assigned. Please notify an administrator."
 msgstr "割り当てられるはずのロールが割り当てられませんでした。管理者にお知らせください。"
 
-#: discordmodals\discordmodals.py:612
+#: discordmodals/discordmodals.py:628
 msgid "Thank you for sending this Modal!"
 msgstr "このモーダルを送信していただき、ありがとうございます！"
 
-#: discordmodals\discordmodals.py:637
+#: discordmodals/discordmodals.py:646
 #, docstring
-msgid "Add a Modal for a message.\n\n"
-"        Use YAML syntax to set up everything.\n\n"
+msgid "Group of commands to use DiscordModals."
+msgstr ""
+
+#: discordmodals/discordmodals.py:656
+#, docstring
+msgid "Add a Modal for a message.\n"
+"\n"
+"        Use YAML syntax to set up everything.\n"
+"\n"
 "        **Example:**\n"
 "        ```\n"
 "        [p]discordmodals add <message>\n"
@@ -163,8 +174,10 @@ msgid "Add a Modal for a message.\n\n"
 "        ```\n"
 "        The `emoji`, `style`, `required`, `default`, `placeholder`, `min_length`, `max_length`, `channel`, `anonymous`, `unique_answer`, `messages`, `pings`, `whitelist_roles`, `blacklist_roles` and `assign_roles` are not required.\n"
 "        "
-msgstr "メッセージ用のモーダルを追加する。\n\n"
-"        YAML構文を使ってすべてを設定します。\n\n"
+msgstr "メッセージ用のモーダルを追加する。\n"
+"\n"
+"        YAML構文を使ってすべてを設定します。\n"
+"\n"
 "        **例:**\n"
 "        ```\n"
 "        [p]discordmodals add<message>\n"
@@ -195,62 +208,61 @@ msgstr "メッセージ用のモーダルを追加する。\n\n"
 "        `emoji`、`style`、`required`、`default`、`placeholder`、`min_length`、`max_length`、`channel`、`anonymous`、`unique_answer`、`messages`、`pings`、`whitelist_roles`、`blacklist_roles`、`assign_roles`は必須ではない。\n"
 "        "
 
-#: discordmodals\discordmodals.py:672
+#: discordmodals/discordmodals.py:691
 msgid "This message already has a Modal."
 msgstr "このメッセージはすでにモーダルを持っています。"
 
-#: discordmodals\discordmodals.py:674
+#: discordmodals/discordmodals.py:693
 msgid "This message already has components."
 msgstr "このメッセージはすでに構成要素を持っている。"
 
-#: discordmodals\discordmodals.py:687
+#: discordmodals/discordmodals.py:706
 msgid "Sorry. An error occurred when I tried to put the button on the message."
 msgstr "申し訳ありません。メッセージにボタンをつけようとしたらエラーになりました。"
 
-#: discordmodals\discordmodals.py:730
+#: discordmodals/discordmodals.py:749
 msgid "Modal created."
 msgstr "モーダルが作成された。"
 
-#: discordmodals\discordmodals.py:735
+#: discordmodals/discordmodals.py:754
 #, docstring
 msgid "List all Modals of this server or display the settings for a specific one."
 msgstr "このサーバーの全モダルの一覧を表示するか、特定のモダルの設定を表示します。"
 
-#: discordmodals\discordmodals.py:742
+#: discordmodals/discordmodals.py:761
 msgid "No modal is configured for this message."
 msgstr "このメッセージにはモーダルは設定されていません。"
 
-#: discordmodals\discordmodals.py:747
+#: discordmodals/discordmodals.py:766
 msgid "No modals in this server."
 msgstr "このサーバーにはモーダルはありません。"
 
-#: discordmodals\discordmodals.py:749
+#: discordmodals/discordmodals.py:768
 msgid "Modals"
 msgstr "モーダル"
 
-#: discordmodals\discordmodals.py:754
+#: discordmodals/discordmodals.py:773
 msgid "There is {len_modals} modals in this server."
 msgstr "このサーバーには {len_modals}。"
 
-#: discordmodals\discordmodals.py:759
+#: discordmodals/discordmodals.py:778
 msgid "Message Jump Link: {message_jump_link}\n"
 msgstr "メッセージジャンプリンク {message_jump_link}\n"
 
-#: discordmodals\discordmodals.py:769
+#: discordmodals/discordmodals.py:788
 #, docstring
 msgid "Remove a Modal for a message."
 msgstr "メッセージのモーダルを削除する。"
 
-#: discordmodals\discordmodals.py:772
+#: discordmodals/discordmodals.py:791
 msgid "No Modal is configured for this message."
 msgstr "このメッセージには Modal は設定されていません。"
 
-#: discordmodals\discordmodals.py:782
+#: discordmodals/discordmodals.py:801
 #, docstring
 msgid "Clear all Modals for a guild."
 msgstr "ギルドの全モダルをクリアする。"
 
-#: discordmodals\discordmodals.py:784
+#: discordmodals/discordmodals.py:803
 msgid "All Modals purged."
 msgstr "全モダルがパージされた。"
-

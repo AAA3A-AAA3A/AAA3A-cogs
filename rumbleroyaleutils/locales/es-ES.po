@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:34
+#, docstring
+msgid "Allow Rumble Royale players to check easily if they are alive or not and ping the host when a Rumble Royale ends!"
+msgstr "¡Permite a los jugadores de Rumble Royale comprobar fácilmente si siguen vivos o no y enviar un ping al anfitrión cuando termine una partida de Rumble Royale!"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:139
+msgid "Click on the button below to see if you are alive or dead!"
+msgstr "¡Haz clic en el botón de abajo para ver si estás vivo o muerto!"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:213
+msgid "{victims} are dead!"
+msgstr "¡{victims} han muerto!"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:215
+msgid "{victims} is dead!"
+msgstr "¡{victims} ha muerto!"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:224
+msgid "{host.mention} The Rumble Royale has ended!"
+msgstr "{host.mention} ¡El Rumble Royale ha terminado!"
+
+#: rumbleroyaleutils/rumbleroyaleutils.py:270
+#, docstring
+msgid "Settings for the RumbleRoyaleUtils cog."
+msgstr "Configuración del ecog RumbleRoyaleUtils."
+
+#: rumbleroyaleutils/view.py:14
+msgid "Am I Alive?"
+msgstr "¿Estoy vivo?"
+
+#: rumbleroyaleutils/view.py:31
+msgid "There is no active Rumble Royale in this channel."
+msgstr "No hay ningún Rumble Royale activo en este canal."
+
+#: rumbleroyaleutils/view.py:37
+msgid "You are not a participant in this Rumble Royale."
+msgstr "No participas en este Rumble Royale."
+
+#: rumbleroyaleutils/view.py:56
+msgid "- **🔪 Round {round_number}:** You killed {other}."
+msgstr "- **🔪 Ronda {round_number}:** Has matado a {other}."
+
+#: rumbleroyaleutils/view.py:63
+msgid "- **💀 Round {round_number}:** You died{killed}."
+msgstr "- **💀 Ronda {round_number}:** Has muerto {killed}."
+
+#: rumbleroyaleutils/view.py:66
+msgid ", killed by {other}"
+msgstr ", eliminado por {other}"
+
+#: rumbleroyaleutils/view.py:76
+msgid "- **💖 Round {round_number}:** You were revived."
+msgstr "- **💖 Ronda {round_number}:** Te han revivido."
+
+#: rumbleroyaleutils/view.py:82
+msgid "- **👻 Round {round_number}:** You appeared."
+msgstr "- **👻 Ronda {round_number}:** Has aparecido."
+
+#: rumbleroyaleutils/view.py:88
+msgid "😃 You are alive!"
+msgstr "😃 ¡Estás vivo!"
+
+#: rumbleroyaleutils/view.py:91
+msgid "💀 You are dead!"
+msgstr "💀 ¡Estás muerto!"
+
+#: rumbleroyaleutils/view.py:94
+msgid "You have no events recorded yet..."
+msgstr "Aún no tienes ningún evento registrado..."

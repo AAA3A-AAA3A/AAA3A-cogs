@@ -32,6 +32,10 @@ exit /B %ERRORLEVEL%
 redgettext . --command-docstrings --omit-empty --recursive --verbose --include-context --exclude-files "**/AAA3A_utils/*"
 exit /B %ERRORLEVEL%
 
+:pot
+python .i18n-tools\update_pot.py
+exit /B %ERRORLEVEL%
+
 :help
 echo Usage:
 echo   make ^<command^>
@@ -42,3 +46,4 @@ echo   black                      Format all .py files via Ruff.
 echo   isort                      Sort imports via Ruff (rule I).
 echo   stylediff                  Check lint + formatting without modifying files.
 echo   crowdin                    Create translations source files.
+echo   pot                        Same, with the local tools in .i18n-tools.

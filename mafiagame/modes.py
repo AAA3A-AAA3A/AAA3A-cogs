@@ -57,7 +57,6 @@ class Mode:
 
     @classmethod
     def get_kwargs(cls) -> dict[str, discord.Embed | discord.File]:
-        _: Translator = Translator("MafiaGame", __file__)
         embed: discord.Embed = discord.Embed(
             title=_("Mode — **{emoji} {name}**").format(emoji=cls.emoji, name=cls.name),
             description=_(cls.description),
@@ -529,3 +528,6 @@ class Custom(Mode):
 
 
 MODES: list[type[Mode]] = [Classic, Crazy, Chaos, Corona, Crimson, Random, Custom]
+
+
+_: Translator = Translator("MafiaGame", __file__)

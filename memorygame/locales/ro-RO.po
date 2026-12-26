@@ -17,29 +17,59 @@ msgstr ""
 "X-Crowdin-File-ID: 185\n"
 "Language: ro_RO\n"
 
-#: memorygame\memorygame.py:27
+#: memorygame/memorygame.py:26
 #, docstring
-msgid "A cog to play to Memory game, with buttons, leaderboard and Red bank!"
-msgstr "O rotiță pentru a juca la joc de memorie, cu butoane, clasament și Red bank!"
+msgid "Play the Memory game, with buttons, leaderboard and Red bank!"
+msgstr ""
 
-#: memorygame\memorygame.py:167
+#: memorygame/memorygame.py:119
+#, docstring
+msgid "Play the Memory game. Choose between `3x3`, `4x4` and `5x5` versions."
+msgstr ""
+
+#: memorygame/memorygame.py:137
+#, docstring
+msgid "Show MemoryGame leaderboard."
+msgstr ""
+
+#: memorygame/memorygame.py:145
 msgid "No one has played this game yet."
 msgstr "Nimeni nu a jucat acest joc până acum."
 
-#: memorygame\memorygame.py:210
+#: memorygame/memorygame.py:172
+msgid "MemoryGame Leaderboard"
+msgstr ""
+
+#: memorygame/memorygame.py:183
+#, docstring
+msgid "Group of commands to set MemoryGame."
+msgstr ""
+
+#: memorygame/memorygame.py:187
 #, docstring
 msgid "Reset leaderboard in the guild."
 msgstr "Resetarea clasamentului în breaslă."
 
-#: memorygame\view.py:231
+#: memorygame/view.py:62 memorygame/view.py:232 memorygame/view.py:255
+msgid "Memory Game"
+msgstr ""
+
+#: memorygame/view.py:63
+msgid "Find all the pairs of emojis!"
+msgstr ""
+
+#: memorygame/view.py:75
+msgid "You are not allowed to use this interaction."
+msgstr ""
+
+#: memorygame/view.py:236
 msgid "You won in {game_time} seconds, with {tries} tries and {wrong_matches} wrong matches!"
 msgstr "Ați câștigat în {game_time} secunde, cu {tries} încercări și {wrong_matches} meciuri greșite!"
 
-#: memorygame\view.py:235
+#: memorygame/view.py:240
 msgid " You win {final_prize} credits on the bank economy system!"
 msgstr " Câștigi {final_prize} credite pe sistemul economiei bancare!"
 
-#: memorygame\view.py:255
+#: memorygame/view.py:259
 msgid "You lose, because you tried too many times ({tries} tries and {wrong_matches} wrong matches)."
 msgstr "Ai pierdut, pentru că ai încercat de prea multe ori ({tries} încercări și {wrong_matches} meciuri greșite)."
-

@@ -17,393 +17,433 @@ msgstr ""
 "X-Crowdin-File-ID: 271\n"
 "Language: nl_NL\n"
 
-#: guildstats\guildstats.py:68
+#: guildstats/guildstats.py:69
 msgid "No member/category/text channel/voice channel found."
 msgstr "Geen lid/categorie/tekstkanaal/spraakkanaal gevonden."
 
-#: guildstats\guildstats.py:74
+#: guildstats/guildstats.py:75
 #, docstring
 msgid "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!"
 msgstr "Een tandwiel om afbeeldingen te genereren met berichten en stemstatistieken, voor leden, rollen, gildes, categorieën, tekstkanalen, stemkanalen en activiteiten!"
 
-#: guildstats\guildstats.py:2944
+#: guildstats/guildstats.py:3248
 msgid "Role {_object.name}"
 msgstr "Rol {_object.name}"
 
-#: guildstats\guildstats.py:2951
+#: guildstats/guildstats.py:3256
 msgid "Guild Stats"
 msgstr "Gilde statistieken"
 
-#: guildstats\guildstats.py:2966
+#: guildstats/guildstats.py:3275
 msgid "Messages Stats"
 msgstr "Berichten statistieken"
 
-#: guildstats\guildstats.py:2973
+#: guildstats/guildstats.py:3283
 msgid "Voice Stats"
 msgstr "Stemgegevens"
 
-#: guildstats\guildstats.py:2979
+#: guildstats/guildstats.py:3291
 msgid "Activities Stats"
 msgstr "Activiteiten Statistieken"
 
-#: guildstats\guildstats.py:2988
+#: guildstats/guildstats.py:3300
 msgid "Top Stats"
 msgstr "Top statistieken"
 
-#: guildstats\guildstats.py:2996
+#: guildstats/guildstats.py:3308
+msgid "Weekly Top Stats"
+msgstr ""
+
+#: guildstats/guildstats.py:3316
+msgid "Monthly Top Stats"
+msgstr ""
+
+#: guildstats/guildstats.py:3324
 msgid "Activity - {activity_name}"
 msgstr "Activiteit - {activity_name}"
 
-#: guildstats\guildstats.py:3008
+#: guildstats/guildstats.py:3336
 msgid "Category - {_object.name}"
 msgstr "Categorie - {_object.name}"
 
-#: guildstats\guildstats.py:3094 guildstats\guildstats.py:3128
+#: guildstats/guildstats.py:3426 guildstats/guildstats.py:3460
 msgid "Created On"
 msgstr "Gemaakt op"
 
-#: guildstats\guildstats.py:3109
+#: guildstats/guildstats.py:3441
 msgid "Joined On"
 msgstr "Aangesloten"
 
-#: guildstats\guildstats.py:3226 guildstats\guildstats.py:3904
-#: guildstats\guildstats.py:4746 guildstats\guildstats.py:4806
-#: guildstats\guildstats.py:4857 guildstats\guildstats.py:4874
-#: guildstats\guildstats.py:5337 guildstats\guildstats.py:5556
+#: guildstats/guildstats.py:3556 guildstats/guildstats.py:4271
+#: guildstats/guildstats.py:4333 guildstats/guildstats.py:5179
+#: guildstats/guildstats.py:5243 guildstats/guildstats.py:5298
+#: guildstats/guildstats.py:5315 guildstats/guildstats.py:5814
+#: guildstats/guildstats.py:6048
 msgid "Graphic"
 msgstr "Grafisch"
 
-#: guildstats\guildstats.py:3291 guildstats\guildstats.py:4264
-#: guildstats\guildstats.py:4526 guildstats\guildstats.py:5205
-#: guildstats\guildstats.py:5424
+#: guildstats/guildstats.py:3620 guildstats/guildstats.py:4693
+#: guildstats/guildstats.py:4955 guildstats/guildstats.py:5676
+#: guildstats/guildstats.py:5910
 msgid "Contributors"
 msgstr "Medewerkers"
 
-#: guildstats\guildstats.py:3499 guildstats\guildstats.py:5592
-#: guildstats\guildstats.py:5634
-msgid "Tracking data in this server for {interval_string}."
-msgstr "Traceergegevens in deze server voor {interval_string}."
-
-#: guildstats\guildstats.py:3508 guildstats\guildstats.py:5601
-#: guildstats\guildstats.py:5643
-msgid "Only {members_type} are taken into account."
-msgstr "Er wordt alleen rekening gehouden met {members_type} ."
-
-#: guildstats\guildstats.py:3640 guildstats\guildstats.py:3922
-#: guildstats\guildstats.py:4185 guildstats\guildstats.py:4447
-#: guildstats\guildstats.py:4891 guildstats\guildstats.py:5135
-#: guildstats\guildstats.py:5354
-msgid "Server Lookback"
-msgstr "Server terugkijken"
-
-#: guildstats\guildstats.py:3650 guildstats\guildstats.py:3933
-#: guildstats\guildstats.py:4901
-msgid "Text"
-msgstr "Tekst"
-
-#: guildstats\guildstats.py:3661 guildstats\guildstats.py:3805
-#: guildstats\guildstats.py:3947 guildstats\guildstats.py:4765
-#: guildstats\guildstats.py:4912
+#: guildstats/guildstats.py:3686 guildstats/guildstats.py:3997
+#: guildstats/guildstats.py:4164 guildstats/guildstats.py:4376
+#: guildstats/guildstats.py:5198 guildstats/guildstats.py:5357
 msgid "Voice"
 msgstr "Stem"
 
-#: guildstats\guildstats.py:3674 guildstats\guildstats.py:3962
-#: guildstats\guildstats.py:4210 guildstats\guildstats.py:4765
-#: guildstats\guildstats.py:4925 guildstats\guildstats.py:5160
+#: guildstats/guildstats.py:3743 guildstats/guildstats.py:4012
+#: guildstats/guildstats.py:4391 guildstats/guildstats.py:4639
+#: guildstats/guildstats.py:5198 guildstats/guildstats.py:5372
+#: guildstats/guildstats.py:5622
 msgid "Messages"
 msgstr "Berichten"
 
-#: guildstats\guildstats.py:3684 guildstats\guildstats.py:3729
-#: guildstats\guildstats.py:3973 guildstats\guildstats.py:4027
-#: guildstats\guildstats.py:4221 guildstats\guildstats.py:4275
-#: guildstats\guildstats.py:4483 guildstats\guildstats.py:4537
-#: guildstats\guildstats.py:4935 guildstats\guildstats.py:4980
-#: guildstats\guildstats.py:5170 guildstats\guildstats.py:5215
-#: guildstats\guildstats.py:5389 guildstats\guildstats.py:5434
+#: guildstats/guildstats.py:3834 guildstats/guildstats.py:6091
+#: guildstats/guildstats.py:6134
+msgid "Tracking data in this server for {interval_string}."
+msgstr "Traceergegevens in deze server voor {interval_string}."
+
+#: guildstats/guildstats.py:3844 guildstats/guildstats.py:6101
+#: guildstats/guildstats.py:6144
+msgid "Only {members_type} are taken into account."
+msgstr "Er wordt alleen rekening gehouden met {members_type} ."
+
+#: guildstats/guildstats.py:3972 guildstats/guildstats.py:4351
+#: guildstats/guildstats.py:4614 guildstats/guildstats.py:4876
+#: guildstats/guildstats.py:5332 guildstats/guildstats.py:5597
+#: guildstats/guildstats.py:5831
+msgid "Server Lookback"
+msgstr "Server terugkijken"
+
+#: guildstats/guildstats.py:3983 guildstats/guildstats.py:4362
+#: guildstats/guildstats.py:5343
+msgid "Text"
+msgstr "Tekst"
+
+#: guildstats/guildstats.py:4023 guildstats/guildstats.py:4077
+#: guildstats/guildstats.py:4402 guildstats/guildstats.py:4456
+#: guildstats/guildstats.py:4650 guildstats/guildstats.py:4704
+#: guildstats/guildstats.py:4912 guildstats/guildstats.py:4966
+#: guildstats/guildstats.py:5383 guildstats/guildstats.py:5437
+#: guildstats/guildstats.py:5633 guildstats/guildstats.py:5687
+#: guildstats/guildstats.py:5867 guildstats/guildstats.py:5921
 msgid "1d"
 msgstr "1d"
 
-#: guildstats\guildstats.py:3695 guildstats\guildstats.py:3740
-#: guildstats\guildstats.py:3987 guildstats\guildstats.py:4041
-#: guildstats\guildstats.py:4235 guildstats\guildstats.py:4289
-#: guildstats\guildstats.py:4497 guildstats\guildstats.py:4551
-#: guildstats\guildstats.py:4946 guildstats\guildstats.py:4991
-#: guildstats\guildstats.py:5181 guildstats\guildstats.py:5226
-#: guildstats\guildstats.py:5400 guildstats\guildstats.py:5445
+#: guildstats/guildstats.py:4037 guildstats/guildstats.py:4091
+#: guildstats/guildstats.py:4416 guildstats/guildstats.py:4470
+#: guildstats/guildstats.py:4664 guildstats/guildstats.py:4718
+#: guildstats/guildstats.py:4926 guildstats/guildstats.py:4980
+#: guildstats/guildstats.py:5397 guildstats/guildstats.py:5451
+#: guildstats/guildstats.py:5647 guildstats/guildstats.py:5701
+#: guildstats/guildstats.py:5881 guildstats/guildstats.py:5935
 msgid "7d"
 msgstr "7d"
 
-#: guildstats\guildstats.py:3706 guildstats\guildstats.py:3752
-#: guildstats\guildstats.py:4001 guildstats\guildstats.py:4055
-#: guildstats\guildstats.py:4249 guildstats\guildstats.py:4303
-#: guildstats\guildstats.py:4511 guildstats\guildstats.py:4565
-#: guildstats\guildstats.py:4957 guildstats\guildstats.py:5003
-#: guildstats\guildstats.py:5192 guildstats\guildstats.py:5238
-#: guildstats\guildstats.py:5411 guildstats\guildstats.py:5457
+#: guildstats/guildstats.py:4051 guildstats/guildstats.py:4105
+#: guildstats/guildstats.py:4430 guildstats/guildstats.py:4484
+#: guildstats/guildstats.py:4678 guildstats/guildstats.py:4732
+#: guildstats/guildstats.py:4940 guildstats/guildstats.py:4994
+#: guildstats/guildstats.py:5411 guildstats/guildstats.py:5465
+#: guildstats/guildstats.py:5661 guildstats/guildstats.py:5715
+#: guildstats/guildstats.py:5895 guildstats/guildstats.py:5949
 msgid "30d"
 msgstr "30d"
 
-#: guildstats\guildstats.py:3719 guildstats\guildstats.py:4016
-#: guildstats\guildstats.py:4472 guildstats\guildstats.py:4970
-#: guildstats\guildstats.py:5379
+#: guildstats/guildstats.py:4066 guildstats/guildstats.py:4445
+#: guildstats/guildstats.py:4901 guildstats/guildstats.py:5426
+#: guildstats/guildstats.py:5856
 msgid "Voice Activity"
 msgstr "Stem Activiteit"
 
-#: guildstats\guildstats.py:3782
+#: guildstats/guildstats.py:4135
 msgid "Server Ranks"
 msgstr "Serverrangschikking"
 
-#: guildstats\guildstats.py:3798 guildstats\guildstats.py:3811
+#: guildstats/guildstats.py:4155 guildstats/guildstats.py:4173
 msgid "No data."
 msgstr "Geen gegevens."
 
-#: guildstats\guildstats.py:3820
+#: guildstats/guildstats.py:4183
 msgid "Top Channels & Activity"
 msgstr "Topkanalen & activiteit"
 
-#: guildstats\guildstats.py:4070 guildstats\guildstats.py:4822
-#: guildstats\guildstats.py:5018
-msgid "Top Members"
-msgstr "Topleden"
-
-#: guildstats\guildstats.py:4128 guildstats\guildstats.py:5076
-msgid "Top Channels"
-msgstr "Topkanalen"
-
-#: guildstats\guildstats.py:4318 guildstats\guildstats.py:5272
-msgid "Top Messages Members"
-msgstr "Top Berichten Leden"
-
-#: guildstats\guildstats.py:4382
-msgid "Top Messages Channels"
-msgstr "Top Berichtenkanalen"
-
-#: guildstats\guildstats.py:4580 guildstats\guildstats.py:5491
-msgid "Top Voice Members"
-msgstr "Top Stemleden"
-
-#: guildstats\guildstats.py:4644
-msgid "Top Voice Channels"
-msgstr "Top Spraakkanalen"
-
-#: guildstats\guildstats.py:4709
+#: guildstats/guildstats.py:4292 guildstats/guildstats.py:5138
 msgid "Top Activities (Applications)"
 msgstr "Topactiviteiten (Toepassingen)"
 
-#: guildstats\guildstats.py:4764
-msgid "Tope"
-msgstr "Tope"
+#: guildstats/guildstats.py:4499 guildstats/guildstats.py:5259
+#: guildstats/guildstats.py:5480
+msgid "Top Members"
+msgstr "Topleden"
 
-#: guildstats\guildstats.py:4765
+#: guildstats/guildstats.py:4557 guildstats/guildstats.py:5538
+msgid "Top Channels"
+msgstr "Topkanalen"
+
+#: guildstats/guildstats.py:4747 guildstats/guildstats.py:5749
+msgid "Top Messages Members"
+msgstr "Top Berichten Leden"
+
+#: guildstats/guildstats.py:4811
+msgid "Top Messages Channels"
+msgstr "Top Berichtenkanalen"
+
+#: guildstats/guildstats.py:5009 guildstats/guildstats.py:5983
+msgid "Top Voice Members"
+msgstr "Top Stemleden"
+
+#: guildstats/guildstats.py:5073
+msgid "Top Voice Channels"
+msgstr "Top Spraakkanalen"
+
+#: guildstats/guildstats.py:5197
+msgid "Top"
+msgstr ""
+
+#: guildstats/guildstats.py:5198
 msgid "Members"
 msgstr "Leden"
 
-#: guildstats\guildstats.py:4765
+#: guildstats/guildstats.py:5198
 msgid "Channels"
 msgstr "Kanalen"
 
-#: guildstats\guildstats.py:5253 guildstats\guildstats.py:5472
+#: guildstats/guildstats.py:5730 guildstats/guildstats.py:5964
 msgid "Server Rank"
 msgstr "Server rang"
 
-#: guildstats\guildstats.py:5764 guildstats\guildstats.py:5804
-#: guildstats\guildstats.py:5840 guildstats\guildstats.py:5866
-#: guildstats\guildstats.py:5892 guildstats\guildstats.py:5918
-#: guildstats\guildstats.py:5947 guildstats\guildstats.py:5980
-#: guildstats\guildstats.py:6010 guildstats\guildstats.py:6041
-#: guildstats\guildstats.py:6072 guildstats\guildstats.py:6105
+#: guildstats/guildstats.py:6261
+#, docstring
+msgid "Generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities."
+msgstr ""
+
+#: guildstats/guildstats.py:6270 guildstats/guildstats.py:6308
+#: guildstats/guildstats.py:6344 guildstats/guildstats.py:6370
+#: guildstats/guildstats.py:6396 guildstats/guildstats.py:6422
+#: guildstats/guildstats.py:6449 guildstats/guildstats.py:6482
+#: guildstats/guildstats.py:6510 guildstats/guildstats.py:6541
+#: guildstats/guildstats.py:6570 guildstats/guildstats.py:6597
+#: guildstats/guildstats.py:6626 guildstats/guildstats.py:6654
+#: guildstats/guildstats.py:6692
 msgid "This cog is disabled in this guild. Administrators can enable it with the command `{prefix}guildstats enable`."
 msgstr "Dit tandwiel is uitgeschakeld in dit gilde. Beheerders kunnen het inschakelen met het commando `{prefix}guildstats enable`."
 
-#: guildstats\guildstats.py:5771 guildstats\guildstats.py:5811
-#: guildstats\guildstats.py:6112
+#: guildstats/guildstats.py:6277 guildstats/guildstats.py:6315
+#: guildstats/guildstats.py:6661 guildstats/guildstats.py:6699
 msgid "This user is in the ignored users list (`{prefix}guildstats ignoreme`)."
 msgstr "Deze gebruiker staat in de genegeerde gebruikerslijst (`{prefix}guildstats ignoreme`)."
 
-#: guildstats\guildstats.py:5795
+#: guildstats/guildstats.py:6301
 #, docstring
 msgid "Display stats for a specified member."
 msgstr "Statistieken weergeven voor een opgegeven lid."
 
-#: guildstats\guildstats.py:5831
+#: guildstats/guildstats.py:6335
 #, docstring
 msgid "Display stats for a specified role."
 msgstr "Geef statistieken weer voor een opgegeven rol."
 
-#: guildstats\guildstats.py:5859
+#: guildstats/guildstats.py:6363
 #, docstring
 msgid "Display stats for this guild."
 msgstr "Toon statistieken voor dit gilde."
 
-#: guildstats\guildstats.py:5885
+#: guildstats/guildstats.py:6389
 #, docstring
 msgid "Display stats for the messages in this guild."
 msgstr "Toon statistieken voor de berichten in dit gilde."
 
-#: guildstats\guildstats.py:5911
+#: guildstats/guildstats.py:6415
 #, docstring
 msgid "Display stats for the voice in this guild."
 msgstr "Toon stats voor de stem in dit gilde."
 
-#: guildstats\guildstats.py:5936
+#: guildstats/guildstats.py:6440
 #, docstring
 msgid "Display stats for activities in this guild."
 msgstr "Toon statistieken voor activiteiten in dit gilde."
 
-#: guildstats\guildstats.py:5939 guildstats\guildstats.py:6064
-#: guildstats\guildstats.py:6097
+#: guildstats/guildstats.py:6442 guildstats/guildstats.py:6619
+#: guildstats/guildstats.py:6647 guildstats/guildstats.py:6685
 msgid "Activities stats are disabled on this bot."
 msgstr "Activiteitenstatistieken zijn uitgeschakeld op deze bot."
 
-#: guildstats\guildstats.py:5968
+#: guildstats/guildstats.py:6470
 #, docstring
 msgid "Display stats for a specified category."
 msgstr "Geef statistieken weer voor een opgegeven categorie."
 
-#: guildstats\guildstats.py:6001
+#: guildstats/guildstats.py:6503
 #, docstring
 msgid "Display stats for a specified channel."
 msgstr "Statistieken weergeven voor een gespecificeerd kanaal."
 
-#: guildstats\guildstats.py:6015
+#: guildstats/guildstats.py:6515
 msgid "Threads aren't supported by this cog."
 msgstr "Draden worden niet ondersteund door dit tandwiel."
 
-#: guildstats\guildstats.py:6032
+#: guildstats/guildstats.py:6532
 #, docstring
-msgid "Display top stats for voice/messages members/channels."
-msgstr "Topstatistieken weergeven voor spraak-/berichtenleden/kanalen."
+msgid "Display top stats leaderboard for voice/messages members/channels."
+msgstr ""
 
-#: guildstats\guildstats.py:6061
+#: guildstats/guildstats.py:6561
+#, docstring
+msgid "Display weekly stats leaderboard for voice/messages members/channels."
+msgstr ""
+
+#: guildstats/guildstats.py:6590
+#, docstring
+msgid "Display monthly stats leaderboard for voice/messages members/channels."
+msgstr ""
+
+#: guildstats/guildstats.py:6617
 #, docstring
 msgid "Display stats for a specific activity in this guild."
 msgstr "Toon statistieken voor een specifieke activiteit in dit gilde."
 
-#: guildstats\guildstats.py:6092
+#: guildstats/guildstats.py:6645
+#, docstring
+msgid "Display stats for the activities of a specified member."
+msgstr ""
+
+#: guildstats/guildstats.py:6681
 #, docstring
 msgid "Display graphic for members, roles guilds, text channels, voice channels and activities."
 msgstr "Grafische weergave voor leden, rollen gilden, tekstkanalen, stemkanalen en activiteiten."
 
-#: guildstats\guildstats.py:6128
+#: guildstats/guildstats.py:6717
 #, docstring
 msgid "Asking GuildStats to ignore your actions."
 msgstr "GuildStats vragen om je acties te negeren."
 
-#: guildstats\guildstats.py:6136
+#: guildstats/guildstats.py:6725
 msgid "You will no longer be seen by this cog and the data I held on you have been deleted."
 msgstr "Je wordt niet langer door dit tandwiel gezien en de gegevens die ik over je had, zijn verwijderd."
 
-#: guildstats\guildstats.py:6143
+#: guildstats/guildstats.py:6732
 msgid "You'll be seen again by this cog."
 msgstr "Je wordt weer gezien door dit radertje."
 
-#: guildstats\guildstats.py:6148
+#: guildstats/guildstats.py:6737
 #, docstring
 msgid "Ignore or unignore a specific user."
 msgstr "Een specifieke gebruiker negeren of designeren."
 
-#: guildstats\guildstats.py:6155
+#: guildstats/guildstats.py:6744
 msgid "{user.mention} ({user.id}) will no longer be seen by this cog, and their data has been deleted."
 msgstr "{user.mention} ({user.id}) worden niet langer gezien door dit tandwiel en hun gegevens zijn verwijderd."
 
-#: guildstats\guildstats.py:6164
+#: guildstats/guildstats.py:6753
 msgid "{user.mention} ({user.id}) will be seen again by this cog."
 msgstr "{user.mention} ({user.id}) wordt weer gezien door dit tandwiel."
 
-#: guildstats\guildstats.py:6171
+#: guildstats/guildstats.py:6760
 #, docstring
 msgid "Ignore or unignore a specific category."
 msgstr "Een specifieke categorie negeren of designeren."
 
-#: guildstats\guildstats.py:6179
+#: guildstats/guildstats.py:6768
 msgid "`{category.name}` ({category.id}) will now be ignored in stats (except for the specific category one)."
 msgstr "`{category.name}` ({category.id}) wordt nu genegeerd in statistieken (behalve voor de specifieke categorie één)."
 
-#: guildstats\guildstats.py:6187
+#: guildstats/guildstats.py:6776
 msgid "`{category.name}` ({category.id}) will no longer be ignored in stats."
 msgstr "`{category.name}` ({category.id}) wordt niet langer genegeerd in statistieken."
 
-#: guildstats\guildstats.py:6200
+#: guildstats/guildstats.py:6789
 #, docstring
 msgid "Ignore or unignore a specific channel."
 msgstr "Een specifiek kanaal negeren of designeren."
 
-#: guildstats\guildstats.py:6206
+#: guildstats/guildstats.py:6795
 msgid "{channel.mention} ({channel.id}) will now be ignored in stats (except for the specific channel one)."
 msgstr "{channel.mention} ({channel.id}) wordt nu genegeerd in statistieken (behalve voor het specifieke kanaal)."
 
-#: guildstats\guildstats.py:6214
+#: guildstats/guildstats.py:6803
 msgid "{channel.mention} ({channel.id}) will no longer be ignored in stats."
 msgstr "{channel.mention} ({channel.id}) wordt niet langer genegeerd in statistieken."
 
-#: guildstats\guildstats.py:6222
+#: guildstats/guildstats.py:6811
 #, docstring
 msgid "Ignore or unignore a specific activity."
 msgstr "Een specifieke activiteit negeren of designaleren."
 
-#: guildstats\guildstats.py:6230
+#: guildstats/guildstats.py:6819
 msgid "The activity `{activity_name}` will now be ignored in stats (except for the specific activity one)."
 msgstr "De activiteit `{activity_name}` wordt nu genegeerd in statistieken (behalve voor de specifieke activiteit)."
 
-#: guildstats\guildstats.py:6238
+#: guildstats/guildstats.py:6827
 msgid "The activity `{activity_name}` will no longer be ignored in stats."
 msgstr "De activiteit `{activity_name}` wordt niet langer genegeerd in statistieken."
 
-#: guildstats\guildstats.py:6246
+#: guildstats/guildstats.py:6835
 #, docstring
 msgid "Enable or disable activities stats."
 msgstr "Activiteitenstatistieken in- of uitschakelen."
 
-#: guildstats\guildstats.py:6252
+#: guildstats/guildstats.py:6841
 #, docstring
 msgid "Enable or disable by default the cog in the bot guilds."
 msgstr "Standaard het tandwiel in de botgilden in- of uitschakelen."
 
-#: guildstats\guildstats.py:6258
+#: guildstats/guildstats.py:6847
 #, docstring
 msgid "Enable the cog in this guild/server."
 msgstr "Activeer het tandwiel in dit gilde/server."
 
-#: guildstats\guildstats.py:6262
+#: guildstats/guildstats.py:6851
 msgid "GuildStats already enabled in this guild/server."
 msgstr "GuildStats is al ingeschakeld in dit gilde/server."
 
-#: guildstats\guildstats.py:6265
+#: guildstats/guildstats.py:6854
 msgid "GuildStats enabled in this guild/server."
 msgstr "GuildStats ingeschakeld in dit gilde/server."
 
-#: guildstats\guildstats.py:6270
+#: guildstats/guildstats.py:6859
 #, docstring
 msgid "Disable the cog in this guild/server."
 msgstr "Schakel het tandwiel in deze gilde/server uit."
 
-#: guildstats\guildstats.py:6274
+#: guildstats/guildstats.py:6863
 msgid "GuildStats already disabled in this guild/server."
 msgstr "GuildStats is al uitgeschakeld in dit gilde/server."
 
-#: guildstats\guildstats.py:6277
+#: guildstats/guildstats.py:6866
 msgid "GuildStats disabled in this guild/server."
 msgstr "GuildStats uitgeschakeld in dit gilde/server."
 
-#: guildstats\guildstats.py:6283
+#: guildstats/guildstats.py:6872
 #, docstring
 msgid "Get an embed for check loop status."
 msgstr "Een insluiting krijgen om de lusstatus te controleren."
 
-#: guildstats\guildstats.py:6294
+#: guildstats/guildstats.py:6879
+#, docstring
+msgid "Purge old members data."
+msgstr ""
+
+#: guildstats/guildstats.py:6913
 #, docstring
 msgid "Purge Config for the current guild."
 msgstr "Configuratie wissen voor het huidige gilde."
 
-#: guildstats\guildstats.py:6299
+#: guildstats/guildstats.py:6918
 msgid "All GuildStats data purged for this guild."
 msgstr "Alle GuildStats gegevens voor dit gilde gewist."
 
-#: guildstats\guildstats.py:6302
+#: guildstats/guildstats.py:6921
 msgid "All GuildStats activities data purged for this guild."
 msgstr "Alle GuildStats activiteitsgegevens voor dit gilde worden gewist."
 
-#: guildstats\guildstats.py:6321
+#: guildstats/guildstats.py:6940
 msgid "All GuildStats {_type} data purged for this guild."
 msgstr "Alle GuildStats {_type} gegevens zijn gewist voor dit gilde."
 
+#: guildstats/view.py:91
+msgid "You are not allowed to use this interaction."
+msgstr ""

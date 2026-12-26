@@ -17,48 +17,76 @@ msgstr ""
 "X-Crowdin-File-ID: 92\n"
 "Language: fr_FR\n"
 
-#: memberprefix\memberprefix.py:20
+#: memberprefix/memberprefix.py:21
 #, docstring
 msgid "A cog to allow a member to choose custom prefixes, just for them!"
-msgstr "Un bouton pour permettre à un membre de choisir des préfixes personnalisés, juste pour lui !"
+msgstr "Un cog pour permettre à un membre de choisir des préfixes personnalisés, rien que pour lui !"
 
-#: memberprefix\memberprefix.py:160
+#: memberprefix/memberprefix.py:153
+#, docstring
+msgid "Sets [botname]'s prefix(es) for you only.\n"
+"        Warning: This is not additive. It will replace all current prefixes.\n"
+"        The real prefixes will no longer work for you.\n"
+"\n"
+"        **Examples:**\n"
+"            - `[p]memberprefix !`\n"
+"            - `[p]memberprefix \"! \"` - Quotes are needed to use spaces in prefixes.\n"
+"            - `[p]memberprefix ! ? .` - Sets multiple prefixes.\n"
+"        **Arguments:**\n"
+"            - `<prefixes...>` - The prefixes the bot will respond for you only.\n"
+"        "
+msgstr "Définit le ou les préfixes de [botname] pour vous uniquement.\n"
+"Attention : ce n'est pas un ajout. Tous les préfixes actuels seront remplacés.\n"
+"Les vrais préfixes ne fonctionneront plus pour vous.\n"
+"\n"
+"**Exemples :**\n"
+"    - `[p]memberprefix !`\n"
+"    - `[p]memberprefix \"! \"` - Les guillemets sont nécessaires pour utiliser des espaces dans les préfixes.\n"
+"    - `[p]memberprefix ! ? .` - Définit plusieurs préfixes.\n"
+"**Arguments :**\n"
+"    - `<prefixes...>` - Les préfixes auxquels le bot répondra pour vous uniquement."
+
+#: memberprefix/memberprefix.py:166
 msgid "You now use this server or global prefixes."
-msgstr "Vous pouvez maintenant utiliser ce serveur ou des préfixes globaux."
+msgstr "Vous utilisez désormais les préfixes du serveur ou globaux."
 
-#: memberprefix\memberprefix.py:164
+#: memberprefix/memberprefix.py:170
 msgid "A prefix is above the maximal length (25 characters).\n"
 "This is possible for global or per-server prefixes, but not for per-member prefixes."
 msgstr "Un préfixe dépasse la longueur maximale (25 caractères).\n"
 "Cela est possible pour les préfixes globaux ou par serveur, mais pas pour les préfixes par membre."
 
-#: memberprefix\memberprefix.py:170
+#: memberprefix/memberprefix.py:176
 msgid "Prefixes cannot start with `/`, as it conflicts with Discord's slash commands."
 msgstr "Les préfixes ne peuvent pas commencer par `/`, car cela entre en conflit avec les commandes slash de Discord."
 
-#: memberprefix\memberprefix.py:175
+#: memberprefix/memberprefix.py:181
 msgid "Prefix for you only set. You can use current prefixes or mention the bot to invoke a command, or reset your prefixes with the same command if you forget them."
-msgstr "Préfixe pour vous seul défini. Vous pouvez utiliser les préfixes actuels ou mentionner le bot pour invoquer une commande, ou réinitialiser vos préfixes avec la même commande si vous les avez oubliés."
+msgstr "Votre préfixe personnel est défini. Vous pouvez utiliser les préfixes actuels ou mentionner le bot pour lancer une commande, ou réinitialiser vos préfixes avec la même commande si vous les oubliez."
 
-#: memberprefix\memberprefix.py:181
+#: memberprefix/memberprefix.py:187
 msgid "Prefixes for you only set. You can use current prefixes or mention the bot to invoke a command, or reset your prefixes with the same command if you forget them."
-msgstr "Préfixes uniquement pour vous. Vous pouvez utiliser les préfixes actuels ou mentionner le bot pour invoquer une commande, ou réinitialiser vos préfixes avec la même commande si vous les avez oubliés."
+msgstr "Vos préfixes personnels sont définis. Vous pouvez utiliser les préfixes actuels ou mentionner le bot pour lancer une commande, ou réinitialiser vos préfixes avec la même commande si vous les oubliez."
 
-#: memberprefix\memberprefix.py:196
+#: memberprefix/memberprefix.py:196
+#, docstring
+msgid "Configure MemberPrefix."
+msgstr "Configurer MemberPrefix."
+
+#: memberprefix/memberprefix.py:205
 #, docstring
 msgid "Clear prefixes for a specified member in a specified server."
 msgstr "Effacer les préfixes pour un membre spécifié dans un serveur spécifié."
 
-#: memberprefix\memberprefix.py:198
+#: memberprefix/memberprefix.py:207
 msgid "Prefixes cleared for this member in this guild."
-msgstr "Préfixes autorisés pour ce membre dans cette guilde."
+msgstr "Préfixes effacés pour ce membre sur ce serveur."
 
-#: memberprefix\memberprefix.py:202
+#: memberprefix/memberprefix.py:211
 #, docstring
 msgid "Clear all members prefixes for a specified server."
-msgstr "Efface tous les préfixes des membres pour un serveur spécifié."
+msgstr "Effacer les préfixes de tous les membres d'un serveur."
 
-#: memberprefix\memberprefix.py:204
+#: memberprefix/memberprefix.py:213
 msgid "All members prefixes purged in this guild."
-msgstr "Tous les préfixes des membres sont purgés dans cette guilde."
-
+msgstr "Les préfixes de tous les membres ont été effacés sur ce serveur."

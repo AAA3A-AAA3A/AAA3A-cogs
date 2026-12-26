@@ -17,16 +17,22 @@ msgstr ""
 "X-Crowdin-File-ID: 148\n"
 "Language: fi_FI\n"
 
-#: getloc\getloc.py:58
+#: getloc/getloc.py:60
 #, docstring
 msgid "A cog to display information about a location based on its address or geographical coordinates!"
 msgstr "Hammasratas, joka näyttää tietoja sijainnista sen osoitteen tai maantieteellisten koordinaattien perusteella!"
 
-#: getloc\getloc.py:151
+#: getloc/getloc.py:162
+#, docstring
+msgid "Display information about a location.\n"
+"        You can provide a full address or gps coordinates.\n"
+"        "
+msgstr ""
+
+#: getloc/getloc.py:170
 msgid "An error has occurred. Please try again."
 msgstr "On tapahtunut virhe. Yritä uudelleen."
 
-#: getloc\getloc.py:154
+#: getloc/getloc.py:173
 msgid "The address or contact details you have provided do not lead to any results. Are you sure of your input?"
 msgstr "Antamasi osoite tai yhteystiedot eivät johda tuloksiin. Oletko varma syötöstäsi?"
-

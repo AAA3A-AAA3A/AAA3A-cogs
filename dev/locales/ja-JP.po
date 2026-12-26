@@ -17,74 +17,204 @@ msgstr ""
 "X-Crowdin-File-ID: 263\n"
 "Language: ja_JP\n"
 
-#: dev\dev.py:468
+#: dev/dev.py:485
 #, docstring
 msgid "Various development focused utilities!"
 msgstr "開発に特化した各種ユーティリティ！"
 
-#: dev\dev.py:745 dev\dev.py:807 dev\dev.py:1014
+#: dev/dev.py:736
+#, docstring
+msgid "Evaluate a statement of python code.\n"
+"\n"
+"        The bot will always respond with the return value of the code.\n"
+"        If the return value of the code is a coroutine, it will be awaited,\n"
+"        and the result of that will be the bot's response.\n"
+"\n"
+"        Note: Only one statement may be evaluated. Using certain restricted\n"
+"        keywords, e.g. yield, will result in a syntax error. For multiple\n"
+"        lines or asynchronous code, see [p]repl or [p]eval.\n"
+"\n"
+"        The code can be within a codeblock, inline code or neither, as long as they are not mixed and they are formatted correctly.\n"
+"        You can upload a file with the code to be executed, or reply to a message containing the command, from any bot.\n"
+"\n"
+"        Environment Variables:\n"
+"            `ctx`      - the command invocation context\n"
+"            `bot`      - the bot object\n"
+"            `channel`  - the current channel object\n"
+"            `author`   - the command author's member object\n"
+"            `guild`    - the current guild object\n"
+"            `message`  - the command's message object\n"
+"            `_`        - the result of the last dev command\n"
+"            `aiohttp`  - the aiohttp library\n"
+"            `asyncio`  - the asyncio library\n"
+"            `discord`  - the discord.py library\n"
+"            `commands` - the redbot.core.commands module\n"
+"            `cf`       - the redbot.core.utils.chat_formatting module\n"
+"        (See `[p]setdev getenvironment` for more.)\n"
+"        "
+msgstr ""
+
+#: dev/dev.py:770 dev/dev.py:835 dev/dev.py:1050
 msgid "Unreadable attachment with `utf-8`."
 msgstr "utf-8`の添付ファイルが読めない。"
 
-#: dev\dev.py:762
+#: dev/dev.py:788
 msgid "This message isn't reachable."
 msgstr "このメッセージは届きません。"
 
-#: dev\dev.py:868
+#: dev/dev.py:805
+#, docstring
+msgid "Execute asynchronous code.\n"
+"\n"
+"        This command wraps code into the body of an async function and then\n"
+"        calls and awaits it. The bot will respond with anything printed to\n"
+"        stdout, as well as the return value of the function.\n"
+"\n"
+"        The code can be within a codeblock, inline code or neither, as long as they are not mixed and they are formatted correctly.\n"
+"        You can upload a file with the code to be executed, or reply to a message containing the command, from any bot.\n"
+"\n"
+"        Environment Variables:\n"
+"            `ctx`      - the command invocation context\n"
+"            `bot`      - the bot object\n"
+"            `channel`  - the current channel object\n"
+"            `author`   - the command author's member object\n"
+"            `guild`    - the current guild object\n"
+"            `message`  - the command's message object\n"
+"            `_`        - the result of the last dev command\n"
+"            `aiohttp`  - the aiohttp library\n"
+"            `asyncio`  - the asyncio library\n"
+"            `discord`  - the discord.py library\n"
+"            `commands` - the redbot.core.commands module\n"
+"            `cf`       - the redbot.core.utils.chat_formatting module\n"
+"        (See `[p]setdev getenvironment` for more.)\n"
+"        "
+msgstr ""
+
+#: dev/dev.py:869
+#, docstring
+msgid "Open an interactive REPL.\n"
+"\n"
+"        The REPL will only recognise code as messages which start with a\n"
+"        backtick. This includes codeblocks, and as such multiple lines can be\n"
+"        evaluated.\n"
+"\n"
+"        Use `exit()` or `quit` to exit the REPL session, prefixed with\n"
+"        a backtick so they may be interpreted.\n"
+"\n"
+"        You can upload a file with the code to be executed, or reply to a message containing the same command, for any bot.\n"
+"\n"
+"        Environment Variables:\n"
+"            `ctx`      - the command invocation context\n"
+"            `bot`      - the bot object\n"
+"            `channel`  - the current channel object\n"
+"            `author`   - the command author's member object\n"
+"            `guild`    - the current guild object\n"
+"            `message`  - the command's message object\n"
+"            `_`        - the result of the last dev command\n"
+"            `aiohttp`  - the aiohttp library\n"
+"            `asyncio`  - the asyncio library\n"
+"            `discord`  - the discord.py library\n"
+"            `commands` - the redbot.core.commands module\n"
+"            `cf`       - the redbot.core.utils.chat_formatting module\n"
+"        (See `[p]setdev getenvironment` for more.)\n"
+"        "
+msgstr ""
+
+#: dev/dev.py:898
 msgid "Already running a REPL session in this channel. Exit it with `quit`."
 msgstr "このチャンネルですでに REPL セッションを実行している。quit`で終了してください。"
 
-#: dev\dev.py:872
+#: dev/dev.py:902
 msgid "Already running a REPL session in this channel. Resume the REPL with `{prefix}replresume`."
 msgstr "このチャンネルですでにREPLセッションを実行している。{prefix}replresume`でREPLを再開する。"
 
-#: dev\dev.py:884
+#: dev/dev.py:915
 msgid "Enter code to execute or evaluate. `exit()` or `quit` to exit. `{prefix}replpause` to pause."
 msgstr "実行または評価するコードを入力する。exit()`または `quit` で終了する。{prefix}replpause` で一時停止する。"
 
-#: dev\dev.py:929
+#: dev/dev.py:960
 msgid "Exiting."
 msgstr "退場する。"
 
-#: dev\dev.py:937
+#: dev/dev.py:966
+#, docstring
+msgid "Pauses/resumes the REPL running in the current channel."
+msgstr ""
+
+#: dev/dev.py:968
 msgid "There is no currently running REPL session in this channel."
 msgstr "このチャネルでは、現在実行中のREPLセッションはない。"
 
-#: dev\dev.py:943
+#: dev/dev.py:974
 msgid "The REPL session in this channel has been resumed."
 msgstr "このチャネルのREPLセッションが再開された。"
 
-#: dev\dev.py:945
+#: dev/dev.py:976
 msgid "The REPL session in this channel is now paused."
 msgstr "このチャネルのREPLセッションは一時停止している。"
 
-#: dev\dev.py:967
+#: dev/dev.py:987
+#, docstring
+msgid "Give bot owners the ability to bypass cooldowns.\n"
+"\n"
+"        Does not persist through restarts.\n"
+"        "
+msgstr ""
+
+#: dev/dev.py:998
 msgid "Bot owners will now bypass all commands with cooldowns{optional_duration}."
 msgstr "ボット所有者は、クールダウンのあるすべてのコマンドをバイパスするようになりました{optional_duration}。"
 
-#: dev\dev.py:977
+#: dev/dev.py:1008
 msgid "Bot owners will no longer bypass all commands with cooldowns{optional_duration}."
 msgstr "ボット所有者は、クールダウンを持つすべてのコマンドをバイパスしなくなった{optional_duration}。"
 
-#: dev\dev.py:1103
+#: dev/dev.py:1037
+#, docstring
+msgid "Execute Shell commands.\n"
+"\n"
+"        This command wraps the shell command into a Python code to invoke them.\n"
+"\n"
+"        The code can be within a codeblock, inline code or neither, as long as they are not mixed and they are formatted correctly.\n"
+"        You can upload a file with the code to be executed, or reply to a message containing the command, from any bot.\n"
+"        "
+msgstr ""
+
+#: dev/dev.py:1133
+#, docstring
+msgid "Commands to configure Dev."
+msgstr ""
+
+#: dev/dev.py:1137
 #, docstring
 msgid "Display all Dev environment values."
 msgstr "すべてのDev環境の値を表示する。"
 
-#: dev\dev.py:1112
+#: dev/dev.py:1147
 #, docstring
-msgid "Reset its own locals in evals."
-msgstr "エバリュエーションでローカルをリセットする。"
+msgid "Reset your own locals in evals."
+msgstr ""
 
-#: dev\view.py:38
+#: dev/view.py:42
 msgid "Execute"
 msgstr "実行する"
 
-#: dev\view.py:40
+#: dev/view.py:44
 msgid "Code to Execute"
 msgstr "実行するコード"
 
-#: dev\view.py:42
+#: dev/view.py:46
 msgid "Write your code here..."
 msgstr "ここにコードを書く"
 
+#: dev/view.py:74
+msgid "Execute Debug"
+msgstr ""
+
+#: dev/view.py:75
+msgid "Execute Eval"
+msgstr ""
+
+#: dev/view.py:87
+msgid "You are not allowed to use this interaction."
+msgstr ""

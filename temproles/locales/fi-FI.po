@@ -17,209 +17,292 @@ msgstr ""
 "X-Crowdin-File-ID: 247\n"
 "Language: fi_FI\n"
 
-#: temproles\temproles.py:39
+#: temproles/temproles.py:41
 #, docstring
-msgid "A cog to assign temporary roles to users, expiring after a set time!"
-msgstr "Hammasratas, jonka avulla käyttäjille voidaan antaa tilapäisiä rooleja, jotka päättyvät tietyn ajan kuluttua!"
+msgid "A cog to assign temporary roles to users, expiring after a set duration!"
+msgstr ""
 
-#: temproles\temproles.py:158 temproles\temproles.py:244
-#: temproles\temproles.py:302 temproles\temproles.py:347
-#: temproles\temproles.py:431
+#: temproles/temproles.py:164 temproles/temproles.py:355
+#: temproles/temproles.py:418 temproles/temproles.py:471
+#: temproles/temproles.py:496
 msgid "Temp Roles"
 msgstr "Väliaikaiset roolit"
 
-#: temproles\temproles.py:159
+#: temproles/temproles.py:165
 msgid "Temp Role {temp_role.mention} ({temp_role.id}) has been automatically unassigned from {member.mention} ({member.id})."
 msgstr "Temppu-rooli {temp_role.mention} ({temp_role.id}) on automaattisesti poistettu {member.mention} ({member.id}) -roolista."
 
-#: temproles\temproles.py:189
+#: temproles/temproles.py:223 temproles/temproles.py:765
+msgid "Joining Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:224
+msgid "Joining Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:268 temproles/temproles.py:827
+msgid "Auto Temp Roles"
+msgstr ""
+
+#: temproles/temproles.py:269
+msgid "Auto Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires in {duration_string}."
+msgstr ""
+
+#: temproles/temproles.py:280
+#, docstring
+msgid "Assign TempRoles roles to users, expiring after a set time."
+msgstr ""
+
+#: temproles/temproles.py:288
+msgid "You can't assign this role to this member, due to the Discord role hierarchy."
+msgstr "Et voi määrittää tätä roolia tälle jäsenelle Discordin roolihierarkian vuoksi."
+
+#: temproles/temproles.py:292
+msgid "You can't manage a role higher than or equal to your top role."
+msgstr ""
+
+#: temproles/temproles.py:305
 #, docstring
 msgid "Assign/Add a TempRole to a member, for a specified duration."
 msgstr "Määrittää/lisätä jäsenelle TempRole-roolin määritellyksi ajaksi."
 
-#: temproles\temproles.py:198
+#: temproles/temproles.py:314
 msgid "This role is already a TempRole of this member. Do you want to edit the duration?\n"
 "Currently, this Temp Role expires {timestamp}."
 msgstr "Tämä rooli on jo tämän jäsenen TempRole. Haluatko muokata kestoa?\n"
 "Tällä hetkellä tämän tilapäisroolin voimassaolo päättyy {timestamp}."
 
-#: temproles\temproles.py:206
+#: temproles/temproles.py:328
 msgid "This member already has {role.mention} ({role.id})."
 msgstr "Tällä jäsenellä on jo {role.mention} ({role.id})."
 
-#: temproles\temproles.py:212
-msgid "This role cannot be assigned due to the Discord role hierarchy."
-msgstr "Tätä roolia ei voi määrittää Discordin roolihierarkian vuoksi."
+#: temproles/temproles.py:331
+msgid "This role can't be assigned."
+msgstr ""
 
-#: temproles\temproles.py:220
-msgid "You can't assign this role to this member, due to the Discord role hierarchy."
-msgstr "Et voi määrittää tätä roolia tälle jäsenelle Discordin roolihierarkian vuoksi."
-
-#: temproles\temproles.py:226 temproles\temproles.py:285
+#: temproles/temproles.py:337 temproles/temproles.py:401
 msgid "The time set is way too high, consider setting something reasonable."
 msgstr "Asetettu aika on aivan liian korkea, harkitse jotain kohtuullista."
 
-#: temproles\temproles.py:245 temproles\temproles.py:253
+#: temproles/temproles.py:356 temproles/temproles.py:369
 msgid "Self "
 msgstr "Self "
 
-#: temproles\temproles.py:246
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Tilapäinen rooli {role.mention} ({role.id}) on annettu {member.mention} ({member.id}) {author.mention} ({author.id}) toimesta. Päättyy osoitteessa {time_string}."
+#: temproles/temproles.py:357
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:254
-msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Temp Role {role.mention} ({role.id}) on annettu {member.mention} ({member.id}). Vanhentuu **ssa {time_string}** ({timestamp})."
+#: temproles/temproles.py:370
+msgid "Temp Role {role.mention} ({role.id}) has been assigned to {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:275
+#: temproles/temproles.py:392
 #, docstring
 msgid "Edit a TempRole for a member, for a specified duration."
 msgstr "Muokkaa jäsenen TempRole-roolia määritellyksi ajaksi."
 
-#: temproles\temproles.py:279
+#: temproles/temproles.py:395
 msgid "This role isn't a TempRole of this member."
 msgstr "Tämä rooli ei ole tämän jäsenen TempRole."
 
-#: temproles\temproles.py:303
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {time_string}."
-msgstr "Temp Role {role.mention} ({role.id}) on muokattu {member.mention} ({member.id}) varten {author.mention} ({author.id}) toimesta. Voimassaoloaika päättyy osoitteessa {time_string}."
+#: temproles/temproles.py:419
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}) by {author.mention} ({author.id}). Expires in {duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:310
-msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {time_string}** ({timestamp})."
-msgstr "Temp Role {role.mention} ({role.id}) on muokattu muotoon {member.mention} ({member.id}). Vanhentuu **ssa {time_string}** ({timestamp})."
+#: temproles/temproles.py:431
+msgid "Temp Role {role.mention} ({role.id}) has been edited for {member.mention} ({member.id}). Expires **in {duration_string}** ({timestamp})."
+msgstr ""
 
-#: temproles\temproles.py:326
+#: temproles/temproles.py:450
 #, docstring
 msgid "Unassign/Remove a TempRole from a member."
 msgstr "Poista/poistaa TempRole-roolin jäseneltä."
 
-#: temproles\temproles.py:330
+#: temproles/temproles.py:453
 msgid "This role isn't a temprole of this member."
 msgstr "Tämä rooli ei ole tämän jäsenen temppeli."
 
-#: temproles\temproles.py:348
+#: temproles/temproles.py:472
 msgid "TempRole {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id}) by {author.mention} ({author.id})."
 msgstr "TempRole {role.mention} ({role.id}) on vapautettu {member.mention} ({member.id}) {author.mention} ({author.id}) toimesta."
 
-#: temproles\temproles.py:355
+#: temproles/temproles.py:479
 msgid "Temp Role {role.mention} ({role.id}) has been unassigned from {member.mention} ({member.id})."
 msgstr "Tilapäisrooli {role.mention} ({role.id}) on vapautettu {member.mention} ({member.id})."
 
-#: temproles\temproles.py:370
+#: temproles/temproles.py:494
 #, docstring
 msgid "List active Temp Roles on this server, for optional specified member and/or role."
 msgstr "Luettelo palvelimen aktiivisista tilapäisrooleista valinnaisen määritetyn jäsenen ja/tai roolin osalta."
 
-#: temproles\temproles.py:373
+#: temproles/temproles.py:502
 msgid "This member has this Temp Role."
 msgstr "Tällä jäsenellä on tämä väliaikainen rooli."
 
-#: temproles\temproles.py:375
+#: temproles/temproles.py:504
 msgid "This member hasn't this Temp Role."
 msgstr "Tällä jäsenellä ei ole tätä tilapäisroolia."
 
-#: temproles\temproles.py:378
+#: temproles/temproles.py:511
 msgid "This member hasn't any Temp Roles."
 msgstr "Tällä jäsenellä ei ole väliaikaisia rooleja."
 
-#: temproles\temproles.py:380
-msgid "This member has these Temp Roles: {temp_roles}."
-msgstr "Tällä jäsenellä on seuraavat väliaikaiset roolit: {temp_roles}."
-
-#: temproles\temproles.py:399
+#: temproles/temproles.py:531
 msgid "No members have this Temp Role."
 msgstr "Kenelläkään jäsenellä ei ole tätä väliaikaista roolia."
 
-#: temproles\temproles.py:401
-msgid "These members have this Temp Role: {temp_roles_members}."
-msgstr "Näillä jäsenillä on tämä väliaikainen rooli: {temp_roles_members}."
-
-#: temproles\temproles.py:426
+#: temproles/temproles.py:556
 msgid "No active Temp Roles on this server."
 msgstr "Tällä palvelimella ei ole aktiivisia tilapäisrooleja."
 
-#: temproles\temproles.py:442
+#: temproles/temproles.py:568
+#, docstring
+msgid "List active Temp Roles for yourself."
+msgstr ""
+
+#: temproles/temproles.py:578
 #, docstring
 msgid "Set the logs channel for Temp Roles."
 msgstr "Aseta lokikanava tilapäisrooleille."
 
-#: temproles\temproles.py:445
+#: temproles/temproles.py:581
 msgid "Logs channel unset."
 msgstr "Lokien kanava ei ole asetettu."
 
-#: temproles\temproles.py:449
+#: temproles/temproles.py:585
 msgid "I need of the `embed_links` permission in the logs channel."
 msgstr "Tarvitsen `embed_links`-oikeutta lokikanavassa."
 
-#: temproles\temproles.py:452
+#: temproles/temproles.py:588
 msgid "Logs channel set."
 msgstr "Lokien kanavasarja."
 
-#: temproles\temproles.py:463
+#: temproles/temproles.py:599
 #, docstring
-msgid "Add an allowed self Temp Role.\n\n"
+msgid "Add an allowed self Temp Role.\n"
+"\n"
 "        **Parameters:**\n"
-"        - `min_time`: The minimum time for the self temp role. `none` to disable. Defaults is 1 day.\n"
-"        - `max_time`: The minimum time for the self temp role. `none` to disable. Defaults is 365 days.\n"
+"        - `min_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 1 day.\n"
+"        - `max_duration`: The minimum duration for the self temp role. `none` to disable. Defaults is 365 days.\n"
 "        "
-msgstr "Lisää sallittu oma tilapäisrooli.\n\n"
-"        **Parametrit:**\n"
-"        - `min_time`: Vähimmäisaika self temp -roolille. `none` poistaa käytöstä. Oletusarvo on 1 päivä.\n"
-"        - `max_time`: Self temp -roolin vähimmäisaika. `none` poistaa käytöstä. Oletusarvo on 365 päivää.\n"
-"        "
+msgstr ""
 
-#: temproles\temproles.py:473
+#: temproles/temproles.py:607 temproles/temproles.py:726
+#: temproles/temproles.py:788
 msgid "The role {role.mention} ({role.id}) cannot be assigned due to the Discord role hierarchy."
 msgstr "Roolia {role.mention} ({role.id}) ei voida määrittää Discordin roolihierarkian vuoksi."
 
-#: temproles\temproles.py:480
+#: temproles/temproles.py:614
 msgid "This role is already an allowed self temp role."
 msgstr "Tämä rooli on jo nyt sallittu oma sijaisrooli."
 
-#: temproles\temproles.py:487
+#: temproles/temproles.py:621
 msgid "Allowed self Temp Role added."
 msgstr "Sallittu itse Temp-rooli lisätty."
 
-#: temproles\temproles.py:492
+#: temproles/temproles.py:626
 #, docstring
 msgid "Remove an allowed self Temp Role."
 msgstr "Poistaa sallitun itsesi Temp-roolin."
 
-#: temproles\temproles.py:496
+#: temproles/temproles.py:629
 msgid "This role isn't an allowed self temp role."
 msgstr "Tämä rooli ei ole sallittu itsenäinen sijaisrooli."
 
-#: temproles\temproles.py:500
+#: temproles/temproles.py:632
 msgid "Allowed self Temp Role removed."
 msgstr "Sallittu itse Temp Role poistettu."
 
-#: temproles\temproles.py:506
+#: temproles/temproles.py:642
 #, docstring
 msgid "Assign/Add an allowed self Temp Role to yourself, for a specified duration."
 msgstr "Määritä/lisää itsellesi sallittu itsellesi tilapäisrooli määritellyksi ajaksi."
 
-#: temproles\temproles.py:511
+#: temproles/temproles.py:647
 msgid "This role isn't an allowed self Temp Role on this server."
 msgstr "Tämä rooli ei ole tällä palvelimella sallittu self Temp -rooli."
 
-#: temproles\temproles.py:519
-msgid "The time for this role must be greater than {min_time_string}."
-msgstr "Tehtävän keston on oltava yli {min_time_string}."
+#: temproles/temproles.py:655
+msgid "The duration for this role must be greater than {min_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:529
-msgid "The time for this role must be less than {max_time_string}."
-msgstr "Tehtävän keston on oltava alle {max_time_string}."
+#: temproles/temproles.py:665
+msgid "The duration for this role must be less than {max_duration_string}."
+msgstr ""
 
-#: temproles\temproles.py:537 temproles\temproles.py:544
+#: temproles/temproles.py:673 temproles/temproles.py:680
 #, docstring
 msgid "Unassign/Remove an allowed self Temp Role from yourself."
 msgstr "Poista/poistaa itsellesi sallitun väliaikaisen roolin itseltäsi."
 
-#: temproles\temproles.py:539
+#: temproles/temproles.py:675
 msgid "You can't remove this role from yourself."
 msgstr "Et voi poistaa tätä roolia itseltäsi."
 
-#: temproles\temproles.py:567
+#: temproles/temproles.py:703
 msgid "Self Temp Roles"
 msgstr "Self Temp -roolit"
 
+#: temproles/temproles.py:718
+#, docstring
+msgid "Add a joining Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:732
+msgid "This role is already a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:739
+#, docstring
+msgid "Remove a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:742
+msgid "This role isn't a joining Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:749
+#, docstring
+msgid "List the joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:752
+msgid "No joining Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:780
+#, docstring
+msgid "Add an auto Temp Role.\n"
+"\n"
+"        **Parameters:**\n"
+"        - `role`: The role to assign to new members.\n"
+"        - `duration`: The duration of the role.\n"
+"        "
+msgstr ""
+
+#: temproles/temproles.py:794
+msgid "This role is already an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:801
+#, docstring
+msgid "Remove an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:804
+msgid "This role isn't an auto Temp Role."
+msgstr ""
+
+#: temproles/temproles.py:811
+#, docstring
+msgid "List the auto Temp Roles."
+msgstr ""
+
+#: temproles/temproles.py:814
+msgid "No auto Temp Roles."
+msgstr ""

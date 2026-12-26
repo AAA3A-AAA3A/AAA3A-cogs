@@ -2481,7 +2481,7 @@ class Santa(Role):
             Jester,
             reason=_(
                 "You have lost faith in humanity after failing to protect your target, {other.member.display_name}!",
-            ),
+            ).format(other=other),
         )
 
 
@@ -4958,7 +4958,6 @@ class Famine(Role):
 
     @classmethod
     async def perform_action(cls, night, player: Player, interaction: discord.Interaction) -> None:
-        _: Translator = Translator("MafiaGame", __file__)
         view: FamineApocalypseSelectView = FamineApocalypseSelectView(
             night,
             player,

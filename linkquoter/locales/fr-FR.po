@@ -17,65 +17,90 @@ msgstr ""
 "X-Crowdin-File-ID: 316\n"
 "Language: fr_FR\n"
 
-#: linkquoter\converters.py:45 linkquoter\converters.py:57
+#: linkquoter/converters.py:47 linkquoter/converters.py:59
 msgid "Can't read messages in {channel.mention}."
 msgstr "Impossible de lire les messages sur {channel.mention}."
 
-#: linkquoter\converters.py:49
+#: linkquoter/converters.py:51
 msgid "Can't read message history in {channel.mention}."
 msgstr "Impossible de lire l'historique des messages sur {channel.mention}."
 
-#: linkquoter\converters.py:65
+#: linkquoter/converters.py:67
 msgid "I can only quote messages from servers."
 msgstr "Je ne peux citer que les messages des serveurs."
 
-#: linkquoter\converters.py:69
+#: linkquoter/converters.py:71
 msgid "Messages from NSFW channels cannot be quoted in non-NSFW channels."
-msgstr "Les messages provenant de canaux NSFW ne peuvent pas être cités dans des canaux non NSFW."
+msgstr "Les messages des salons NSFW ne peuvent pas être cités dans des salons non NSFW."
 
-#: linkquoter\converters.py:82
+#: linkquoter/converters.py:84
 msgid "This server is not opted in to quote messages from other servers."
-msgstr "Ce serveur n'est pas autorisé à citer des messages provenant d'autres serveurs."
+msgstr "Ce serveur n'a pas activé la citation de messages d'autres serveurs."
 
-#: linkquoter\converters.py:86
+#: linkquoter/converters.py:88
 msgid "That server is not opted in to allow its messages to be quoted in other servers."
-msgstr "Ce serveur n'est pas autorisé à ce que ses messages soient cités dans d'autres serveurs."
+msgstr "Ce serveur n'autorise pas la citation de ses messages dans d'autres serveurs."
 
-#: linkquoter\converters.py:95
+#: linkquoter/converters.py:97
 msgid "You don't have permission to read messages in that channel."
-msgstr "Vous n'avez pas l'autorisation de lire les messages dans ce canal."
+msgstr "Vous n'avez pas la permission de lire les messages dans ce salon."
 
-#: linkquoter\linkquoter.py:56
+#: linkquoter/linkquoter.py:35
+msgid "Jump to Message!"
+msgstr "Aller au message !"
+
+#: linkquoter/linkquoter.py:46
+msgid "Linked by {invoker.display_name}"
+msgstr "Lien envoyé par {invoker.display_name}"
+
+#: linkquoter/linkquoter.py:55
+msgid "You are not allowed to use this interaction."
+msgstr "Vous n'êtes pas autorisé à utiliser cette interaction."
+
+#: linkquoter/linkquoter.py:80
 #, docstring
 msgid "Quote any Discord message from its link!"
 msgstr "Citez n'importe quel message Discord à partir de son lien !"
 
-#: linkquoter\linkquoter.py:218
+#: linkquoter/linkquoter.py:248
 msgid "{author.display_name} said..."
 msgstr "{author.display_name} a dit..."
 
-#: linkquoter\linkquoter.py:244
+#: linkquoter/linkquoter.py:266
+msgid "*NSFW* "
+msgstr "*NSFW* "
+
+#: linkquoter/linkquoter.py:273
 msgid "Attachments:"
 msgstr "Pièces jointes :"
 
-#: linkquoter\linkquoter.py:255
+#: linkquoter/linkquoter.py:290
 msgid "Stickers:"
 msgstr "Autocollants :"
 
-#: linkquoter\linkquoter.py:267
+#: linkquoter/linkquoter.py:308
 msgid "Replying to:"
 msgstr "Réponse à :"
 
-#: linkquoter\linkquoter.py:268
+#: linkquoter/linkquoter.py:309
 msgid "Click to view attachments."
 msgstr "Cliquez pour voir les pièces jointes."
 
-#: linkquoter\linkquoter.py:337
+#: linkquoter/linkquoter.py:333
+#, docstring
+msgid "Quote a message from a link."
+msgstr "Citer un message à partir d'un lien."
+
+#: linkquoter/linkquoter.py:378
+#, docstring
+msgid "Commands to configure LinkQuoter."
+msgstr "Commandes de configuration de LinkQuoter."
+
+#: linkquoter/linkquoter.py:383
 #, docstring
 msgid "Migrate config from LinkQuoter by Phen."
-msgstr "Migrer la configuration de LinkQuoter par Phen."
+msgstr "Migrer la configuration depuis LinkQuoter de Phen."
 
-#: linkquoter\linkquoter.py:362
+#: linkquoter/linkquoter.py:408
 msgid "Data successfully migrated from LinkQuoter by Phen."
-msgstr "Migration réussie des données de LinkQuoter par Phen."
-
+msgstr "Données migrées avec succès depuis LinkQuoter de Phen."

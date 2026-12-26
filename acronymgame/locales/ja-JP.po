@@ -17,72 +17,108 @@ msgstr ""
 "X-Crowdin-File-ID: 225\n"
 "Language: ja_JP\n"
 
-#: acronymgame\acronymgame.py:21
+#: acronymgame/acronymgame.py:20
 #, docstring
-msgid "A cog to play a random match of Acrononym game, with Modals!"
-msgstr "Acrononymゲームのランダムマッチを、Modalsでプレイするための歯車です！"
+msgid "Play a random match of Acronym game, with Modals!"
+msgstr ""
 
-#: acronymgame\view.py:39
+#: acronymgame/acronymgame.py:30
+#, docstring
+msgid "Play a random match of Acronym game."
+msgstr ""
+
+#: acronymgame/view.py:20
+msgid "Join Acronym Game"
+msgstr ""
+
+#: acronymgame/view.py:23
+msgid "Answer for {acronym} acronym"
+msgstr ""
+
+#: acronymgame/view.py:24
+msgid "Your full name for {acronym} acronym"
+msgstr ""
+
+#: acronymgame/view.py:41
 msgid "You have already joined this game, with `{answer}` answer."
 msgstr "あなたはすでにこのゲームに参加しています。`{answer}`の答えで。"
 
-#: acronymgame\view.py:47
+#: acronymgame/view.py:48
 msgid "Sorry, maximum 20 players."
 msgstr "申し訳ございませんが、最大20名様までとさせていただきます。"
 
-#: acronymgame\view.py:52
+#: acronymgame/view.py:52
 msgid "Sorry, the vote has already started."
 msgstr "すみません、すでに投票が始まっています。"
 
-#: acronymgame\view.py:58
+#: acronymgame/view.py:59
 msgid "Sorry, the number of words in your answer must be {len_words}."
 msgstr "申し訳ありませんが、回答の文字数は {len_words}にしてください。"
 
-#: acronymgame\view.py:67
+#: acronymgame/view.py:68
 msgid "Sorry, the initial of each word in your answer must be each letter of the acronym ({acronym})."
 msgstr "申し訳ありませんが、回答中の各単語の頭文字は、頭字語({acronym})の各文字である必要があります。"
 
-#: acronymgame\view.py:79
+#: acronymgame/view.py:80
 msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players.\n"
 msgstr "下のボタンをクリックし、頭文字を入力してゲームに参加してください。最大20名まで。\n"
 
-#: acronymgame\view.py:84
+#: acronymgame/view.py:85
 msgid "Game joined with `{answer}` answer."
 msgstr "{answer}`の回答でゲームに参加しました。"
 
-#: acronymgame\view.py:131
-msgid "Join the game by clicking on the button below and entering your acronym. Maximum 20 players."
-msgstr "下のボタンをクリックし、頭文字を入力してゲームに参加してください。最大20名まで。"
+#: acronymgame/view.py:132 acronymgame/view.py:163
+msgid "Acronym Game"
+msgstr ""
 
-#: acronymgame\view.py:146
-msgid "At least three players are needed to play."
-msgstr "プレイするには3人以上必要です。"
+#: acronymgame/view.py:133
+msgid "Click the button below to **join the party**! Please note that the maximum amount of players is **20**."
+msgstr ""
 
-#: acronymgame\view.py:155
+#: acronymgame/view.py:138
+msgid "Random Acronym:"
+msgstr ""
+
+#: acronymgame/view.py:141
+msgid "End time for joining:"
+msgstr ""
+
+#: acronymgame/view.py:145
+msgid "Hosted by {host.display_name}"
+msgstr ""
+
+#: acronymgame/view.py:157
+msgid "At least three players are needed to play!"
+msgstr ""
+
+#: acronymgame/view.py:166
 msgid "Use the dropdown below to vote for the best answer for the random acronym. All guild members can vote.\n"
 msgstr "以下のドロップダウンを使って、ランダムな頭字語に対するベストアンサーに投票してください。ギルドメンバー全員が投票できます。\n"
 
-#: acronymgame\view.py:168
+#: acronymgame/view.py:172
+msgid "End time for voting:"
+msgstr ""
+
+#: acronymgame/view.py:182
 msgid "No vote given."
 msgstr "投票が行われない。"
 
-#: acronymgame\view.py:198
+#: acronymgame/view.py:213
 msgid "Here is the leaderboard for this game:"
 msgstr "このゲームのリーダーボードを紹介します："
 
-#: acronymgame\view.py:204
+#: acronymgame/view.py:217
 msgid "Winner{s}: {winners}!"
 msgstr "優勝{s}: {winners}！"
 
-#: acronymgame\view.py:241
+#: acronymgame/view.py:259
 msgid "You have already voted in this game."
 msgstr "このゲームでは、すでに投票済みです。"
 
-#: acronymgame\view.py:247
+#: acronymgame/view.py:266
 msgid "You can't vote for yourself."
 msgstr "自分には投票できない。"
 
-#: acronymgame\view.py:253
+#: acronymgame/view.py:273
 msgid "Vote given for answer {num}."
 msgstr "解答に与えられた投票 {num}."
-

@@ -38,6 +38,7 @@ class OnePieceGameView(discord.ui.View):
 
         self.each_attempt_decreases_blurry_level: bool = True
         self.show_colors: bool = False
+        self.cancel.label = _("Cancel")
 
     async def start(self, ctx: commands.Context) -> tuple[bool, list[str]]:
         self.ctx: commands.Context = ctx
@@ -200,7 +201,7 @@ class OnePieceGameView(discord.ui.View):
         #     pass
         await self.cancel.callback(None)
 
-    @discord.ui.button(emoji="✖️", label=_("Cancel"), style=discord.ButtonStyle.danger)
+    @discord.ui.button(emoji="✖️", label="Cancel", style=discord.ButtonStyle.danger)
     async def cancel(
         self,
         interaction: discord.Interaction | None,

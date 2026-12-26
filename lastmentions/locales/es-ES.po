@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+
+#: lastmentions/lastmentions.py:48
+msgid "Please provide a valid member or channel."
+msgstr "Por favor, indica un miembro o un canal válido."
+
+#: lastmentions/lastmentions.py:53
+#, docstring
+msgid "Check the last mentions you received easily and get your or server statistics!"
+msgstr "¡Comprueba fácilmente las últimas menciones que has recibido y consulta tus estadísticas o las de tu servidor!"
+
+#: lastmentions/lastmentions.py:250
+#, docstring
+msgid "Check the last mentions you received easily and get your or server statistics."
+msgstr "Consulta fácilmente las últimas menciones que has recibido y echa un vistazo a tus estadísticas o a las del servidor."
+
+#: lastmentions/lastmentions.py:257
+#, docstring
+msgid "Show the last mentions you received."
+msgstr "Muestra las últimas menciones que has recibido."
+
+#: lastmentions/lastmentions.py:259
+msgid "You have no last mentions recorded."
+msgstr "No tienes ninguna mención reciente registrada."
+
+#: lastmentions/lastmentions.py:261
+msgid "🔔 Last Mentions"
+msgstr "🔔 Últimas menciones"
+
+#: lastmentions/lastmentions.py:268
+msgid "- {emoji} {timestamp} {author} ➡️ {message_jump_url}:\n"
+"> {content}"
+msgstr "- {emoji} {timestamp} {author} ➡️ {message_jump_url}:\n"
+"> {content}"
+
+#: lastmentions/lastmentions.py:288
+msgid "+ {attachments} attachments"
+msgstr "+ {attachments} archivos adjuntos"
+
+#: lastmentions/lastmentions.py:319
+#, docstring
+msgid "Ignore a member or channel for Last Mentions."
+msgstr "Ignora a un miembro o canal en «Últimas menciones»."
+
+#: lastmentions/lastmentions.py:323
+msgid "You are already ignoring this member."
+msgstr "Ya estás ignorando a este usuario."
+
+#: lastmentions/lastmentions.py:329
+msgid "You are already ignoring this channel."
+msgstr "Ya estás ignorando este canal."
+
+#: lastmentions/lastmentions.py:354
+#, docstring
+msgid "Unignore a member or channel for Last Mentions."
+msgstr "Dejar de ignorar a un miembro o un canal en «Últimas menciones»."
+
+#: lastmentions/lastmentions.py:358
+msgid "You are not ignoring this member."
+msgstr "No estás ignorando a este miembro."
+
+#: lastmentions/lastmentions.py:364
+msgid "You are not ignoring this channel."
+msgstr "No estás ignorando este canal."
+
+#: lastmentions/lastmentions.py:370
+#, docstring
+msgid "Mark yourself as ignored for Last Mentions and clear your data."
+msgstr "Marca tu cuenta como «ignorada» para las últimas menciones y borra tus datos."
+
+#: lastmentions/lastmentions.py:380
+#, docstring
+msgid "Show your statistics for Last Mentions."
+msgstr "Muestra tus estadísticas de «Últimas menciones»."
+
+#: lastmentions/lastmentions.py:383 lastmentions/lastmentions.py:414
+msgid "Last Mentions is not enabled in this server."
+msgstr "La función «Últimas menciones» no está activada en este servidor."
+
+#: lastmentions/lastmentions.py:388
+msgid "You have no mentions recorded."
+msgstr "No tienes ninguna mención registrada."
+
+#: lastmentions/lastmentions.py:390
+msgid "📊 Last Mentions Statistics"
+msgstr "📊 Estadísticas de últimas menciones"
+
+#: lastmentions/lastmentions.py:398
+msgid "You have received a total of **{total_mentions} mentions** since the feature was enabled."
+msgstr "Has recibido un total de **{total_mentions} menciones** desde que se activó la función."
+
+#: lastmentions/lastmentions.py:411
+#, docstring
+msgid "Show the server statistics for Last Mentions."
+msgstr "Muestra las estadísticas del servidor sobre «Últimas menciones»."
+
+#: lastmentions/lastmentions.py:427
+msgid "📊 Server Last Mentions Statistics"
+msgstr "📊 Estadísticas de las últimas menciones del servidor"
+
+#: lastmentions/lastmentions.py:432
+msgid "- **Mentions recorded:** {total_mentions}\n"
+"- **Members with mentions:** {members_with_mentions}\n"
+"- **Average mentions per member:** {average_mentions_per_member:.2f}\n"
+msgstr "- **Menciones registradas: ** {total_mentions}\n"
+"- **Usuarios mencionados:** {members_with_mentions}\n"
+"- **Promedio de menciones por miembro:** {average_mentions_per_member:.2f}\n"
+
+#: lastmentions/lastmentions.py:444
+msgid "Top 5 Mentioned Members:"
+msgstr "Los 5 miembros más mencionados:"
+
+#: lastmentions/lastmentions.py:446
+msgid "{i}. {mention}: {count} mention{s}"
+msgstr "{i}. {mention}: {count} mención{s}"
+
+#: lastmentions/lastmentions.py:514
+msgid "Mentions"
+msgstr "Menciones"
+
+#: lastmentions/lastmentions.py:542
+#, docstring
+msgid "Configure the Last Mentions settings."
+msgstr "Configura los ajustes de «Últimas menciones»."

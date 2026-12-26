@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aaa3a-cogs\n"
+"Language-Team: Portuguese, Brazilian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt_BR\n"
+
+#: russianroulettegame/russianroulettegame.py:20
+#, docstring
+msgid "Play the Russian Roulette game!"
+msgstr "Jogue a Roleta Russa!"
+
+#: russianroulettegame/russianroulettegame.py:32
+#, docstring
+msgid "Play the Russian Roulette game."
+msgstr "Jogue a Roleta Russa."
+
+#: russianroulettegame/russianroulettegame.py:45
+msgid "Round {round}"
+msgstr "Rodada {round}"
+
+#: russianroulettegame/russianroulettegame.py:46
+msgid "There are {count} players left."
+msgstr "Ainda tem {count} jogadores."
+
+#: russianroulettegame/russianroulettegame.py:55
+msgid "{player.mention}, it's your turn to shoot!"
+msgstr "{player.mention}, é a sua vez de atirar!"
+
+#: russianroulettegame/russianroulettegame.py:61
+msgid "I got tired of waiting, so I decided to shoot {player.mention} myself."
+msgstr "Cansei de esperar, então resolvi mandar um {player.mention} por conta própria."
+
+#: russianroulettegame/russianroulettegame.py:67
+msgid "{player.mention} put the gun up to their head and pulled the trigger..."
+msgstr "{player.mention} apontou a arma para a cabeça e puxou o gatilho..."
+
+#: russianroulettegame/russianroulettegame.py:76
+msgid "**💥 BANG!** {player.mention} is dead."
+msgstr "**💥 BANG!** {player.mention} está morto."
+
+#: russianroulettegame/russianroulettegame.py:82
+msgid "**💥 BANG!** {player.mention} made a mistake and put their gun in the wrong direction, shooting {p.mention}."
+msgstr "**💥 BANG!** {player.mention} cometeu um erro e apontou a arma na direção errada, atirando em {p.mention}."
+
+#: russianroulettegame/russianroulettegame.py:90
+msgid "Click. Nothing happened."
+msgstr "Cliquei. Não aconteceu nada."
+
+#: russianroulettegame/russianroulettegame.py:94
+msgid "Congratulations **{winner.display_name}**! You won the game!"
+msgstr "Parabéns **{winner.display_name}**! Você ganhou o jogo!"
+
+#: russianroulettegame/views.py:21
+msgid "Join Game"
+msgstr "Entrar no jogo"
+
+#: russianroulettegame/views.py:22
+msgid "Leave"
+msgstr "Sair"
+
+#: russianroulettegame/views.py:23
+msgid "View Players (1)"
+msgstr "Ver jogadores (1)"
+
+#: russianroulettegame/views.py:24
+msgid "Start Game!"
+msgstr "Começa o jogo!"
+
+#: russianroulettegame/views.py:31
+msgid "💥 Russian Roulette Game 🔫"
+msgstr "💥 Jogo da Roleta Russa 🔫"
+
+#: russianroulettegame/views.py:32
+msgid "Click the button below to **join the party!** Please note that the maximum amount of players is **30**."
+msgstr "Clique no botão abaixo para **entrar na festa! ** Lembra que o número máximo de jogadores é **30 **."
+
+#: russianroulettegame/views.py:39
+msgid "Rules:"
+msgstr "Regras:"
+
+#: russianroulettegame/views.py:40
+msgid "- When its your turn, you will be asked to shoot.\n"
+"- If you shoot, you may die or survive. One player die each round.\n"
+"- Each player has 5 seconds to shoot, they die otherwise.- The game ends when only one player is left."
+msgstr "- Quando for a sua vez, vão te pedir para atirar.\n"
+"- Se você atirar, pode morrer ou sobreviver. Um jogador morre a cada rodada.\n"
+"- Cada jogador tem 5 segundos para atirar; caso contrário, ele morre. - O jogo termina quando restar apenas um jogador."
+
+#: russianroulettegame/views.py:48 russianroulettegame/views.py:127
+msgid "Hosted by {host.display_name}"
+msgstr "Hospedado por {host.display_name}"
+
+#: russianroulettegame/views.py:72
+msgid "You have already joined the game!"
+msgstr "Você já entrou no jogo!"
+
+#: russianroulettegame/views.py:78
+msgid "The game is full, you can't join!"
+msgstr "O jogo está lotado, você não pode entrar!"
+
+#: russianroulettegame/views.py:83 russianroulettegame/views.py:101
+msgid "View Players ({len_players})"
+msgstr "Ver jogadores ({len_players})"
+
+#: russianroulettegame/views.py:90
+msgid "You have joined the game!"
+msgstr "Você entrou no jogo!"
+
+#: russianroulettegame/views.py:96
+msgid "You have not joined the game!"
+msgstr "Você ainda não entrou no jogo!"
+
+#: russianroulettegame/views.py:108
+msgid "You have left the game!"
+msgstr "Você saiu do jogo!"
+
+#: russianroulettegame/views.py:118
+msgid "No one has joined the game yet!"
+msgstr "Ninguém entrou no jogo ainda!"
+
+#: russianroulettegame/views.py:123
+msgid "Russian Roulette Game — Players"
+msgstr "Jogo da Roleta Russa — Jogadores"
+
+#: russianroulettegame/views.py:148
+msgid "You can't start the game!"
+msgstr "Você não consegue iniciar o jogo!"
+
+#: russianroulettegame/views.py:152
+msgid "You need at least 2 players to start the game!"
+msgstr "Você precisa de pelo menos 2 jogadores para começar o jogo!"
+
+#: russianroulettegame/views.py:169
+msgid "You can't cancel the game!"
+msgstr "Não dá pra cancelar o jogo!"
+
+#: russianroulettegame/views.py:185
+msgid "Shoot!"
+msgstr "Caramba!"
+
+#: russianroulettegame/views.py:197
+msgid "You can't shoot for someone else!"
+msgstr "Não dá pra atirar por outra pessoa!"

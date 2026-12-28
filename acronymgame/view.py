@@ -119,7 +119,7 @@ class AcronymGameView(discord.ui.View):
 
         self.acronym: str = None
         self.players: dict[discord.Member, str] = {}
-        self.votes: Counter[int, int] = Counter()
+        self.votes: Counter[int] = Counter()
 
         self._message: discord.Message = None
         self._voters: dict[discord.Member, int] = {}

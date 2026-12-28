@@ -81,7 +81,7 @@ class SearchResults:
         return embeds
 
 
-class Parameters(dict):
+class Parameters(dict[str, str]):
     def to_text(self) -> str:
         def format_parameter(name: str, description: str):
             return f"• {name} – {description}"
@@ -116,7 +116,7 @@ class Parameters(dict):
         return embeds
 
 
-class Examples(list):
+class Examples(list[str]):
     def to_embeds(
         self,
         ctx: commands.Context | None = None,
@@ -236,8 +236,8 @@ class Documentation:
     name: str
     signature: str
     description: str
-    parameters: Parameters[str, str] | str
-    examples: Examples[str]
+    parameters: Parameters | str
+    examples: Examples
     url: str
     fields: dict[str, str]
     attributes: Attributes

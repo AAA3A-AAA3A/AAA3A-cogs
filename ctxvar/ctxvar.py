@@ -350,7 +350,7 @@ class CtxVar(Cog):
             )
 
         result = ast.dump(
-            ast.parse(textwrapdedent("\n".join(inspect.getsourcelines(_object)[0]))),
+            ast.parse(textwrap.dedent("\n".join(inspect.getsourcelines(_object)[0]))),
             annotate_fields=True,
             include_attributes=include_attributes,
             indent=4,

@@ -82,6 +82,19 @@ class DefaultNotificationsConverter(commands.Converter):
         raise commands.BadArgument(_("The video quality mode must be `0` or `1`."))
 
 
+class ContentFilterConverter(commands.Converter):
+    async def convert(self, ctx: commands.Context, argument: str) -> discord.ContentFilter:
+        if argument.lower() in discord.ContentFilter._enum_member_names_:
+            return getattr(discord.ContentFilter, argument.lower())
+        if argument in {"0", "1", "2"}:
+            return discord.ContentFilter(int(argument))
+        raise commands.BadArgument(
+            _(
+                "The content filter must be `disabled`, `no_role`, `all_members`, `0`, `1` or `2`.",
+            ),
+        )
+
+
 class SystemChannelFlagsConverter(commands.Converter):
     async def convert(self, ctx: commands.Context, argument: str) -> int:
         try:
@@ -492,7 +505,7 @@ class EditGuild(Cog):
     async def editguild_explicit_content_filter(
         self,
         ctx: commands.Context,
-        explicit_content_filter: discord.ContentFilter,
+        explicit_content_filter: ContentFilterConverter,
     ) -> None:
         """Edit guild explicit content filter."""
         guild = ctx.guild

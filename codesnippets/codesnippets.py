@@ -108,7 +108,7 @@ class CodeSnippets(DashboardIntegration, Cog):
             GITEA_RE: self.fetch_gitea_snippet,
         }
         self._session: aiohttp.ClientSession | None = None
-        self.antispam_cache: dict[discord.abc.Messageable, deque[tuple, 5]] = {}
+        self.antispam_cache: dict[discord.abc.Messageable, deque[tuple]] = {}
 
         _settings: dict[str, dict[str, list[str] | bool | str]] = {
             "channels": {

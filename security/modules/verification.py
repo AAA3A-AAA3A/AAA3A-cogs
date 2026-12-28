@@ -319,7 +319,7 @@ class VerificationModule(Module):
         width: int = 800,
         height: int = 400,
         text_length: int = 6,
-    ) -> tuple[str, Image]:
+    ) -> tuple[str, Image.Image]:
         # 1. Background setup.
         img = Image.new("RGB", (width, height), "white")
         draw = ImageDraw.Draw(img)

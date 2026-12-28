@@ -45,7 +45,8 @@ class Draw(Cog):
 
         self._session: aiohttp.ClientSession | None = None
         self.cache: dict[
-            str | int | tuple[int, int, int, int]
+            str | int | tuple[int, int, int, int],
+            Image.Image,
         ] = {}  # Unicode emojis, colors RGB and Discord custom emojis ids.
 
     async def cog_load(self) -> None:

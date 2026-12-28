@@ -1,6 +1,7 @@
 import asyncio
 import base64
 import re
+import typing
 from io import BytesIO
 from uuid import UUID
 
@@ -222,7 +223,7 @@ class Minecraft(Cog):
             clean += text
         return re.sub(r"\xA7[0-9A-FK-OR]", "", clean, flags=re.IGNORECASE)
 
-    async def gen_dict_extract(self, key: str, var: dict) -> str:
+    async def gen_dict_extract(self, key: str, var: dict) -> typing.AsyncIterator[typing.Any]:
         if not hasattr(var, "items"):
             return
         for k, v in var.items():

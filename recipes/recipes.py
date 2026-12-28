@@ -197,7 +197,7 @@ class Recipes(Cog):
         assistant_cog: commands.Cog | None = None,
     ) -> None:  # Vert's Assistant integration/third party.
         if assistant_cog is None:
-            return get_recipe_for_assistant
+            return self.get_recipe_for_assistant
         schema = {
             "name": "get_recipe_for_assistant",
             "description": "Get a recipe from the website Food52, from a query.",

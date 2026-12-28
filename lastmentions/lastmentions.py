@@ -2,6 +2,7 @@ import asyncio
 import datetime as dt
 import io
 import typing
+from copy import deepcopy
 
 import discord
 import plotly.graph_objects as go

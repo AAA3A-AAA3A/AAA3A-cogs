@@ -167,7 +167,7 @@ class RunCode(Cog):
         self._session: aiohttp.ClientSession | None = None
         self.history: dict[
             discord.Member | discord.User,
-            list[WandboxResponse, TioResponse],
+            list[WandboxResponse | TioResponse],
         ] = {}
 
     async def cog_load(self) -> None:

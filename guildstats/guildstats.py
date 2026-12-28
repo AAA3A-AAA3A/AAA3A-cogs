@@ -111,13 +111,7 @@ class GuildStats(Cog):
             total_activities_times={},
         )
 
-        self.cache: dict[
-            dict[
-                discord.Guild,
-                discord.abc.GuildChannel,
-                dict[dt.datetime, discord.Member],
-            ]
-        ] = {}
+        self.cache: dict[discord.Guild, dict[str, dict]] = {}
 
         self.font_path: Path = bundled_data_path(self) / "arial.ttf"
         self.bold_font_path: Path = bundled_data_path(self) / "arial_bold.ttf"

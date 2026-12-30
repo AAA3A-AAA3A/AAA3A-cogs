@@ -56,6 +56,7 @@ class MessageAnalysisModule(Module):
         super().__init__(cog)
         self.detoxify = None
         self.detoxify_error: bool = False
+        self.load_task: asyncio.Task | None = None
         self.locks: dict[discord.Guild, dict[discord.Member, asyncio.Lock]] = defaultdict(
             lambda: defaultdict(asyncio.Lock),
         )
@@ -64,7 +65,6 @@ class MessageAnalysisModule(Module):
         )
 
     async def load(self) -> None:
-        asyncio.create_task(self._load_detoxify())
         self.cog.bot.add_listener(self.on_message)
 
     async def _load_detoxify(self, download: bool = False) -> None:
@@ -382,12 +382,15 @@ class MessageAnalysisModule(Module):
         return self.detoxify.predict(content)
 
     async def on_message(self, message: discord.Message) -> None:
-        if self.detoxify is None:
-            return
         if message.guild is None:
             return
         config = await self.config_value(message.guild)()
         if not config["enabled"]:
+            return
+        if self.detoxify is None:
+            # The model takes gigabytes of RAM: load it only once a server needs it.
+            if self.load_task is None:
+                self.load_task = asyncio.create_task(self._load_detoxify())
             return
         number = self.strikes_cache[message.guild][message.author]
         if not isinstance(message.author, discord.Member):

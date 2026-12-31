@@ -245,7 +245,9 @@ class TimeConverter(commands.Converter):
             elif "on" in parse_result or "at" in parse_result:
                 try:
                     expires_at: dt.datetime = dateutil.parser.parse(
-                        (parse_result.get("on") if "on" in parse_result else "at").strip(),
+                        (
+                            parse_result["on"] if "on" in parse_result else parse_result["at"]
+                        ).strip(),
                         fuzzy=True,
                         dayfirst=True,
                         yearfirst=False,
@@ -258,9 +260,9 @@ class TimeConverter(commands.Converter):
                         second=0,
                         microsecond=0,
                     ) == local_now.replace(hour=0, minute=0, second=0, microsecond=0) and (
-                        expires_at.hour < local_now.hour or expires_at.minute < local_now.minute
+                        expires_at < local_now
                     ):
-                        expires_at = expires_at.replace(day=expires_at.day + 1)
+                        expires_at += dt.timedelta(days=1)
                 except (dateutil.parser.ParserError, OverflowError):
                     expires_dict = None
                 else:
@@ -358,7 +360,7 @@ class TimeConverter(commands.Converter):
             eoy_re = re.compile(r"\b(end of year)|eoy\b", re.IGNORECASE)
             if match := eod_re.search(to_parse):
                 if local_now.hour >= 17:
-                    today_or_next_day = local_now.replace(day=local_now.day + 1)
+                    today_or_next_day = local_now + dt.timedelta(days=1)
                 else:
                     today_or_next_day = local_now
                 parsed_date = today_or_next_day.replace(
@@ -439,7 +441,7 @@ class TimeConverter(commands.Converter):
                             and parsed_date.minute < local_now.minute
                         )
                     ):
-                        parsed_date = parsed_date.replace(day=parsed_date.day + 1)
+                        parsed_date += dt.timedelta(days=1)
                     reminder_text = (
                         "".join(
                             [

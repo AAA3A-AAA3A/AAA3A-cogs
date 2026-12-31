@@ -11,7 +11,7 @@
         "december",
         "reward"
     ],
-    "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "pillow", "plotly"],
+    "requirements": ["git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git", "pillow", "plotly", "kaleido>=1"],
     "min_bot_version": "3.5.3",
     "min_python_version": [3, 10, 0],
     "end_user_data_statement": "This cog records the days on which each member opened the Advent Calendar of the server. They are only deleted when Discord or the bot owner asks, so that the rewards cannot be claimed twice.",
